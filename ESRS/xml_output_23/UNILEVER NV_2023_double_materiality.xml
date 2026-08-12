@@ -1,0 +1,2780 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="UNILEVER NV" year="2023" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>unilever-cdp-climate-change-questionnaire-2023.pdf</file_name>
+  <processing_time>250.78638672828674</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>230.18906831741333</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>117</total>
+      <processing_time>181.97624897956848</processing_time>
+      <evidence>
+        <text>Unilever’s purpose is to make sustainable living commonplace which we believe is the best way to deliver long-term sustainable growth. We put sustainable living at the heart of everything we do, including our brands and products, our standards of behaviour and our partnerships which drive transformational change across our value chain.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Our ARA also includes TCFD disclosures. We provide additional climate related disclosure and commentary in the Planet &amp; Society Hub on unilever.com.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>PricewaterhouseCoopers LLP (PwC) scope for their assurance work on selected Compass &amp; Environmental &amp; Occupational Safety performance indicators can be found in the Unilever Basis of Preparation 2022 document in the Independent Assurance and metrics section on our website, alongside their findings in the PwC’s Independent Limited Assurance Report for 2022.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Because these forward-looking statements involve risks and uncertainties, there are important factors that could cause actual results to differ materially from those expressed or implied by these forward-looking statements.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Are emissions from agricultural/forestry, processing/manufacturing, distribution activities or emissions from the consumption of your products – whether in your direct operations or in other parts of your value chain – relevant to your current CDP climate change disclosure?</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The % of revenue dependent on each commodity is an approximation based on annual turnover for our Beauty &amp; Personal Care, Foods &amp; Refreshment and Home Care divisions. This is not based on actual product-specific data and does not take into account the level of inclusion or whether or not it is substitutable/one of a number of sources.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Whilst the Board takes accountability, the CEO is ultimately responsible for the oversight of our climate agenda, including the management of all risks and opportunities, our commitments on climate action, and achieving net zero emissions by 2039.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Our CEO approved Unilever’s new set of sustainability commitments under the Unilever Compass, which succeeded the Unilever Sustainable Living Plan. These included commitments to achieve net zero emissions from all our products from sourcing to point of sale by 2039, halving the GHG impact of our products across the lifecycle by 2030 and achieving net zero emissions in our operations by 2030.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2022, the Board reviewed our CTAP progress update and TCFD as reported in our Annual Report and Accounts.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>The Board has overall accountability for the management and guidance of risks and opportunities, including those associated with climate action and our net zero commitments.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>The Board’s delegated Corporate Responsibility Committee (CRC) oversees Unilever’s conduct as a responsible global business. The Committee governs Unilever’s sustainability agenda, as set out in the company’s integrated business strategy, the Unilever Compass, and reviews sustainability-related risks, developments and opportunities.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>The Board has oversight of our Climate Transition Action Plan, outlining how we will achieve climate action commitments. Our plan is underpinned by a commitment to transparent governance and reporting at a Group level, including Board oversight, an advisory vote at our AGM every three years and independent third-party assurance.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Climate was included as one of our principal business risks. As part of the Board sign-off process, the Board and the Audit Committee are required to approve the ARA, which includes our TCFD statement. In 2022, this statement included our analysis of the direct risks from climate change to key commodities such as palm oil, including changes in yield and supply. These risks are reviewed by the Board on an annual basis.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Remuneration for management employees – up to and including the ULE – continues to be formally linked to performance against climate change goals. Their reward packages include fixed pay, a bonus as a percentage of fixed pay and eligibility to participate in a long-term Performance Share Plan (PSP).</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>The PSP is linked to financial and sustainability performance, guided by our Sustainability Progress Index (SPI), which accounts for 25% of the total PSP award. The SPI in 2022 is determined by considering performance against several sustainability targets.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Unilever’s CFO is Vice Chair of the Financial Stability Board Task Force on Climate-related Financial Disclosures (TCFD). Unilever’s CFO also oversees the development of our TCFD implementation and reporting, integrating climate related issues into strategy and conducting climate-related scenario analysis.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Risk management is integral to Unilever’s strategy and the achievement of Unilever’s long-term goals. Our success as an organisation depends on our ability to identify and exploit the opportunities generated by our business and in our markets. In doing this, we take an embedded approach to risk management which puts risk and opportunity assessment, including climate-related risks, at the core of the Board agenda, which is where we believe it should be.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>In specific, our principal risks include risks that could impact our business in the short term (i.e., the next two years), medium term (i.e., the next three to ten years) or over the longer term (i.e., beyond ten years). As part of our process to review our principal risks, we also consider any additional risks that could emerge in the future. These are reviewed on an ongoing basis, and formally by senior management and the Board at least once a year.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Definition: Substantive impacts for Unilever are those that would threaten the Group’s business model, future performance, solvency or liquidity. We call these our Principal Risks &amp; these apply to the Unilever Group (including our direct operations &amp; supply chain). One of Unilever’s Principal Risks is climate change.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Each year, we assess the cash flow impact a particular risk/mix of risks could have to the business based on the amount of cash held, our operating cash flows and the credit facilities available &amp; their ability to affect the business operating and meeting its liabilities.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Threshold (quantifiable indicator): In assessing viability, ‘severe but plausible’ scenarios based on our principal risks are considered and the definition we work with is 1% of our Group Turnover which was equal to €601m in 2022.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>2. assessing scenarios that involve more than one principal risk, for example a major global incident affecting one or more of Unilever’s key locations resulting in an outage for a year in a key sourcing unit &amp; significant water shortages in our key developing markets. All the principal risks could impact our business within the next two years (i.e., short-term risks less than 3 years), or could impact our business over the next 3-10 years (i.e. medium-term risks less than 10 years).</text>
+        <page_number>16</page_number>
+      </evidence>
+      <evidence>
+        <text>Value chain stage(s) covered: Direct operations Upstream Downstream</text>
+        <page_number>16</page_number>
+      </evidence>
+      <evidence>
+        <text>Climate risks are reviewed and assessed on an ongoing basis and formally at least once per year. We monitor risks throughout the year to identify changes in the risk profile and regularly carry out climate-related risk assessments at site level, supplier level, and innovation-project level.</text>
+        <page_number>16</page_number>
+      </evidence>
+      <evidence>
+        <text>The severe but plausible scenarios provide Unilever with the quantifiable indicator for assessing the substantive financial or strategic impact.</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>Transition risk: As part of our 1.5⁰C, 2⁰C and 4⁰C scenario analysis, we look at the impact from transition risks and opportunities, such as changing consumer preferences and future policy and regulation. Possible future mandatory carbon pricing in key countries could result in increases in both manufacturing costs and the costs of raw materials such as ingredients and packaging. If the circumstances in these risks occur or are not successfully mitigated, our cash flow, operating results, financial position, business and reputation could be materially adversely affected.</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>To mitigate the risk from future policy and regulatory changes, we support the use of carbon pricing as an important tool to help us achieve our zero emissions goal.</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>Physical risk: Climate change and governmental actions to reduce such changes may disrupt our operations and/or reduce consumer demand for our products. In our 2022 viability assessment, we looked at a number of multi-risk scenarios including climate change-related flooding driving closure of a key sourcing unit for a period of six months and significant water shortages in key developing markets.</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>To mitigate the physical risks from climate change, including extreme weather we monitor changing weather patterns on a short-term basis and take action to mitigate any negative effects. We have contingency plans to secure alternative key material supplies at short notice, to transfer or share production between manufacturing sites and to substitute materials in products and recipes if needed.</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>Failure to comply with laws and regulations could expose Unilever to civil and/or criminal actions leading to damages, fines and criminal sanctions against us and/or our employees with possible consequences for our corporate reputation.</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>Carbon pricing poses a risk of increased costs to Unilever and our suppliers with significant carbon footprints where carbon taxes or ETS schemes are under consideration or currently being implemented, such as in China, South Africa and the UK. This may lead to increased supply chain costs as suppliers pass the cost of carbon on to Unilever.</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>Without further decarbonisation, in any carbon price scenario Unilever was expecting to incur costs as the free allocations were gradually phased out to 0% by 2030.</text>
+        <page_number>20</page_number>
+      </evidence>
+      <evidence>
+        <text>If we are unable to innovate effectively or utilise technological advancements to make our products more sustainable, we may cease to be competitive, impacting sales and future growth.</text>
+        <page_number>20</page_number>
+      </evidence>
+      <evidence>
+        <text>We’re investing €1 billion over ten years in researching and developing new technologies to reduce the carbon footprint, plastic waste and water use, and increase the biodegradable and sustainable ingredients associated with our products.</text>
+        <page_number>21</page_number>
+      </evidence>
+      <evidence>
+        <text>Failure to comply could lead to litigation or fines.</text>
+        <page_number>21</page_number>
+      </evidence>
+      <evidence>
+        <text>If Unilever does not make optimal strategic investment decisions taking climate change risks and opportunities into account, then opportunities for growth and improved profitability could be missed.</text>
+        <page_number>22</page_number>
+      </evidence>
+      <evidence>
+        <text>In November 2020, the Foods &amp; Refreshment division announced the bold ‘Future Foods’ ambition with several mid-term commitments, including the goal to increase annual sales of plant-based meat and dairy alternatives, which has a low carbon impact on the environment, to €1 billion by 2025–2027.</text>
+        <page_number>22</page_number>
+      </evidence>
+      <evidence>
+        <text>It is important for Unilever to be recognised as a company taking positive action in the context of climate change as this potentially impacts our share price (through investor confidence) and sales (through consumer preference).</text>
+        <page_number>22</page_number>
+      </evidence>
+      <evidence>
+        <text>Sustained high temperatures could lead to reduced crop outputs due to reduction in soil productivity which could translate into higher raw material prices.</text>
+        <page_number>23</page_number>
+      </evidence>
+      <evidence>
+        <text>Potential financial impact figure – minimum (currency) 300,000,000</text>
+        <page_number>25</page_number>
+      </evidence>
+      <evidence>
+        <text>Potential financial impact figure – maximum (currency) 1,700,000,000</text>
+        <page_number>25</page_number>
+      </evidence>
+      <evidence>
+        <text>Our 2022 scenario analysis assessed the potential financial impacts from climate change on Unilever’s business in 2030, 2039 and 2050 using the 1.5°C scenario. The data used was from internal environmental, operational, and financial data and external science-based data and assumptions from reputable and broadly used sources such as the IPCC or the International Energy Agency.</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>To calculate this, we quantified how changing land use regulation to promote the conversion of current and future food crops to forests could drive reduced crop output and lead to increased raw material prices, impacting sourcing costs. The figures are dependent on Unilever’s emissions, operational stability, and growth, assuming carbon price and existing spend. We do not disclose the breakdown of our calculations because the information is commercially sensitive.</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>The modelling assumed no mitigating actions were adopted within that timeframe and,; by 2050, land use regulation would increase palm oil prices by ~28% in a proactive route, and ~10% in a reactive route, along with price increases of ~33% (proactive) or ~11% (reactive) for all other commodities and food ingredients.</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>We estimate €350k management costs per annum for mitigating this risk which is calculated as follows (A + B): - Cost of performing analysis of risk €250k (A): This work includes senior management and members of supply chain/procurement (provide input on procurement volumes, commodity pricing etc.), Science and Environmental Assurance Centre (SEAC), global finance sustainability and external consultants. - Management time in responding to and managing the risk - €100k (B): Supply chain and Divisional management are responsible for ensuring that strategy is resilient to material risks identified and taking action to mitigate.</text>
+        <page_number>27</page_number>
+      </evidence>
+      <evidence>
+        <text>Emerging laws and regulations such as carbon pricing in markets where Unilever manufactures products and sells products (190+ countries) are included in our risk assessments as they may impact the cost of raw materials and the operating costs of our factories, therefore impacting margin and profitability.</text>
+        <page_number>27</page_number>
+      </evidence>
+      <evidence>
+        <text>This could translate into rising direct and indirect costs linked to carbon emissions, where the strongest impact would likely be on costs of sales linked to raw materials, production, and distribution emissions. Carbon taxes on household emissions or costs passed through to our consumers linked to household emissions may impact their disposable income and ultimately their purchasing power.</text>
+        <page_number>28</page_number>
+      </evidence>
+      <evidence>
+        <text>Potential financial impact figure – minimum (currency) 4,800,000,000</text>
+        <page_number>28</page_number>
+      </evidence>
+      <evidence>
+        <text>Potential financial impact figure – maximum (currency) 5,200,000,000</text>
+        <page_number>28</page_number>
+      </evidence>
+      <evidence>
+        <text>We quantified how high prices from carbon regulations and voluntary offset markets for our upstream Scope 3 emissions might impact our raw and packaging materials costs, our distribution costs and the neutralisation of our residual emissions post 2039. The modelling assumed that our business activities are the same as they are today. The scenarios were based on existing internal and external data.</text>
+        <page_number>28</page_number>
+      </evidence>
+      <evidence>
+        <text>Ranges reflect upper and lower bound from proactive route and reactive route analysis – for transition or regulation driven risks, the proactive route represents the higher cost. For physical environment risks, the reactive route represents the higher cost.</text>
+        <page_number>29</page_number>
+      </evidence>
+      <evidence>
+        <text>Over the past 5 years, we've piloted different carbon pricing schemes across our direct operations including a programme that ‘taxed’ divisional capital expenditure budgets (initially formed from the carbon emissions of the divisions) to create a centrally managed Low Carbon Fund. The fund was used to accelerate clean technology investment at our sites.</text>
+        <page_number>29</page_number>
+      </evidence>
+      <evidence>
+        <text>We've decided to replace this programme with an explicit commitment to ensure future capital expenditure is aligned with the Paris Agreement’s objective of limiting global average temperature rise to 1.5 degrees.</text>
+        <page_number>29</page_number>
+      </evidence>
+      <evidence>
+        <text>Our growth and profitability depend on our ability to pre-empt or respond to changing consumer preferences, especially in areas where we have positioned Unilever for future growth such as plant-based products e.g. The Vegetarian Butcher, Hellmann’s, Magnum and Wall’s.</text>
+        <page_number>30</page_number>
+      </evidence>
+      <evidence>
+        <text>Primary potential financial impact: Increased revenues resulting from increased demand for products and services</text>
+        <page_number>30</page_number>
+      </evidence>
+      <evidence>
+        <text>Hence, to reflect this change we have now revised our goal to achieve sales of plant-based products to €1.5 billion per annum by 2025.</text>
+        <page_number>31</page_number>
+      </evidence>
+      <evidence>
+        <text>Potential financial impact figure (currency) 1,500,000,000</text>
+        <page_number>31</page_number>
+      </evidence>
+      <evidence>
+        <text>We assumed that achieving the goal by 2025 would require a five-fold increase in growth.</text>
+        <page_number>31</page_number>
+      </evidence>
+      <evidence>
+        <text>We expect that our ambition to eliminate direct greenhouse gas emissions from our operations by 2030 through renewable electricity and energy while, at the same time, improving our energy efficiency, will not only lower overhead costs but will improve resilience in our energy supply and attract investors who are increasingly considering carbon risk.</text>
+        <page_number>33</page_number>
+      </evidence>
+      <evidence>
+        <text>Potential financial impact figure (currency) 4,900,000</text>
+        <page_number>33</page_number>
+      </evidence>
+      <evidence>
+        <text>between (cumulative) €0.54m and €1.26m by 2036 - totalling €4.9m (cumulative) savings by 2036. For each of the six sites in India with on-site renewables we have calculated the grid tariff that we pay to the electricity company (A) and the solar tariff which we pay to the third-party energy developer (B). The difference in the cost between the grid tariff and the solar tariff is the saving. We multiply this saving over 15 years (the typical length of the PPA contract i.e. to 2036) on the basis of sourced capacity, for the six sites (C).</text>
+        <page_number>34</page_number>
+      </evidence>
+      <evidence>
+        <text>We publish this analysis as part of our TCFD disclosure in our Annual Report.</text>
+        <page_number>35</page_number>
+      </evidence>
+      <evidence>
+        <text>In creating our 1.5°C scenario analysis, we took two pathways – proactive and reactive - and considered the five broad types of risks and opportunities using the TCFD risk framework: Regulatory risks; Market risks; Physical environment risks; Innovative products and services opportunities; and Resource efficiency, resilience, and market opportunities.</text>
+        <page_number>36</page_number>
+      </evidence>
+      <evidence>
+        <text>We identified approximately 40 specific risk and opportunity areas which could impact us in 2030, 2039 and 2050, each of which we assessed qualitatively, supported where possible with high-level quantitative assessments.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>The analysis covered Unilever's full value chain: raw materials, manufacturing, logistics and sales &amp; covered a time horizon of 2030, which is relevant and in line with some of our current GHG emission targets.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Key Risks identified: - Regulatory risks: including carbon tax, land use regulation, product composition regulations, sourcing transparency and product labelling regulations, extended producer responsibility. - Market risks: energy transition and rising energy prices and energy and commodity market volatility. - Physical environment risks: Water scarcity and extreme weather events.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>Opportunities identified: - Innovative products and services opportunities - growth in plant-based or lab-grown foods. - Resource efficiency, resilience and marketing opportunities - investment in energy transition technologies.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>For example, we mitigate regulatory risks through our carbon pricing approach - a mechanism which is used to inform our investment decision-making when funding capital investments to decarbonise our operations through eco-efficiency measures in factories, transitioning energy in our factories to low-carbon and renewable sources.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>We mitigate physical environment risks by investing in new products that work with less water, poor quality water or no water. To mitigate effects from extreme weather we have contingency plans to secure alternative key material supplies at short notice or transfer or share production between manufacturing sites.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>Unilever depends on purchasing materials, efficient and uninterrupted manufacturing, and the timely distribution of products to our customers. Our operating costs and commodity prices could be disrupted by increased frequency of extreme weather events and changes to weather systems. In response to this risk, we have created a set of Regenerative Agriculture Principles which sit alongside our existing Sustainable Agriculture Code.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>We're targeting 300 priority suppliers and during 2022, we ran a pilot with 35 raw material suppliers of varying sizes, climate maturities, industries and geographies. Suppliers participating in the pilot were able to build their climate knowledge and develop expert capabilities to calculate and share their emissions data.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>These are predicted to reduce GHG emissions and water use by an estimated 30% while improving biodiversity, soil health and livelihoods. This programme is supported by our €1 billion Climate &amp; Nature Fund which help brands invest in projects that positively address climate change and protect nature.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>Current and emerging laws and regulations could impact our financial performance as governments may take action, such as the introduction of carbon taxes which could increase both manufacturing costs and the costs of raw materials.</text>
+        <page_number>43</page_number>
+      </evidence>
+      <evidence>
+        <text>We have conducted scenario analyses at 2°C &amp; 4°C on the potential impacts of climate change to help us consider and adapt our strategies and financial planning.</text>
+        <page_number>44</page_number>
+      </evidence>
+      <evidence>
+        <text>The growth of our plant-based portfolio will be factored into our financial planning over the next five to seven years.</text>
+        <page_number>45</page_number>
+      </evidence>
+      <evidence>
+        <text>17.7% of our capital expenditure for the year ended 31 December 2022, as detailed in our consolidated financial statements (pages 173 and 175 to 176) is in respect of eligible activities. The majority of this relates to the acquisition of buildings as shown in the table below. We have determined that none of this eligible capital expenditure can be classified as aligned. The principal reason is because we do not have sufficient detailed documentation to support that this expenditure makes a substantial contribution to either the climate change mitigation or climate change adaptation environmental objectives. It should be noted that we do meet the minimum set of criteria with respect to human rights, bribery and corruption, taxation and fair competition.</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>Unilever has committed to reduce GHG emissions from the life-cycle of its products by 50% per consumer use by 2030 from a 2010 base-year. This target has been approved by the Science Based Targets Initiative. Based on projections for changes in the number of consumer uses of our products by 2030, this equates to a 5% decrease in absolute emissions. Within this target, we aim to reduce emissions from our own operations (scope 1+2) by 100% by 2030.</text>
+        <page_number>113</page_number>
+      </evidence>
+      <evidence>
+        <text>Our primary focus areas are our raw and packaging materials, our logistics and distribution networks, and reducing emissions from business travel, ice cream cabinets, aerosol propellants and plastic packaging.</text>
+        <page_number>114</page_number>
+      </evidence>
+      <evidence>
+        <text>Unilever allocates capital investment for those projects which contribute most significantly towards our climate targets to reduce CO2 emissions from energy use in manufacturing. This centrally managed fund was used to accelerate clean technology investment at our sites, resource energy reduction projects. The selection of projects for investment was managed globally and based on a combination of eco-benefit and financial return.</text>
+        <page_number>121</page_number>
+      </evidence>
+      <evidence>
+        <text>Estimated annual CO2e savings (metric tonnes CO2e) 62,000</text>
+        <page_number>125</page_number>
+      </evidence>
+      <evidence>
+        <text>Annual monetary savings (unit currency – as specified in C0.4) 4,400,000</text>
+        <page_number>125</page_number>
+      </evidence>
+      <evidence>
+        <text>Investment required (unit currency – as specified in C0.4) 15,800,000</text>
+        <page_number>125</page_number>
+      </evidence>
+      <evidence>
+        <text>This metric relates to energy intensity within Unilever’s manufacturing operations. Since 2008, energy intensity has reduced by 31%, which has contributed to cumulative cost benefits of approximately €1,320 million.</text>
+        <page_number>317</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 1 Third-party verification or assurance process in place</text>
+        <page_number>317</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 2 (location-based or market-based) Third-party verification or assurance process in place</text>
+        <page_number>317</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3 Third-party verification or assurance process in place</text>
+        <page_number>317</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Scope 3 emissions were assured by PWC in 2021. Page 3 – Limited assurance of the “Greenhouse gases footprint” Compass indicator “The percentage change in the greenhouse gas impact of our products across the lifecycle per consumer use between the 2010 baseline and 2021 footprint. Scope 3 emissions cover 6 lifecycle phases: raw materials, manufacturing, distribution, retail, consumer use, and disposal.</text>
+        <page_number>319</page_number>
+      </evidence>
+      <evidence>
+        <text>We assure the reduction in absolute and per tonne of production of Scope 1 and 2 manufacturing CO2 from energy use versus a 2008 baseline: • Absolute change in the tonnes of CO2 from energy use (market based) in 2022 (1 October 2021 to 30 September 2022) compared to 2008 (1 January 2008 to 31 December 2008) • Percentage change in CO2 from energy use (market based) per tonne of production in 2022 (1 October 2021 to 30 September 2022) compared to 2008 (1 January 2008 to 31 December 2008) - 79% reduction per tonne of production (market based).</text>
+        <page_number>320</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2021, in our scenario analysis, we assumed a carbon price of 245 USD/tCO2eand a carbon offsetting price of 65 USD/tCO2e, both by 2050 . By doing so it has prepared us for long-term compliance and strategy to manage the regulatory risk associated with carbon pricing systems.</text>
+        <page_number>325</page_number>
+      </evidence>
+      <evidence>
+        <text>We also apply an internal shadow carbon price of €70/tCO2e in capital investment project business cases. This provokes project teams and decision makers to consider incremental scope 1 &amp; 2 carbon emissions associated with infrastructure projects and potential future costs resulting from introduction of carbon tax schemes or expansion of scope of existing carbon tax schemes.</text>
+        <page_number>325</page_number>
+      </evidence>
+      <evidence>
+        <text>Risks are reviewed and assessed on an ongoing basis and formally at least once per year. For each of our principal risks we have a risk management framework detailing the controls we have in place, who is responsible for managing both the overall risk and the individual controls mitigating it. We monitor risks throughout the year to identify changes in the risk profile and have relevant teams at global, regional or local levels who are responsible for setting detailed standards and ensuring that all employees are aware of and comply with regulations and laws specific and relevant to their roles.</text>
+        <page_number>325</page_number>
+      </evidence>
+      <evidence>
+        <text>Unilever mandates the use of the shadow carbon price in all capital expenditure decisions where the total investment exceeds €1million and recommends its use elsewhere (particularly where incremental carbon impact is known to be significant). Our standardised cash flow template includes a side-by-side view of IRR, ROI, and Payback both with and without the carbon price applied. This provokes project teams to quantify carbon impact of all major projects and consider ways any increase in carbon emissions can be reduced or offset via supplementary decarbonisation projects.</text>
+        <page_number>327</page_number>
+      </evidence>
+      <evidence>
+        <text>In addition to our internal shadow price, our ice cream company Ben &amp; Jerry’s has instituted an internal carbon tax for each metric tonne of its GHG emissions from farm to landfill. The company pays the tax itself with funds going towards internal GHG-reducing initiatives. 42% of its ice cream lifecycle emissions come from dairy so the company works with farmers to implement GHG footprint-reducing strategies, including manure separators that turn methane into bedding for cows.</text>
+        <page_number>327</page_number>
+      </evidence>
+      <evidence>
+        <text>Unilever spent around €43 billion on goods and services with around 52,000 suppliers in 2022, giving us the scale and impact to influence those in our wider value chain. We use our multi-stakeholder approach to prioritise engagement with our key stakeholders. Suppliers and business partners continue to be a core part of this approach. Across our value chain – operations; sourcing and manufacturing, our suppliers help us achieve our sustainability commitments such as zero net deforestation which contributes to our wider climate change commitments.</text>
+        <page_number>328</page_number>
+      </evidence>
+      <evidence>
+        <text>As part of the programme, we are targeting 300 priority suppliers for this programme and during 2022, we ran a pilot with 35 raw material suppliers of varying sizes and climate maturities, covering a range of industries and geographies.</text>
+        <page_number>329</page_number>
+      </evidence>
+      <evidence>
+        <text>Through our Responsible Sourcing Policy (RSP), suppliers must confirm they have read and are committed to the Mandatory Requirements we set under the RSP’s Fundamental Principles. One of these Fundamental Principles is ‘Business is conducted in a manner which embraces sustainability and reduces environment impact’. Unilever also provides information on our website inclusive of the RSP Audit Requirements document, outlining how we undertake due diligence.</text>
+        <page_number>329</page_number>
+      </evidence>
+      <evidence>
+        <text>In December 2022 we introduced our Responsible Partner Policy (RPP) to replace the RSP. Suppliers must commit to the fundamental mandatory principles of Unilever’s Responsible Partner Policy (RPP), which includes reducing their environmental impact. This is a prerequisite for supplying us. Our ‘climate action’ fundamental principal is that ‘Greenhouse gas (GHG) emissions are reduced in line with the goals of the Paris Agreement, and list out a series of Mandatory Requirements, both current and time-bound Future Mandatory Requirements as well as Leading Practices to get there, focused on climate ambition, transparency of actual emissions and reduction planning.</text>
+        <page_number>329</page_number>
+      </evidence>
+      <evidence>
+        <text>As a result of the Unilever Supplier Programme pilot, participating suppliers were able to build their climate knowledge and develop expert capabilities to calculate and share their GHG emissions data. The feedback from this pilot is informing the roll-out and scale-up of this important programme in 2023.</text>
+        <page_number>329</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2022, the proportion of suppliers’ spend meeting the requirements of our RSP was 76%.</text>
+        <page_number>329</page_number>
+      </evidence>
+      <evidence>
+        <text>Through the supplier climate programme (pilot), 35/61 suppliers actively participated to the pilot. Measures of success have been % of participants to the pilot (above 50%), as well as number of product carbon Footprint data collected from suppliers: 84 individual PCF collected. This allowed Unilever to test several aspects: 1) suppliers’ wilingness to share PCF data with us; 2) the ability for suppliers to share PCF with UL via a template aligned with the WBCSD PACT pathfinder; 3) the ability of Unilever of receiving and validating PF received from suppliers; 4) the potential for Unilever to be able to use suppliers' PCF data into our own scope 3 reporting.</text>
+        <page_number>331</page_number>
+      </evidence>
+      <evidence>
+        <text>Example of online engagement: this year we launched the EASY GREEN partnership with our customer LAZADA to make shopping sustainable products easier for their customers by labelling products with more sustainable plastic or less plastic. Measure of success: the plan is to educate and convert 5M customers to Green Shoppers by 2025, saving 50% virgin plastic. We have already seen improvements in consumer choices, with products labelled “Better Plastic” receiving as high as 43% more purchases since last year and products labelled “Less plastic” receiving as much as 175% increased sales vs last year.</text>
+        <page_number>332</page_number>
+      </evidence>
+      <evidence>
+        <text>The management system for Unilever’s direct and indirect climate policy advocacy is overseen by our Global Sustainability and Global Corporate Affairs teams.</text>
+        <page_number>341</page_number>
+      </evidence>
+      <evidence>
+        <text>We have put in place the following processes to ensure alignment with trade associations, or appropriate action where there is misalignment. Where trade associations are unclear of their position and whether they are 1.5 aligned, we offer guidance and support to help reach the correct conclusion and agree a way forward. If a trade association’s position cannot be made consistent with Unilever’s, then we reserve the right to withdraw our membership and make this information public.</text>
+        <page_number>342</page_number>
+      </evidence>
+      <evidence>
+        <text>More ambitious national climate plans and policies are critical to the achievement of Unilever’s Climate Transition Action Plan, as the vast majority of our emissions are in our scope 3 and so not directly under our control.</text>
+        <page_number>343</page_number>
+      </evidence>
+      <evidence>
+        <text>TPT guidance is central to how Unilever will draft the next iteration of our Climate Transition Action Plan, especially if the FCA adopts TPT guidance. Unilever is listed in the UK, so will have to demonstrate that we have followed the TPT guidance.</text>
+        <page_number>343</page_number>
+      </evidence>
+      <evidence>
+        <text>Unilever believes that, while not a silver bullet, carbon pricing is one of the strongest policy instruments available to us for tackling climate change. It has the potential to decarbonise the world’s economic activities by working with the grain of the market to reduce emissions in a flexible, cost-effective way, whilst also stimulating innovation in clean technologies, channelling investment into low carbon sectors and addressing any negative socio-economic impacts of the transition. As a result, the rapid scaling up of carbon pricing at global level is central to the achievement of our Climate Transition Action Plan.</text>
+        <page_number>345</page_number>
+      </evidence>
+      <evidence>
+        <text>The TCFD was created by the Financial Stability Board (FSB) to develop recommendations on the types of information that companies should disclose to support investors, lenders and insurance underwriters in appropriately assessing and pricing risks related to climate change. Unilever supports the aims of the TCFD and believes that businesses should communicate the risks and opportunities of climate change. We’ve adopted the TCFD’s recommendations from the start, to help stakeholders understand the impacts of climate change on our business. Our Chief Financial Officer serves as a Vice Chair of the TCFD.</text>
+        <page_number>357</page_number>
+      </evidence>
+      <evidence>
+        <text>Fertiliser management: optimising fertiliser application saves money for the farmer (economic sustainability) and prevents damaging nutrient loss to watercourses.</text>
+        <page_number>358</page_number>
+      </evidence>
+      <evidence>
+        <text>Integrated pest management: Minimises risk to health of workers and bystanders (social sustainability) and can lead to better pest control overall, through prevention of damage.</text>
+        <page_number>358</page_number>
+      </evidence>
+      <evidence>
+        <text>Practices to increase wood production and forest productivity: Greater yield of biomass and calorific value, and higher income for farmers.</text>
+        <page_number>359</page_number>
+      </evidence>
+      <evidence>
+        <text>Reforestation: The improvement of habitat has supported native wildlife, establishing a reservoir of natural enemies to crop pests, reducing pest or disease pressure. Furthermore, these areas have improved surface water infiltration within watersheds and thus have helped to regulate water flow.</text>
+        <page_number>359</page_number>
+      </evidence>
+      <evidence>
+        <text>The Board’s Corporate Responsibility Committee oversees Unilever’s conducts a responsible global business. It’s comprised of three non-executive directors and core to its remit is its governance of progress on Unilever’s sustainability agenda, the Unilever Compass. Within the Unilever Compass is our biodiversity commitment to ‘Help protect and regenerate 1.5 million hectares of land, forests and oceans by 2030’.</text>
+        <page_number>364</page_number>
+      </evidence>
+      <evidence>
+        <text>Our business depends on Nature directly for a consistent supply of agricultural raw materials and indirectly for ecosystem services such as pollination and clean freshwater supplies, ecosystem function, crop yields and resilience.</text>
+        <page_number>367</page_number>
+      </evidence>
+      <evidence>
+        <text>Our most material impact on nature is our agricultural footprint through deforestation &amp; loss of habitats, water stress and soil health degradation. Our agricultural supply chains for palm oil, paper and board, soy and cocoa contribute to more than 65% of Unilever’s total impact on land – an agricultural footprint of 3 million hectares – and are the crops that are most often linked to deforestation and conversion of natural ecosystems to farmland.</text>
+        <page_number>367</page_number>
+      </evidence>
+      <evidence>
+        <text>We measure progress towards our Protect &amp; Regenerate Nature commitments annually and publish progress in our Annual Report and Accounts on pages 39 and 63. See page 109 of the Annual Report and Accounts for our Compass commitments.</text>
+        <page_number>368</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Climate Transition Action Plan gives direction on the actions we will take to reduce emissions to zero within our own operations by 2030 and to net zero across our value chain by 2039. We're convinced that early action to drive aggressive reductions in emissions will make us a more competitive business in the future.</text>
+        <page_number>369</page_number>
+      </evidence>
+      <evidence>
+        <text>Until we have found a measurement solution, we are unable to allocate emissions to different customers for a number of reasons: 1. The lack of specificity of data – manufacturing data is reported at site level and many of our sites manufacture a range of products across Nutrition, Ice Cream, Home Care, Personal Care and Beauty &amp; Wellbeing. We do not breakdown emissions within a site so we cannot allocate accurately to customers. 2. Scope 3 data is sufficiently specific as we collect emissions by stock keeping unit (SKU). However, it would be highly resource intensive and inefficient at present to link the emissions of each SKU to our sales by customer because our data systems are not designed this way and so the procedure would need to be manual. However, as a first step, in 2023 we will begin to provide some of our customers with an estimated share of our footprint based on sales/share of turnover.</text>
+        <page_number>370</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>Our ARA also includes TCFD disclosures. We provide additional climate related disclosure and commentary in the Planet &amp; Society Hub on unilever.com.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3365696370601654</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3238995671272278</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3238995671272278</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>Because these forward-looking statements involve risks and uncertainties, there are important factors that could cause actual results to differ materially from those expressed or implied by these forward-looking statements.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36491715908050537</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36491715908050537</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36491715908050537</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>Are emissions from agricultural/forestry, processing/manufacturing, distribution activities or emissions from the consumption of your products – whether in your direct operations or in other parts of your value chain – relevant to your current CDP climate change disclosure?</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3984280824661255</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38493505120277405</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38493505120277405</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>Whilst the Board takes accountability, the CEO is ultimately responsible for the oversight of our climate agenda, including the management of all risks and opportunities, our commitments on climate action, and achieving net zero emissions by 2039.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3716335892677307</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3716335892677307</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3716335892677307</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>In 2022, the Board reviewed our CTAP progress update and TCFD as reported in our Annual Report and Accounts.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35656797885894775</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3036963939666748</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3036963939666748</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>The Board has overall accountability for the management and guidance of risks and opportunities, including those associated with climate action and our net zero commitments.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4444007873535156</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4444007873535156</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4444007873535156</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>The Board’s delegated Corporate Responsibility Committee (CRC) oversees Unilever’s conduct as a responsible global business. The Committee governs Unilever’s sustainability agenda, as set out in the company’s integrated business strategy, the Unilever Compass, and reviews sustainability-related risks, developments and opportunities.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30012083053588867</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30012083053588867</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30012083053588867</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>The Board has oversight of our Climate Transition Action Plan, outlining how we will achieve climate action commitments. Our plan is underpinned by a commitment to transparent governance and reporting at a Group level, including Board oversight, an advisory vote at our AGM every three years and independent third-party assurance.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3351314961910248</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3351314961910248</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3351314961910248</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>Climate was included as one of our principal business risks. As part of the Board sign-off process, the Board and the Audit Committee are required to approve the ARA, which includes our TCFD statement. In 2022, this statement included our analysis of the direct risks from climate change to key commodities such as palm oil, including changes in yield and supply. These risks are reviewed by the Board on an annual basis.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41047191619873047</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.40961509943008423</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.40961509943008423</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>Risk management is integral to Unilever’s strategy and the achievement of Unilever’s long-term goals. Our success as an organisation depends on our ability to identify and exploit the opportunities generated by our business and in our markets. In doing this, we take an embedded approach to risk management which puts risk and opportunity assessment, including climate-related risks, at the core of the Board agenda, which is where we believe it should be.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4655269384384155</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4655269384384155</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4655269384384155</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>In specific, our principal risks include risks that could impact our business in the short term (i.e., the next two years), medium term (i.e., the next three to ten years) or over the longer term (i.e., beyond ten years). As part of our process to review our principal risks, we also consider any additional risks that could emerge in the future. These are reviewed on an ongoing basis, and formally by senior management and the Board at least once a year.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4595397114753723</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4595397114753723</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4595397114753723</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>Definition: Substantive impacts for Unilever are those that would threaten the Group’s business model, future performance, solvency or liquidity. We call these our Principal Risks &amp; these apply to the Unilever Group (including our direct operations &amp; supply chain). One of Unilever’s Principal Risks is climate change.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.495850533246994</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.495850533246994</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.495850533246994</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>Each year, we assess the cash flow impact a particular risk/mix of risks could have to the business based on the amount of cash held, our operating cash flows and the credit facilities available &amp; their ability to affect the business operating and meeting its liabilities.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.45951569080352783</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.45951569080352783</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.45951569080352783</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>Threshold (quantifiable indicator): In assessing viability, ‘severe but plausible’ scenarios based on our principal risks are considered and the definition we work with is 1% of our Group Turnover which was equal to €601m in 2022.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3516360819339752</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3516360819339752</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3516360819339752</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>2. assessing scenarios that involve more than one principal risk, for example a major global incident affecting one or more of Unilever’s key locations resulting in an outage for a year in a key sourcing unit &amp; significant water shortages in our key developing markets. All the principal risks could impact our business within the next two years (i.e., short-term risks less than 3 years), or could impact our business over the next 3-10 years (i.e. medium-term risks less than 10 years).</evidence_text>
+        <page_number>16</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.48143571615219116</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.48143571615219116</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.48143571615219116</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>Value chain stage(s) covered: Direct operations Upstream Downstream</evidence_text>
+        <page_number>16</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39185383915901184</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39185383915901184</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39185383915901184</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>Climate risks are reviewed and assessed on an ongoing basis and formally at least once per year. We monitor risks throughout the year to identify changes in the risk profile and regularly carry out climate-related risk assessments at site level, supplier level, and innovation-project level.</evidence_text>
+        <page_number>16</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5024296045303345</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4677705466747284</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4677705466747284</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>The severe but plausible scenarios provide Unilever with the quantifiable indicator for assessing the substantive financial or strategic impact.</evidence_text>
+        <page_number>17</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.47826021909713745</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.47826021909713745</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.47826021909713745</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>Transition risk: As part of our 1.5⁰C, 2⁰C and 4⁰C scenario analysis, we look at the impact from transition risks and opportunities, such as changing consumer preferences and future policy and regulation. Possible future mandatory carbon pricing in key countries could result in increases in both manufacturing costs and the costs of raw materials such as ingredients and packaging. If the circumstances in these risks occur or are not successfully mitigated, our cash flow, operating results, financial position, business and reputation could be materially adversely affected.</evidence_text>
+        <page_number>17</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5186284780502319</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5186284780502319</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5186284780502319</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>Physical risk: Climate change and governmental actions to reduce such changes may disrupt our operations and/or reduce consumer demand for our products. In our 2022 viability assessment, we looked at a number of multi-risk scenarios including climate change-related flooding driving closure of a key sourcing unit for a period of six months and significant water shortages in key developing markets.</evidence_text>
+        <page_number>18</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4948682188987732</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4948682188987732</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4948682188987732</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>To mitigate the physical risks from climate change, including extreme weather we monitor changing weather patterns on a short-term basis and take action to mitigate any negative effects. We have contingency plans to secure alternative key material supplies at short notice, to transfer or share production between manufacturing sites and to substitute materials in products and recipes if needed.</evidence_text>
+        <page_number>18</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4212397336959839</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.369782418012619</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.369782418012619</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>Carbon pricing poses a risk of increased costs to Unilever and our suppliers with significant carbon footprints where carbon taxes or ETS schemes are under consideration or currently being implemented, such as in China, South Africa and the UK. This may lead to increased supply chain costs as suppliers pass the cost of carbon on to Unilever.</evidence_text>
+        <page_number>19</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34583336114883423</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34583336114883423</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34583336114883423</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>If we are unable to innovate effectively or utilise technological advancements to make our products more sustainable, we may cease to be competitive, impacting sales and future growth.</evidence_text>
+        <page_number>20</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38978996872901917</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38978996872901917</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38978996872901917</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>If Unilever does not make optimal strategic investment decisions taking climate change risks and opportunities into account, then opportunities for growth and improved profitability could be missed.</evidence_text>
+        <page_number>22</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4779517650604248</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4779517650604248</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4779517650604248</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>It is important for Unilever to be recognised as a company taking positive action in the context of climate change as this potentially impacts our share price (through investor confidence) and sales (through consumer preference).</evidence_text>
+        <page_number>22</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3502616584300995</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3502616584300995</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3502616584300995</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Potential financial impact figure – minimum (currency) 300,000,000</evidence_text>
+        <page_number>25</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34165284037590027</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34165284037590027</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34165284037590027</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>Potential financial impact figure – maximum (currency) 1,700,000,000</evidence_text>
+        <page_number>25</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33816078305244446</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33816078305244446</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33816078305244446</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>Our 2022 scenario analysis assessed the potential financial impacts from climate change on Unilever’s business in 2030, 2039 and 2050 using the 1.5°C scenario. The data used was from internal environmental, operational, and financial data and external science-based data and assumptions from reputable and broadly used sources such as the IPCC or the International Energy Agency.</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3983519673347473</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3983519673347473</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3983519673347473</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>To calculate this, we quantified how changing land use regulation to promote the conversion of current and future food crops to forests could drive reduced crop output and lead to increased raw material prices, impacting sourcing costs. The figures are dependent on Unilever’s emissions, operational stability, and growth, assuming carbon price and existing spend. We do not disclose the breakdown of our calculations because the information is commercially sensitive.</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3633607029914856</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3633607029914856</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3633607029914856</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>The modelling assumed no mitigating actions were adopted within that timeframe and,; by 2050, land use regulation would increase palm oil prices by ~28% in a proactive route, and ~10% in a reactive route, along with price increases of ~33% (proactive) or ~11% (reactive) for all other commodities and food ingredients.</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3959130346775055</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3959130346775055</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3959130346775055</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>We estimate €350k management costs per annum for mitigating this risk which is calculated as follows (A + B): - Cost of performing analysis of risk €250k (A): This work includes senior management and members of supply chain/procurement (provide input on procurement volumes, commodity pricing etc.), Science and Environmental Assurance Centre (SEAC), global finance sustainability and external consultants. - Management time in responding to and managing the risk - €100k (B): Supply chain and Divisional management are responsible for ensuring that strategy is resilient to material risks identified and taking action to mitigate.</evidence_text>
+        <page_number>27</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.49563735723495483</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4499974250793457</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4499974250793457</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>45</evidence_index>
+        <evidence_text>Emerging laws and regulations such as carbon pricing in markets where Unilever manufactures products and sells products (190+ countries) are included in our risk assessments as they may impact the cost of raw materials and the operating costs of our factories, therefore impacting margin and profitability.</evidence_text>
+        <page_number>27</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4202955961227417</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4202955961227417</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4202955961227417</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>46</evidence_index>
+        <evidence_text>This could translate into rising direct and indirect costs linked to carbon emissions, where the strongest impact would likely be on costs of sales linked to raw materials, production, and distribution emissions. Carbon taxes on household emissions or costs passed through to our consumers linked to household emissions may impact their disposable income and ultimately their purchasing power.</evidence_text>
+        <page_number>28</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36017221212387085</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36017221212387085</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36017221212387085</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>Potential financial impact figure – minimum (currency) 4,800,000,000</evidence_text>
+        <page_number>28</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34008142352104187</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34008142352104187</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34008142352104187</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>Potential financial impact figure – maximum (currency) 5,200,000,000</evidence_text>
+        <page_number>28</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33001500368118286</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33001500368118286</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33001500368118286</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>We quantified how high prices from carbon regulations and voluntary offset markets for our upstream Scope 3 emissions might impact our raw and packaging materials costs, our distribution costs and the neutralisation of our residual emissions post 2039. The modelling assumed that our business activities are the same as they are today. The scenarios were based on existing internal and external data.</evidence_text>
+        <page_number>28</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4517364501953125</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4517364501953125</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4517364501953125</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>50</evidence_index>
+        <evidence_text>Ranges reflect upper and lower bound from proactive route and reactive route analysis – for transition or regulation driven risks, the proactive route represents the higher cost. For physical environment risks, the reactive route represents the higher cost.</evidence_text>
+        <page_number>29</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4090127646923065</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4090127646923065</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4090127646923065</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>54</evidence_index>
+        <evidence_text>Primary potential financial impact: Increased revenues resulting from increased demand for products and services</evidence_text>
+        <page_number>30</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36576399207115173</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36576399207115173</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36576399207115173</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>56</evidence_index>
+        <evidence_text>Potential financial impact figure (currency) 1,500,000,000</evidence_text>
+        <page_number>31</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3460407853126526</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3460407853126526</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3460407853126526</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>58</evidence_index>
+        <evidence_text>We expect that our ambition to eliminate direct greenhouse gas emissions from our operations by 2030 through renewable electricity and energy while, at the same time, improving our energy efficiency, will not only lower overhead costs but will improve resilience in our energy supply and attract investors who are increasingly considering carbon risk.</evidence_text>
+        <page_number>33</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3036283850669861</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3036283850669861</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3036283850669861</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>59</evidence_index>
+        <evidence_text>Potential financial impact figure (currency) 4,900,000</evidence_text>
+        <page_number>33</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3644629120826721</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3644629120826721</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3644629120826721</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>61</evidence_index>
+        <evidence_text>We publish this analysis as part of our TCFD disclosure in our Annual Report.</evidence_text>
+        <page_number>35</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3817857801914215</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3216351866722107</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3216351866722107</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>62</evidence_index>
+        <evidence_text>In creating our 1.5°C scenario analysis, we took two pathways – proactive and reactive - and considered the five broad types of risks and opportunities using the TCFD risk framework: Regulatory risks; Market risks; Physical environment risks; Innovative products and services opportunities; and Resource efficiency, resilience, and market opportunities.</evidence_text>
+        <page_number>36</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4989134669303894</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4989134669303894</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4989134669303894</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>63</evidence_index>
+        <evidence_text>We identified approximately 40 specific risk and opportunity areas which could impact us in 2030, 2039 and 2050, each of which we assessed qualitatively, supported where possible with high-level quantitative assessments.</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.537365198135376</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.537365198135376</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.537365198135376</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>64</evidence_index>
+        <evidence_text>The analysis covered Unilever's full value chain: raw materials, manufacturing, logistics and sales &amp; covered a time horizon of 2030, which is relevant and in line with some of our current GHG emission targets.</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37354859709739685</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37354859709739685</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37354859709739685</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>65</evidence_index>
+        <evidence_text>Key Risks identified: - Regulatory risks: including carbon tax, land use regulation, product composition regulations, sourcing transparency and product labelling regulations, extended producer responsibility. - Market risks: energy transition and rising energy prices and energy and commodity market volatility. - Physical environment risks: Water scarcity and extreme weather events.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5338518023490906</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5338518023490906</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5338518023490906</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>66</evidence_index>
+        <evidence_text>Opportunities identified: - Innovative products and services opportunities - growth in plant-based or lab-grown foods. - Resource efficiency, resilience and marketing opportunities - investment in energy transition technologies.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4555191993713379</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4555191993713379</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4555191993713379</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>67</evidence_index>
+        <evidence_text>For example, we mitigate regulatory risks through our carbon pricing approach - a mechanism which is used to inform our investment decision-making when funding capital investments to decarbonise our operations through eco-efficiency measures in factories, transitioning energy in our factories to low-carbon and renewable sources.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4133981764316559</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4133981764316559</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4133981764316559</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>68</evidence_index>
+        <evidence_text>We mitigate physical environment risks by investing in new products that work with less water, poor quality water or no water. To mitigate effects from extreme weather we have contingency plans to secure alternative key material supplies at short notice or transfer or share production between manufacturing sites.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4210197329521179</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4178937077522278</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4178937077522278</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>69</evidence_index>
+        <evidence_text>Unilever depends on purchasing materials, efficient and uninterrupted manufacturing, and the timely distribution of products to our customers. Our operating costs and commodity prices could be disrupted by increased frequency of extreme weather events and changes to weather systems. In response to this risk, we have created a set of Regenerative Agriculture Principles which sit alongside our existing Sustainable Agriculture Code.</evidence_text>
+        <page_number>42</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3578373193740845</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3578373193740845</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3578373193740845</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>70</evidence_index>
+        <evidence_text>We're targeting 300 priority suppliers and during 2022, we ran a pilot with 35 raw material suppliers of varying sizes, climate maturities, industries and geographies. Suppliers participating in the pilot were able to build their climate knowledge and develop expert capabilities to calculate and share their emissions data.</evidence_text>
+        <page_number>42</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3858333230018616</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3235469460487366</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3235469460487366</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>71</evidence_index>
+        <evidence_text>These are predicted to reduce GHG emissions and water use by an estimated 30% while improving biodiversity, soil health and livelihoods. This programme is supported by our €1 billion Climate &amp; Nature Fund which help brands invest in projects that positively address climate change and protect nature.</evidence_text>
+        <page_number>42</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32242512702941895</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32242512702941895</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32242512702941895</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>72</evidence_index>
+        <evidence_text>Current and emerging laws and regulations could impact our financial performance as governments may take action, such as the introduction of carbon taxes which could increase both manufacturing costs and the costs of raw materials.</evidence_text>
+        <page_number>43</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.412602961063385</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.412602961063385</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.412602961063385</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>73</evidence_index>
+        <evidence_text>We have conducted scenario analyses at 2°C &amp; 4°C on the potential impacts of climate change to help us consider and adapt our strategies and financial planning.</evidence_text>
+        <page_number>44</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40517666935920715</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.40517666935920715</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.40517666935920715</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>75</evidence_index>
+        <evidence_text>17.7% of our capital expenditure for the year ended 31 December 2022, as detailed in our consolidated financial statements (pages 173 and 175 to 176) is in respect of eligible activities. The majority of this relates to the acquisition of buildings as shown in the table below. We have determined that none of this eligible capital expenditure can be classified as aligned. The principal reason is because we do not have sufficient detailed documentation to support that this expenditure makes a substantial contribution to either the climate change mitigation or climate change adaptation environmental objectives. It should be noted that we do meet the minimum set of criteria with respect to human rights, bribery and corruption, taxation and fair competition.</evidence_text>
+        <page_number>48</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32351794838905334</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>77</evidence_index>
+        <evidence_text>Our primary focus areas are our raw and packaging materials, our logistics and distribution networks, and reducing emissions from business travel, ice cream cabinets, aerosol propellants and plastic packaging.</evidence_text>
+        <page_number>114</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.357469767332077</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.357469767332077</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.357469767332077</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>83</evidence_index>
+        <evidence_text>Scope 1 Third-party verification or assurance process in place</evidence_text>
+        <page_number>317</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38652539253234863</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>84</evidence_index>
+        <evidence_text>Scope 2 (location-based or market-based) Third-party verification or assurance process in place</evidence_text>
+        <page_number>317</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38710498809814453</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>85</evidence_index>
+        <evidence_text>Scope 3 Third-party verification or assurance process in place</evidence_text>
+        <page_number>317</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40297529101371765</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>86</evidence_index>
+        <evidence_text>Our Scope 3 emissions were assured by PWC in 2021. Page 3 – Limited assurance of the “Greenhouse gases footprint” Compass indicator “The percentage change in the greenhouse gas impact of our products across the lifecycle per consumer use between the 2010 baseline and 2021 footprint. Scope 3 emissions cover 6 lifecycle phases: raw materials, manufacturing, distribution, retail, consumer use, and disposal.</evidence_text>
+        <page_number>319</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3330468535423279</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3164798617362976</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3164798617362976</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>89</evidence_index>
+        <evidence_text>We also apply an internal shadow carbon price of €70/tCO2e in capital investment project business cases. This provokes project teams and decision makers to consider incremental scope 1 &amp; 2 carbon emissions associated with infrastructure projects and potential future costs resulting from introduction of carbon tax schemes or expansion of scope of existing carbon tax schemes.</evidence_text>
+        <page_number>325</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35023418068885803</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35023418068885803</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35023418068885803</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>90</evidence_index>
+        <evidence_text>Risks are reviewed and assessed on an ongoing basis and formally at least once per year. For each of our principal risks we have a risk management framework detailing the controls we have in place, who is responsible for managing both the overall risk and the individual controls mitigating it. We monitor risks throughout the year to identify changes in the risk profile and have relevant teams at global, regional or local levels who are responsible for setting detailed standards and ensuring that all employees are aware of and comply with regulations and laws specific and relevant to their roles.</evidence_text>
+        <page_number>325</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4414145350456238</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4174209237098694</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4174209237098694</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>91</evidence_index>
+        <evidence_text>Unilever mandates the use of the shadow carbon price in all capital expenditure decisions where the total investment exceeds €1million and recommends its use elsewhere (particularly where incremental carbon impact is known to be significant). Our standardised cash flow template includes a side-by-side view of IRR, ROI, and Payback both with and without the carbon price applied. This provokes project teams to quantify carbon impact of all major projects and consider ways any increase in carbon emissions can be reduced or offset via supplementary decarbonisation projects.</evidence_text>
+        <page_number>327</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34969210624694824</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34969210624694824</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34969210624694824</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>93</evidence_index>
+        <evidence_text>Unilever spent around €43 billion on goods and services with around 52,000 suppliers in 2022, giving us the scale and impact to influence those in our wider value chain. We use our multi-stakeholder approach to prioritise engagement with our key stakeholders. Suppliers and business partners continue to be a core part of this approach. Across our value chain – operations; sourcing and manufacturing, our suppliers help us achieve our sustainability commitments such as zero net deforestation which contributes to our wider climate change commitments.</evidence_text>
+        <page_number>328</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.334123820066452</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.334123820066452</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.334123820066452</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>94</evidence_index>
+        <evidence_text>As part of the programme, we are targeting 300 priority suppliers for this programme and during 2022, we ran a pilot with 35 raw material suppliers of varying sizes and climate maturities, covering a range of industries and geographies.</evidence_text>
+        <page_number>329</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3561374545097351</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>95</evidence_index>
+        <evidence_text>Through our Responsible Sourcing Policy (RSP), suppliers must confirm they have read and are committed to the Mandatory Requirements we set under the RSP’s Fundamental Principles. One of these Fundamental Principles is ‘Business is conducted in a manner which embraces sustainability and reduces environment impact’. Unilever also provides information on our website inclusive of the RSP Audit Requirements document, outlining how we undertake due diligence.</evidence_text>
+        <page_number>329</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31599918007850647</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>96</evidence_index>
+        <evidence_text>In December 2022 we introduced our Responsible Partner Policy (RPP) to replace the RSP. Suppliers must commit to the fundamental mandatory principles of Unilever’s Responsible Partner Policy (RPP), which includes reducing their environmental impact. This is a prerequisite for supplying us. Our ‘climate action’ fundamental principal is that ‘Greenhouse gas (GHG) emissions are reduced in line with the goals of the Paris Agreement, and list out a series of Mandatory Requirements, both current and time-bound Future Mandatory Requirements as well as Leading Practices to get there, focused on climate ambition, transparency of actual emissions and reduction planning.</evidence_text>
+        <page_number>329</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30686354637145996</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>97</evidence_index>
+        <evidence_text>As a result of the Unilever Supplier Programme pilot, participating suppliers were able to build their climate knowledge and develop expert capabilities to calculate and share their GHG emissions data. The feedback from this pilot is informing the roll-out and scale-up of this important programme in 2023.</evidence_text>
+        <page_number>329</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3145989775657654</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>99</evidence_index>
+        <evidence_text>Through the supplier climate programme (pilot), 35/61 suppliers actively participated to the pilot. Measures of success have been % of participants to the pilot (above 50%), as well as number of product carbon Footprint data collected from suppliers: 84 individual PCF collected. This allowed Unilever to test several aspects: 1) suppliers’ wilingness to share PCF data with us; 2) the ability for suppliers to share PCF with UL via a template aligned with the WBCSD PACT pathfinder; 3) the ability of Unilever of receiving and validating PF received from suppliers; 4) the potential for Unilever to be able to use suppliers' PCF data into our own scope 3 reporting.</evidence_text>
+        <page_number>331</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32130083441734314</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3116028308868408</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3116028308868408</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>100</evidence_index>
+        <evidence_text>Example of online engagement: this year we launched the EASY GREEN partnership with our customer LAZADA to make shopping sustainable products easier for their customers by labelling products with more sustainable plastic or less plastic. Measure of success: the plan is to educate and convert 5M customers to Green Shoppers by 2025, saving 50% virgin plastic. We have already seen improvements in consumer choices, with products labelled “Better Plastic” receiving as high as 43% more purchases since last year and products labelled “Less plastic” receiving as much as 175% increased sales vs last year.</evidence_text>
+        <page_number>332</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3302465081214905</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>103</evidence_index>
+        <evidence_text>More ambitious national climate plans and policies are critical to the achievement of Unilever’s Climate Transition Action Plan, as the vast majority of our emissions are in our scope 3 and so not directly under our control.</evidence_text>
+        <page_number>343</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3036046028137207</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3036046028137207</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3036046028137207</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>104</evidence_index>
+        <evidence_text>TPT guidance is central to how Unilever will draft the next iteration of our Climate Transition Action Plan, especially if the FCA adopts TPT guidance. Unilever is listed in the UK, so will have to demonstrate that we have followed the TPT guidance.</evidence_text>
+        <page_number>343</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3139774203300476</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3139774203300476</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3139774203300476</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>106</evidence_index>
+        <evidence_text>The TCFD was created by the Financial Stability Board (FSB) to develop recommendations on the types of information that companies should disclose to support investors, lenders and insurance underwriters in appropriately assessing and pricing risks related to climate change. Unilever supports the aims of the TCFD and believes that businesses should communicate the risks and opportunities of climate change. We’ve adopted the TCFD’s recommendations from the start, to help stakeholders understand the impacts of climate change on our business. Our Chief Financial Officer serves as a Vice Chair of the TCFD.</evidence_text>
+        <page_number>357</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36203598976135254</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36203598976135254</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36203598976135254</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>108</evidence_index>
+        <evidence_text>Integrated pest management: Minimises risk to health of workers and bystanders (social sustainability) and can lead to better pest control overall, through prevention of damage.</evidence_text>
+        <page_number>358</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.357435405254364</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3324817419052124</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3324817419052124</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>112</evidence_index>
+        <evidence_text>Our business depends on Nature directly for a consistent supply of agricultural raw materials and indirectly for ecosystem services such as pollination and clean freshwater supplies, ecosystem function, crop yields and resilience.</evidence_text>
+        <page_number>367</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3570213317871094</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3570213317871094</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3570213317871094</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>113</evidence_index>
+        <evidence_text>Our most material impact on nature is our agricultural footprint through deforestation &amp; loss of habitats, water stress and soil health degradation. Our agricultural supply chains for palm oil, paper and board, soy and cocoa contribute to more than 65% of Unilever’s total impact on land – an agricultural footprint of 3 million hectares – and are the crops that are most often linked to deforestation and conversion of natural ecosystems to farmland.</evidence_text>
+        <page_number>367</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3502475321292877</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3502475321292877</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3502475321292877</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>114</evidence_index>
+        <evidence_text>We measure progress towards our Protect &amp; Regenerate Nature commitments annually and publish progress in our Annual Report and Accounts on pages 39 and 63. See page 109 of the Annual Report and Accounts for our Compass commitments.</evidence_text>
+        <page_number>368</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35906195640563965</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30647510290145874</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30647510290145874</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>115</evidence_index>
+        <evidence_text>Our Climate Transition Action Plan gives direction on the actions we will take to reduce emissions to zero within our own operations by 2030 and to net zero across our value chain by 2039. We're convinced that early action to drive aggressive reductions in emissions will make us a more competitive business in the future.</evidence_text>
+        <page_number>369</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3341268002986908</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3341268002986908</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3341268002986908</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>117</total_evidences>
+      <evidences_with_matches>78</evidences_with_matches>
+      <total_matches_found>216</total_matches_found>
+      <coverage_rate>0.6666666666666666</coverage_rate>
+      <avg_matches_per_evidence>1.8461538461538463</avg_matches_per_evidence>
+      <processing_time>18.469602346420288</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

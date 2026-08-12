@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="CLARIANT" year="2023" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>CLARIANT_sustainability_2023.pdf</file_name>
+  <processing_time>254.97655701637268</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>242.6114902496338</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>253.08374118804932</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

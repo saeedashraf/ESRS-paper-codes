@@ -1,0 +1,703 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ARM" year="2023" endpoint="esrs_evidence" standard_code="E5">
+  <success>True</success>
+  <file_name>arm-sustainable-business-report-2023.pdf</file_name>
+  <processing_time>52.33115339279175</processing_time>
+  <standard_code>E5</standard_code>
+  <total_preliminary_evidences>62</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Decarbonizing Compute is built into Arm's DNA. The first Arm CPU was so efficient it worked without being connected directly to a power supply-ever since, power efficiency has been a fundamental requirement of the technology we design.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Our energy-efficient CPUs have enabled advanced computing in over 99 percent of the world's smartphones as of March 2023, and since our inception, our customers have shipped more than 250 billion Arm-based chips.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm is a member of CDP Supply Chain, and we're working with our top 500 suppliers by spend.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>E-Waste</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Product Design and Lifecycle Management</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>We recognize our power and energy-efficient products have a role to play in decarbonizing compute, and our longer-term aim is to explore how we can maximize the decarbonization potential of these initiatives within our ecosystem.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Achieve a 20% absolute reduction in energy use</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Achieve a 42% absolute reduction in our supply chain emissions</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>We achieved 100% renewable electricity consumption in FYE23.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>We maintained our CDP Supply Chain membership, which helped us measure our supply chain footprint more accurately.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm invited its top 500 suppliers to disclose their emissions again in FYE23 to help us gain a fuller understanding of our supply chain's environmental footprint-critical to us making meaningful changes.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>We believe in using water resources as responsibly as possible.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>We use water in our general office activities, sourcing it through domestic supply systems.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>We don't withdraw any water from wetlands, rivers, lakes, or oceans.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>Where available, we collect site-specific water consumption data.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>Where data is not available, we estimate based on headcount.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>Globally, the wastewater we produce in our offices is passed through domestic wastewater systems, ensuring appropriate treatment in line with local laws and regulations.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>Our main source of waste production is our office spaces, with waste reduction approaches differing between each location, region, and country.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>The waste generated is primarily in the form of general office waste, food waste where recycling facilities are not provided, recyclable waste, and nonrecyclable waste.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm endeavors to take every available opportunity to recycle electrical waste and furniture and have waste electrical and electronic equipment (WEEE) recycling programs in place for IT equipment.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>The majority of Arm's carbon footprint comes from Scope 3 emissions and relates to activities that are not owned or directly controlled by Arm.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>We have set targets for two Scope 3 categories to date; 42 percent for purchased goods and services and capital goods-supported by our work with CDP Supply Chain, and 7 percent for business travel-supported by our internal policies and carbon budgets.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste: 577 tCO2e</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Water Consumption cubic meters FYE23 35,260</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Water Consumption cubic meters FYE22 40,226</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Water Consumption cubic meters FYE21 30,588</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm has also partnered in specific programs, like the Women In Conservation Technology Programme in Kenya and Tanzania, the Sustainable Effort publication that explored sustainable electronics and waste in conservation technology, and in 2021, Arm partnered with Microsoft to fund the first-ever State of Conservation Technology report.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>This could range from ways to measure products' carbon impact alongside power and performance, or how to tackle e-waste with mindful design.</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>One of the Inventors Challenge teams, from Bengaluru, created a data model that addresses agricultural problems caused by poor management through a smart crop monitoring system based on the Internet of Things (IoT). The system utilizes AI and machine-learning algorithms to predict and assess farmland parameters, such as soil water level, temperature, and pH. Historical agricultural data is used to make predictions and inform crop and fertilizer recommendations, accessible through a mobile application.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm has developed a responsible procurement strategy which supports the UN SDGs and harnesses the potential of diversity, equity, and inclusion through working with our supplier base.</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>We have also set supply chain sustainability targets, which cover our Scope 3 category 1 and 2 emissions, to support our 2030 commitment to net zero.</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>Additionally, as members of CDP Supply Chain, we are gathering emissions data for our top 500 suppliers with the assistance of a specialist carbon data consultancy.</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>This information will be used to identify areas where we can work with our suppliers to reduce Scope 3 emissions.</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm has identified no materially significant negative environmental impacts in our supply chain as a direct consequence of operations.</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>We continue working with CDP Supply Chain to gather carbon emissions data from our top spend suppliers, allowing us to identify areas to collaborate with our supply chain on ways to reduce those emissions.</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>We have also included environmental impact and supplier diversity considerations into our Request for Proposal (RFP) process, which includes a requirement that a minimum weighting is applied to these elements when making the final purchasing decision.</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>During FYE23, we engaged with a third party to conduct a maturity assessment of our responsible procurement strategy and procurement practices.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>This resulted in a number of recommendations and led to an update to our strategy. We have a clear implementation plan supporting this strategy covering the next three years.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>This third party also provided training for our Procurement team in relation to the four pillars of our strategy: Carbon emissions reduction, Social impact, Supplier DEI, Other environmental considerations.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>The purpose of this training was to equip the team with the necessary knowledge and skills to be able to have meaningful conversations with our suppliers on these topics to drive tangible and measurable improvements.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>We are also looking at implementing new technology that will support the ability to report against each of these areas in FYE24.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>Total Scope 1 (natural gas + liquid fuel for generator during electricity outage) consumption: 4,625 MWh</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Total Scope 2 (electricity) consumption: 49,189 MWh</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Total Scope 1 renewable consumption: 4,037 MWh</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Total Scope 2 renewable consumption: 49,189 MWh</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>7.84 MWh/FTE (metric value (MWh): 53,814/metric denominator 6,863 FTE at October 1, 2022, or midyear)</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Metric value (MWh): 56,006 (gas and electricity)</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Metric numerator: 6,863 FTE (October 1, 2022, or midyear FYE23)</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Metric denominator (intensity metric only): 8.16 MWh/FTE</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>This an 18 percent increase from the previous year. The figure for FYE22 was 6.90 MWh/FTE. Staff numbers in FYE23 have decreased and at the same time energy use has increased from FYE22 to FYE23 with the introduction of our new hybrid working policy post COVID-19 and more staff returning to the office.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>The information for this disclosure is not currently available.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>The approach to waste management varies depending on location and region.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Our global estate is either rented, leased, or serviced office space, and in many locations, our landlords manage the waste removal as well as the effluents.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>In other locations, waste is managed under contracts for cleaning.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>For information technology waste, Arm has waste electrical and electronic equipment (WEEE) programs in place.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Our main source of waste production is our office spaces, with management styles differing between each location, region, and country.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>While reliable data is only available for some UK sites, we do know what is generated is primarily in the form of general office waste, food waste where recycling facilities are not provided, recyclable waste, and nonrecyclable waste.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm does not hold reliable data on waste or e-waste. This will be looked at through FYE24 to improve reporting.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm takes every available opportunity to recycle electrical waste and furniture, and it has waste electrical and electronic equipment (WEEE) recycling programs in place for IT equipment.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>As an intellectual property (IP) company, our supply chain of raw materials is negligible.</text>
+      <page_number>55</page_number>
+    </evidence>
+    <evidence>
+      <text>As a result, our associated risks are low.</text>
+      <page_number>55</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>We recognize our power and energy-efficient products have a role to play in decarbonizing compute, and our longer-term aim is to explore how we can maximize the decarbonization potential of these initiatives within our ecosystem.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3036295473575592</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>Achieve a 20% absolute reduction in energy use</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32390880584716797</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>Achieve a 42% absolute reduction in our supply chain emissions</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40548262000083923</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>We maintained our CDP Supply Chain membership, which helped us measure our supply chain footprint more accurately.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30869895219802856</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>Arm invited its top 500 suppliers to disclose their emissions again in FYE23 to help us gain a fuller understanding of our supply chain's environmental footprint-critical to us making meaningful changes.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4347183108329773</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>We believe in using water resources as responsibly as possible.</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3165033459663391</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Our main source of waste production is our office spaces, with waste reduction approaches differing between each location, region, and country.</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32709062099456787</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>The majority of Arm's carbon footprint comes from Scope 3 emissions and relates to activities that are not owned or directly controlled by Arm.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31547170877456665</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>We have set targets for two Scope 3 categories to date; 42 percent for purchased goods and services and capital goods-supported by our work with CDP Supply Chain, and 7 percent for business travel-supported by our internal policies and carbon budgets.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4025186002254486</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>Waste: 577 tCO2e</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.383637934923172</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>This could range from ways to measure products' carbon impact alongside power and performance, or how to tackle e-waste with mindful design.</evidence_text>
+      <page_number>20</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42575204372406006</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>Arm has developed a responsible procurement strategy which supports the UN SDGs and harnesses the potential of diversity, equity, and inclusion through working with our supplier base.</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31979137659072876</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>We have also set supply chain sustainability targets, which cover our Scope 3 category 1 and 2 emissions, to support our 2030 commitment to net zero.</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36547428369522095</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>Additionally, as members of CDP Supply Chain, we are gathering emissions data for our top 500 suppliers with the assistance of a specialist carbon data consultancy.</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38020992279052734</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>This information will be used to identify areas where we can work with our suppliers to reduce Scope 3 emissions.</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.46676966547966003</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>Arm has identified no materially significant negative environmental impacts in our supply chain as a direct consequence of operations.</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4513428509235382</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>We continue working with CDP Supply Chain to gather carbon emissions data from our top spend suppliers, allowing us to identify areas to collaborate with our supply chain on ways to reduce those emissions.</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3657338619232178</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>We have also included environmental impact and supplier diversity considerations into our Request for Proposal (RFP) process, which includes a requirement that a minimum weighting is applied to these elements when making the final purchasing decision.</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42538976669311523</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>During FYE23, we engaged with a third party to conduct a maturity assessment of our responsible procurement strategy and procurement practices.</evidence_text>
+      <page_number>47</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40616661310195923</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>This resulted in a number of recommendations and led to an update to our strategy. We have a clear implementation plan supporting this strategy covering the next three years.</evidence_text>
+      <page_number>47</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3199773132801056</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>This third party also provided training for our Procurement team in relation to the four pillars of our strategy: Carbon emissions reduction, Social impact, Supplier DEI, Other environmental considerations.</evidence_text>
+      <page_number>47</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3617999255657196</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>Total Scope 1 (natural gas + liquid fuel for generator during electricity outage) consumption: 4,625 MWh</evidence_text>
+      <page_number>48</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30812737345695496</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>Total Scope 2 (electricity) consumption: 49,189 MWh</evidence_text>
+      <page_number>48</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33575090765953064</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>Total Scope 1 renewable consumption: 4,037 MWh</evidence_text>
+      <page_number>48</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38206344842910767</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>Total Scope 2 renewable consumption: 49,189 MWh</evidence_text>
+      <page_number>48</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3684714436531067</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>Metric denominator (intensity metric only): 8.16 MWh/FTE</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3113340735435486</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>The information for this disclosure is not currently available.</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37918007373809814</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>The approach to waste management varies depending on location and region.</evidence_text>
+      <page_number>50</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3124423623085022</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>Arm does not hold reliable data on waste or e-waste. This will be looked at through FYE24 to improve reporting.</evidence_text>
+      <page_number>50</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3612624704837799</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>62</total_evidences>
+    <evidences_with_matches>29</evidences_with_matches>
+    <total_matches_found>29</total_matches_found>
+    <coverage_rate>0.46774193548387094</coverage_rate>
+    <avg_matches_per_evidence>0.46774193548387094</avg_matches_per_evidence>
+    <processing_time>8.15781021118164</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

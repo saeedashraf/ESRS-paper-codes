@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="Vonovia SE" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>Vonovia_SE_Annual_Report_2024-Sustainability-Statement.pdf</file_name>
+  <processing_time>211.52581882476807</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>202.94863867759705</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>209.62338376045227</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

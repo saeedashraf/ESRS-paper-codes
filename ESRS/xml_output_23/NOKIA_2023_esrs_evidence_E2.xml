@@ -1,0 +1,635 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="NOKIA" year="2023" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>NOKIA_sustainability_2023.pdf</file_name>
+  <processing_time>76.52611470222473</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>75</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Emissions covered by our science-based target (SBT) were 34 319 800 tons CO2e, which is a 9% decrease from 2022.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Our science-based target (SBT)1: Reduce our greenhouse gas (GHG) emissions across our value chain (Scope 1, 2 and 3) by 50% between 2019 and 2030, and reach net zero by 2050.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions covered by our SBT were 34 319 800 tons CO2e2, which is a 9% decrease from 2022.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>Our final assembly suppliers' emissions were 38 500 tons CO2e which is a 49% reduction from 2019.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>Our suppliers' GHG emissions were 540 500 tons CO2e which is a 82% reduction from 2019.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>Our logistics' GHG emissions were 140 900 tons CO2e which is a 54% decrease from 2019.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>GHG reduction of 56% from scope 1 and 2 (facilities, car fleet, marine fleet), including 69% reduction of our facilities' GHG emissions compared to 2019.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>The current SBT covers the following activities: Scope 1: emissions from our facilities, car fleet and marine fleet, own vessels. Scope 2: market-based emissions from purchased energy. Scope 3: emissions from the customer use of sold products (covering almost 100% of our current portfolio) and emissions from logistics, final assembly factories in our supply chain, and marine fleet chartered vessels.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Our scope 1 GHG emissions in 2023 increased by 7% to 111 100 tons CO2e driven by our marine fleet. Our market-based scope 2 emissions reached 84 800 tons CO2e. This translates to a 37% reduction in our scope 2 emissions by the end of 2023, compared to 2022.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, our scope 3 emissions included in SBT were 34 123 900 tons CO2e. This represents a reduction of 9% over the previous year.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>Our carbon footprint (Scope 1, 2 and 3) table: Energy use in facilities and by fleet 195900 (0.6%), Use of sold products 34427800 (97%), Purchased goods and services 560000 (2%), Upstream transportation and distribution 140900 (0.4%), Employee commuting 54100 (0.2%), Business air travel 30700 (0.1%), Total scope 1, 2 and 3 emissions 35409500 (100%).</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>Our carbon footprint (Scope 1 and 2) table: Facilities, direct emissions 21900 (11%), Car fleet 19300 (10%), Marine fleet 69900 (36%), Facilities, indirect emissions from purchased energy, market-based 84800 (43%), Total scope 1 and 2 emissions 195900 (100%).</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, the GHG emissions from the customer use of sold products decreased by 9% compared to 2022.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>ASN contributes to Nokia’s main target to reduce GHG emissions by 50% by 2030. The ASN fleet represents around 63% of our scope 1 emissions. Although ASN's marine fleet CO2 emissions have increased globally, when broken down by vessel there is an average reduction of 4.5% per vessel compared to 2022.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Between 2019 and 2023, ASN updated its fleet with three modern vessels, including two low-tonnage vessels to replace former-generation and higher-tonnage vessels for the same scope of work – namely the maintenance of submarine telecom systems. Thanks to the lower tonnage and the more efficient propulsion, this is leading to a systemic CO2 emission reduction.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>As part of the continued search for improvements in CO2 emission reduction, ASN performed initial biofuel testing on one of its vessels.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, 458 of our key suppliers, representing 65% of our total procurement spend, responded to CDPs request to disclose their climate performance information.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, our scope 3 emissions from our supply chain (part of scope 3 category 1) were approximately 540 500 tons CO2e.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, our scope 3 GHG emissions related to upstream transportation and the distribution of our products stood at around 140 900 tons CO2e, a decrease of 57% compared to 2022.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, our CO2e emissions related to business air travel increased to approximately 30 700 tons, meaning a 15% increase compared to 2022.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Our commuting emissions have increased by 8% compared to 2022, amounting to 54 100 tons CO2e due to increased commuting to offices.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Remote Environmental Monitoring system is a universal multi-modal sensing device platform supported by a comprehensive end-to-end analytics solution. It is designed to monitor outdoor environmental conditions such as particulate matter, volatile organic compounds, heat, moisture, air quality, carbon dioxide, carbon monoxide and more.</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 emissions: Direct CO2e emissions from Nokia facilities include GHG emissions resulting from the combustion of oil and gas within Nokia facilities, along with minor direct releases of GHGs associated with refrigerant leakage from facilities’ cooling systems and firefighting equipment.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>AR5 GWP100 values are used to calculate emissions from refrigerant and firefighting equipment, emissions from employing fuel cell technology are provided by the supplier, while all other emissions from the combustion of oil and gas are calculated using emission factors published by United States Environmental Protection Agency (EPA).</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct CO2e emissions from our car fleet are tracked by obtaining information from country-specific leasing suppliers, which are consolidated into one system. Emissions calculation is based on actual driven mileage and official CO2e emission value per km of each car make and model. Applicable emission factors are sourced from car manufacturers.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct CO2e emissions from our marine fleet are calculated based on the fuel type and fuel usage of marine vessels. Our Alcatel Submarine Networks maintains a listing of all owned and leased marine fleet vessels with associated fuel consumption.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 emissions: Indirect CO2e emissions include emissions from purchased electricity, heating, and cooling.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 emissions: For relevant scope 3 categories, the calculation methodology for estimating emissions is described.</text>
+      <page_number>94</page_number>
+    </evidence>
+    <evidence>
+      <text>6. Business travel: emissions are reported for business air travel, which has the biggest impact out of all business travel modes.</text>
+      <page_number>94</page_number>
+    </evidence>
+    <evidence>
+      <text>11. Use of sold products: The calculation formula is following: Σ [total lifetime expected uses of products (hours) x number of products sold in reporting period x product power consumption (kW) x emission factor for electricity (kg CO2e/kWh)]. Data covers hardware products from Nokia’s Network business groups.</text>
+      <page_number>94</page_number>
+    </evidence>
+    <evidence>
+      <text>Hydro-Fluoro-Carbon (HFC) refrigerants in facilities: 400 (metric tons CO2e) in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>Ozone Depleting Substances (ODS), as ODP: 0.00 (metric tons) in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>Criteria air pollutants: 27.4 (metric tons) in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>Volatile Organic Compounds (VOC) emissions: 0.7 (metric tons) in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>NOx: 13.5 (metric tons) in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>SOx: 1.0 (metric tons) in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>Total Particulate Matter (PM) emissions: 1.0 (metric tons) in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>Other criteria air contaminants: 11.1 (metric tons) in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>Note 8: VOC source is from fuel combustion. No significant quantities from solvents and halogenated hydrocarbon, so these emissions are not relevant and not consolidated.</text>
+      <page_number>100</page_number>
+    </evidence>
+    <evidence>
+      <text>2. Scope 1 greenhouse gas (GHG) emissions, by sources (metric tons CO2e) and change to 2022 (%)</text>
+      <page_number>108</page_number>
+    </evidence>
+    <evidence>
+      <text>3. Scope 2 GHG emissions, market based, and location based (metric tons CO2e) and change to 2022 (%)</text>
+      <page_number>108</page_number>
+    </evidence>
+    <evidence>
+      <text>305-7 Nitrogen oxides (NOX), sulfur oxides (SOX), and other significant air emissions: People &amp; Planet 2023: Environmental data pp. 96–100</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Nokia’s IMPACT IoT software platform allows customers to implement smart metering on energy, waste, gas, water, humidity and more to conserve scarce resources.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, we used 967 000 m3 of water in our facilities, a 7% increase compared to 2022. Total water withdrawal was 943 000 m3, which is less than the total water consumption, as 2.6% of the withdrawn water was recycled.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>Water in our supply chain: We address supplier categories where water may be a material risk through a water assessment program which includes awareness raising, annual data collection, target setting and follow-up. In 2023, 247 of our manufacturing suppliers completed the CDP’s water security questionnaire, representing 53% of our total supplier spend. Out of the participating suppliers, 80% had undertaken a water-related risk assessment for their direct operations. They identified actual water-related risks in their operations such as flooding or increased water stress or scarcity, potentially resulting in the reduction or disruption of production capacity or increased operating costs.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>48% of suppliers had structured targets related to water consumption, discharge or withdrawals. Targets were mostly related to internal efficiencies rather than being contextual (e.g water basins facing challenges related to high-risk areas or shared sources of water). Our supplier water risk map relevant to our manufacturing locations is online.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>We continued our ocean-related programs with the John Nurminen Foundation to protect the Baltic Sea, and continued our technology support of The Ocean Cleanup, an international non-profit project.</text>
+      <page_number>37</page_number>
+    </evidence>
+    <evidence>
+      <text>In November 2022, ASN was the first private company to join the Ocean Decade Corporate Data Group. This initiative, led by the Intergovernmental Oceanographic Commission of UNESCO (IOC-UNESCO), is aiming to accelerate our understanding of the ocean, its biodiversity and its geophysics parameters to help in its preservation. The IOC promotes international cooperation in marine sciences to improve the management of the ocean, coasts and marine resources.</text>
+      <page_number>37</page_number>
+    </evidence>
+    <evidence>
+      <text>Private wireless solutions are also being used for specific projects such as The Ocean Cleanup to rid the oceans of plastic. Nokia's private wireless solutions enable applications such as high-end video connectivity over 4G technology, to help navigate The Ocean Cleanup’s operations while harvesting plastic in the Great Pacific Garbage Patch.</text>
+      <page_number>43</page_number>
+    </evidence>
+    <evidence>
+      <text>Water data covers withdrawal of water from municipal sources in facility operations and the share of recycled water, which is recycled both for sanitary purposes and for irrigation.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Total water withdrawal (thousands m3): 943 (thousands m3) in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>Recycled/reused water (thousands m3): 25 (thousands m3) in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>Recycling/reuse of total withdrawal (%): 2.6% in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>Total water use (thousands m3): 967 (thousands m3) in 2023.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>Note 10: No significant quantities of heavy metals discharges into water, indicator not relevant and not consolidated.</text>
+      <page_number>100</page_number>
+    </evidence>
+    <evidence>
+      <text>6. Water withdrawal in facilities (m3) and change to 2022 (%)</text>
+      <page_number>108</page_number>
+    </evidence>
+    <evidence>
+      <text>Mining operations can exert substantial environmental impacts, including habitat disruption, pollution and deforestation. These consequences may pose serious threats to biodiversity and overall ecosystem health. Therefore, adopting sustainability practices within the mining industry is crucial.</text>
+      <page_number>41</page_number>
+    </evidence>
+    <evidence>
+      <text>Beyond our science-based climate targets, we have now started work to understand the impacts affecting natural capital (including biodiversity and geodiversity) across our value chain. These areas include mining raw materials and component production, final assembly production, logistics and fleet, installation and use, maintenance of sold products, and product end-of-life activities.</text>
+      <page_number>36</page_number>
+    </evidence>
+    <evidence>
+      <text>It also monitors and controls auxiliary components in a network site including cooling systems, batteries, air ventilators and air-conditioning control, and shuts down unused hardware resources, which are critically important levers for energy reduction.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Improving energy efficiency in our facility operations remains a key focus in all markets. Uninterrupted Power Supply (UPS) and Heating Ventilation and Air Conditioning (HVAC) equipment optimization in Finland, Romania and India; LED lighting installations in China; and lab space optimization in Japan and South Korea, as well as continual improvement of site operating procedures are just a few of the implemented initiatives contributing to the reduction in energy use.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>construction is underway at our West Gate Wroclaw site in Poland to transfer excess heat generated from lab equipment to the district heating network. This concept is also used at our Tampere site in Finland and reduces the need for other types of energy to be used to provide heat to the local communities.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>ASN has a green charter in place and continues to look at five important strategic areas: the rejuvenation of its marine fleet, the use of shore power when at port, the optimization of transit routes using AI, the mobilization of regional-based chartered vessels to reduce transits, and next-generation cable ships with the latest technology in terms of propulsion and power generation.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>The execution of predictive maintenance strategies provides the potential for minimizing the occurrence of equipment and vehicle downtime.</text>
+      <page_number>41</page_number>
+    </evidence>
+    <evidence>
+      <text>To minimize our environmental footprint, we aim to be the leader in energy efficiency in silicon, software and systems. We intend to accelerate our ambition in energy efficiency in 5G-Advanced and 6G through early engagement in standardization and ecosystem development.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>We also looked at automatic configuration and AI/ML-based optimization of energy savings functionalities, intelligent software capabilities, technology innovations in our hardware evolution, and energy-efficient site solutions, all to minimize our carbon footprint.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>Our own operations are certified under the ISO 14001 Environmental Management System standard to verify compliance with regulations and with Nokia’s own environmental requirements. In 2023, we maintained our ISO 14001 certification and the coverage of employees within the scope of that certification was 90%.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, the ASN Marine Fleet Manager obtained the Green Marine Europe label (covering the ASN Marine Fleet), which goes beyond European and international environmental regulations.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>We also require key suppliers to be ISO 14001 certified, which we track.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>We aim to comply globally with all applicable substance requirements from environmental laws and regulations, such as the EU RoHS Directive (2011/65/EU), WEEE Directive (2012/19/EU) and REACH Regulation ((EC) No. 1907/2006.). For more information on REACH, please see Nokia’s REACH Declaration.</text>
+      <page_number>33</page_number>
+    </evidence>
+    <evidence>
+      <text>We globally restrict the use of ozone-depleting substances in products and packaging as well as in supplier processes per the requirements of EU Regulation (EC) No. 1005/2009 on Ozone-Depleting Substances, which implements the Montreal Protocol into EU legislation.</text>
+      <page_number>33</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, we refreshed the material content data with supplier responses on Nokia Substance List compliance, the use of RoHS exemptions and the presence of REACH Substances of Very High Concern (SVHCs) after distributing the updated Nokia Substance List.</text>
+      <page_number>33</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental management system 31 13 44</text>
+      <page_number>61</page_number>
+    </evidence>
+    <evidence>
+      <text>ISO 14001 certified environmental management system, % of sites covered: 55% in 2023.</text>
+      <page_number>106</page_number>
+    </evidence>
+    <evidence>
+      <text>ISO 14001 certified environmental management system, % of employees covered: 90% in 2023.</text>
+      <page_number>106</page_number>
+    </evidence>
+    <evidence>
+      <text>There were no significant instances of non-compliance with laws and regulations or no fines were paid during the reporting period (January 1st – December 31st, 2023).</text>
+      <page_number>114</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>The current SBT covers the following activities: Scope 1: emissions from our facilities, car fleet and marine fleet, own vessels. Scope 2: market-based emissions from purchased energy. Scope 3: emissions from the customer use of sold products (covering almost 100% of our current portfolio) and emissions from logistics, final assembly factories in our supply chain, and marine fleet chartered vessels.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33696451783180237</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>Our carbon footprint (Scope 1, 2 and 3) table: Energy use in facilities and by fleet 195900 (0.6%), Use of sold products 34427800 (97%), Purchased goods and services 560000 (2%), Upstream transportation and distribution 140900 (0.4%), Employee commuting 54100 (0.2%), Business air travel 30700 (0.1%), Total scope 1, 2 and 3 emissions 35409500 (100%).</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3176649510860443</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>Our carbon footprint (Scope 1 and 2) table: Facilities, direct emissions 21900 (11%), Car fleet 19300 (10%), Marine fleet 69900 (36%), Facilities, indirect emissions from purchased energy, market-based 84800 (43%), Total scope 1 and 2 emissions 195900 (100%).</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3281172811985016</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>Scope 1 emissions: Direct CO2e emissions from Nokia facilities include GHG emissions resulting from the combustion of oil and gas within Nokia facilities, along with minor direct releases of GHGs associated with refrigerant leakage from facilities’ cooling systems and firefighting equipment.</evidence_text>
+      <page_number>93</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3034931421279907</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>Scope 3 emissions: For relevant scope 3 categories, the calculation methodology for estimating emissions is described.</evidence_text>
+      <page_number>94</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3655954599380493</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>Criteria air pollutants: 27.4 (metric tons) in 2023.</evidence_text>
+      <page_number>97</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3407023549079895</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>SOx: 1.0 (metric tons) in 2023.</evidence_text>
+      <page_number>97</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30572623014450073</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>Total Particulate Matter (PM) emissions: 1.0 (metric tons) in 2023.</evidence_text>
+      <page_number>97</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3002811074256897</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>Other criteria air contaminants: 11.1 (metric tons) in 2023.</evidence_text>
+      <page_number>97</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36372506618499756</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>3. Scope 2 GHG emissions, market based, and location based (metric tons CO2e) and change to 2022 (%)</evidence_text>
+      <page_number>108</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3093473017215729</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>305-7 Nitrogen oxides (NOX), sulfur oxides (SOX), and other significant air emissions: People &amp; Planet 2023: Environmental data pp. 96–100</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4077033996582031</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>Water in our supply chain: We address supplier categories where water may be a material risk through a water assessment program which includes awareness raising, annual data collection, target setting and follow-up. In 2023, 247 of our manufacturing suppliers completed the CDP’s water security questionnaire, representing 53% of our total supplier spend. Out of the participating suppliers, 80% had undertaken a water-related risk assessment for their direct operations. They identified actual water-related risks in their operations such as flooding or increased water stress or scarcity, potentially resulting in the reduction or disruption of production capacity or increased operating costs.</evidence_text>
+      <page_number>35</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3602515757083893</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>48% of suppliers had structured targets related to water consumption, discharge or withdrawals. Targets were mostly related to internal efficiencies rather than being contextual (e.g water basins facing challenges related to high-risk areas or shared sources of water). Our supplier water risk map relevant to our manufacturing locations is online.</evidence_text>
+      <page_number>35</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32682567834854126</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>Recycling/reuse of total withdrawal (%): 2.6% in 2023.</evidence_text>
+      <page_number>97</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3036630153656006</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>Note 10: No significant quantities of heavy metals discharges into water, indicator not relevant and not consolidated.</evidence_text>
+      <page_number>100</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4044460356235504</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>Mining operations can exert substantial environmental impacts, including habitat disruption, pollution and deforestation. These consequences may pose serious threats to biodiversity and overall ecosystem health. Therefore, adopting sustainability practices within the mining industry is crucial.</evidence_text>
+      <page_number>41</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4228783845901489</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>Beyond our science-based climate targets, we have now started work to understand the impacts affecting natural capital (including biodiversity and geodiversity) across our value chain. These areas include mining raw materials and component production, final assembly production, logistics and fleet, installation and use, maintenance of sold products, and product end-of-life activities.</evidence_text>
+      <page_number>36</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4113650321960449</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>68</evidence_index>
+      <evidence_text>We aim to comply globally with all applicable substance requirements from environmental laws and regulations, such as the EU RoHS Directive (2011/65/EU), WEEE Directive (2012/19/EU) and REACH Regulation ((EC) No. 1907/2006.). For more information on REACH, please see Nokia’s REACH Declaration.</evidence_text>
+      <page_number>33</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30835533142089844</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>70</evidence_index>
+      <evidence_text>In 2023, we refreshed the material content data with supplier responses on Nokia Substance List compliance, the use of RoHS exemptions and the presence of REACH Substances of Very High Concern (SVHCs) after distributing the updated Nokia Substance List.</evidence_text>
+      <page_number>33</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32933977246284485</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>71</evidence_index>
+      <evidence_text>Environmental management system 31 13 44</evidence_text>
+      <page_number>61</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4031584858894348</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>72</evidence_index>
+      <evidence_text>ISO 14001 certified environmental management system, % of sites covered: 55% in 2023.</evidence_text>
+      <page_number>106</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31176304817199707</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>75</total_evidences>
+    <evidences_with_matches>21</evidences_with_matches>
+    <total_matches_found>21</total_matches_found>
+    <coverage_rate>0.28</coverage_rate>
+    <avg_matches_per_evidence>0.28</avg_matches_per_evidence>
+    <processing_time>11.210152387619019</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

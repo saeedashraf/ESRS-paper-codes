@@ -1,0 +1,890 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="CHRISTIAN DIOR" year="2023" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>CHRISTIAN_DIOR_sustainability_2023.pdf</file_name>
+  <processing_time>243.62974190711975</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>232.25393319129944</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>67</total>
+      <processing_time>206.88069248199463</processing_time>
+      <evidence>
+        <text>Vertical integration: Designed to cultivate excellence both up and downstream, vertical integration ensures control of every stage of the value chain, from sourcing to production facilities and selective retailing. It also guarantees strict control of each Maison’s brand image.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>The Christian Dior group owns 1,650 hectares under production, which provide 21% of its annual needs. In addition, the Group’s Maisons purchase grapes and wines from winegrowers and cooperatives on the basis of multi‑year agreements; the largest supplier of grapes and wines represents less than 10% of total supplies for the Group’s Maisons.</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>Dry materials (bottles, corks, etc.) and all other components of containers and packaging are purchased from non-Group suppliers.</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>Louis Vuitton purchases its materials from suppliers located around the world, with whom the Maison has established long-term partnership relationships. The supplier strategy implemented over the last few years has enabled the Maison to meet its requirements in terms of volume, quality and innovation while engaging its suppliers in a CSR approach.</text>
+        <page_number>23</page_number>
+      </evidence>
+      <evidence>
+        <text>The analysis covers both physical risks associated with increasingly frequent and intense extreme weather events (heat waves, droughts, extreme rainfall, cyclones, etc.) and risks triggered by the transition to a low‑carbon economy (carbon pricing, regulatory changes, rising costs, shifting consumer preferences, etc.).</text>
+        <page_number>79</page_number>
+      </evidence>
+      <evidence>
+        <text>The main environmental impacts and risks identified at the Group level relate to the following topics: 1. Risks related to climate change; 2. Impact on water resources; 3. Impact on biodiversity and ecosystems (including deforestation and desertification risks as well as dependency on healthy ecosystems); 4. Depletion of natural resources (including waste production and circularity issues); 5. Soil and water pollution.</text>
+        <page_number>79</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group’s activities involve exposure to various risks that are the object of regular risk management and identification, notably within the context of regulatory reforms.</text>
+        <page_number>56</page_number>
+      </evidence>
+      <evidence>
+        <text>breaches in the implementation of personal data protection rules; shortcomings in the implementation of business practice compliance arrangements.</text>
+        <page_number>56</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group is steadfast in its determination to adhere to its ethical principles at all times and act in accordance with applicable laws and regulations concerning preventing corruption and money laundering, respecting international sanctions and human rights and personal data protection. It implements compliance programs devised and rolled out by LVMH’s Privacy, Ethics &amp; Compliance Department and its network of officers within the Maisons.</text>
+        <page_number>57</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group’s tax policy reflects its real activities and the Group’s development, while preserving its competitiveness. Through its activities, the Group plays a key role in local and regional development in the areas where it operates, in particular by means of its tax payments. Apart from corporate income tax, the Group pays and collects a number of other taxes and contributions, including taxes on revenue, customs duties, excise taxes, payroll taxes, land taxes, and other local taxes specific to each country, which are all part of the Group’s economic contribution to the regions where it operates.</text>
+        <page_number>159</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Group’s record results in fiscal year 2023 reflect both the strength of our creative model and our investment capacity, built up to fuel our Maisons’ vitality over both the short and the long term. With investments in production capacity and product quality; investments to raise awareness of our Maisons and reinforce their prestige; investments to boost our portfolio of standout properties and locations that underpin our brands’ commercial appeal – rarely has the Group invested so much in reinforcing its strengths as it did in 2023.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Looking to the future with confidence. While our past three years have sparkled like champagne, the years ahead hold the lasting promise and intensity of the finest wines. This commitment to stay firmly focused on the long term is something that our teams highly value and appreciate: the Group combines the status of a premier private‑sector employer with one of the lowest staff turnover rates of large groups – especially in France. It is backed by one of the world’s most ambitious training policies, with flagship initiatives like our Institut des Métiers d’Excellence (IME), which has trained 2,700 apprentices since 2014, as well as a range of other training programs available to nearly half of our 213,000 employees. Another of our long‑term commitments is to sustainability, reflected in our lasting and growing support for environmental initiatives: under our groundbreaking LIFE 360 environmental program, for example, we have cut our CO2 emissions by almost one‑third since 2019, and have substantially ramped up all the Group’s initiatives to protect natural habitats, preserve biodiversity and take a circular economy approach to our use of resources. Our long‑term commitment is also visible in our presence in local regions and communities, especially in France, where we have close to 120 production sites and where our Maisons are sources of initiative, prosperity and innovation, with a wide range of positive impacts.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>This analysis helps align the Group with European regulations (CSRD) by fulfilling the requirement to assess sustainability issues from a double materiality perspective and to anticipate the financial implications of physical and transition risks as well as climate‑related opportunities.</text>
+        <page_number>79</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group believes that the management of its financial structure, together with the development of the companies it owns and the management of its brand portfolio, helps create value for its shareholders. Maintaining a suitable‑quality credit rating is a core objective for the Group, ensuring good access to markets under favorable conditions, allowing it to seize opportunities and procure the resources it needs to develop its business.</text>
+        <page_number>257</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2023, LVMH began carrying out a double materiality analysis of climate‑related impacts, risks and opportunities for the Group so as to refine the identification of key environmental challenges: As regards the climate impact, in 2023 LVMH carried out a survey to identify the main climate‑related risks to its value chain. This survey followed the TCFD (Task Force on Climate-Related Financial Disclosures) recommendations by assessing risks using the scenario analysis method, including warming trajectories ranging from 1.5°C to 4°C. The analysis covers both physical risks associated with increasingly frequent and intense extreme weather events (heat waves, droughts, extreme rainfall, cyclones, etc.) and risks triggered by the transition to a low‑carbon economy (carbon pricing, regulatory changes, rising costs, shifting consumer preferences, etc.). Climate change issues are addressed using a double materiality approach that aims to reduce the Group’s impact on the climate while also making the Group more resilient to physical and transition risks.</text>
+        <page_number>79</page_number>
+      </evidence>
+      <evidence>
+        <text>In the medium term, changing winegrowing practices is the main component of the Group’s adaptation strategy.</text>
+        <page_number>104</page_number>
+      </evidence>
+      <evidence>
+        <text>Detailed forecasts cover a five-year period, which may be extended for brands undergoing strategic repositioning or whose production cycle exceeds five years. An estimated terminal value is added to the value resulting from discounted forecast cash flows, which corresponds to the capitalization in perpetuity of cash flows most often arising from the last year of the plan. Discount rates are set for each business group with reference to companies engaged in comparable businesses. Forecast cash flows are discounted on the basis of the rate of return to be expected by an investor in the applicable business and an assessment of the risk premium associated with that business. When several forecast scenarios are developed, the probability of occurrence of each scenario is assessed.</text>
+        <page_number>231</page_number>
+      </evidence>
+      <evidence>
+        <text>Revenue 86,153 EUR millions</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Gross margin as a percentage of revenue 69%</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Net financial debt/Total equity ratio 17.5%</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2023, shipments of Group champagne brands were down 6.8% from 2022, while shipments from the Champagne region decreased by 8.2% (source: CIVC). The Group’s market share thus rose to 22.9% of the total shipments, compared to 22.5% in 2022.</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>The price paid for each kilogram of grapes in the 2023 harvest ranged between 6.25 euros and 7.35 euros depending on the vineyard, an average increase of 7.5% compared to the 2022 harvest.</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group has put in place a governance structure at its highest level, with climate strategy signed off and monitored by LVMH’s Executive Committee and Board of Directors and monitoring by Christian Dior SE’s Performance Audit Committee.</text>
+        <page_number>156</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2015 it was also the first luxury company to set up an internal carbon fund.</text>
+        <page_number>103</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group relies heavily on certain raw materials, and the natural resources used to design products are sometimes in short supply, valuable, hard to access and threatened by the impact of climate change on natural ecosystems and local communities. Likewise, the Group is heavily exposed to fluctuations in the price of raw materials (grapes, leather, cotton, gold) and other constituents of cost prices such as energy (oil, gas and electricity), labor and other inputs.</text>
+        <page_number>154</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group has been calculating its water and biodiversity footprint for over five years. These are updated annually using the most advanced methods. These footprints serve to identify and quantify the most significant water and biodiversity impacts across the Group’s entire value chain. Methodologies and key findings are set out in Sections 3.1, 3.2 and 3.3. LVMH is also involved in the work of the Taskforce on Nature‑related Financial Disclosures (TNFD), which aims to develop a framework for identifying and measuring the financial dependencies and impacts of activities on nature and biodiversity.</text>
+        <page_number>79</page_number>
+      </evidence>
+      <evidence>
+        <text>Over the last three fiscal years the Group’s total investments in communication, in absolute values and as a percentage of revenue, were as follows: Communication and promotion expenses: In millions of euros (10,221 in 2023), As % of revenue (11.9 in 2023).</text>
+        <page_number>45</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group’s research and development investments in the last three fiscal years were as follows: Research and development costs (202 EUR millions in 2023).</text>
+        <page_number>45</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2023, LVMH began carrying out a double materiality analysis of climate‑related impacts, risks and opportunities for the Group so as to refine the identification of key environmental challenges: As regards the climate impact, in 2023 LVMH carried out a survey to identify the main climate‑related risks to its value chain. This survey followed the TCFD (Task Force on Climate-Related Financial Disclosures) recommendations by assessing risks using the scenario analysis method, including warming trajectories ranging from 1.5°C to 4°C. The analysis covers both physical risks associated with increasingly frequent and intense extreme weather events (heat waves, droughts, extreme rainfall, cyclones, etc.) and risks triggered by the transition to a low‑carbon economy (carbon pricing, regulatory changes, rising costs, shifting consumer preferences, etc.). Climate change issues are addressed using a double materiality approach that aims to reduce the Group’s impact on the climate while also making the Group more resilient to physical and transition risks. This analysis helps align the Group with European regulations (CSRD) by fulfilling the requirement to assess sustainability issues from a double materiality perspective and to anticipate the financial implications of physical and transition risks as well as climate‑related opportunities.</text>
+        <page_number>79</page_number>
+      </evidence>
+      <evidence>
+        <text>LVMH has undertaken to have its disclosures in respect of fiscal year 2024, for the first time, aligned with TNFD recommendations.</text>
+        <page_number>79</page_number>
+      </evidence>
+      <evidence>
+        <text>The scope of environmental reporting has been aligned more closely with that of financial reporting in view of the implementation of CSRD.</text>
+        <page_number>84</page_number>
+      </evidence>
+      <evidence>
+        <text>In our opinion, the consolidated financial statements give a true and fair view of the Group’s assets, liabilities and financial position as of December 31, 2023 and of the results of its operations for the fiscal year then ended in accordance with International Financial Reporting Standards as adopted by the European Union.</text>
+        <page_number>296</page_number>
+      </evidence>
+      <evidence>
+        <text>We planned and performed our work with due regard to the risks of material misstatement of the Information. We consider that the procedures we performed using our professional judgment allow us to formulate a limited assurance conclusion: ... we assessed the suitability of the Guidelines in terms of their relevance, completeness, reliability, objectivity and comprehensible nature, taking the sector’s best practices into consideration, where applicable; ... we reviewed the internal control and risk management procedures put in place by the Company and assessed the collection process aimed at ensuring that the Information is complete and fairly presented;</text>
+        <page_number>65</page_number>
+      </evidence>
+      <evidence>
+        <text>Our work was undertaken by a team of two people between January and March 2024, for a period of about two weeks. We conducted around fifteen interviews with those responsible for preparing the Statement, notably representing Executive Management and the Administration &amp; Finance, Risk Management, Privacy, Ethics &amp; Compliance, Human Resources, Environmental Development and Purchasing Departments.</text>
+        <page_number>66</page_number>
+      </evidence>
+      <evidence>
+        <text>In the course of our work, we made use of information and communication technologies to conduct work and interviews remotely, with no adverse effect on the performance of the work.</text>
+        <page_number>66</page_number>
+      </evidence>
+      <evidence>
+        <text>for key performance indicators and those other quantitative results we considered the most significant, set out in Appendix 1, we carried out the following: analytical procedures that consisted in checking that all data collected had been properly consolidated, and that trends in that data were consistent, detailed, sample‑based tests or other means of selection that consisted in checking that definitions and procedures had been properly applied and reconciling data with supporting documents. This work was carried out on a selection of contributing entities and covers between 10% and 59% of the consolidated data selected for these tests (10% of the workforce, 25% of energy consumption, 59% of certified supplies and 21% of warnings received through the dedicated LVMH system);</text>
+        <page_number>68</page_number>
+      </evidence>
+      <evidence>
+        <text>we assessed the Statement’s overall consistency with our knowledge of all the entities falling within the scope of consolidation.</text>
+        <page_number>68</page_number>
+      </evidence>
+      <evidence>
+        <text>The procedures performed for a limited assurance engagement are less extensive than those required for a reasonable assurance engagement performed in accordance with the professional guidelines of the French National Institute of Statutory Auditors; a higher level of assurance would have required more extensive audit procedures.</text>
+        <page_number>68</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group works hard to ensure the quality and completeness of workforce‑related data. The Group follows a rigorous process to gather and check this data within its Maisons. Data covers the Group’s consolidated companies, providing a comprehensive view of talent management.</text>
+        <page_number>122</page_number>
+      </evidence>
+      <evidence>
+        <text>Within each Maison, a reporter collects and reports workforce related data, a controller checks and validates its accuracy, and the Maison’s Human Resources Director provides final sign‑off. Everyone involved in workforce‑related reporting is provided with an instructional guide. This guide sets out the aims and requirements both for the approach as a whole and for each indicator: its relevance, how the associated data is defined, how the information is to be gathered, the calculation method if applicable, and checks to be carried out when data is reported. Manual checks on the reliability and consistency of the data input are backed up by automated checks throughout the procedure.</text>
+        <page_number>122</page_number>
+      </evidence>
+      <evidence>
+        <text>Since 2007, selected employee‑related disclosures for the Group have been verified each year by an independent third party. For fiscal year 2023, workforce‑related data was verified by Deloitte, in accordance with Article R. 225‑105‑2 of the French Commercial Code (1).</text>
+        <page_number>122</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group endeavors to create an environment in which a data‑driven culture is essential. It aims to leverage proactive management of indicators to boost its overall performance. The Group has made a significant commitment to developing a data‑driven culture within its teams, especially in human resources.</text>
+        <page_number>128</page_number>
+      </evidence>
+      <evidence>
+        <text>Working closely with its Maisons, the Group is taking steps to deploy a single HR database to provide a shared system for data collection. The aim is more effective management of HR processes, such as hiring, performance metrics and workforce planning.</text>
+        <page_number>128</page_number>
+      </evidence>
+      <evidence>
+        <text>To achieve this, in 2023, the Group launched an interactive analytical platform that collects, displays and analyzes HR data for its Maisons. It meets the Group’s needs for data agility, accuracy and consistency in response to the growing demands from internal and external stakeholders regarding social criteria.</text>
+        <page_number>128</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group’s overall approach is primarily based on transferring its risks to the insurance markets at reasonable financial terms, and under conditions available in those markets both in terms of scope of coverage and limits. The extent of insurance coverage is directly related either to a quantification of the maximum possible loss, or to the constraints of the insurance market.</text>
+        <page_number>159</page_number>
+      </evidence>
+      <evidence>
+        <text>The parent company and consolidated financial statements are subject to a detailed set of instructions and a specially adapted data submission system designed to facilitate complete and accurate data processing within suitable timeframes. The exhaustive controls performed at the LVMH sub‑consolidation level ensure that information is integrated.</text>
+        <page_number>161</page_number>
+      </evidence>
+      <evidence>
+        <text>Frequent audits (internal and external).</text>
+        <page_number>161</page_number>
+      </evidence>
+      <evidence>
+        <text>The LVMH Audit &amp; Internal Control Department covers the entire LVMH group and operates according to an audit plan, which is revised annually. The audit plan is used to monitor and reinforce the understanding and correct application of expected control activities. The audit plan is prepared on the basis of an analysis of risks, either existing or emerging, by type of business (such as size, contribution to profits, geographical location, quality of local management, etc.) and on the basis of meetings held with the operational managers concerned; it can be modified during the year in response to changes in the political and economic environment or internal strategy.</text>
+        <page_number>165</page_number>
+      </evidence>
+      <evidence>
+        <text>The audit teams conduct internal control assessments covering various operational and financial processes as well as audits of certain aspects of the Group’s ethics and compliance program. They may also undertake audits of cross‑functional issues within a given business group. Regular follow‑ups are run on the internal control recommendations resulting from past audits at subsidiaries with the most significant internal control issues.</text>
+        <page_number>165</page_number>
+      </evidence>
+      <evidence>
+        <text>Internal Audit reports on its findings to the management of the entity concerned by way of an audit report explaining its assessment, presenting its recommendations and setting out managers’ commitments to apply them within a reasonable period of time. A summary of this report is then sent to Executive Management of the LVMH group and the Maison’s management.</text>
+        <page_number>165</page_number>
+      </evidence>
+      <evidence>
+        <text>Internal Audit also periodically meets with the Statutory Auditors to share audit findings and discuss internal control issues. The main features of the audit plan, the primary conclusions of the current year, and the follow‑up of the principal recommendations of previous assignments are presented to the Performance Audit Committees of LVMH and Christian Dior.</text>
+        <page_number>165</page_number>
+      </evidence>
+      <evidence>
+        <text>Accounting &amp; Consolidation is responsible for preparing and producing the individual company accounts of LVMH SE and the holding companies that control LVMH’s equity holdings, the consolidated financial statements, and quarterly, half‑year and annual results publications, in particular the Interim Financial Report and the Universal Registration Document. To this end, the Accounting Standards &amp; Practices team defines and disseminates the Group’s accounting policies, monitors and enforces their application and organizes any necessary training. The Consolidation Department also coordinates LVMH’s Statutory Auditors.</text>
+        <page_number>166</page_number>
+      </evidence>
+      <evidence>
+        <text>The quality of financial information, and its compliance with standards, are also guaranteed through ongoing exchanges with the Statutory Auditors whenever circumstances are complex and open to interpretation.</text>
+        <page_number>166</page_number>
+      </evidence>
+      <evidence>
+        <text>Management Control is responsible for coordinating the budget process, updating budget estimates during the year and the five‑year strategic plan, as well as impairment testing of fixed assets. Management Control produces the monthly operating report and all reviews required by Executive Management; it also tracks capital expenditures and cash flow, as well as producing statistics and specific operational indicators. By virtue of its responsibilities and the structure of the reports it produces, Management Control plays a key role in internal control and financial risk management.</text>
+        <page_number>166</page_number>
+      </evidence>
+      <evidence>
+        <text>Corporate Finance &amp; Treasury is responsible for implementing LVMH’s financial policy, which includes balance sheet optimization, financing strategy, management of finance costs, investment of cash surpluses, and the management of liquidity risk, market risk (interest rate and foreign exchange risk) and counterparty risk (see the Management Report of the Board of Directors – “Business and financial review”, §4. “Financial policy” and §1.3.1 “Risks related to foreign exchange, liquidity and interest rate fluctuations” above). In particular, this department coordinates the pooling of surplus cash and meets subsidiaries’ short- and medium‑term liquidity and financing requirements. It is also responsible for applying a centralized foreign exchange risk management strategy. A specific organization and procedures have been put in place to measure, manage, consolidate and monitor these market risks. Accordingly, the separation of front office, back office and middle office activities, combined with an independent control team reporting to the Management Control, Reporting and Consolidation Department, help ensure proper segregation of duties. The backbone of this organization is an integrated information system that allows hedging transactions to be monitored efficiently. The hedging strategy is presented regularly to LVMH’s Executive Committee and LVMH’s Performance Audit Committee.</text>
+        <page_number>166</page_number>
+      </evidence>
+      <evidence>
+        <text>The Christian Dior group has in place procedures to prevent and detect breaches of probity in financial life and follows a zero‑tolerance policy on corruption and influence‑peddling. The Christian Dior and LVMH Codes of Conduct reflects the Group’s commitment to combating corruption and set out the principles of conduct that must be respected by its employees.</text>
+        <page_number>167</page_number>
+      </evidence>
+      <evidence>
+        <text>A formal annual assessment process, based on a list of key controls taken from the internal control framework, integrated into the ERICA system;</text>
+        <page_number>167</page_number>
+      </evidence>
+      <evidence>
+        <text>The Statutory Auditors are kept informed of this approach, as are the LVMH and Christian Dior Performance Audit Committees, by means of regular briefings;</text>
+        <page_number>167</page_number>
+      </evidence>
+      <evidence>
+        <text>reviews are carried out by LVMH’s Internal Audit Department and the Statutory Auditors, the findings and recommendations of which are passed on to entities’ management and LVMH Executive Management;</text>
+        <page_number>167</page_number>
+      </evidence>
+      <evidence>
+        <text>a review of the ERICA system and the quality of assessments is an integral part of the work of the Internal Audit team at all audited entities.</text>
+        <page_number>167</page_number>
+      </evidence>
+      <evidence>
+        <text>Over the past few years, fraud risk has dramatically transformed, particularly as digitalization has advanced, with an upsurge in fraud through identity theft and an increase in attacks using social engineering to gain access and steal data. The Group and its Maisons have stepped up their vigilance, adapting internal procedures, awareness campaigns and training programs to the changing scenarios encountered or that might reasonably be predicted.</text>
+        <page_number>169</page_number>
+      </evidence>
+      <evidence>
+        <text>LVMH’s Audit &amp; Internal Control Department has therefore introduced a program to raise awareness of the risk of fraud through periodic newsletters identifying scenarios of actual and attempted fraud within the Group. A prevention plan is presented for each scenario. The Maisons and subsidiaries are responsible for verifying whether or not these scenarios apply to their operations. These communiqués are widely circulated within the Group to ensure heightened awareness among staff most exposed to this risk.</text>
+        <page_number>169</page_number>
+      </evidence>
+      <evidence>
+        <text>We attest that the consolidated statement of non‑financial performance provided for by Article L. 225‑102‑1 of the French Commercial Code (Code de commerce) is included in the information concerning the Group provided in the Management Report, with the proviso that, in accordance with the provisions of Article L. 823‑10 of said code, we have verified neither the fair presentation nor the consistency with the consolidated financial statements of the information contained in this statement, which must be subject to a report by an independent third party.</text>
+        <page_number>298</page_number>
+      </evidence>
+      <evidence>
+        <text>As of December 31, 2023, Mazars was in the 21st consecutive year of its engagement and Deloitte &amp; Associés was in its second consecutive year.</text>
+        <page_number>315</page_number>
+      </evidence>
+      <evidence>
+        <text>We are required to inform you, on the basis of the information provided to us, of the terms and conditions of those agreements indicated to us, or that we may have identified in the performance of our engagement, as well as the reasons justifying why they benefit the Company. We are not required to give our opinion as to whether they are beneficial or appropriate or to ascertain the existence of other agreements. It is your responsibility, in accordance with Article R. 225‑31 of the French Commercial Code (Code de commerce), to assess the relevance of these agreements prior to their approval.</text>
+        <page_number>316</page_number>
+      </evidence>
+      <evidence>
+        <text>We performed those procedures which we deemed necessary in compliance with professional guidance issued by the French National Institute of Statutory Auditors (Compagnie Nationale des Commissaires aux Comptes) relating to this type of engagement.</text>
+        <page_number>316</page_number>
+      </evidence>
+      <evidence>
+        <text>We declare that, to the best of our knowledge, the financial statements have been prepared in accordance with applicable accounting standards and provide a true and fair view of the assets, liabilities, financial position and profit or loss of the parent company and of all consolidated companies, and that the Management Report presented on page 9 gives a true and fair picture of the business performance, profit or loss and financial position of the parent company and of all consolidated companies as well as a description of the main risks and uncertainties faced by all of these entities.</text>
+        <page_number>333</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>The analysis covers both physical risks associated with increasingly frequent and intense extreme weather events (heat waves, droughts, extreme rainfall, cyclones, etc.) and risks triggered by the transition to a low‑carbon economy (carbon pricing, regulatory changes, rising costs, shifting consumer preferences, etc.).</evidence_text>
+        <page_number>79</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4852425754070282</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4852425754070282</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4852425754070282</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>The main environmental impacts and risks identified at the Group level relate to the following topics: 1. Risks related to climate change; 2. Impact on water resources; 3. Impact on biodiversity and ecosystems (including deforestation and desertification risks as well as dependency on healthy ecosystems); 4. Depletion of natural resources (including waste production and circularity issues); 5. Soil and water pollution.</evidence_text>
+        <page_number>79</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5436345338821411</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5436345338821411</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5436345338821411</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>The Group’s activities involve exposure to various risks that are the object of regular risk management and identification, notably within the context of regulatory reforms.</evidence_text>
+        <page_number>56</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4228983521461487</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4154651463031769</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4154651463031769</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>This analysis helps align the Group with European regulations (CSRD) by fulfilling the requirement to assess sustainability issues from a double materiality perspective and to anticipate the financial implications of physical and transition risks as well as climate‑related opportunities.</evidence_text>
+        <page_number>79</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5726494789123535</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5018666982650757</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5018666982650757</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>The Group believes that the management of its financial structure, together with the development of the companies it owns and the management of its brand portfolio, helps create value for its shareholders. Maintaining a suitable‑quality credit rating is a core objective for the Group, ensuring good access to markets under favorable conditions, allowing it to seize opportunities and procure the resources it needs to develop its business.</evidence_text>
+        <page_number>257</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33567777276039124</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33567777276039124</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33567777276039124</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>In 2023, LVMH began carrying out a double materiality analysis of climate‑related impacts, risks and opportunities for the Group so as to refine the identification of key environmental challenges: As regards the climate impact, in 2023 LVMH carried out a survey to identify the main climate‑related risks to its value chain. This survey followed the TCFD (Task Force on Climate-Related Financial Disclosures) recommendations by assessing risks using the scenario analysis method, including warming trajectories ranging from 1.5°C to 4°C. The analysis covers both physical risks associated with increasingly frequent and intense extreme weather events (heat waves, droughts, extreme rainfall, cyclones, etc.) and risks triggered by the transition to a low‑carbon economy (carbon pricing, regulatory changes, rising costs, shifting consumer preferences, etc.). Climate change issues are addressed using a double materiality approach that aims to reduce the Group’s impact on the climate while also making the Group more resilient to physical and transition risks.</evidence_text>
+        <page_number>79</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5395042896270752</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4975031614303589</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4975031614303589</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>Detailed forecasts cover a five-year period, which may be extended for brands undergoing strategic repositioning or whose production cycle exceeds five years. An estimated terminal value is added to the value resulting from discounted forecast cash flows, which corresponds to the capitalization in perpetuity of cash flows most often arising from the last year of the plan. Discount rates are set for each business group with reference to companies engaged in comparable businesses. Forecast cash flows are discounted on the basis of the rate of return to be expected by an investor in the applicable business and an assessment of the risk premium associated with that business. When several forecast scenarios are developed, the probability of occurrence of each scenario is assessed.</evidence_text>
+        <page_number>231</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31901004910469055</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31901004910469055</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31901004910469055</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>The Group relies heavily on certain raw materials, and the natural resources used to design products are sometimes in short supply, valuable, hard to access and threatened by the impact of climate change on natural ecosystems and local communities. Likewise, the Group is heavily exposed to fluctuations in the price of raw materials (grapes, leather, cotton, gold) and other constituents of cost prices such as energy (oil, gas and electricity), labor and other inputs.</evidence_text>
+        <page_number>154</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4448513388633728</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4448513388633728</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4448513388633728</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>The Group has been calculating its water and biodiversity footprint for over five years. These are updated annually using the most advanced methods. These footprints serve to identify and quantify the most significant water and biodiversity impacts across the Group’s entire value chain. Methodologies and key findings are set out in Sections 3.1, 3.2 and 3.3. LVMH is also involved in the work of the Taskforce on Nature‑related Financial Disclosures (TNFD), which aims to develop a framework for identifying and measuring the financial dependencies and impacts of activities on nature and biodiversity.</evidence_text>
+        <page_number>79</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42299309372901917</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3768928647041321</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3768928647041321</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>In 2023, LVMH began carrying out a double materiality analysis of climate‑related impacts, risks and opportunities for the Group so as to refine the identification of key environmental challenges: As regards the climate impact, in 2023 LVMH carried out a survey to identify the main climate‑related risks to its value chain. This survey followed the TCFD (Task Force on Climate-Related Financial Disclosures) recommendations by assessing risks using the scenario analysis method, including warming trajectories ranging from 1.5°C to 4°C. The analysis covers both physical risks associated with increasingly frequent and intense extreme weather events (heat waves, droughts, extreme rainfall, cyclones, etc.) and risks triggered by the transition to a low‑carbon economy (carbon pricing, regulatory changes, rising costs, shifting consumer preferences, etc.). Climate change issues are addressed using a double materiality approach that aims to reduce the Group’s impact on the climate while also making the Group more resilient to physical and transition risks. This analysis helps align the Group with European regulations (CSRD) by fulfilling the requirement to assess sustainability issues from a double materiality perspective and to anticipate the financial implications of physical and transition risks as well as climate‑related opportunities.</evidence_text>
+        <page_number>79</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5566046237945557</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5038721561431885</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5038721561431885</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>The scope of environmental reporting has been aligned more closely with that of financial reporting in view of the implementation of CSRD.</evidence_text>
+        <page_number>84</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3477628827095032</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>We planned and performed our work with due regard to the risks of material misstatement of the Information. We consider that the procedures we performed using our professional judgment allow us to formulate a limited assurance conclusion: ... we assessed the suitability of the Guidelines in terms of their relevance, completeness, reliability, objectivity and comprehensible nature, taking the sector’s best practices into consideration, where applicable; ... we reviewed the internal control and risk management procedures put in place by the Company and assessed the collection process aimed at ensuring that the Information is complete and fairly presented;</evidence_text>
+        <page_number>65</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42843499779701233</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>Our work was undertaken by a team of two people between January and March 2024, for a period of about two weeks. We conducted around fifteen interviews with those responsible for preparing the Statement, notably representing Executive Management and the Administration &amp; Finance, Risk Management, Privacy, Ethics &amp; Compliance, Human Resources, Environmental Development and Purchasing Departments.</evidence_text>
+        <page_number>66</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3352084159851074</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>for key performance indicators and those other quantitative results we considered the most significant, set out in Appendix 1, we carried out the following: analytical procedures that consisted in checking that all data collected had been properly consolidated, and that trends in that data were consistent, detailed, sample‑based tests or other means of selection that consisted in checking that definitions and procedures had been properly applied and reconciling data with supporting documents. This work was carried out on a selection of contributing entities and covers between 10% and 59% of the consolidated data selected for these tests (10% of the workforce, 25% of energy consumption, 59% of certified supplies and 21% of warnings received through the dedicated LVMH system);</evidence_text>
+        <page_number>68</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3391878008842468</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>The Group endeavors to create an environment in which a data‑driven culture is essential. It aims to leverage proactive management of indicators to boost its overall performance. The Group has made a significant commitment to developing a data‑driven culture within its teams, especially in human resources.</evidence_text>
+        <page_number>128</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3104061484336853</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3104061484336853</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3104061484336853</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>The Group’s overall approach is primarily based on transferring its risks to the insurance markets at reasonable financial terms, and under conditions available in those markets both in terms of scope of coverage and limits. The extent of insurance coverage is directly related either to a quantification of the maximum possible loss, or to the constraints of the insurance market.</evidence_text>
+        <page_number>159</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3266162574291229</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3266162574291229</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3266162574291229</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>The audit teams conduct internal control assessments covering various operational and financial processes as well as audits of certain aspects of the Group’s ethics and compliance program. They may also undertake audits of cross‑functional issues within a given business group. Regular follow‑ups are run on the internal control recommendations resulting from past audits at subsidiaries with the most significant internal control issues.</evidence_text>
+        <page_number>165</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3221626579761505</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3029784560203552</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3029784560203552</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>Internal Audit reports on its findings to the management of the entity concerned by way of an audit report explaining its assessment, presenting its recommendations and setting out managers’ commitments to apply them within a reasonable period of time. A summary of this report is then sent to Executive Management of the LVMH group and the Maison’s management.</evidence_text>
+        <page_number>165</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3300204277038574</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>56</evidence_index>
+        <evidence_text>A formal annual assessment process, based on a list of key controls taken from the internal control framework, integrated into the ERICA system;</evidence_text>
+        <page_number>167</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41313856840133667</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>57</evidence_index>
+        <evidence_text>The Statutory Auditors are kept informed of this approach, as are the LVMH and Christian Dior Performance Audit Committees, by means of regular briefings;</evidence_text>
+        <page_number>167</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3043518662452698</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>59</evidence_index>
+        <evidence_text>a review of the ERICA system and the quality of assessments is an integral part of the work of the Internal Audit team at all audited entities.</evidence_text>
+        <page_number>167</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3265267610549927</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>60</evidence_index>
+        <evidence_text>Over the past few years, fraud risk has dramatically transformed, particularly as digitalization has advanced, with an upsurge in fraud through identity theft and an increase in attacks using social engineering to gain access and steal data. The Group and its Maisons have stepped up their vigilance, adapting internal procedures, awareness campaigns and training programs to the changing scenarios encountered or that might reasonably be predicted.</evidence_text>
+        <page_number>169</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.339840292930603</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.339840292930603</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.339840292930603</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>61</evidence_index>
+        <evidence_text>LVMH’s Audit &amp; Internal Control Department has therefore introduced a program to raise awareness of the risk of fraud through periodic newsletters identifying scenarios of actual and attempted fraud within the Group. A prevention plan is presented for each scenario. The Maisons and subsidiaries are responsible for verifying whether or not these scenarios apply to their operations. These communiqués are widely circulated within the Group to ensure heightened awareness among staff most exposed to this risk.</evidence_text>
+        <page_number>169</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31008708477020264</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>64</evidence_index>
+        <evidence_text>We are required to inform you, on the basis of the information provided to us, of the terms and conditions of those agreements indicated to us, or that we may have identified in the performance of our engagement, as well as the reasons justifying why they benefit the Company. We are not required to give our opinion as to whether they are beneficial or appropriate or to ascertain the existence of other agreements. It is your responsibility, in accordance with Article R. 225‑31 of the French Commercial Code (Code de commerce), to assess the relevance of these agreements prior to their approval.</evidence_text>
+        <page_number>316</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3359389305114746</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>67</total_evidences>
+      <evidences_with_matches>24</evidences_with_matches>
+      <total_matches_found>52</total_matches_found>
+      <coverage_rate>0.3582089552238806</coverage_rate>
+      <avg_matches_per_evidence>0.7761194029850746</avg_matches_per_evidence>
+      <processing_time>9.05574369430542</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

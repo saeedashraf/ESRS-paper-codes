@@ -1,0 +1,615 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="BARCLAYS" year="2023" endpoint="esrs_evidence" standard_code="E5">
+  <success>True</success>
+  <file_name>2023 Barclays ESG Reporting Framework.pdf</file_name>
+  <processing_time>40.31856966018677</processing_time>
+  <standard_code>E5</standard_code>
+  <total_preliminary_evidences>40</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Category 5 Waste generated in operations: Includes emissions from third-party disposal and treatment of waste generated through our operations.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Also includes emissions from water purchased and discharged from Barclays-owned sites.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Category 5 Waste Generated in Operation: Category 5 emissions are calculated using waste production tonnage with DEFRA emissions factors (for all global locations where we have data), type specific, for waste.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste data is provided by third-party waste contractors who are responsible for collecting and managing the disposal of our waste.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>We are aware waste contractors do estimate collection weights which are included within our calculation.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Included in this category are emissions from water which are calculated using DEFRA emissions factors for our global water consumption.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Water data is provided by utility providers and where we have billing gaps, the same model used for Scope 2 electricity has been used to calculate modelled water consumption.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>We have recalculated FY 2022 Scope 3 Category 5 GHG emissions from 10,700 tCO2e to 352 tCO₂e as DEFRA Material Use emission factors were incorrectly applied to waste consumption which resulted in an overstatement of emissions.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>Barclays has previously identified 'climate stability' and 'availability, accessibility, affordability, and quality of resources and services' as our two significant impact areas.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023 we confirmed these two impact areas as the areas we will continue to focus on.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Category 5 Waste generated in operations</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Includes emissions from third-party disposal</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>and treatment of waste generated through our operations.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Also includes emissions from water purchased</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>and discharged from Barclays-owned sites.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Category 5 Waste Generated in Operation</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Category 5 emissions are calculated using waste production tonnage</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>with DEFRA emissions factors</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>(for all global locations where we have data), type specific, for waste.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste data is provided by third-party waste contractors</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>who are responsible for collecting</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>and managing the disposal of our waste.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>We are aware waste contractors do estimate collection weights</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>which are included within our calculation.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Included in this category are emissions from water</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>which are calculated using DEFRA emissions factors</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>for our global water consumption.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Water data is provided by utility providers</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>and where we have billing gaps,</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>the same model used for Scope 2 electricity has been used to calculate modelled water consumption.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>We have recalculated FY 2022 Scope 3 Category 5 GHG emissions</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>from 10,700 tCO2e to 352 tCO₂e</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>as DEFRA Material Use emission factors</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>were incorrectly applied to waste consumption</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>which resulted in an overstatement of emissions.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>availability, accessibility, affordability, and quality of resources and services</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>as our two significant impact areas.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023 we confirmed these two impact areas</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>as the areas we will continue to focus on.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Category 5 Waste generated in operations: Includes emissions from third-party disposal and treatment of waste generated through our operations.</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32282090187072754</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Also includes emissions from water purchased and discharged from Barclays-owned sites.</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3806215524673462</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Scope 3 Category 5 Waste Generated in Operation: Category 5 emissions are calculated using waste production tonnage with DEFRA emissions factors (for all global locations where we have data), type specific, for waste.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38261106610298157</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>We are aware waste contractors do estimate collection weights which are included within our calculation.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36568132042884827</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Included in this category are emissions from water which are calculated using DEFRA emissions factors for our global water consumption.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36055469512939453</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>Water data is provided by utility providers and where we have billing gaps, the same model used for Scope 2 electricity has been used to calculate modelled water consumption.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3181888461112976</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>We have recalculated FY 2022 Scope 3 Category 5 GHG emissions from 10,700 tCO2e to 352 tCO₂e as DEFRA Material Use emission factors were incorrectly applied to waste consumption which resulted in an overstatement of emissions.</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.458246648311615</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>Barclays has previously identified 'climate stability' and 'availability, accessibility, affordability, and quality of resources and services' as our two significant impact areas.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3983196020126343</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>In 2023 we confirmed these two impact areas as the areas we will continue to focus on.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3313388526439667</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>Category 5 Waste generated in operations</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3295350670814514</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>Includes emissions from third-party disposal</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4216335415840149</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>and treatment of waste generated through our operations.</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3296887278556824</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>Also includes emissions from water purchased</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3883458077907562</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>Scope 3 Category 5 Waste Generated in Operation</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40756186842918396</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>Category 5 emissions are calculated using waste production tonnage</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35422399640083313</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>with DEFRA emissions factors</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3484843969345093</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Waste data is provided by third-party waste contractors</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3032742738723755</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>and managing the disposal of our waste.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31395024061203003</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>We are aware waste contractors do estimate collection weights</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33509907126426697</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>which are included within our calculation.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3386627435684204</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>which are calculated using DEFRA emissions factors</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37330037355422974</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>the same model used for Scope 2 electricity has been used to calculate modelled water consumption.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37080860137939453</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>We have recalculated FY 2022 Scope 3 Category 5 GHG emissions</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4137266278266907</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>from 10,700 tCO2e to 352 tCO₂e</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3836504817008972</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>as DEFRA Material Use emission factors</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4150419235229492</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>were incorrectly applied to waste consumption</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37317171692848206</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>which resulted in an overstatement of emissions.</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3648728132247925</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>as our two significant impact areas.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3119618892669678</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>In 2023 we confirmed these two impact areas</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3988528549671173</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>40</total_evidences>
+    <evidences_with_matches>29</evidences_with_matches>
+    <total_matches_found>29</total_matches_found>
+    <coverage_rate>0.725</coverage_rate>
+    <avg_matches_per_evidence>0.725</avg_matches_per_evidence>
+    <processing_time>5.351200342178345</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

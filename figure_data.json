@@ -1,0 +1,1051 @@
+{
+  "fig1_cheaptalk": {
+    "TNFD": {
+      "Commitment": 6.828,
+      "Specificity": 5.072,
+      "Enforceability": 5.808
+    },
+    "ESRS": {
+      "Commitment": 1.766,
+      "Specificity": 1.715,
+      "Enforceability": 2.152
+    },
+    "n_tnfd": 333,
+    "n_esrs": 374
+  },
+  "fig2_sentiment": {},
+  "fig3_leap": {
+    "Locate": 3.665,
+    "Evaluate": 6.471,
+    "Assess": 6.658,
+    "Prepare": 6.096
+  },
+  "fig4_esrs_compliance": {
+    "E1": 2.878,
+    "E2": 2.486,
+    "E3": 0.943,
+    "E4": 0.654,
+    "E5": 0.968
+  },
+  "fig4_labels": {
+    "E1": "E1 Climate Change",
+    "E2": "E2 Pollution",
+    "E3": "E3 Water & Marine",
+    "E4": "E4 Biodiversity",
+    "E5": "E5 Resource Use"
+  },
+  "fig5_sector": {
+    "sectors": [
+      "Industrials",
+      "Financials",
+      "Other",
+      "Consumer Goods",
+      "Materials & Chemicals",
+      "Healthcare & Pharma",
+      "Energy",
+      "Information Technology",
+      "Telecom & Media",
+      "Real Estate"
+    ],
+    "tnfd_scores": [
+      5.918,
+      6.015,
+      6.189,
+      6.353,
+      6.8,
+      5.258,
+      5.575,
+      5.768,
+      5.838,
+      5.752
+    ],
+    "esrs_scores": [
+      1.775,
+      1.614,
+      1.691,
+      1.376,
+      1.505,
+      1.228,
+      1.593,
+      1.884,
+      1.044,
+      1.279
+    ],
+    "n_tnfd": [
+      69,
+      65,
+      18,
+      39,
+      23,
+      23,
+      21,
+      16,
+      15,
+      15
+    ],
+    "n_esrs": [
+      60,
+      57,
+      98,
+      32,
+      22,
+      17,
+      18,
+      14,
+      15,
+      13
+    ]
+  },
+  "fig6_simplification": {
+    "standards": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "before": [
+      140,
+      84,
+      68,
+      157,
+      58
+    ],
+    "after": [
+      60,
+      37,
+      30,
+      35,
+      25
+    ],
+    "reduction_pct": [
+      57,
+      56,
+      56,
+      78,
+      57
+    ],
+    "avg_esrs_E4_score": 0.654
+  },
+  "fig7_sector_heatmap": {
+    "sectors": [
+      "Industrials",
+      "Financials",
+      "Other",
+      "Consumer Goods",
+      "Materials & Chemicals",
+      "Healthcare & Pharma",
+      "Energy",
+      "Information Technology",
+      "Telecom & Media",
+      "Real Estate",
+      "Agriculture & Food",
+      "Business Services",
+      "Utilities"
+    ],
+    "pillars": [
+      "Governance",
+      "Strategy",
+      "Risk & Impact",
+      "Metrics & Targets"
+    ],
+    "data": [
+      [
+        5.406,
+        6.841,
+        6.022,
+        5.336
+      ],
+      [
+        5.795,
+        7.013,
+        6.006,
+        5.251
+      ],
+      [
+        6.213,
+        6.704,
+        6.328,
+        5.417
+      ],
+      [
+        5.821,
+        7.158,
+        6.462,
+        5.902
+      ],
+      [
+        6.464,
+        7.696,
+        6.804,
+        6.232
+      ],
+      [
+        4.63,
+        6.0,
+        5.522,
+        4.703
+      ],
+      [
+        5.214,
+        6.476,
+        5.49,
+        5.175
+      ],
+      [
+        5.083,
+        6.281,
+        5.987,
+        5.573
+      ],
+      [
+        6.089,
+        6.667,
+        5.947,
+        4.578
+      ],
+      [
+        4.544,
+        6.711,
+        5.927,
+        5.711
+      ],
+      [
+        5.347,
+        6.861,
+        6.45,
+        5.917
+      ],
+      [
+        5.361,
+        6.181,
+        5.758,
+        4.5
+      ],
+      [
+        6.167,
+        7.567,
+        6.28,
+        6.667
+      ]
+    ],
+    "n_tnfd": [
+      69,
+      65,
+      18,
+      39,
+      23,
+      23,
+      21,
+      16,
+      15,
+      15,
+      12,
+      12,
+      5
+    ]
+  },
+  "fig8_esrs_sector": {
+    "sectors": [
+      "Industrials",
+      "Financials",
+      "Other",
+      "Consumer Goods",
+      "Materials & Chemicals",
+      "Healthcare & Pharma",
+      "Energy",
+      "Information Technology",
+      "Telecom & Media",
+      "Real Estate",
+      "Agriculture & Food",
+      "Business Services",
+      "Utilities"
+    ],
+    "E1": [
+      3.187,
+      3.195,
+      2.592,
+      2.609,
+      2.125,
+      2.543,
+      3.731,
+      3.42,
+      2.237,
+      3.048,
+      3.515,
+      2.647,
+      3.283
+    ],
+    "E2": [
+      2.421,
+      2.433,
+      2.275,
+      2.268,
+      2.571,
+      2.956,
+      2.895,
+      3.009,
+      2.532,
+      2.529,
+      3.249,
+      2.659,
+      2.262
+    ],
+    "E3": [
+      1.292,
+      0.856,
+      1.195,
+      0.893,
+      0.995,
+      0.307,
+      0.651,
+      1.249,
+      0.192,
+      0.363,
+      1.472,
+      0.056,
+      0.0
+    ],
+    "E4": [
+      0.822,
+      0.654,
+      0.932,
+      0.486,
+      0.742,
+      0.138,
+      0.363,
+      0.619,
+      0.134,
+      0.161,
+      1.004,
+      0.19,
+      0.0
+    ],
+    "E5": [
+      1.153,
+      0.934,
+      1.46,
+      0.625,
+      1.093,
+      0.197,
+      0.326,
+      1.126,
+      0.125,
+      0.296,
+      1.715,
+      0.273,
+      0.0
+    ],
+    "n_esrs": [
+      60,
+      57,
+      98,
+      32,
+      22,
+      17,
+      18,
+      14,
+      15,
+      13,
+      11,
+      11,
+      6
+    ]
+  },
+  "fig9_sector_radar": {
+    "sectors": [
+      "Materials & Chemicals",
+      "Consumer Goods",
+      "Other",
+      "Agriculture & Food",
+      "Financials",
+      "Industrials"
+    ],
+    "Commitment": [
+      7.688,
+      7.214,
+      6.963,
+      7.333,
+      6.831,
+      6.783
+    ],
+    "Specificity": [
+      5.886,
+      5.532,
+      5.0,
+      5.312,
+      4.871,
+      5.092
+    ],
+    "Enforceability": [
+      6.538,
+      5.987,
+      6.306,
+      5.677,
+      6.096,
+      5.681
+    ],
+    "Locate": [
+      4.457,
+      4.359,
+      3.389,
+      4.292,
+      2.938,
+      3.717
+    ],
+    "Prepare": [
+      6.939,
+      6.5,
+      6.078,
+      6.517,
+      6.068,
+      6.059
+    ]
+  },
+  "fig10_country": {
+    "countries": [
+      "Belgium",
+      "Spain",
+      "Netherlands",
+      "Norway",
+      "Sweden",
+      "Switzerland",
+      "Denmark",
+      "Austria",
+      "Germany",
+      "Finland",
+      "United Kingdom",
+      "France",
+      "Ireland",
+      "Italy",
+      "Portugal",
+      "Other"
+    ],
+    "tnfd_avg": [
+      7.021,
+      6.831,
+      6.824,
+      6.735,
+      6.485,
+      6.479,
+      6.4,
+      6.262,
+      5.985,
+      5.884,
+      5.722,
+      5.703,
+      5.514,
+      5.341,
+      5.08,
+      4.619
+    ],
+    "tnfd_sd": [
+      0.502,
+      1.145,
+      0.794,
+      0.822,
+      1.219,
+      0.99,
+      0.658,
+      0.3,
+      1.191,
+      1.554,
+      1.693,
+      1.307,
+      1.018,
+      1.81,
+      1.588,
+      0.676
+    ],
+    "esrs_E4": [
+      0.0,
+      1.619,
+      0.244,
+      0.514,
+      0.397,
+      0.173,
+      0.776,
+      2.469,
+      0.489,
+      0.0,
+      0.431,
+      0.536,
+      0.711,
+      0.299,
+      0.073,
+      1.071
+    ],
+    "esrs_avg": [
+      0.927,
+      1.913,
+      1.653,
+      1.703,
+      1.232,
+      1.551,
+      1.907,
+      2.681,
+      1.465,
+      0.988,
+      1.429,
+      1.398,
+      2.464,
+      1.457,
+      1.014,
+      1.716
+    ],
+    "n_tnfd": [
+      5,
+      15,
+      12,
+      7,
+      17,
+      29,
+      10,
+      3,
+      24,
+      13,
+      58,
+      38,
+      5,
+      9,
+      4,
+      3
+    ],
+    "n_esrs": [
+      4,
+      13,
+      12,
+      7,
+      12,
+      22,
+      9,
+      1,
+      22,
+      10,
+      51,
+      36,
+      3,
+      7,
+      4,
+      87
+    ],
+    "ct_com": [
+      7.767,
+      7.389,
+      7.167,
+      6.833,
+      7.216,
+      7.362,
+      6.783,
+      6.278,
+      6.812,
+      6.68,
+      6.819,
+      6.768,
+      6.3,
+      6.519,
+      6.75,
+      6.056
+    ],
+    "ct_spe": [
+      5.925,
+      6.025,
+      5.656,
+      5.839,
+      5.39,
+      5.375,
+      5.312,
+      5.375,
+      4.953,
+      4.875,
+      4.907,
+      5.01,
+      4.55,
+      4.472,
+      4.469,
+      3.625
+    ],
+    "ct_enf": [
+      7.1,
+      6.692,
+      7.271,
+      6.946,
+      6.566,
+      6.409,
+      6.575,
+      6.5,
+      5.958,
+      5.952,
+      5.312,
+      5.115,
+      5.35,
+      4.903,
+      4.562,
+      3.875
+    ],
+    "leap_locate": [
+      4.6,
+      4.2,
+      4.542,
+      4.429,
+      3.824,
+      4.103,
+      4.0,
+      5.333,
+      3.833,
+      3.731,
+      3.526,
+      3.211,
+      2.6,
+      3.167,
+      3.0,
+      2.333
+    ]
+  },
+  "fig11_dual_reporter": {
+    "metrics": [
+      "Commitment",
+      "Specificity",
+      "Enforceability",
+      "Locate",
+      "Prepare"
+    ],
+    "dual_scores": [
+      6.805,
+      5.042,
+      5.796,
+      3.617,
+      6.081
+    ],
+    "single_scores": [
+      6.941,
+      5.217,
+      5.868,
+      3.902,
+      6.173
+    ],
+    "dual_esrs": 1.548,
+    "single_esrs": 1.695,
+    "dual_E4": 0.52,
+    "single_E4": 1.036,
+    "n_dual": 277,
+    "n_single_tnfd": 56,
+    "n_single_esrs": 97,
+    "premium_stats": {
+      "n_dual": 277,
+      "n_single_tnfd": 56,
+      "n_single_esrs": 97,
+      "dual_tnfd_mean": 5.956,
+      "single_tnfd_mean": 6.114,
+      "tnfd_premium": -0.158,
+      "tnfd_premium_d": -0.111,
+      "dual_esrs_mean": 1.548,
+      "single_esrs_mean": 1.695,
+      "esrs_premium": -0.147,
+      "esrs_premium_d": -0.116,
+      "dual_E4_mean": 0.52,
+      "single_E4_mean": 1.036,
+      "E4_premium": -0.516
+    },
+    "dual_sectors": {
+      "Energy": 16,
+      "Other": 17,
+      "Utilities": 5,
+      "Industrials": 59,
+      "Business Services": 11,
+      "Materials & Chemicals": 19,
+      "Real Estate": 12,
+      "Agriculture & Food": 10,
+      "Consumer Goods": 31,
+      "Information Technology": 14,
+      "Healthcare & Pharma": 18,
+      "Telecom & Media": 13,
+      "Financials": 52
+    }
+  },
+  "fig12_efrag_sim": {
+    "sectors": [
+      "Agriculture & Food",
+      "Information Technology",
+      "Industrials",
+      "Other",
+      "Financials",
+      "Energy",
+      "Materials & Chemicals",
+      "Consumer Goods",
+      "Real Estate",
+      "Healthcare & Pharma",
+      "Business Services",
+      "Utilities",
+      "Telecom & Media"
+    ],
+    "current_total": [
+      2.191,
+      1.884,
+      1.775,
+      1.691,
+      1.614,
+      1.593,
+      1.505,
+      1.376,
+      1.279,
+      1.228,
+      1.165,
+      1.109,
+      1.044
+    ],
+    "simulated_total": [
+      0.909,
+      0.793,
+      0.736,
+      0.695,
+      0.673,
+      0.677,
+      0.623,
+      0.578,
+      0.549,
+      0.529,
+      0.498,
+      0.482,
+      0.449
+    ],
+    "current_E4": [
+      1.004,
+      0.619,
+      0.822,
+      0.932,
+      0.654,
+      0.363,
+      0.742,
+      0.486,
+      0.161,
+      0.138,
+      0.19,
+      0.0,
+      0.134
+    ],
+    "simulated_E4": [
+      0.221,
+      0.136,
+      0.181,
+      0.205,
+      0.144,
+      0.08,
+      0.163,
+      0.107,
+      0.035,
+      0.03,
+      0.042,
+      0.0,
+      0.029
+    ],
+    "n": [
+      11,
+      14,
+      60,
+      98,
+      57,
+      18,
+      22,
+      32,
+      13,
+      17,
+      11,
+      6,
+      15
+    ],
+    "global_current": 1.586,
+    "global_simulated": 0.661,
+    "global_E4_current": 0.654,
+    "global_E4_sim": 0.144,
+    "retention_rates": {
+      "E1": 0.43,
+      "E2": 0.44,
+      "E3": 0.44,
+      "E4": 0.22,
+      "E5": 0.43
+    },
+    "efrag_stats": {
+      "n_companies": 374,
+      "current_mean": 1.586,
+      "simulated_mean": 0.661,
+      "mean_info_loss": 0.925,
+      "pct_info_loss": 58.3,
+      "E4_current_mean": 0.654,
+      "E4_simulated_mean": 0.144,
+      "E4_pct_loss": 78.0,
+      "E1_pct_loss": 57.0,
+      "E2_pct_loss": 56.0,
+      "E3_pct_loss": 56.0,
+      "E5_pct_loss": 57.0
+    },
+    "country_current": {
+      "Denmark": 0.776,
+      "Other": 1.071,
+      "Netherlands": 0.244,
+      "Switzerland": 0.173,
+      "United Kingdom": 0.431,
+      "France": 0.536,
+      "Spain": 1.619,
+      "Germany": 0.489,
+      "Portugal": 0.073,
+      "Norway": 0.514,
+      "Italy": 0.299,
+      "Sweden": 0.397,
+      "Ireland": 0.711,
+      "Belgium": 0.0,
+      "Finland": 0.0,
+      "D\u00fcsseldorf, Germany": 0.0
+    },
+    "country_simulated": {
+      "Denmark": 0.171,
+      "Other": 0.236,
+      "Netherlands": 0.054,
+      "Switzerland": 0.038,
+      "United Kingdom": 0.095,
+      "France": 0.118,
+      "Spain": 0.356,
+      "Germany": 0.107,
+      "Portugal": 0.016,
+      "Norway": 0.113,
+      "Italy": 0.066,
+      "Sweden": 0.087,
+      "Ireland": 0.156,
+      "Belgium": 0.0,
+      "Finland": 0.0,
+      "D\u00fcsseldorf, Germany": 0.0
+    }
+  },
+  "summary": {
+    "n_tnfd_companies": 333,
+    "n_esrs_companies": 374,
+    "tnfd_global_avg": 5.983,
+    "esrs_global_avg": 1.586,
+    "tnfd_pillars": {
+      "Governance": 5.566,
+      "Strategy": 6.829,
+      "Risk & Impact Mgmt": 6.073,
+      "Metrics & Targets": 5.403
+    },
+    "dual_reporter": {
+      "n_dual": 277,
+      "n_single_tnfd": 56,
+      "n_single_esrs": 97,
+      "dual_tnfd_mean": 5.956,
+      "single_tnfd_mean": 6.114,
+      "tnfd_premium": -0.158,
+      "tnfd_premium_d": -0.111,
+      "dual_esrs_mean": 1.548,
+      "single_esrs_mean": 1.695,
+      "esrs_premium": -0.147,
+      "esrs_premium_d": -0.116,
+      "dual_E4_mean": 0.52,
+      "single_E4_mean": 1.036,
+      "E4_premium": -0.516
+    },
+    "efrag_simulation": {
+      "n_companies": 374,
+      "current_mean": 1.586,
+      "simulated_mean": 0.661,
+      "mean_info_loss": 0.925,
+      "pct_info_loss": 58.3,
+      "E4_current_mean": 0.654,
+      "E4_simulated_mean": 0.144,
+      "E4_pct_loss": 78.0,
+      "E1_pct_loss": 57.0,
+      "E2_pct_loss": 56.0,
+      "E3_pct_loss": 56.0,
+      "E5_pct_loss": 57.0
+    },
+    "sector_breakdown": {
+      "Agriculture & Food": {
+        "n_tnfd": 12,
+        "n_esrs": 11,
+        "tnfd_avg": 6.188,
+        "esrs_E4": 1.004
+      },
+      "Business Services": {
+        "n_tnfd": 12,
+        "n_esrs": 11,
+        "tnfd_avg": 5.494,
+        "esrs_E4": 0.19
+      },
+      "Consumer Goods": {
+        "n_tnfd": 39,
+        "n_esrs": 32,
+        "tnfd_avg": 6.353,
+        "esrs_E4": 0.486
+      },
+      "Energy": {
+        "n_tnfd": 21,
+        "n_esrs": 18,
+        "tnfd_avg": 5.575,
+        "esrs_E4": 0.363
+      },
+      "Financials": {
+        "n_tnfd": 65,
+        "n_esrs": 57,
+        "tnfd_avg": 6.015,
+        "esrs_E4": 0.654
+      },
+      "Healthcare & Pharma": {
+        "n_tnfd": 23,
+        "n_esrs": 17,
+        "tnfd_avg": 5.258,
+        "esrs_E4": 0.138
+      },
+      "Industrials": {
+        "n_tnfd": 69,
+        "n_esrs": 60,
+        "tnfd_avg": 5.918,
+        "esrs_E4": 0.822
+      },
+      "Information Technology": {
+        "n_tnfd": 16,
+        "n_esrs": 14,
+        "tnfd_avg": 5.768,
+        "esrs_E4": 0.619
+      },
+      "Materials & Chemicals": {
+        "n_tnfd": 23,
+        "n_esrs": 22,
+        "tnfd_avg": 6.8,
+        "esrs_E4": 0.742
+      },
+      "Other": {
+        "n_tnfd": 18,
+        "n_esrs": 98,
+        "tnfd_avg": 6.189,
+        "esrs_E4": 0.932
+      },
+      "Real Estate": {
+        "n_tnfd": 15,
+        "n_esrs": 13,
+        "tnfd_avg": 5.752,
+        "esrs_E4": 0.161
+      },
+      "Telecom & Media": {
+        "n_tnfd": 15,
+        "n_esrs": 15,
+        "tnfd_avg": 5.838,
+        "esrs_E4": 0.134
+      },
+      "Utilities": {
+        "n_tnfd": 5,
+        "n_esrs": 6,
+        "tnfd_avg": 6.614,
+        "esrs_E4": 0.0
+      }
+    },
+    "country_breakdown": {
+      "Austria": {
+        "n_tnfd": 3,
+        "n_esrs": 1,
+        "tnfd_avg": 6.262,
+        "E4": 2.469
+      },
+      "Belgium": {
+        "n_tnfd": 5,
+        "n_esrs": 4,
+        "tnfd_avg": 7.021,
+        "E4": 0.0
+      },
+      "Denmark": {
+        "n_tnfd": 10,
+        "n_esrs": 9,
+        "tnfd_avg": 6.4,
+        "E4": 0.776
+      },
+      "D\u00fcsseldorf, Germany": {
+        "n_tnfd": 2,
+        "n_esrs": 2,
+        "tnfd_avg": 4.125,
+        "E4": 0.0
+      },
+      "Finland": {
+        "n_tnfd": 13,
+        "n_esrs": 10,
+        "tnfd_avg": 5.884,
+        "E4": 0.0
+      },
+      "France": {
+        "n_tnfd": 38,
+        "n_esrs": 36,
+        "tnfd_avg": 5.703,
+        "E4": 0.536
+      },
+      "Germany": {
+        "n_tnfd": 24,
+        "n_esrs": 22,
+        "tnfd_avg": 5.985,
+        "E4": 0.489
+      },
+      "Ireland": {
+        "n_tnfd": 5,
+        "n_esrs": 3,
+        "tnfd_avg": 5.514,
+        "E4": 0.711
+      },
+      "Italy": {
+        "n_tnfd": 9,
+        "n_esrs": 7,
+        "tnfd_avg": 5.341,
+        "E4": 0.299
+      },
+      "Luxembourg": {
+        "n_tnfd": 2,
+        "n_esrs": 1,
+        "tnfd_avg": 5.893,
+        "E4": 4.686
+      },
+      "Netherlands": {
+        "n_tnfd": 12,
+        "n_esrs": 12,
+        "tnfd_avg": 6.824,
+        "E4": 0.244
+      },
+      "Norway": {
+        "n_tnfd": 7,
+        "n_esrs": 7,
+        "tnfd_avg": 6.735,
+        "E4": 0.514
+      },
+      "Other": {
+        "n_tnfd": 3,
+        "n_esrs": 87,
+        "tnfd_avg": 4.619,
+        "E4": 1.071
+      },
+      "Portugal": {
+        "n_tnfd": 4,
+        "n_esrs": 4,
+        "tnfd_avg": 5.08,
+        "E4": 0.073
+      },
+      "Spain": {
+        "n_tnfd": 15,
+        "n_esrs": 13,
+        "tnfd_avg": 6.831,
+        "E4": 1.619
+      },
+      "Sweden": {
+        "n_tnfd": 17,
+        "n_esrs": 12,
+        "tnfd_avg": 6.485,
+        "E4": 0.397
+      },
+      "Switzerland": {
+        "n_tnfd": 29,
+        "n_esrs": 22,
+        "tnfd_avg": 6.479,
+        "E4": 0.173
+      },
+      "United Kingdom": {
+        "n_tnfd": 58,
+        "n_esrs": 51,
+        "tnfd_avg": 5.722,
+        "E4": 0.431
+      }
+    }
+  }
+}

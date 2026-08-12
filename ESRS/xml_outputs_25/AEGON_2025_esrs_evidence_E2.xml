@@ -1,0 +1,78 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="AEGON" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>aegon-Integrated-annual-report-2025.pdf</file_name>
+  <processing_time>56.43309664726257</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>7</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>The other environmental sustainability matters: Pollution, Water and marine resources, Biodiversity and ecosystems, and Circular economy were not assessed as material due to a lower level of impact, risk, or opportunity.</text>
+      <page_number>304</page_number>
+    </evidence>
+    <evidence>
+      <text>ESRS E2-4 Amount of each pollutant listed in Annex II of the E PRTR Regulation (European Pollutant Release and Transfer Register) emitted to air, water and soil, paragraph 28: Yes N/A N/A N/A No N/A</text>
+      <page_number>371</page_number>
+    </evidence>
+    <evidence>
+      <text>Aegon's direct business operations do not involve manufacturing processes and do not maintain energy or resource-intensive processes.</text>
+      <page_number>309</page_number>
+    </evidence>
+    <evidence>
+      <text>In the United States, Transamerica continues to develop relationships with suppliers and find ways to reduce the environmental footprint of its operations, such as using more sustainable materials and implementing waste-reduction measures at major events.</text>
+      <page_number>32</page_number>
+    </evidence>
+    <evidence>
+      <text>The Group Environmental Policy defines how Aegon aims to minimize its environmental impact from its operations through energy efficiency and renewable energy.</text>
+      <page_number>308</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 covers GHG emissions associated with Aegon's own natural gas consumption. In 2025, refrigerant gases and stationary diesel use were included for the first time (in total for 2025: tCO₂e 816).</text>
+      <page_number>313</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document.</text>
+      <page_number>304</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>The other environmental sustainability matters: Pollution, Water and marine resources, Biodiversity and ecosystems, and Circular economy were not assessed as material due to a lower level of impact, risk, or opportunity.</evidence_text>
+      <page_number>304</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5317612290382385</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>ESRS E2-4 Amount of each pollutant listed in Annex II of the E PRTR Regulation (European Pollutant Release and Transfer Register) emitted to air, water and soil, paragraph 28: Yes N/A N/A N/A No N/A</evidence_text>
+      <page_number>371</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3752776086330414</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>7</total_evidences>
+    <evidences_with_matches>2</evidences_with_matches>
+    <total_matches_found>2</total_matches_found>
+    <coverage_rate>0.2857142857142857</coverage_rate>
+    <avg_matches_per_evidence>0.2857142857142857</avg_matches_per_evidence>
+    <processing_time>0.9450163841247559</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

@@ -1,0 +1,2605 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="DECHRA PHARMACEUTICALS" year="2025" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>EQT AB Annual and Sustainability Report 2025.pdf</file_name>
+  <processing_time>232.81518054008484</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>211.0324649810791</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>139</total>
+      <processing_time>206.9649200439453</processing_time>
+      <evidence>
+        <text>Since foundation, the EQT funds have invested in good companies with a mission to develop them into great companies. By providing access to ownership skills and operational expertise, EQT can help portfolio companies grow and prosper, both under EQT’s ownership and with future owners.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT transforms companies based on an industrial approach to future-proofing, with the aim of delivering strong long-term returns to the benefit of its clients and the ultimate beneficiaries.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT’s revenues comprise fee-related revenue from the EQT funds, a share of investment return, called carried interest, and investment income from the EQT funds1).</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>With the addition of Coller Capital, EQT is expected to add EUR 28 billion to its fee-generating assets under management, continuing its journey to create a scaled and diversified global client centric platform.1)</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Being global is not simply about footprint, EQT believes it is a structural competitive advantage. Regional economies and sectors evolve at different paces, creating uncorrelated sources of growth and resilience. By connecting global sector teams with local expertise, EQT can identify emerging trends early, share best practices across markets, and build companies that lead within their industries and geographies.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Private markets play an increasingly fundamental role in society, providing long-term capital and active ownership to help companies and assets adapt to a world shaped by technological change, demographic shifts, and the transition to a more sustainable and resilient economy. That has always been EQT’s purpose - doing good is simply good business - and I am immensely proud of the combined value we have generated for investors, companies and society at large.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT has long been early in embedding sustainability and digitalization into how we assess and develop businesses. Today, AI, data and advanced analytics are increasingly amplifying what our teams can do, both within EQT and across the portfolio. At the same time, we continue to deepen our work on governance, climate and social considerations as part of our approach to future-proofing. These are not separate initiatives; they are integral to building resilient, competitive companies and assets.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>AI technology is advancing rapidly and having a profound impact on many industries, including the private markets industry. AI is rapidly becoming a central driver of value creation, transforming business models across sectors. At EQT we have been investing in our AI capabilities for more than a decade and we have long assessed AI-related opportunities and risks across every investment, regardless of sector.</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>The focus is consistent: strengthening competitive positions, creating more resilient and profitable business models, and driving long-term sustainable value creation. This allows us to deliver attractive risk-adjusted returns for clients.</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>As private markets have grown in importance and complexity, the need for sophisticated liquidity and portfolio management solutions has become paramount. Secondaries have therefore emerged as one of the fastest-growing segments of the industry, driven by longer-term ownership of assets and more sophisticated portfolio construction needs.</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>The Board has adopted the following three financial targets</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>Total revenue growth — The total revenue growth is expected, over time, to exceed the long-term growth rate of the private markets industry.</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>Adjusted EBITDA margin — Adjusted EBITDA margin is expected, over time, to be in the range of 55 percent to 65 percent.</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT continues to leverage sustainability as a key driver for value creation, resilience, and long-term growth.</text>
+        <page_number>20</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2022, EQT supported the first EQT funds’ portfolio companies in getting their green-house gas emission reduction targets validated by the Science Based Targets initiative (SBTi). Since then, 100 portfolio companies across the EQT funds have embarked on a decarbonization journey.</text>
+        <page_number>20</page_number>
+      </evidence>
+      <evidence>
+        <text>Read more about EQT’s sustainability approach, actions and performance in the Sustainability statement, which from FY2025 is prepared according to the ESRS4).</text>
+        <page_number>20</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT’s diversified portfolio and its firm-wide Exit &amp; Liquidity framework support exit optionality and the delivery of resilient, risk-adjusted returns across market cycles.</text>
+        <page_number>24</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT’s firm-wide Exit and Liquidity Committee reviews exit priorities across the EQT funds, and the appropriate exit path for each company and asset. This ensures the right balance between delivering liquidity to EQT’s clients, while managing the funds to optimise returns.</text>
+        <page_number>24</page_number>
+      </evidence>
+      <evidence>
+        <text>A larger share of value creation is taking place in private markets, as companies increasingly choose to stay private, supported by long-term capital and an ownership and governance model with distinct advantages.</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT’s ownership model has delivered superior risk-adjusted returns</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>To participate at scale in the insurance channel, managers need exposure to credit, secondaries and strong structuring capabilities. With the signed acquisition of Coller Capital5) – a preferred partner to insurance clients with in-house structuring expertise – insurance is a significant growth opportunity for EQT.</text>
+        <page_number>27</page_number>
+      </evidence>
+      <evidence>
+        <text>Staying invested in winning assets preserves and amplifies long-term value for clients, co-investors and the EQT funds. This strategic approach strengthens fund performance, deepens client partnerships and supports sustained, value creation in portfolio companies.</text>
+        <page_number>30</page_number>
+      </evidence>
+      <evidence>
+        <text>The transaction, structured as a private-IPO, provided meaningful liquidity to BPEA VI’s investors, delivering a 3.5x MOIC. It broadened the shareholder base to more than 70 investors and created co-investment opportunities for EQT’s clients, while allowing EQT to remain invested.</text>
+        <page_number>30</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT VIII and co-investors acquired Galderma in a corporate carve-out from Nestlé in 2019 and transformed it from a non-core division into an independent, global dermatology leader. In 2024, Galderma listed on the SIX Swiss Exchange in one of Europe’s largest IPOs that year. EQT believes this to be the industry’s most successful private equity buyout to date in terms of capital gain out of a single fund.1)</text>
+        <page_number>31</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT’s long-term strategic ambition is to be the most attractive private markets firm of scale - delivering industry-leading performance and solutions globally for clients. The ambition is underpinned by three pillars: Delivering Alpha, Client Centricity, and People &amp; Culture.</text>
+        <page_number>35</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2026, EQT will add Secondaries to its platform through the combination with Coller Capital1). The acquisition enhances scale and diversification across strategies and client segments and introduces counter cyclical strategies. Secondaries will initially represent around 15% of FAUM, with EQT aiming to double Coller Capital’s FAUM in less than four years.</text>
+        <page_number>35</page_number>
+      </evidence>
+      <evidence>
+        <text>The funds charge performance fees of 12-15% on returns above a 5% annual hurdle rate, with a 100% high watermark ensuring fees are never charged twice on the same gain. Of these performance fees, EQT AB is generally entitled to 35%.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>The EQT Playbook is the cornerstone of EQT’s active ownership model. It provides repeatable tools focused on driving growth and developing EQT funds’ investments through digitalization, sustainability and operational excellence. Guided by underlying macro trends, the EQT funds invest in good companies and assets, striving to transform them into great, resilient enterprises that thrive under EQT’s ownership, and beyond.</text>
+        <page_number>41</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT’s value creation framework leverages strategies such as revenue enhancements, management changes, pricing optimization, cost improvements, and transformational levers like strategic realignment and add-on acquisitions. From the moment of signing, EQT applies its in-house Business Mobilization System. This systematic process accelerates onboarding, establishes governance, and creates a sense of urgency in the first 100 days to “get the house in order,” laying the foundation for long-term value creation.</text>
+        <page_number>44</page_number>
+      </evidence>
+      <evidence>
+        <text>Additionally, regular Portfolio Performance Reviews allows the responsible EQT partners to monitor investments, address challenges, and provide resources to drive value creation and mitigate risks.</text>
+        <page_number>45</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT is deepening its understanding of AI’s impact across sub-sectors to better capture opportunities and manage risk. This includes reassessing sub-sector attractiveness, identifying emerging investment themes, and updating due diligence frameworks to reflect AI-driven disruption.</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>A pilot using historical production data to predict outcomes and support real-time decision-making delivered measurable cost savings and efficiency gains.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>Vistra helps clients navigate legal entity management, financial, HR operations and fund administration. EQT Digital, together with Vistra and a strategic partner established a team to explore AI use cases for fundamental business processes. This included the launch of Geni, the world’s first global AI compliance advisor that lets users describe needs in plain language, then queries Vistra’s data to execute routine actions such as statutory filings or KYC refreshes.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>At EQT, sustainability is a lens through which value creation is understood and delivered. It helps identify and manage material risks, uncover new opportunities, and strengthen the resilience of both businesses and investment strategies. By integrating sustainability into every stage of the investment process, from due diligence and underwriting to ownership and exit, EQT aims to future-proof companies and assets and by that strengthen its ability to deliver superior risk adjusted returns for the long-term.</text>
+        <page_number>50</page_number>
+      </evidence>
+      <evidence>
+        <text>During the year, EQT Infrastructure reviewed more than 1,000 sustainability data points and worked with the EQT Infrastructure funds’ portfolio companies to define key priorities for the next 18 months.</text>
+        <page_number>50</page_number>
+      </evidence>
+      <evidence>
+        <text>The Board of directors and the CEO of EQT AB (publ) (reg. no. 556849-4180) with its registered office in Stockholm, Sweden submit the annual report and consolidated financial statements for the 2025 financial year.</text>
+        <page_number>59</page_number>
+      </evidence>
+      <evidence>
+        <text>The EQT AB Group is exposed to a number of business, strategic, legal, tax, operational and financial risks. For further information see section “Managing risks”.</text>
+        <page_number>60</page_number>
+      </evidence>
+      <evidence>
+        <text>Performance in relation to targets for Adjusted Revenue growth, Adjusted EBITDA margin and a sustainability assessment has resulted in a gross share grant level of EUR 71.4m, of which EUR 34.3m was cash.</text>
+        <page_number>60</page_number>
+      </evidence>
+      <evidence>
+        <text>The Sustainability Statement, prepared in accordance with the Corporate Sustainability Reporting Directive (CSRD) and the Annual Accounts Act, is included in the board of directors report and can be found on page 119.</text>
+        <page_number>61</page_number>
+      </evidence>
+      <evidence>
+        <text>Most important is to incentivize fund performance and ensure aligned interest with our limited partners in the EQT funds, EQT AB’s shareholders as well as EQT’s long term approach. EQT is a performance driven organization focused on long-term value creation in line with our culture.</text>
+        <page_number>61</page_number>
+      </evidence>
+      <evidence>
+        <text>The performance criteria used to assess the outcome of the EQT Option Program are tied to the individual’s current role scope and contribution to EQT’s performance through value creation and future proofing, the share price development, adding value to the wider EQT Platform as well as impact on delivering on EQT’s sustainability ambitions.</text>
+        <page_number>61</page_number>
+      </evidence>
+      <evidence>
+        <text>The EQT Bonus program consists of a performance assessment of the business as well as an individual performance assessment. Important business performance factors determining the size of the bonus is the success of the underlying business measured by business performance in the funds (investments and exits as well as portfolio and fund performance), business profitability, fundraising, sustainability as well as organizational development. The individual performance is assessed versus agreed targets as well as meeting, exceeding or not meeting high set individual performance expectations for the individual in the current role.</text>
+        <page_number>62</page_number>
+      </evidence>
+      <evidence>
+        <text>It is the Board’s opinion that the proposed dividend is justifiable taking into consideration the demands that the nature, scope and risks of EQT’s operations place on the size of EQT AB’s and EQT AB Group’s equity, and EQT AB’s and EQT AB Group’s consolidation needs, liquidity and financial position in general.</text>
+        <page_number>63</page_number>
+      </evidence>
+      <evidence>
+        <text>The consolidated financial statements have been prepared in accordance with IFRS Accounting Standards published by the International Accounting Standards Board (IASB) as adopted by the EU as of 31 December 2025. Additional disclosure requirements in the Swedish Annual Accounts Act (1995:1554) have been applied in accordance with RFR 1 Complementary Accounting rules for groups issued by the Swedish Corporate Reporting Board.</text>
+        <page_number>68</page_number>
+      </evidence>
+      <evidence>
+        <text>Preparation of financial statements requires the use of judgment and accounting estimates that affect the application of the EQT AB Group’s accounting policies and the reported amounts of assets, liabilities, income and expenses. Revisions of estimates are recognized prospectively.</text>
+        <page_number>68</page_number>
+      </evidence>
+      <evidence>
+        <text>In accordance with IFRS 10 an investment entity is an entity whose business purpose is to invest funds solely for returns from capital appreciation, investment income or both and evaluate the performance of its investments on a fair value basis. As an investment entity EQT AB Group is exempt from consolidating subsidiaries that are investments and measures them at fair value through profit or loss instead.</text>
+        <page_number>69</page_number>
+      </evidence>
+      <evidence>
+        <text>Performance fees measured on a recurring basis driven by NAV appreciation above the applicable hurdle rate on the eligible portion of the portfolio, and which do not require the realization of underlying assets to materialize. A high-watermark mechanism applies, such that performance fees are only earned on NAV increases above the highest level on which fees have previously been crystallized. Performance fees crystallize and are paid quarterly for European products and annually for US products.</text>
+        <page_number>69</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial guarantee contracts are contracts that require the issuer to make specified payments to reimburse the holder for a loss that it incurs because a specified debtor fails to make payment when it is due in accordance with the original or modified terms of a debt instrument.</text>
+        <page_number>70</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial guarantee contracts are initially measured at fair value and subsequently at the higher of i) the amount initially recognized less, when appropriate, the cumulative amount of income recognized in accordance with the principles of IFRS 15 “Revenue from Contracts with Customers”, and ii) the amount of the expected credit loss allowance determined in accordance with IFRS 9 “Financial Instruments”.</text>
+        <page_number>70</page_number>
+      </evidence>
+      <evidence>
+        <text>Fair value is the price that would be received on sale of an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date in the principal market or, in its absence, the most advantageous market to which EQT AB Group has access at that date.</text>
+        <page_number>70</page_number>
+      </evidence>
+      <evidence>
+        <text>Impairment test is undertaken annually in the fourth quarter or more frequently if events or changes in circumstances indicate potential impairment loss, see below.</text>
+        <page_number>70</page_number>
+      </evidence>
+      <evidence>
+        <text>In assessing value in use, the estimated future cash flows after tax are discounted to their present value using an after tax discount rate that reflects current market assessments of the time value of money and the risks specific to the asset or cash-generating unit. An impairment loss is recognized if the carrying amount of an asset or cash-generating unit exceeds its recoverable amount.</text>
+        <page_number>71</page_number>
+      </evidence>
+      <evidence>
+        <text>Carried interest and investment income consist primarily of changes in fair value of the EQT AB Group’s fund investments. Determining the fair value for the investments require subjective assessment with varying degrees of judgement regarding e.g. liquidity, pricing assumptions, the current economic and competitive environment and the risks affecting the specific financial asset.</text>
+        <page_number>72</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB Group’s measurement of fair value of the fund investments is based on the net asset value, i.e as if all underlying investments were realized at the current fair value as of such date, which consists of each fund’s estimation of fair value of the fund’s underlying investments. These estimations of fair value are based on each fund’s judgment about the assumptions to reflect what market participants would use in pricing the asset. The valuation techniques applied by the funds for valuing the financial investments are applied consistently, and only change if deemed necessary to reflect a representative fair value.</text>
+        <page_number>72</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT accounts for the entire investment in Special Limited Partners (SLP) including carried interest, as a financial instrument in accordance with IFRS 9 at fair value through profit or loss. The investment in SLP is a contract which gives the right to receive cash without a requirement for other performance than making the investment, and therefore meets the definition of a financial instrument. The fair value changes are presented as Carried interest and investment income in the consolidated income statement.</text>
+        <page_number>72</page_number>
+      </evidence>
+      <evidence>
+        <text>The CEO assesses the operating segments based on the line items presented below, primarily on Revenue and Gross segment results. Segment Revenue/ Adjusted Revenue have been adjusted whereby carried interest is only recognized after applying a valuation buffer (30-50%) on the unrealized part of the underlying fund valuations. Accordingly, Total Revenue according to IFRS Accounting Standards reflects the carried interest without the application of a valuation buffer and represents the short term impact of fund valuation changes.</text>
+        <page_number>72</page_number>
+      </evidence>
+      <evidence>
+        <text>Total Segment Revenue/Adjusted Revenue represents the amount of carried interest expected to be converted to cash in a mid term perspective (a more prudent revenue recognition model). The difference between Total Revenue (according to IFRS Accounting Standards) and Adjusted Revenue/Total Segment Revenue is the application of valuation buffer (30-50%) on the unrealized part of the underlying fund valuations.</text>
+        <page_number>73</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB Group has documented guidelines, processes and controls for managing both income taxes and other taxes. Through these processes the Group ensures that tax risks are identified and mitigated through tax risk identification processes.</text>
+        <page_number>82</page_number>
+      </evidence>
+      <evidence>
+        <text>The discount rate used in the impairment test is the post-tax WACC, assuming no debt financing (i.e. equal to the cost of equity). The cost of equity has been calculated according to the Capital Asset Pricing Model (CAPM) and is based on the risk-free interest rate with addition of the market risk premium multiplied with the assumed beta value (based on beta values of similar quoted companies) and a size premium.</text>
+        <page_number>83</page_number>
+      </evidence>
+      <evidence>
+        <text>Cash flows were projected for a period of five years, assuming constant annual growth rate thereafter. The cash flow forecasts are based on the budget for the following year and the long term forecast for years two to five. The operating profit forecast was mainly based on expected outcome of future fundraisings and increase in personnel expenses. Terminal growth rate, assumed from year six and onwards, is applied to an assumed stable cash flow in year five.</text>
+        <page_number>83</page_number>
+      </evidence>
+      <evidence>
+        <text>The EQT AB Group conducts a risk management framework to mitigate and control EQT AB Group’s financial risks in a cost-efficient manner. The financial risk management is covered in the EQT AB Group Finance Policy. The policy is reviewed yearly, and any new version must be approved by EQT AB Group’s Board of directors who has the ultimate responsibility for the establishment and control mechanisms of the Group’s risk management.</text>
+        <page_number>86</page_number>
+      </evidence>
+      <evidence>
+        <text>The EQT AB Group is exposed to the following financial risks: — Credit risk — Liquidity risk — Market risks (interest rate risk, currency risk, fair value risk of holdings in EQT funds)</text>
+        <page_number>86</page_number>
+      </evidence>
+      <evidence>
+        <text>The credit risk exposures are regularly reviewed to assess exposures and concentrations of risks in accordance with procedures set out in EQT AB Group’s Treasury Guidelines.</text>
+        <page_number>86</page_number>
+      </evidence>
+      <evidence>
+        <text>The EQT AB Group has guaranteed to cover certain carried interest claw-back obligations related to the funds EQT VIII, EQT IX, EQT X, EQT Growth, EQT Future, EQT Infrastructure IV, EQT Infrastructure V, EQT Infrastructure VI, EQT Healthcare Growth and BPEA IX.</text>
+        <page_number>86</page_number>
+      </evidence>
+      <evidence>
+        <text>The RCF and the bonds that were issued in May 2021 and April 2022 are linked to sustainability-related objectives, meaning that the interest rates of the bonds and the RCF are increased if the targets are not achieved, and the interest rate of the RCF is lowered if the targets are met. It underscores EQT’s approach to sustainability as an integral part of the EQT AB Group’s business model and the EQT funds’ portfolio companies.</text>
+        <page_number>87</page_number>
+      </evidence>
+      <evidence>
+        <text>The EQT AB Group’s interest rate risk, related to fluctuations in market interest rates with potential impact on the EQT AB Group’s net financial income, is limited as the Group’s only long-term interest-bearing debt as of 31 December 2025 are the sustainability-linked bonds with 6- and 10-year fixed coupon rates, subject to sustainability-related objectives, as well as USD bond of $500m with fixed coupon rate. Should the EQT AB Group be exposed to interest rate risk, the EQT AB Group Finance Policy allows for use of derivatives to manage the risk.</text>
+        <page_number>87</page_number>
+      </evidence>
+      <evidence>
+        <text>A strengthening/weakening of the EUR and USD by 5 percent against SEK at 31 December 2025 would affect the value of those assets, liabilities and the Group’s income statement by approximately EUR +/–115.1m (holding all other factors constant) (EUR+/–113.1m). The sensitivity presented reflect the balances at the balance sheet date.</text>
+        <page_number>88</page_number>
+      </evidence>
+      <evidence>
+        <text>The EQT AB Group is exposed to fair value risk in the form of changes in the Net Asset Value (NAV) for financial investments held by the EQT AB Group classified at fair value through profit or loss. The risk of changes in NAV is a natural consequence of the EQT AB Group’s business and the risk is not hedged in any way. The effect of changes in the NAV on the EQT AB Group’s profit or loss is presented below under the heading “Sensitivity analysis of fair values”.</text>
+        <page_number>88</page_number>
+      </evidence>
+      <evidence>
+        <text>Fair value is the price that would be received if an asset was sold, or paid if a liability was transferred in an orderly transaction between market participants at the measurement date. The EQT AB Group measures fair values using the following fair value hierarchy that reflects the significance of the inputs used in making the measurements: — Quoted prices (unadjusted) in active markets for identical assets or liabilities (level 1) — Inputs – other than quoted prices included within level 1 – that are observable for assets or liabilities, either directly (that is, as prices) or indirectly (that is, derived from prices) (level 2) — Inputs for assets or liabilities that are not based on observable market data (that is, unobservable inputs) (level 3)</text>
+        <page_number>89</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB Group applies control processes to ensure that the fair value of the financial assets reported in the consolidated financial statements are in accordance with applicable accounting standards and determined on a reasonable basis. This includes ensuring that the underlying valuations are consistent with the IPEV Guidelines, where relevant, and ensuring that the valuations are supported by underlying documentation.</text>
+        <page_number>89</page_number>
+      </evidence>
+      <evidence>
+        <text>The total base consideration amounts to $3.2 billion on a cash - and debt - free basis, to be funded through the issuance of new EQT AB ordinary shares2) at a set price of SEK 355 per share, corresponding to approximately 81 million shares (corresponding to approximately 7% of shares outstanding). In addition, a contingent consideration of up to $500 million may be payable in cash, based on Coller Capital’s business performance in the 12 months to and including March 2029.</text>
+        <page_number>91</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT faces a variety of risks and uncertainties, which could materially affect its operations, reputation, or financial position. Effective oversight and management of risks are essential for EQT to achieve its strategic objectives. EQT’s ability to generate superior risk-adjusted returns for its funds’ investors requires a full understanding of investment risks and opportunities as well as a disciplined approach to manage those throughout the fund life cycle.</text>
+        <page_number>106</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT’s risk appetite is reviewed by the Risk Committee1) and covers the principal risks that the Group is facing. Twice a year the risk team reviews the list and ranking of risks using a likelihood and impact frame-work and decides whether any new risks should be incorporated into the Group’s risk map. These include risks that would threaten the company’s performance or reputation, as well as those with a higher likelihood and greater impact on strategic objectives. The Risk Committee reviews and validates any changes in risk ratings. Risks with higher ratings are prioritized through extensive monitoring and thematic reviews.</text>
+        <page_number>106</page_number>
+      </evidence>
+      <evidence>
+        <text>Risk type EQT’s principal risks2) External risks Macro and market risk Operational &amp; financial disruptions related to adverse events Strategic risks Fund performance risk Fundraising risk Challenges in attracting, retaining and managing talent Unsuccessful execution of new initiatives Operational &amp; Compliance risks Failure to future-proof the operating platform Regulatory &amp; compliance risks Financial risks Market, credit and liquidity risks Emerging risks Accelerating shift towards a multipolar world Threats posed by emerging technology</text>
+        <page_number>106</page_number>
+      </evidence>
+      <evidence>
+        <text>Risks derived from a variety of economic factors and market volatility that can impact portfolio performance, valuations, and investment outcomes.</text>
+        <page_number>107</page_number>
+      </evidence>
+      <evidence>
+        <text>Interruptions in business activities and financial performance caused by unforeseen external factors such as natural disasters, geopolitical conflicts, policy actions, pandemics, regulatory changes, supply chain disruptions or cybersecurity incidents and technology failures.</text>
+        <page_number>107</page_number>
+      </evidence>
+      <evidence>
+        <text>As EQT’s global footprint continues to expand, the firm is increasingly exposed to complex geopolitical dynamics and a rapidly evolving cyber threat landscape. Throughout the year, EQT has worked closely with portfolio companies to assess potential impacts and strengthen preparedness across regions and sectors, particularly amid ongoing tariff negotiations and heightened cyber threats.</text>
+        <page_number>107</page_number>
+      </evidence>
+      <evidence>
+        <text>The use of AI by threat actors is intensifying, with increasingly sophisticated and automated cyberattacks targeting organizations and their supply chains. This underscores the importance of digital resilience, stronger vendor oversight and continuous monitoring of digital ecosystems to protect both EQT and its portfolio companies from operational disruptions and data loss.</text>
+        <page_number>107</page_number>
+      </evidence>
+      <evidence>
+        <text>In response to the evolving geopolitical and cyber risk environment, EQT continues to review the adequacy and resilience of its operations, technology infrastructure, cybersecurity capabilities and supply chain as the business grows. Its robust incident and crisis management framework enables swift mobilization of relevant stakeholders. EQT also collaborates with specialist risk advisors, both proactively and during crises, to strengthen crisis management and operational resilience.</text>
+        <page_number>107</page_number>
+      </evidence>
+      <evidence>
+        <text>At the firm level, EQT continuously defines and implements leading cybersecurity solutions to protect its digital environment and data assets from both immediate and long-term risks associated with emerging technologies. EQT operates a threat detection and incident response program, complemented by regular cybersecurity training and phishing simulations to raise awareness and mitigate risks.</text>
+        <page_number>107</page_number>
+      </evidence>
+      <evidence>
+        <text>Through established threat intelligence processes, emerging vulnerabilities and risks are monitored and reported quarterly to the Information Security Steering Committee, with summaries provided to the Audit Committee and the Board. A designated board member oversees the Group’s information security strategy and meets with EQT’s CISO twice a year.</text>
+        <page_number>107</page_number>
+      </evidence>
+      <evidence>
+        <text>Risk of staffing challenges, including employee turnover, skill gaps, succession planning, and the potential impact of personnel issues on operational performance and strategic goals.</text>
+        <page_number>109</page_number>
+      </evidence>
+      <evidence>
+        <text>Failure to implement or scale new projects or strategies effectively and in line with the firm’s strategic and financial objectives.</text>
+        <page_number>109</page_number>
+      </evidence>
+      <evidence>
+        <text>The pending signed acquisition of Coller Capital1) will further expand EQT’s platform into secondaries, adding integration and execution complexity as the firm scales across multiple strategies simultaneously.</text>
+        <page_number>109</page_number>
+      </evidence>
+      <evidence>
+        <text>Risk of operational failures or inefficiencies due to the inability to adapt or scale systems, processes, and internal infrastructure effectively in line with EQT’s growth ambitions.</text>
+        <page_number>110</page_number>
+      </evidence>
+      <evidence>
+        <text>The continued scaling of evergreen products, including expanded distribution in the US private wealth market, increases operational and regulatory complexity.</text>
+        <page_number>110</page_number>
+      </evidence>
+      <evidence>
+        <text>Successfully scaling the evergreen and US platforms will require EQT to maintain robust controls while enhancing operational efficiency to support a growing client base, ensuring consistent service quality, regulatory compliance, and operational resilience across its expanding global footprint.</text>
+        <page_number>110</page_number>
+      </evidence>
+      <evidence>
+        <text>The rapid advancement of AI presents both an opportunity and a challenge for EQT’s internal operations, requiring the organisation to continuously build AI literacy across its workforce and integrate AI-driven tools and processes to maintain operational efficiency and competitiveness, while managing the risks associated with adoption at scale.</text>
+        <page_number>110</page_number>
+      </evidence>
+      <evidence>
+        <text>Failure to adhere to applicable laws, regulations, supervisory expectations, industry standards or internal policies.</text>
+        <page_number>110</page_number>
+      </evidence>
+      <evidence>
+        <text>As the private markets industry continues to expand and become increasingly accessible to individual investors, EQT anticipates heightened supervisory focus on investor protection, transparency, product governance and market conduct. EQT’s strategic initiative to scale its evergreen platform represents the primary driver of increased regulatory exposure, as the firm continues to broaden its client base and product offering across regions. Concurrently, expansion into new jurisdictions and services introduces new challenges in complying with regulatory requirements.</text>
+        <page_number>110</page_number>
+      </evidence>
+      <evidence>
+        <text>Risk of financial loss or reduced earnings arising from market volatility, counterparty credit defaults, liquidity shortfalls or potential tax liabilities resulting from regulatory reviews or differing interpretations of tax rules.</text>
+        <page_number>111</page_number>
+      </evidence>
+      <evidence>
+        <text>The global landscape is becoming increasingly fragmented, with geopolitical tensions, shifting trade dynamics, and supply chain realignments accelerating the transition toward a multipolar world. Tariffs, evolving national security considerations, and new protectionist measures are already reshaping global trade and investment flows, creating new complexities for EQT and portfolio companies. Over time, these trends could increase costs and operational risks, while cybersecurity threats linked to geopolitical tensions are expected to become more frequent and sophisticated.</text>
+        <page_number>111</page_number>
+      </evidence>
+      <evidence>
+        <text>Risk that the acceleration of AI and other emerging technologies disrupts portfolio company business models and affects EQT’s internal operations, while inadequate or irresponsible adoption creates additional regulatory, financial and reputational exposure.</text>
+        <page_number>112</page_number>
+      </evidence>
+      <evidence>
+        <text>The rapid acceleration of AI is increasingly disrupting business models and competitive dynamics across the EQT portfolio, most visibly in technology and software, but increasingly across all sectors, and could drive significant valuation divergence between winners and losers. While AI has the potential to drive productivity, unlock new forms of growth, and fundamentally change how businesses operate, portfolio companies that fail to adapt with speed and discipline risk losing competitive advantage. The pace and breadth of AI-driven change means that both EQT and its portfolio companies must continuously assess and adapt to evolving risks.</text>
+        <page_number>112</page_number>
+      </evidence>
+      <evidence>
+        <text>At the firm level, to address the growing importance of AI and its associated risks, EQT has established dedicated in-house AI expertise and developed an AI governance and risk framework over the past year.</text>
+        <page_number>112</page_number>
+      </evidence>
+      <evidence>
+        <text>The board and CEO assure that the Annual Report has been prepared in accordance with generally accepted accounting principles in Sweden and the consolidated accounts have been prepared in accordance with International Accounting Standards, stated in the regulation of the European Parliament and the Council of Ministers (EG) no 1606/2002 of 19 July 2002, concerning the application of international accounting standards. The Annual Report and the consolidated accounts give a true and fair view of the parent company as well as of the EQT AB Group’s position and result. The Board of directors’ report for the parent company and the EQT AB Group gives a true and fair view of the parent company’s and Group’s business development, position and result. It also describes the major risks and uncertainty factors facing the parent company and Group companies.</text>
+        <page_number>113</page_number>
+      </evidence>
+      <evidence>
+        <text>Our audit report on the annual report and the consolidated financial statements, and our assurance report on the sustainability report, has been submitted on 22 March 2026</text>
+        <page_number>113</page_number>
+      </evidence>
+      <evidence>
+        <text>We have audited the annual accounts and consolidated accounts of EQT AB for the year 2025, except for the sustainability report on pages 118-159. The annual accounts and consolidated accounts of the company are included on pages pages 57-113 and 118-159 in this document.</text>
+        <page_number>114</page_number>
+      </evidence>
+      <evidence>
+        <text>In our opinion, the annual accounts have been prepared in accordance with the Annual Accounts Act, and present fairly, in all material respects, the financial position of the parent company as of 31 December 2025 and its financial performance and cash flow for the year then ended in accordance with the Annual Accounts Act. The consolidated accounts have been prepared in accordance with the Annual Accounts Act and present fairly, in all material respects, the financial position of the group as of 31 December 2025 and their financial performance and cash flow for the year then ended in accordance with IFRS Accounting Standards, as adopted by the EU, and the Annual Accounts Act.</text>
+        <page_number>114</page_number>
+      </evidence>
+      <evidence>
+        <text>Carried interest is a share of returns that EQT AB Group receives through its holdings in the Special Limited Partners based on the performance of the relevant fund and the development of the funds underlying investments. EQT AB Group is entitled to an agreed share of accumulated returns exceeding agreed thresholds over the life of each individual fund. The underlying valuations, on which the carried interest is based, are complex and include significant levels of judgement</text>
+        <page_number>114</page_number>
+      </evidence>
+      <evidence>
+        <text>We have reviewed the company´s model for calculation of carried interest and obtained an understanding of the valuation process and key controls in this process</text>
+        <page_number>114</page_number>
+      </evidence>
+      <evidence>
+        <text>We tested that the methodology and consistency applied in the valuation of the portfolio companies is in accordance with the International Private Equity and Venture Capital Valuation Guidelines</text>
+        <page_number>114</page_number>
+      </evidence>
+      <evidence>
+        <text>We have involved internal valuations- and accounting specialists to assess the current unrealized fund values and also to evaluate the accuracy of the disclosures of carried interest in the annual accounts — and consolidated accounts.</text>
+        <page_number>114</page_number>
+      </evidence>
+      <evidence>
+        <text>Our objectives are to obtain reasonable assurance about whether the annual accounts and consolidated accounts as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor’s report that includes our opinions.</text>
+        <page_number>115</page_number>
+      </evidence>
+      <evidence>
+        <text>As part of an audit in accordance with ISAs, we exercise professional judgment and maintain professional scepticism throughout the audit. We also: — Identify and assess the risks of material misstatement of the annual accounts and consolidated accounts, whether due to fraud or error, design and perform audit procedures responsive to those risks, and obtain audit evidence that is sufficient and appropriate to provide a basis for our opinions. The risk of not detecting a material misstatement resulting from fraud is higher than for one resulting from error, as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override of internal control.</text>
+        <page_number>115</page_number>
+      </evidence>
+      <evidence>
+        <text>The Audit Committee shall, without prejudice to the Board of Director’s responsibilities and tasks in general, among other things oversee the company’s financial reporting process.</text>
+        <page_number>115</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB’s Sustainability Statement for 2025 is the statutory sustainability statement and is prepared in accordance with the requirements of the EU Corporate Sustainability Reporting Directive (CSRD) and the European Sustainability Reporting Standards (ESRS) as implemented under applicable Swedish law and in accordance with the Annual Accounts Act.</text>
+        <page_number>119</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT’s external auditor performs limited assurance over the sustainability statement. The limited assurance activities performed by the external auditor are described in the Assurance report.</text>
+        <page_number>119</page_number>
+      </evidence>
+      <evidence>
+        <text>The double materiality assessment that determines the scope of EQT AB Group's sustainability statement considers risks to and opportunities for EQT as a business, as well as the positive and negative impacts associated with EQT AB Group's own operations and value chain. Any policies, actions, metrics or targets used to describe the management of the impacts associated with EQT AB Group's own operations and value chain should be understood in the context of EQT AB's legal and regulatory obligations and EQT funds' fiduciary duties to their investors.</text>
+        <page_number>121</page_number>
+      </evidence>
+      <evidence>
+        <text>The Audit Committee monitors EQT AB Group's financial and sustainability reporting and the efficiency of EQT's internal controls and risk management. The Audit Committee also receives reporting on the assurance process of the Annual and Sustainability Report.</text>
+        <page_number>123</page_number>
+      </evidence>
+      <evidence>
+        <text>Sustainability data is sourced from multiple systems and contributors within the organization. The processes and controls related to sustainability reporting are integrated into EQT AB Group's overall internal control framework, involving various functions across the group with clear roles and responsibilities defined. These controls are designed to mitigate risks related to data integrity, with the aim to ensure sustainability reporting is both accurate and reliable. Sustainability-related risks follow EQT's general risk assessment and prioritization methodology as set out in the Risk Management Guidelines1), where risks are assessed based on likelihood and impact and prioritized according to residual risk and alignment with risk appetites.</text>
+        <page_number>123</page_number>
+      </evidence>
+      <evidence>
+        <text>The underlying investments in EQT funds consist of more than 330 portfolio companies, together employing more than 550,000 people, and more than 2,200 real estate buildings. Thus, the integration of sustainability considerations in the investment and ownership processes for the EQT funds have a broader potential impact on the environment and people than EQT AB Group's own operations.</text>
+        <page_number>124</page_number>
+      </evidence>
+      <evidence>
+        <text>The rapidly evolving regulatory landscape and diverse stakeholder expectations can impose challenges related to sustainability in the short to medium term. EQT aims to manage and mitigate these challenges by continuing its sustainability integration in investments, proactively capturing opportunities and managing sustainability risks, improving sustainability data and governance, and ensure close stakeholder engagement.</text>
+        <page_number>124</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT has not identified any current financial effects of its identified material risks and opportunities on its financial position, financial performance and cash flows. Furthermore, EQT has not identified any material risks and opportunities for which there is a significant risk of a material adjustment within the next annual reporting period to the carrying amounts of assets and liabilities reported in the related financial statements.</text>
+        <page_number>126</page_number>
+      </evidence>
+      <evidence>
+        <text>Impact materiality refers to the actual or potential positive and negative sustainability impacts EQT has on people and the environment through its operations and value chain. The evaluation is based on four criteria: — Scale: How grave the negative impact is or how beneficial the positive impact is for people or the environment. — Scope: How widespread the impacts are, being the extent of environmental damage or a geographical perimeter for environmental impact, or the number of people adversely affected for impacts on people, for EQT AB Group or EQT funds, looking at portfolio concentrations. — Irremediable character: Whether and to what extent the negative impacts could be remediated. — Likelihood: Likelihood of occurrence of potential impacts based on sector and geographical expo sures.</text>
+        <page_number>126</page_number>
+      </evidence>
+      <evidence>
+        <text>The financial materiality assessment, is based on the EQT AB Group risk framework, and uses a likelihood–impact matrix to assess and prioritize risks and opportunities:</text>
+        <page_number>127</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial impact is derived from the type of effect (e.g. reputational, regulatory, performance), EQT AB Group's total exposure and investment platforms as well as the magnitude of the underlying risk or oppor tunity.</text>
+        <page_number>127</page_number>
+      </evidence>
+      <evidence>
+        <text>There is a connection between impacts, risks and opportunities, where positive and negative impacts on people or the environment, in most cases, also have financial effects or may have financial effects in the future. This dependency has been acknowledged in the double materiality assessment.</text>
+        <page_number>127</page_number>
+      </evidence>
+      <evidence>
+        <text>To finally determine the material impacts, risks and opportunities, the results from the initial assessments for impact and financial materiality are applied against appropriate thresholds. The process for setting thresholds varies between EQT AB Groups' operations and through the EQT funds.</text>
+        <page_number>127</page_number>
+      </evidence>
+      <evidence>
+        <text>When assessing the financial impact of business conduct matters on EQT, EQT assesses whether the risk event will have any regulatory consequences affecting EQT's license to operate and any reputational conse quences affecting its fundraising activities.</text>
+        <page_number>127</page_number>
+      </evidence>
+      <evidence>
+        <text>The double materiality assessment process is led by a cross-functional team from the Sustainability and Finance functions, in close collaboration with the Risk, Regulatory &amp; Compliance and HR teams. Internal sustainability experts with insights into stakeholders' views and interests are also involved in the process and their role is important in the identification and scoring of impacts, risks and opportunities as well as calibrat ing the outputs and setting an applicable threshold.</text>
+        <page_number>127</page_number>
+      </evidence>
+      <evidence>
+        <text>In the EQT funds, transition risks have been evaluated for the majority of the investments in the short term (2025-2026), but also using various SSP scenarios (including SSP1-1.9, 2.6, 4.5, 6.0 and 8.0) for the medium-term (2026 – 2030) and longer term (2035 – 2050).</text>
+        <page_number>134</page_number>
+      </evidence>
+      <evidence>
+        <text>The material climate transition risks identified across the EQT funds mainly stem from policy and legal risks and associated assumptions on potential carbon taxation. These risks are most prevalent in certain portfolio companies’ own supply chains, relating to scope 3 emissions.</text>
+        <page_number>134</page_number>
+      </evidence>
+      <evidence>
+        <text>The material physical climate risks identified across the EQT funds by 2050 mainly stem from extreme heat, rainfall and drought (under plausible global emissions trajectories).</text>
+        <page_number>134</page_number>
+      </evidence>
+      <evidence>
+        <text>The RI&amp;O Policy outlines EQT's approach to integrating sustainability considerations in its investments and ownership strategies1). The policy outlines that EQT aims to support the EQT funds' investments in being on track to achieve 1.5°C aligned decarbonization plans by 2040, in line with EQT's Net Zero Guidelines and its approach to climate resilience. The policy relates to decarbonization, energy efficiency, renewable energy deployment and physical and transition risks of climate change.</text>
+        <page_number>135</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB Group has guidelines for new office leases that include climate mitigation considerations for all EQT offices. A 'green lease' document has been developed for use when negotiating new or extending existing office leases. This includes performance measures such as: — 100 percent renewable electricity. —Minimum of Leadership in Energy and Environmental Design (LEED) gold certification (or equivalent). — Quarterly disclosure and reporting requirements from landlords.</text>
+        <page_number>135</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB Group has established an internal carbon fee currently set at €100/tCO2e, covering total emissions from EQT AB Group's operations, including office energy consumption (Scope 1 and 2) and business travel emissions (Scope 3). The internal carbon fee is calculated using methodologies in line with the Greenhouse Gas Protocol. The carbon price covers the entirety of EQT AB Group in terms of teams and geographies, and the price level was decided based on leading corporate benchmarks globally, and informed by research and academia. The carbon price supports decision-making by creating direct visibility of the carbon costs associated with emission-generating activities, for each P&amp;L owner at EQT AB Group. While the mechanism serves to set a carbon offset budget and drive accountability within operations, it does not reflect regional regulatory prices. Reported figures may also be subject to data availability and estimation limitations.</text>
+        <page_number>138</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT funds’ investors receive detailed reporting on individual portfolio companies’ and assets’ greenhouse gas emissions and other relevant sustainability indicators through regular fund reporting, with the scope of reporting varying by strategy. This provides transparency on portfolio-level climate performance and progress over time.</text>
+        <page_number>139</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB Group's revenues relate to management fees, carried interest and investment income. While sustaina bility is an integrated part of EQT's operating model, a share of Taxonomy-eligible activities cannot be directly derived from management fees. Carried interest and investment income relates to investments in EQT funds and are hence pure financial. Thus the share of eligible turnover is zero. For further details, please see the Consolidated Income Statement and Note 5 Revenue.</text>
+        <page_number>140</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB Group's Capex as defined by the EU Taxonomy consists of intangible assets related to business combinations, equipment, leasehold improvements as well as office leases, either for new offices or newly admitted contracts. The amounts related to intangible assets related to business combinations, equipment and leasehold improvements are found in the Consolidated financial statements as Additions in Note 11 and Note 12, respectively. Additions related to office leases are part of Other changes, net in the section Office premises in Note 12.</text>
+        <page_number>140</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB Group's human rights risks are primarily connected to its employees with regard to inclusion, and a healthy, safe, discrimination and harass ment-free workplace. EQT fosters an open and honest culture where all employees are encouraged to speak their mind and communicate if they have any concerns regarding potential risk to themselves, their colleagues, EQT’s business or reputation, or to any other stakehold er. In addition, EQT has made an anonymous whistle blowing channel available both internally on the intranet and externally on its website. For more information, please see the section Processes to remediate negative impacts and channels to raise concerns.</text>
+        <page_number>143</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB Group enforces a zero-tolerance policy towards any form of discrimination, harassment, or bullying. The guidelines explicitly cover various grounds for discrimination including racial and ethnic origin, color, sex, sexual orientation, gender identity, disability, age, religion, political opinion, national extraction, social origin, and other forms protected by national law in the regions where EQT operates.</text>
+        <page_number>143</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB Group has implemented a workplace accident prevention framework, as outlined in the guideline. To follow up on any accidents, EQT AB Group develops reports, prompts tests and checks, and records incidents in a management system.</text>
+        <page_number>143</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT AB Group is committed to upholding the highest standards in preventing money laundering (ML), terrorist financing (TF), proliferation financing (PF), and related financial crimes. All directors, officers, and EQT employees must adhere to these standards to safeguard EQT, its clients and its reputation. EQT has implemented an anti-money laundering, counter terrorist financing and counter proliferation financing (AML/CTF/CPF) framework (collectively, the “AML program”) which applies across all aspects of operations - including, but not limited to, interactions with investors and invest ments in portfolio companies across various jurisdic tions.</text>
+        <page_number>154</page_number>
+      </evidence>
+      <evidence>
+        <text>For EQT's Alternative Investment Fund Managers (AIFMs) and other regulated entities, the AML program is subject to review by internal and/or external auditors, where applicable. These entities are also required to provide regular reporting on AML/CTF/CPF matters to their respective regulators.</text>
+        <page_number>154</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT Business Partner Code of Conduct sets out expectations for suppliers and business partners regarding legal compliance, respect for human rights, protection of the environment, and ethical business practices. As detailed in the Business Partner Code of Conduct, EQT expects all business partners to oppose corruption in all its forms, including extortion, bribery, and fraud, and to avoid facilitation payments.</text>
+        <page_number>154</page_number>
+      </evidence>
+      <evidence>
+        <text>EQT's Responsible Investment &amp; Ownership (RI&amp;O) Policy describes sustainability and ownership principles that influence EQT's investment processes and investment strategies of EQT's funds. The illustration below shows examples of how sustainability aspects are integrated and addressed across different stages of an investment process, which extend from sourcing, evaluating, acquiring, developing, and selling compa nies and assets. EQT's investment advisory teams are responsible for ensuring that sustainability is integrated throughout the investment life cycle, including perform ing screening, due diligence, and monitoring perfor mance over EQT's ownership of the company or asset.</text>
+        <page_number>158</page_number>
+      </evidence>
+      <evidence>
+        <text>In evaluating new investments, EQT seeks to assess impacts, identify and mitigate risks, and capture opportunities related to sustainability matters. This includes consideration of actual and potential material sustainability topics to better inform the investment decision process and ownership plan.</text>
+        <page_number>159</page_number>
+      </evidence>
+      <evidence>
+        <text>In the EU, the Sustainable Finance Disclosure Regulation (SFDR) requires asset managers to classify the level of sustainability of their funds and disclose sustainabili ty-related information about their funds, including the approaches to the integration of sustainability risks and consideration of principal adverse sustainability impacts. For main funds subject to the SFDR, EQT's ambition is to either classify funds as promoting environmental and/or social sustainability characteris tics (Article 8 funds) or having sustainable investments as its objective (Article 9 funds), in line with EQT's responsible investment approach. The table below shows the share of the fee-generating assets under management in Article 8 and 9 funds. While the ambition is not a formal target, it highlights EQT AB Group's approach to sustainability as a tool to future-proof, manage risk, and help create value within the fund portfolio. Note that the SFDR is an EU regulation and hence not applicable in all jurisdictions.</text>
+        <page_number>159</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>EQT transforms companies based on an industrial approach to future-proofing, with the aim of delivering strong long-term returns to the benefit of its clients and the ultimate beneficiaries.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33898258209228516</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33898258209228516</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33898258209228516</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>Being global is not simply about footprint, EQT believes it is a structural competitive advantage. Regional economies and sectors evolve at different paces, creating uncorrelated sources of growth and resilience. By connecting global sector teams with local expertise, EQT can identify emerging trends early, share best practices across markets, and build companies that lead within their industries and geographies.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3399927616119385</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3399927616119385</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3399927616119385</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>Private markets play an increasingly fundamental role in society, providing long-term capital and active ownership to help companies and assets adapt to a world shaped by technological change, demographic shifts, and the transition to a more sustainable and resilient economy. That has always been EQT’s purpose - doing good is simply good business - and I am immensely proud of the combined value we have generated for investors, companies and society at large.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34302759170532227</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34302759170532227</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34302759170532227</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>EQT has long been early in embedding sustainability and digitalization into how we assess and develop businesses. Today, AI, data and advanced analytics are increasingly amplifying what our teams can do, both within EQT and across the portfolio. At the same time, we continue to deepen our work on governance, climate and social considerations as part of our approach to future-proofing. These are not separate initiatives; they are integral to building resilient, competitive companies and assets.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3844295144081116</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3844295144081116</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3844295144081116</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>AI technology is advancing rapidly and having a profound impact on many industries, including the private markets industry. AI is rapidly becoming a central driver of value creation, transforming business models across sectors. At EQT we have been investing in our AI capabilities for more than a decade and we have long assessed AI-related opportunities and risks across every investment, regardless of sector.</evidence_text>
+        <page_number>17</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3565697968006134</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3565697968006134</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3565697968006134</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>The focus is consistent: strengthening competitive positions, creating more resilient and profitable business models, and driving long-term sustainable value creation. This allows us to deliver attractive risk-adjusted returns for clients.</evidence_text>
+        <page_number>17</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43845441937446594</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.43845441937446594</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.43845441937446594</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>EQT continues to leverage sustainability as a key driver for value creation, resilience, and long-term growth.</evidence_text>
+        <page_number>20</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3758035898208618</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3758035898208618</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3758035898208618</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>Read more about EQT’s sustainability approach, actions and performance in the Sustainability statement, which from FY2025 is prepared according to the ESRS4).</evidence_text>
+        <page_number>20</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3071177005767822</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>A larger share of value creation is taking place in private markets, as companies increasingly choose to stay private, supported by long-term capital and an ownership and governance model with distinct advantages.</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3105871081352234</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3105871081352234</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3105871081352234</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>EQT’s ownership model has delivered superior risk-adjusted returns</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3221736550331116</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3221736550331116</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3221736550331116</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>Staying invested in winning assets preserves and amplifies long-term value for clients, co-investors and the EQT funds. This strategic approach strengthens fund performance, deepens client partnerships and supports sustained, value creation in portfolio companies.</evidence_text>
+        <page_number>30</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32532912492752075</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32532912492752075</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32532912492752075</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>EQT’s value creation framework leverages strategies such as revenue enhancements, management changes, pricing optimization, cost improvements, and transformational levers like strategic realignment and add-on acquisitions. From the moment of signing, EQT applies its in-house Business Mobilization System. This systematic process accelerates onboarding, establishes governance, and creates a sense of urgency in the first 100 days to “get the house in order,” laying the foundation for long-term value creation.</evidence_text>
+        <page_number>44</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3286844491958618</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3286844491958618</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3286844491958618</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>Additionally, regular Portfolio Performance Reviews allows the responsible EQT partners to monitor investments, address challenges, and provide resources to drive value creation and mitigate risks.</evidence_text>
+        <page_number>45</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33434349298477173</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33434349298477173</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33434349298477173</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>EQT is deepening its understanding of AI’s impact across sub-sectors to better capture opportunities and manage risk. This includes reassessing sub-sector attractiveness, identifying emerging investment themes, and updating due diligence frameworks to reflect AI-driven disruption.</evidence_text>
+        <page_number>48</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3859958052635193</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3859958052635193</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3859958052635193</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>A pilot using historical production data to predict outcomes and support real-time decision-making delivered measurable cost savings and efficiency gains.</evidence_text>
+        <page_number>49</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32357072830200195</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32357072830200195</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32357072830200195</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>At EQT, sustainability is a lens through which value creation is understood and delivered. It helps identify and manage material risks, uncover new opportunities, and strengthen the resilience of both businesses and investment strategies. By integrating sustainability into every stage of the investment process, from due diligence and underwriting to ownership and exit, EQT aims to future-proof companies and assets and by that strengthen its ability to deliver superior risk adjusted returns for the long-term.</evidence_text>
+        <page_number>50</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39561450481414795</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39561450481414795</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39561450481414795</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>34</evidence_index>
+        <evidence_text>During the year, EQT Infrastructure reviewed more than 1,000 sustainability data points and worked with the EQT Infrastructure funds’ portfolio companies to define key priorities for the next 18 months.</evidence_text>
+        <page_number>50</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.321620374917984</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3135073482990265</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3135073482990265</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>The EQT AB Group is exposed to a number of business, strategic, legal, tax, operational and financial risks. For further information see section “Managing risks”.</evidence_text>
+        <page_number>60</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.44195377826690674</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.44195377826690674</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.44195377826690674</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>The Sustainability Statement, prepared in accordance with the Corporate Sustainability Reporting Directive (CSRD) and the Annual Accounts Act, is included in the board of directors report and can be found on page 119.</evidence_text>
+        <page_number>61</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32261815667152405</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>The performance criteria used to assess the outcome of the EQT Option Program are tied to the individual’s current role scope and contribution to EQT’s performance through value creation and future proofing, the share price development, adding value to the wider EQT Platform as well as impact on delivering on EQT’s sustainability ambitions.</evidence_text>
+        <page_number>61</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32164764404296875</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32164764404296875</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32164764404296875</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>50</evidence_index>
+        <evidence_text>Impairment test is undertaken annually in the fourth quarter or more frequently if events or changes in circumstances indicate potential impairment loss, see below.</evidence_text>
+        <page_number>70</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3056323826313019</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>57</evidence_index>
+        <evidence_text>EQT AB Group has documented guidelines, processes and controls for managing both income taxes and other taxes. Through these processes the Group ensures that tax risks are identified and mitigated through tax risk identification processes.</evidence_text>
+        <page_number>82</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30078834295272827</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>60</evidence_index>
+        <evidence_text>The EQT AB Group conducts a risk management framework to mitigate and control EQT AB Group’s financial risks in a cost-efficient manner. The financial risk management is covered in the EQT AB Group Finance Policy. The policy is reviewed yearly, and any new version must be approved by EQT AB Group’s Board of directors who has the ultimate responsibility for the establishment and control mechanisms of the Group’s risk management.</evidence_text>
+        <page_number>86</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33644694089889526</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33644694089889526</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33644694089889526</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>61</evidence_index>
+        <evidence_text>The EQT AB Group is exposed to the following financial risks: — Credit risk — Liquidity risk — Market risks (interest rate risk, currency risk, fair value risk of holdings in EQT funds)</evidence_text>
+        <page_number>86</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36802995204925537</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36802995204925537</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36802995204925537</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>62</evidence_index>
+        <evidence_text>The credit risk exposures are regularly reviewed to assess exposures and concentrations of risks in accordance with procedures set out in EQT AB Group’s Treasury Guidelines.</evidence_text>
+        <page_number>86</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33995291590690613</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31108957529067993</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31108957529067993</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>66</evidence_index>
+        <evidence_text>A strengthening/weakening of the EUR and USD by 5 percent against SEK at 31 December 2025 would affect the value of those assets, liabilities and the Group’s income statement by approximately EUR +/–115.1m (holding all other factors constant) (EUR+/–113.1m). The sensitivity presented reflect the balances at the balance sheet date.</evidence_text>
+        <page_number>88</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3009369969367981</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3009369969367981</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3009369969367981</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>67</evidence_index>
+        <evidence_text>The EQT AB Group is exposed to fair value risk in the form of changes in the Net Asset Value (NAV) for financial investments held by the EQT AB Group classified at fair value through profit or loss. The risk of changes in NAV is a natural consequence of the EQT AB Group’s business and the risk is not hedged in any way. The effect of changes in the NAV on the EQT AB Group’s profit or loss is presented below under the heading “Sensitivity analysis of fair values”.</evidence_text>
+        <page_number>88</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33058732748031616</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33058732748031616</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33058732748031616</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>69</evidence_index>
+        <evidence_text>EQT AB Group applies control processes to ensure that the fair value of the financial assets reported in the consolidated financial statements are in accordance with applicable accounting standards and determined on a reasonable basis. This includes ensuring that the underlying valuations are consistent with the IPEV Guidelines, where relevant, and ensuring that the valuations are supported by underlying documentation.</evidence_text>
+        <page_number>89</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.313128799200058</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>71</evidence_index>
+        <evidence_text>EQT faces a variety of risks and uncertainties, which could materially affect its operations, reputation, or financial position. Effective oversight and management of risks are essential for EQT to achieve its strategic objectives. EQT’s ability to generate superior risk-adjusted returns for its funds’ investors requires a full understanding of investment risks and opportunities as well as a disciplined approach to manage those throughout the fund life cycle.</evidence_text>
+        <page_number>106</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38000786304473877</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38000786304473877</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38000786304473877</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>72</evidence_index>
+        <evidence_text>EQT’s risk appetite is reviewed by the Risk Committee1) and covers the principal risks that the Group is facing. Twice a year the risk team reviews the list and ranking of risks using a likelihood and impact frame-work and decides whether any new risks should be incorporated into the Group’s risk map. These include risks that would threaten the company’s performance or reputation, as well as those with a higher likelihood and greater impact on strategic objectives. The Risk Committee reviews and validates any changes in risk ratings. Risks with higher ratings are prioritized through extensive monitoring and thematic reviews.</evidence_text>
+        <page_number>106</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4174908995628357</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4174908995628357</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4174908995628357</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>73</evidence_index>
+        <evidence_text>Risk type EQT’s principal risks2) External risks Macro and market risk Operational &amp; financial disruptions related to adverse events Strategic risks Fund performance risk Fundraising risk Challenges in attracting, retaining and managing talent Unsuccessful execution of new initiatives Operational &amp; Compliance risks Failure to future-proof the operating platform Regulatory &amp; compliance risks Financial risks Market, credit and liquidity risks Emerging risks Accelerating shift towards a multipolar world Threats posed by emerging technology</evidence_text>
+        <page_number>106</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4640812873840332</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4640812873840332</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4640812873840332</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>74</evidence_index>
+        <evidence_text>Risks derived from a variety of economic factors and market volatility that can impact portfolio performance, valuations, and investment outcomes.</evidence_text>
+        <page_number>107</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4664683938026428</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4664683938026428</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4664683938026428</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>75</evidence_index>
+        <evidence_text>Interruptions in business activities and financial performance caused by unforeseen external factors such as natural disasters, geopolitical conflicts, policy actions, pandemics, regulatory changes, supply chain disruptions or cybersecurity incidents and technology failures.</evidence_text>
+        <page_number>107</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4317843019962311</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4317843019962311</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4317843019962311</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>76</evidence_index>
+        <evidence_text>As EQT’s global footprint continues to expand, the firm is increasingly exposed to complex geopolitical dynamics and a rapidly evolving cyber threat landscape. Throughout the year, EQT has worked closely with portfolio companies to assess potential impacts and strengthen preparedness across regions and sectors, particularly amid ongoing tariff negotiations and heightened cyber threats.</evidence_text>
+        <page_number>107</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36736011505126953</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36736011505126953</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36736011505126953</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>77</evidence_index>
+        <evidence_text>The use of AI by threat actors is intensifying, with increasingly sophisticated and automated cyberattacks targeting organizations and their supply chains. This underscores the importance of digital resilience, stronger vendor oversight and continuous monitoring of digital ecosystems to protect both EQT and its portfolio companies from operational disruptions and data loss.</evidence_text>
+        <page_number>107</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.358406126499176</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.358406126499176</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.358406126499176</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>78</evidence_index>
+        <evidence_text>In response to the evolving geopolitical and cyber risk environment, EQT continues to review the adequacy and resilience of its operations, technology infrastructure, cybersecurity capabilities and supply chain as the business grows. Its robust incident and crisis management framework enables swift mobilization of relevant stakeholders. EQT also collaborates with specialist risk advisors, both proactively and during crises, to strengthen crisis management and operational resilience.</evidence_text>
+        <page_number>107</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34818410873413086</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34818410873413086</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34818410873413086</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>80</evidence_index>
+        <evidence_text>Through established threat intelligence processes, emerging vulnerabilities and risks are monitored and reported quarterly to the Information Security Steering Committee, with summaries provided to the Audit Committee and the Board. A designated board member oversees the Group’s information security strategy and meets with EQT’s CISO twice a year.</evidence_text>
+        <page_number>107</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34262776374816895</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34262776374816895</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34262776374816895</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>81</evidence_index>
+        <evidence_text>Risk of staffing challenges, including employee turnover, skill gaps, succession planning, and the potential impact of personnel issues on operational performance and strategic goals.</evidence_text>
+        <page_number>109</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4438742995262146</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4438742995262146</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4438742995262146</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>82</evidence_index>
+        <evidence_text>Failure to implement or scale new projects or strategies effectively and in line with the firm’s strategic and financial objectives.</evidence_text>
+        <page_number>109</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35242724418640137</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35242724418640137</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35242724418640137</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>84</evidence_index>
+        <evidence_text>Risk of operational failures or inefficiencies due to the inability to adapt or scale systems, processes, and internal infrastructure effectively in line with EQT’s growth ambitions.</evidence_text>
+        <page_number>110</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39360588788986206</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39360588788986206</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39360588788986206</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>85</evidence_index>
+        <evidence_text>The continued scaling of evergreen products, including expanded distribution in the US private wealth market, increases operational and regulatory complexity.</evidence_text>
+        <page_number>110</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3042944073677063</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3042944073677063</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3042944073677063</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>87</evidence_index>
+        <evidence_text>The rapid advancement of AI presents both an opportunity and a challenge for EQT’s internal operations, requiring the organisation to continuously build AI literacy across its workforce and integrate AI-driven tools and processes to maintain operational efficiency and competitiveness, while managing the risks associated with adoption at scale.</evidence_text>
+        <page_number>110</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32710713148117065</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32710713148117065</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32710713148117065</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>90</evidence_index>
+        <evidence_text>Risk of financial loss or reduced earnings arising from market volatility, counterparty credit defaults, liquidity shortfalls or potential tax liabilities resulting from regulatory reviews or differing interpretations of tax rules.</evidence_text>
+        <page_number>111</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3607768416404724</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3607768416404724</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3607768416404724</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>91</evidence_index>
+        <evidence_text>The global landscape is becoming increasingly fragmented, with geopolitical tensions, shifting trade dynamics, and supply chain realignments accelerating the transition toward a multipolar world. Tariffs, evolving national security considerations, and new protectionist measures are already reshaping global trade and investment flows, creating new complexities for EQT and portfolio companies. Over time, these trends could increase costs and operational risks, while cybersecurity threats linked to geopolitical tensions are expected to become more frequent and sophisticated.</evidence_text>
+        <page_number>111</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41493767499923706</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.41493767499923706</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.41493767499923706</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>92</evidence_index>
+        <evidence_text>Risk that the acceleration of AI and other emerging technologies disrupts portfolio company business models and affects EQT’s internal operations, while inadequate or irresponsible adoption creates additional regulatory, financial and reputational exposure.</evidence_text>
+        <page_number>112</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4736502766609192</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4736502766609192</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4736502766609192</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>93</evidence_index>
+        <evidence_text>The rapid acceleration of AI is increasingly disrupting business models and competitive dynamics across the EQT portfolio, most visibly in technology and software, but increasingly across all sectors, and could drive significant valuation divergence between winners and losers. While AI has the potential to drive productivity, unlock new forms of growth, and fundamentally change how businesses operate, portfolio companies that fail to adapt with speed and discipline risk losing competitive advantage. The pace and breadth of AI-driven change means that both EQT and its portfolio companies must continuously assess and adapt to evolving risks.</evidence_text>
+        <page_number>112</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.413283109664917</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.413283109664917</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.413283109664917</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>94</evidence_index>
+        <evidence_text>At the firm level, to address the growing importance of AI and its associated risks, EQT has established dedicated in-house AI expertise and developed an AI governance and risk framework over the past year.</evidence_text>
+        <page_number>112</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3185214400291443</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3185214400291443</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3185214400291443</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>96</evidence_index>
+        <evidence_text>Our audit report on the annual report and the consolidated financial statements, and our assurance report on the sustainability report, has been submitted on 22 March 2026</evidence_text>
+        <page_number>113</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3041289150714874</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>100</evidence_index>
+        <evidence_text>We have reviewed the company´s model for calculation of carried interest and obtained an understanding of the valuation process and key controls in this process</evidence_text>
+        <page_number>114</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3276522159576416</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32386794686317444</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32386794686317444</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>102</evidence_index>
+        <evidence_text>We have involved internal valuations- and accounting specialists to assess the current unrealized fund values and also to evaluate the accuracy of the disclosures of carried interest in the annual accounts — and consolidated accounts.</evidence_text>
+        <page_number>114</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3190292716026306</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>108</evidence_index>
+        <evidence_text>The double materiality assessment that determines the scope of EQT AB Group's sustainability statement considers risks to and opportunities for EQT as a business, as well as the positive and negative impacts associated with EQT AB Group's own operations and value chain. Any policies, actions, metrics or targets used to describe the management of the impacts associated with EQT AB Group's own operations and value chain should be understood in the context of EQT AB's legal and regulatory obligations and EQT funds' fiduciary duties to their investors.</evidence_text>
+        <page_number>121</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4873630702495575</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4800291061401367</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4800291061401367</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>110</evidence_index>
+        <evidence_text>Sustainability data is sourced from multiple systems and contributors within the organization. The processes and controls related to sustainability reporting are integrated into EQT AB Group's overall internal control framework, involving various functions across the group with clear roles and responsibilities defined. These controls are designed to mitigate risks related to data integrity, with the aim to ensure sustainability reporting is both accurate and reliable. Sustainability-related risks follow EQT's general risk assessment and prioritization methodology as set out in the Risk Management Guidelines1), where risks are assessed based on likelihood and impact and prioritized according to residual risk and alignment with risk appetites.</evidence_text>
+        <page_number>123</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3692527413368225</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36083051562309265</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36083051562309265</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>112</evidence_index>
+        <evidence_text>The rapidly evolving regulatory landscape and diverse stakeholder expectations can impose challenges related to sustainability in the short to medium term. EQT aims to manage and mitigate these challenges by continuing its sustainability integration in investments, proactively capturing opportunities and managing sustainability risks, improving sustainability data and governance, and ensure close stakeholder engagement.</evidence_text>
+        <page_number>124</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41226351261138916</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.41226351261138916</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.41226351261138916</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>113</evidence_index>
+        <evidence_text>EQT has not identified any current financial effects of its identified material risks and opportunities on its financial position, financial performance and cash flows. Furthermore, EQT has not identified any material risks and opportunities for which there is a significant risk of a material adjustment within the next annual reporting period to the carrying amounts of assets and liabilities reported in the related financial statements.</evidence_text>
+        <page_number>126</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40838974714279175</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3979755640029907</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3979755640029907</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>114</evidence_index>
+        <evidence_text>Impact materiality refers to the actual or potential positive and negative sustainability impacts EQT has on people and the environment through its operations and value chain. The evaluation is based on four criteria: — Scale: How grave the negative impact is or how beneficial the positive impact is for people or the environment. — Scope: How widespread the impacts are, being the extent of environmental damage or a geographical perimeter for environmental impact, or the number of people adversely affected for impacts on people, for EQT AB Group or EQT funds, looking at portfolio concentrations. — Irremediable character: Whether and to what extent the negative impacts could be remediated. — Likelihood: Likelihood of occurrence of potential impacts based on sector and geographical expo sures.</evidence_text>
+        <page_number>126</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4799114465713501</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.47803357243537903</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.47803357243537903</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>115</evidence_index>
+        <evidence_text>The financial materiality assessment, is based on the EQT AB Group risk framework, and uses a likelihood–impact matrix to assess and prioritize risks and opportunities:</evidence_text>
+        <page_number>127</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5866724848747253</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.517991304397583</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.517991304397583</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>116</evidence_index>
+        <evidence_text>Financial impact is derived from the type of effect (e.g. reputational, regulatory, performance), EQT AB Group's total exposure and investment platforms as well as the magnitude of the underlying risk or oppor tunity.</evidence_text>
+        <page_number>127</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4736105501651764</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4736105501651764</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4736105501651764</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>117</evidence_index>
+        <evidence_text>There is a connection between impacts, risks and opportunities, where positive and negative impacts on people or the environment, in most cases, also have financial effects or may have financial effects in the future. This dependency has been acknowledged in the double materiality assessment.</evidence_text>
+        <page_number>127</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.6764661073684692</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.6644763350486755</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.6644763350486755</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>118</evidence_index>
+        <evidence_text>To finally determine the material impacts, risks and opportunities, the results from the initial assessments for impact and financial materiality are applied against appropriate thresholds. The process for setting thresholds varies between EQT AB Groups' operations and through the EQT funds.</evidence_text>
+        <page_number>127</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5983231663703918</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4944339394569397</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4944339394569397</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>119</evidence_index>
+        <evidence_text>When assessing the financial impact of business conduct matters on EQT, EQT assesses whether the risk event will have any regulatory consequences affecting EQT's license to operate and any reputational conse quences affecting its fundraising activities.</evidence_text>
+        <page_number>127</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40494504570961</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.40494504570961</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.40494504570961</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>120</evidence_index>
+        <evidence_text>The double materiality assessment process is led by a cross-functional team from the Sustainability and Finance functions, in close collaboration with the Risk, Regulatory &amp; Compliance and HR teams. Internal sustainability experts with insights into stakeholders' views and interests are also involved in the process and their role is important in the identification and scoring of impacts, risks and opportunities as well as calibrat ing the outputs and setting an applicable threshold.</evidence_text>
+        <page_number>127</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.6212717294692993</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5144929885864258</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5144929885864258</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>121</evidence_index>
+        <evidence_text>In the EQT funds, transition risks have been evaluated for the majority of the investments in the short term (2025-2026), but also using various SSP scenarios (including SSP1-1.9, 2.6, 4.5, 6.0 and 8.0) for the medium-term (2026 – 2030) and longer term (2035 – 2050).</evidence_text>
+        <page_number>134</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3630094528198242</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3630094528198242</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3630094528198242</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>122</evidence_index>
+        <evidence_text>The material climate transition risks identified across the EQT funds mainly stem from policy and legal risks and associated assumptions on potential carbon taxation. These risks are most prevalent in certain portfolio companies’ own supply chains, relating to scope 3 emissions.</evidence_text>
+        <page_number>134</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4729134738445282</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4729134738445282</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4729134738445282</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>123</evidence_index>
+        <evidence_text>The material physical climate risks identified across the EQT funds by 2050 mainly stem from extreme heat, rainfall and drought (under plausible global emissions trajectories).</evidence_text>
+        <page_number>134</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39444148540496826</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39444148540496826</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39444148540496826</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>124</evidence_index>
+        <evidence_text>The RI&amp;O Policy outlines EQT's approach to integrating sustainability considerations in its investments and ownership strategies1). The policy outlines that EQT aims to support the EQT funds' investments in being on track to achieve 1.5°C aligned decarbonization plans by 2040, in line with EQT's Net Zero Guidelines and its approach to climate resilience. The policy relates to decarbonization, energy efficiency, renewable energy deployment and physical and transition risks of climate change.</evidence_text>
+        <page_number>135</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3236754536628723</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3236754536628723</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3236754536628723</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>130</evidence_index>
+        <evidence_text>EQT AB Group's human rights risks are primarily connected to its employees with regard to inclusion, and a healthy, safe, discrimination and harass ment-free workplace. EQT fosters an open and honest culture where all employees are encouraged to speak their mind and communicate if they have any concerns regarding potential risk to themselves, their colleagues, EQT’s business or reputation, or to any other stakehold er. In addition, EQT has made an anonymous whistle blowing channel available both internally on the intranet and externally on its website. For more information, please see the section Processes to remediate negative impacts and channels to raise concerns.</evidence_text>
+        <page_number>143</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3040671944618225</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>136</evidence_index>
+        <evidence_text>EQT's Responsible Investment &amp; Ownership (RI&amp;O) Policy describes sustainability and ownership principles that influence EQT's investment processes and investment strategies of EQT's funds. The illustration below shows examples of how sustainability aspects are integrated and addressed across different stages of an investment process, which extend from sourcing, evaluating, acquiring, developing, and selling compa nies and assets. EQT's investment advisory teams are responsible for ensuring that sustainability is integrated throughout the investment life cycle, including perform ing screening, due diligence, and monitoring perfor mance over EQT's ownership of the company or asset.</evidence_text>
+        <page_number>158</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33313947916030884</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33313947916030884</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33313947916030884</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>137</evidence_index>
+        <evidence_text>In evaluating new investments, EQT seeks to assess impacts, identify and mitigate risks, and capture opportunities related to sustainability matters. This includes consideration of actual and potential material sustainability topics to better inform the investment decision process and ownership plan.</evidence_text>
+        <page_number>159</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4690398573875427</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.44668370485305786</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.44668370485305786</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>138</evidence_index>
+        <evidence_text>In the EU, the Sustainable Finance Disclosure Regulation (SFDR) requires asset managers to classify the level of sustainability of their funds and disclose sustainabili ty-related information about their funds, including the approaches to the integration of sustainability risks and consideration of principal adverse sustainability impacts. For main funds subject to the SFDR, EQT's ambition is to either classify funds as promoting environmental and/or social sustainability characteris tics (Article 8 funds) or having sustainable investments as its objective (Article 9 funds), in line with EQT's responsible investment approach. The table below shows the share of the fee-generating assets under management in Article 8 and 9 funds. While the ambition is not a formal target, it highlights EQT AB Group's approach to sustainability as a tool to future-proof, manage risk, and help create value within the fund portfolio. Note that the SFDR is an EU regulation and hence not applicable in all jurisdictions.</evidence_text>
+        <page_number>159</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3074492812156677</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3067314028739929</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3067314028739929</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>139</total_evidences>
+      <evidences_with_matches>69</evidences_with_matches>
+      <total_matches_found>191</total_matches_found>
+      <coverage_rate>0.49640287769784175</coverage_rate>
+      <avg_matches_per_evidence>1.3741007194244603</avg_matches_per_evidence>
+      <processing_time>19.444711685180664</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

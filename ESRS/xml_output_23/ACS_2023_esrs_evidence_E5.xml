@@ -1,0 +1,95 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ACS" year="2023" endpoint="esrs_evidence" standard_code="E5">
+  <success>True</success>
+  <file_name>acs-annual-report-2023.pdf</file_name>
+  <processing_time>32.923261880874634</processing_time>
+  <standard_code>E5</standard_code>
+  <total_preliminary_evidences>15</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Under one of those initiatives the Campaign for a Sustainable Future we partnered with two other organizations (the Center for Green Chemistry &amp; Green Engineering at Yale, and Beyond Benign) to roll out a new online platform in 2023.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>The site is engaging with the chemistry enterprise to spread the use of sustainable practices.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We also piloted new grant programs to support researchers who are exploring sustainable chemistry.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>The American Chemical Society (ACS) seeks to advance the broader chemistry enterprise and its practitioners for the benefit of Earth and all its people.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>New journals launched in 2023 included ACS ES&amp;T Air, ACS Sustainable Resource Management and Chemical &amp; Biomedical Imaging (a partnership with Nanjing University).</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Another of these initiatives, the ACS Campaign for a Sustainable Future, had several notable successes.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>In partnership with Beyond Benign and the Center for Green Chemistry and Green Engineering at Yale, it launched the Green Chemistry for Sustainability platform.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>The site is intended to connect people and resources globally to accelerate research, innovation and commercialization of sustainable chemical processes and products.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>ACS hosted the 2023 Green Chemistry and Engineering Conference in Long Beach, California, on the theme, &quot;Closing the Loop: Chemistry for a Sustainable Future.&quot;</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>The 2nd Annual ACS Sustainability Summit: Reimagining Chemistry Education was held as a hybrid event in collaboration with Beyond Benign.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>And two new sustainability-related grant programs were established, awarding 12 grants totaling $500,000.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>More than half of the program's funds supported proposals related to sustainability.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>The Society advocated on several policy positions with the Biden administration in 2023.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Areas of focus included the federal STEM strategic plan, an EPA proposed ban on methylene chloride, federal agencies' open access plans, and the federal sustainable chemistry strategic plan.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>The site is engaging with the chemistry enterprise to spread the use of sustainable practices.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.318401575088501</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>15</total_evidences>
+    <evidences_with_matches>1</evidences_with_matches>
+    <total_matches_found>1</total_matches_found>
+    <coverage_rate>0.06666666666666667</coverage_rate>
+    <avg_matches_per_evidence>0.06666666666666667</avg_matches_per_evidence>
+    <processing_time>2.1297028064727783</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

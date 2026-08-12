@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="REED ELSEVIER PLC" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>relx-2024-annual-report (1).pdf</file_name>
+  <processing_time>220.73202896118164</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>218.02259469032288</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>210.2900733947754</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

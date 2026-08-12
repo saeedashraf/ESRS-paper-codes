@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="BALFOUR BEATTY" year="2023" endpoint="esrs_evidence" standard_code="E3">
+  <success>True</success>
+  <file_name>balfour-beatty-sustainability-reporting-guidance-2023.pdf</file_name>
+  <processing_time>31.036328077316284</processing_time>
+  <standard_code>E3</standard_code>
+  <total_preliminary_evidences>5</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Methane' (CH4) is most produced as a result of the fermentation/decomposition of organic matter such as in waste and wastewater sludge, or any other biodegradable feedstock under anaerobic conditions. Potential sources of methane emissions could be sewage treatment and waste management plants we are responsible for managing and operating. Methane emissions associated with electricity are calculated automatically.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>In instances where a project chooses anything other than 30 or 50 miles there should be justifiable reason e.g., coastal projects expanding their 30/50mile radius to account for any portion of the original area that is sea.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>NT86 Environment: environmental conservation &amp; ecosystem management initiatives - Description: Volunteering time for environmental conservation &amp; sustainable ecosystem management initiatives</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>NT90 Environment: influencing environmental protection and improvement - Description: Activities to influence staff, suppliers, customers and communities to support environmental protection and improvement.</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>In instances where a project chooses anything other than 30 or 50 miles there should be justifiable reason e.g., coastal projects expanding their 30/50mile radius to account for any portion of the original area that is sea.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3383426070213318</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>5</total_evidences>
+    <evidences_with_matches>1</evidences_with_matches>
+    <total_matches_found>1</total_matches_found>
+    <coverage_rate>0.2</coverage_rate>
+    <avg_matches_per_evidence>0.2</avg_matches_per_evidence>
+    <processing_time>0.715449333190918</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

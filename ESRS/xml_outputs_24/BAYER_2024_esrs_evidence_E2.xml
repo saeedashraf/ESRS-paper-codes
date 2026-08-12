@@ -1,0 +1,205 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="BAYER" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>bayer-sustainability-highlight-report-2024.pdf</file_name>
+  <processing_time>31.265241384506226</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>20</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>A growing world population and the increasing burden on natural ecosystems are among the biggest challenges humanity is facing.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Reduced ecological footprint</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Reduce the treated-area-weighted environmental impact per hectare of Bayer's global crop protection portfolio by 30% by 2030 against a 2014-2018 average baseline</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Crop protection, next to fertilizers and breeding advancements, has helped humanity to feed an ever-growing population while limiting the increase of arable land, which is a vital step in helping minimize land use change. Yet crop protection products do not just increase yield – they also have an environmental impact when applied to fields.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>The prerequisite for placing crop protection products on the market is clear proof of efficacy, while ensuring no effects on human health and only an acceptable impact on the environment.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Crop protection products are therefore highly regulated by governmental authorities.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Bayer consistently seeks to develop and offer crop protection products that have the same or better benefits for farmers, while having less impact on the environment.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>We adopted a methodology for crop protection environmental impact reduction and set a target to reduce the environmental impact of our crop protection products.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Specifically, we aim to reduce the treated-area-weighted environmental impact per hectare of Bayer's global crop protection portfolio by 30% by 2030 against a 2014-2018 average baseline.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on the data collected between 2019–2023, Bayer has reduced the treated-area-weighted environmental impact per hectare of our global crop protection portfolio by 13% against the 2014–2018 baseline.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>The reduction was mainly the result of changes in our crop protection product portfolio in recent years.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Rice is one of the most important staple foods for billions of people around the world. But today, a large majority of the world's rice crop is produced using transplanted puddled rice cultivation practices that are especially water-and labor-intensive and contribute to global greenhouse gas emissions.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Indeed, rice is responsible for up to 43% of global freshwater use in irrigation and 10 to 12% of global methane emissions.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Moving from traditional transplanted puddled rice cultivation to direct seeded rice can help farmers reduce water use by up to 40% and can reduce green-house gas emissions by up to 45% (by reducing methane emissions from the flooded rice fields).</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for monitoring and reporting of key air pollutants (SO₂, NOₓ, PM₂.₅/PM₁₀, VOCs) beyond methane.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for disclosure of wastewater discharges and pollutant loadings to water bodies.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for soil contamination risk assessments and remediation plans.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for site-level action plans for spill prevention.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for use of Best Available Techniques (BAT) to limit industrial pollutants.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for compliance records for environmental permits and non-compliance incidents.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Reduce the treated-area-weighted environmental impact per hectare of Bayer's global crop protection portfolio by 30% by 2030 against a 2014-2018 average baseline</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3048323392868042</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>No relevant evidence found in the document for monitoring and reporting of key air pollutants (SO₂, NOₓ, PM₂.₅/PM₁₀, VOCs) beyond methane.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3790085017681122</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>No relevant evidence found in the document for disclosure of wastewater discharges and pollutant loadings to water bodies.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4440057575702667</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>No relevant evidence found in the document for soil contamination risk assessments and remediation plans.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41146063804626465</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>No relevant evidence found in the document for site-level action plans for spill prevention.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4152803122997284</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>No relevant evidence found in the document for use of Best Available Techniques (BAT) to limit industrial pollutants.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38477662205696106</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>No relevant evidence found in the document for compliance records for environmental permits and non-compliance incidents.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4449716806411743</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>20</total_evidences>
+    <evidences_with_matches>7</evidences_with_matches>
+    <total_matches_found>7</total_matches_found>
+    <coverage_rate>0.35</coverage_rate>
+    <avg_matches_per_evidence>0.35</avg_matches_per_evidence>
+    <processing_time>2.5897185802459717</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

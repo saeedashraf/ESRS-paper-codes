@@ -1,0 +1,1630 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ABB" year="2023" endpoint="esrs_evidence" standard_code="E5">
+  <success>True</success>
+  <file_name>ABB Sustainability Report 2023.pdf</file_name>
+  <processing_time>83.16029524803162</processing_time>
+  <standard_code>E5</standard_code>
+  <total_preliminary_evidences>125</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>To preserve resources, we have initiated our Circularity Approach, with the goal of having 80 percent of ABB’s products and solutions meet circularity requirements by 2030.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>This includes eliminating waste to landfill from our operations and helping our customers meet their own circularity commitments by offering retrofit, take-back and recycling services.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, we increased the number of life cycle assessments (LCAs) for our products and solutions to promote eco-design principles and provide transparency to our customers.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>ABB’s Sustainability Agenda is structured around three pillars: enabling a low-carbon society, preserving resources and promoting social progress for a net-zero future.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>To preserve resources, we consider the full life cycle of our products and apply our Circularity Approach, steadily cutting waste and water use while broadening our capabilities for reuse and recycling.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Cover at least 80% of ABB’s portfolio of products and solutions with our Circularity Approach by 2030</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>31% (share of ABB’s products and solutions assessed)</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Send zero waste to landfill while reducing waste generation by 2030</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>16.8 kilotons (2019), equivalent to 8.8% of total waste (adjusted for portfolio changes)</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>10.1 kilotons, equivalent to 6.3% of total waste</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Circularity is identified as a key topic of interest to our stakeholders.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Responsible sourcing is identified as a key topic of interest to our stakeholders.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>some of the topics that scored lower and therefore have been deemed non-material, such as water and waste management, biodiversity and land use, partnerships and collaboration, and diversity and inclusion are relevant for ABB’s and the world’s collective future.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Our expertise in electrification and automation enables greater energy efficiency and the integration of renewables into the energy mix.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>By enabling our customers to increase their energy efficiency, to integrate renewables and electrify their operations, and by working with our suppliers and partners to reduce their carbon footprints, we are committed to delivering on our SBTi targets.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>To support decarbonization, we are innovating to integrate renewables into the energy mix, to improve the energy efficiency of our products and to provide customers with solutions that will enable them to electrify their operations.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, we provide our customers with information about the power consumed and emissions avoided by our offerings, the outcome of Life Cycle Assessments (LCAs) performed, and third-party-verified Environmental Product Declarations (EPDs), which are accessible via QR codes on our products.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Each business line assessed its respective contributions to customer emissions in a consistent, standardized manner and identified high-impact areas for improvement in the future. These efforts focused on assessing GHG emissions resulting from the use of our sold products and solutions (also known as “scope 3, category 11” emissions).</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>ABB increased the precision of its calculations by using real-life data sets. These data sets were drawn, for example, from an aggregated significant sample of motor-driven systems monitored by ABB Motion’s smart sensor solutions.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Avoided emissions are the reduction in GHG emissions that occur because of the use of a product or solution. For both the product or solution and the reference scenario, we estimate life cycle GHG emissions.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>Variable speed drives (VSD) Solution: Low and medium VSDs added to motor-driven systems to regulate load ratio of the motor so as to decrease the demand of energy input to the system itself. Recognized mitigation potential: Energy efficiency – Direct impact – Reduced demand for energy input of a motor-driven system.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>High-efficiency low-voltage motors Solution: High-efficiency solution replacing old, inefficient electric motors with an efficiency rate higher than installed base average. Recognized mitigation potential: Energy efficiency – Direct impact – Increased efficiency of a motor-driven system.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>Gearless mill drives (GMD) Solution: Installation of GMDs on grinding mills to eliminate mechanical components such as ring gears and pinions, leading to increased efficiency of the application system. Recognized mitigation potential: Energy efficiency – Direct impact – Increased efficiency of the application.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>Electrical marine propulsion solutions Solution: Marine propulsion units developed and installed to increase maneuverability of the ship/vessel and reduce fuel consumption. Recognized mitigation potential: Shipping: efficiency and optimization – Direct impact – Increased efficiency of the application and reduced fuel consumption.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>Shaft generators Solution: Generator/alternator used in the marine sector to support the main engine of a ship/vessel and increase the efficiency of power generation. Recognized mitigation potential: Shipping: efficiency and optimization – Direct impact – Reduced fuel consumption.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>Shore-to-ship connections Solution: Integrated systems that connect ships to the port’s electricity grid via a shore-to-ship power connection and reduce consumption, pollution and noise while ship is docked. Recognized mitigation potential: Shipping: efficiency and optimization – Direct impact – Increased efficiency and reduced emissions of a system.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>Selected modernization service for electrification equipment Solution: Replacements, extensions, upgrades and retrofits of existing equipment that make it possible to avoid substituting an application package. Recognized mitigation potential: Material efficiency – Decarbonizing impact – Avoidance of emissions from the production of new equipment.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>74 MtCO₂e GHG emissions avoided by products sold in 2023 and using full life-time avoided emissions</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>Ambition to avoid 600 MtCO₂e by products sold from 2022 to 2030</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>As ABB is focusing its innovation efforts on increasing product lifetime and improving the circularity of its products and solutions, further data sets will become available, improving the quality of calculations and leading to improving the precision of the avoided emissions calculations.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>To this end, we have set a target for at least 80 percent of our products and solutions to be covered by our Circularity Approach by 2030.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, Electrification enabled Kemijoki Oy, one of Finland’s largest producers of hydroelectric power and regulating power, to speed up the removal of a harmful greenhouse gas, SF6, from its electrical systems by providing an SF₆-free circuit breaker retrofit solution.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>Additional cost-effective solutions launched by Electrification included a generator circuit breaker retrofit and the reintroduction of the Blackburn® Solar Grounding Lug, which provides contractors with an innovative grounding solution for solar panel installations.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>To support decarbonization in the food and beverage industry, in 2023 we supplied a leading food and beverage company’s UK factory with M 4M 20 network analyzers, which work with ABB’s energy management system to provide real-time data that helps save energy and reduce costs.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>We also provided Nordic Sugar Nykøbing with an ABB Ability™ Energy Manager solution that enables the customer to collect data, map electrical consumption and target areas for improvement.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>Thanks to our industry-leading R&amp;D investments, ABB Motion’s state-of-the-art drives, motors, digital solutions and related services help our customers lower their carbon emissions while reducing costs and improving productivity, reliability and energy efficiency.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>As an example of the work we do, ABB Motion enabled Tarkett, a Swedish flooring manufacturer, to save 800 MWh of electricity per year. Based on data insights gathered from the ABB Ability™ Digital Powertrain Energy Appraisal solution, Motion replaced 10 of Tarkett’s motors with IE 5 SynRM motors, improving efficiency to 95 per cent.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on our 2023 review of our scope 3 downstream emissions, some PA divisions began to work with customers to develop new business models that reduce their carbon footprints. Together, we will make system-level assessments of Tata’s manufacturing plants and production facilities, evaluating and co-developing short- and long-term options for energy efficiency, decarbonization and circularity.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>ABB Robotics &amp; Discrete Automation (RA) is enabling customers across a wide range of industries – automotive, general manufacturing, foundry, food and beverage, logistics and others – to reduce their emissions by optimizing output and preserving resources.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, we performed extensive life cycle assessments of our portfolio of robots, quantifying the up- and downstream scope 3 emissions associated with our products.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Over the year, we expanded our offering with four large new robots, which can provide energy savings of up to 20 percent and greater flexibility for more sustainable production methods. The higher energy efficiency was achieved by making use of ABB’s OmniCore™ controller and an overall lighter robot design.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Additionally, the ABB Real Estate function tracks progress made by its Group-level Green Real Estate program. As of 2023, the program had achieved savings of 106 GWh per year and $13.5 million in costs from 2018 to 2023. The savings were derived from over 450 completed and ongoing energy-saving projects at ABB sites around the world.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Other actions aimed at reducing ABB’s scope 3 emissions include bringing increased volumes of low-carbon and recycled copper into our production cycles, while also committing to use more recycled steel.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>The Process Automation business area, for example, will use low-carbon copper winding wire from Dahrén, a leading supplier, in the manufacturing of electromagnetic stirring equipment.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Process Automation and Motion have also partnered with Swedish mining company Boliden to source certified low-carbon and recycled copper.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>ABB is also participating in Sweden’s HYBRIT initiative, which aims to develop fossil-free steel.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>By circularity, we are referring to increasing the share of sustainable materials in our products and packaging, reducing waste, maximizing and enabling recyclability and reusability, and extending the lifetime of our products.</text>
+      <page_number>33</page_number>
+    </evidence>
+    <evidence>
+      <text>The ABB Circularity Approach is reshaping and improving our product portfolio by revealing the impact of our offerings through their complete life cycle.</text>
+      <page_number>33</page_number>
+    </evidence>
+    <evidence>
+      <text>Our second quantitative target is to send zero waste to landfill while reducing waste generation by 2030. ABB applies a rigorous approach to recycling and limiting waste generation in our operations and production processes.</text>
+      <page_number>33</page_number>
+    </evidence>
+    <evidence>
+      <text>Circularity was identified by the 2023 ABB double materiality assessment as one of our company’s 10 material topics. Our Circularity Approach encompasses our company-wide efforts to foster a circular economy.</text>
+      <page_number>34</page_number>
+    </evidence>
+    <evidence>
+      <text>Beginning with the design stage, we are committed to increasing the reusability and recyclability of our products and to making them more durable by means of our lifetime extension and modernization services.</text>
+      <page_number>34</page_number>
+    </evidence>
+    <evidence>
+      <text>Within our own operations, we avoid waste by making our processes more efficient, by increasing the use of sustainable materials in our products and packaging, and by expanding recycling activities at our sites.</text>
+      <page_number>34</page_number>
+    </evidence>
+    <evidence>
+      <text>By assessing the impact of our offerings through their complete life cycle, our product managers and relevant functions identify ways to improve circularity across our product portfolio.</text>
+      <page_number>34</page_number>
+    </evidence>
+    <evidence>
+      <text>This process encourages cooperation and partnerships with key stakeholders across industries and sectors on a wide range of activities – from recovering scrap from production to enabling take-back schemes in many markets.</text>
+      <page_number>34</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Circularity Approach is managed by the ABB Circularity Working Group, which coordinates initiatives relating to circularity among our four business areas, clarifies and updates the Circularity Approach, defines circularity KPIs, and establishes the guidelines by which the KPIs are assessed.</text>
+      <page_number>34</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, all four ABB business areas began assessing their products and setting baseline circularity scores for their portfolios.</text>
+      <page_number>34</page_number>
+    </evidence>
+    <evidence>
+      <text>At the end of 2023, 31 per cent of ABB’s products and solutions had been assessed.</text>
+      <page_number>34</page_number>
+    </evidence>
+    <evidence>
+      <text>In September 2023, we launched the updated ABB Product Development Gate Model, following a successful pilot phase. The model supports our new Group-wide requirement to consider circularity needs and expectations in the development of every new product. We also continue to review and modify existing product designs wherever practicable.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>The Electrification Smart Buildings division expanded the implementation of mechanically recycled or bio-circular plastics to its wiring accessories portfolio of junction boxes, socket outlets and light switches. Overall, about 1,000 tons of fossil-fuel-derived raw materials per year have been progressively replaced with more sustainable alternatives.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>ABB Motion’s IE 5 SynRM motor offers a good example of how ABB cooperates with key suppliers to enable greater sustainability. In a recent project, our R&amp;D teams developed a prototype motor with a stator housing made of 100 percent recycled aluminum alloy. The motor also features low-carbon bearings, with a 70 percent smaller CO₂e footprint. Taken together, the prototype achieves up to a 20 percent reduction in production-related CO₂e emissions compared to our current offering.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>The Process Automation business area offers digital solutions that can also enable our clients to extend the lives of their assets through remote operations and preventive maintenance.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>ABB’s robot remanufacturing teams, over the course of more than 25 years, have given thousands of used robots a second life by refurbishing or upgrading them. The controllers and manipulators of robots can be refurbished to “like-new” condition at ABB’s Global Remanufacture &amp; Workshop Repair Centers.</text>
+      <page_number>37</page_number>
+    </evidence>
+    <evidence>
+      <text>By offering this service, ABB makes it possible for existing customers to sell their redundant robots and equipment back to us rather than scrapping or mothballing them.</text>
+      <page_number>37</page_number>
+    </evidence>
+    <evidence>
+      <text>A life cycle assessment carried out in 2021 indicated that robot refurbishment releases roughly 75 percent fewer GHG emissions than the manufacture of a new robot.</text>
+      <page_number>37</page_number>
+    </evidence>
+    <evidence>
+      <text>For equipment that can no longer be refurbished, ABB safely disassembles and sorts the component materials for recycling.</text>
+      <page_number>37</page_number>
+    </evidence>
+    <evidence>
+      <text>To reduce and, where possible, eliminate the use of hazardous materials in our operations, we rely on the ABB List of Prohibited and Restricted Substances. This list applies to every aspect of our operations, including procurement, product development, production processes, products, packaging materials, service activities and construction sites.</text>
+      <page_number>37</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, ABB continued to track and report on its waste and water management processes. These include ABB’s water usage and the sustainable management of water, which is a scarce resource in many countries. It also includes recycling and the reduction of waste generation in our operations and production processes.</text>
+      <page_number>38</page_number>
+    </evidence>
+    <evidence>
+      <text>While ABB’s production processes consume relatively little water, we have prioritized the reuse and conservation of water and all other scarce material resources on a global basis.</text>
+      <page_number>38</page_number>
+    </evidence>
+    <evidence>
+      <text>Under ABB’s Sustainability Agenda, we have committed by 2030 to send zero waste to landfill while developing our capability to prevent waste generation.</text>
+      <page_number>38</page_number>
+    </evidence>
+    <evidence>
+      <text>This commitment applies to non-hazardous manufacturing waste that is disposed of via landfill or incineration without energy recovery. At the same time, our 2030 commitment to apply our Circularity Approach to more ABB products and solutions also impacts how we manage waste and water.</text>
+      <page_number>38</page_number>
+    </evidence>
+    <evidence>
+      <text>Our waste management standards require all ABB sites to continuously reduce the amount of waste generated, as well as to minimize waste at the source.</text>
+      <page_number>38</page_number>
+    </evidence>
+    <evidence>
+      <text>Our sites are presently at varying stages of implementing the procedures for segregating, reducing, reusing and recycling waste. Some are at the beginning of their journey while others have reached the end, such as our operations in Bangalore, which were externally certified in 2023 as “zero waste to landfill” by Intertek.</text>
+      <page_number>38</page_number>
+    </evidence>
+    <evidence>
+      <text>In a related field, we work with customers and suppliers to implement sustainable practices that address our complete value chain and the full life cycle of our products and solutions.</text>
+      <page_number>38</page_number>
+    </evidence>
+    <evidence>
+      <text>We have adopted a clear target for waste, which is to send zero waste to landfill by 2030.</text>
+      <page_number>39</page_number>
+    </evidence>
+    <evidence>
+      <text>Globally, 50 percent of our 338 sites send zero waste to landfill, while the remaining 50 percent are making progress in the same direction.</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>Over the course of 2023, we reduced the amount of waste that ABB generates by 11 kilotons. We implemented 37 recycling and waste reduction projects in 2023. These projects reduced the waste we generate annually by an estimated 600 tons.</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>In total, 86 percent of our waste in 2023 was recycled, and 6.3 percent was sent to landfill, down from 6.4 percent in 2022.</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>ABB’s 2023 double materiality assessment identified responsible sourcing as one of ABB’s 10 material topics. This topic addresses the sustainable and responsible sourcing of materials, products and services.</text>
+      <page_number>73</page_number>
+    </evidence>
+    <evidence>
+      <text>To reflect our intensifying efforts to mitigate climate change, we also created a separate section entitled “Climate and environment” and expanded the list of potential environmental impacts to include topics of growing interest to our stakeholders, such as GHG emissions, circularity, biodiversity and deforestation.</text>
+      <page_number>73</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Sustainable Supply Base Management (SSBM) program, which addresses sustainability topics and performance at each stage of the supplier life cycle, forms part of our “Beyond Audit” initiative. The SSBM program integrates sustainability principles comprehensively into ABB’s supplier selection and qualification processes.</text>
+      <page_number>73</page_number>
+    </evidence>
+    <evidence>
+      <text>Responsibly sourcing conflict minerals and other minerals of interest is part of our responsible sourcing commitment.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition to carefully tracking our sources for tantalum, tin, tungsten and gold, in 2023, we expanded our survey to cover the use of other minerals in ABB products. Using the Extended Minerals Reporting Template developed by the RMI, we identified pinch points and conducted due diligence on our cobalt supply chains.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>301-1 Materials used by weight and volume</text>
+      <page_number>81</page_number>
+    </evidence>
+    <evidence>
+      <text>This refers to ABB’s company-wide efforts to invest in the circular economy. We aim to cut waste, increase recyclability and reusability and make our products more durable. Additionally, we work closely with customers and suppliers to embed circularity across our value chain. Within our own operations, we strive to avoid waste by making our products and processes more efficient and maximizing the use of sustainable materials for packaging.</text>
+      <page_number>84</page_number>
+    </evidence>
+    <evidence>
+      <text>We can support economic growth by developing innovative and “retrofitted” products and services that promote the circular economy. We aim to help protect the environment by reducing waste through our products and services, which in turn lowers environmental impacts such as air and water pollution.</text>
+      <page_number>85</page_number>
+    </evidence>
+    <evidence>
+      <text>Our efforts to increase recyclability and reusability can reduce waste and conserve resources, while also reducing costs. Furthermore, by demonstrating our commitment to the circular economy, we can differentiate ourselves from competitors, positively impacting our business and brand reputation while opening up new opportunities for growth and innovation. When it comes to take-back systems, which are increasingly in demand from customers, there is a risk of missing out on a business opportunity because these offerings are not yet mature. Finally, being less dependent on scarce raw materials would improve the resilience of our supply chain.</text>
+      <page_number>85</page_number>
+    </evidence>
+    <evidence>
+      <text>Possible shortages of components and raw materials due to high dependency on few suppliers, supply chain shortages or inability to adapt or comply with changes in import regulations. Example of risk responses: • Development of alternative materials with the support of R&amp;D • Extensive activity to minimize single source components.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>This refers to ABB’s water usage as well as its sustainable and proper management of water, which is a dwindling resource in many countries. Even though we use relatively little water in our production processes, proper water management as well as recycling and the reduction of waste generation in our own operations as well as during production processes are priorities for ABB. This also includes our efforts to reuse materials.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Proper (waste) water and waste management can minimize the impact of our operations on the environment. By managing water sustainably, we can contribute to protecting scarce resources, even though our production processes use relatively little water. Additionally, we can reduce or eliminate the pollution of soil, water and air as well as the amount of waste we send to landfill. By acting as a role model with regard to waste management, we can contribute to an improved circular economy and encourage stakeholders follow suit, thereby increasing our positive impact in our supply chain.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Sustainable water management and reuse as well as the recycling of waste can reduce costs for ABB. This helps to ensure business continuity and improves our reputation. If we did not engage in recycling, we would likely have higher manufacturing costs, which would negatively impact our business. Additionally, if water and waste are not managed properly, it could have a negative impact on our reputation and lead to fines.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>301-1 MATERIALS USED BY WEIGHT OR VOLUME (KILOTONS) 1 Metals 1,168 Copper 84 Aluminum 83 Steel (incl. iron casting) 1,000 Plastics 136</text>
+      <page_number>94</page_number>
+    </evidence>
+    <evidence>
+      <text>We publish the weight of the four main material groups which make up the main share of our products’ weight. Other materials are omitted due to their insignificance in weight. The requirement to distinguish the materials into renewable/non-renewable was reviewed; as the ABB Circularity framework requires us to report data on material flows at a higher level, it was agreed not to integrate such a distinction into the framework, and we therefore report accordingly. In light of upcoming regulations with similar requirements, we will evaluate this decision again when needed and based on these requirements’ materiality to ABB.</text>
+      <page_number>108</page_number>
+    </evidence>
+    <evidence>
+      <text>301-2 Recycled input materials used: a.Percentage of recycled input materials used to manufacture the organization's primary products and services. Information unavailable/incomplete. A review of this indicator for integration into the ABB Circularity framework has been conducted. As the ABB Circularity framework requires us to report data on material flows at a higher level, it was agreed not to integrate such a distinction into the framework, and we therefore report accordingly. In light of upcoming regulations with similar requirements, we will evaluate this decision again when needed and based on these requirements’ materiality to ABB.</text>
+      <page_number>109</page_number>
+    </evidence>
+    <evidence>
+      <text>301-3 Reclaimed products and their packaging materials: a.Percentage of reclaimed products and their packaging materials for each product category. b.How the data for this disclosure have been collected. Information unavailable/incomplete. A review of this indicator for integration into the ABB Circularity framework has been conducted. As the ABB Circularity framework requires us to report data on material flows at a higher level, it was agreed not to integrate such a distinction into the framework, and we therefore report accordingly. In light of upcoming regulations with similar requirements, we will evaluate this decision again when needed and based on these requirements’ materiality to ABB.</text>
+      <page_number>109</page_number>
+    </evidence>
+    <evidence>
+      <text>The EU Taxonomy defines “environmentally sustainable” business activities, based on the six pre-defined environmental objectives1. 1 Climate change mitigation, climate change adaptation, sustainable use and protection of water and marine resources, transition to a circular economy, pollution prevention and control, and protection and restoration of biodiversity and ecosystem.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, some of our activities are eligible under the environmental objective of transitioning to a circular economy.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>1.2 Manufacture of electrical and electronic equipment • Manufacturing of electrical and electronic equipment for industrial, professional and consumer use</text>
+      <page_number>125</page_number>
+    </evidence>
+    <evidence>
+      <text>4.1 Provision of IT/OT data-driven solutions • The activity manufactures, develops, installs, deploys, maintains, repairs or provides professional services, including technical consulting for design or monitoring of specific software systems</text>
+      <page_number>125</page_number>
+    </evidence>
+    <evidence>
+      <text>5.1 Repair, refurbishment and remanufacturing • Repair, refurbishment and remanufacturing of goods that have been used for their intended purpose before by a customer (physical person or legal person)</text>
+      <page_number>125</page_number>
+    </evidence>
+    <evidence>
+      <text>5.2 Sale of spare parts • Sale of spare parts</text>
+      <page_number>125</page_number>
+    </evidence>
+    <evidence>
+      <text>5.3 Preparation for re-use of end-of-life products and product components • Preparation for re-use of products and components at the end of life</text>
+      <page_number>125</page_number>
+    </evidence>
+    <evidence>
+      <text>5.4 Sale of second-hand goods • Sale of second-hand goods that have been used for their intended purpose before by a customer (physical person or legal person), possibly after repair, refurbishment or remanufacturing</text>
+      <page_number>125</page_number>
+    </evidence>
+    <evidence>
+      <text>To help preserve the Earth’s resources for future generations, ABB takes a company-wide approach to circularity.</text>
+      <page_number>126</page_number>
+    </evidence>
+    <evidence>
+      <text>We leverage the ABB Circularity Approach to meet the requirements of DNSH. By 2030, at least 80 percent of our products and solutions will be covered by our Circularity Approach and evaluated against a clear set of KPIs, corresponding to each stage of the product life cycle.</text>
+      <page_number>126</page_number>
+    </evidence>
+    <evidence>
+      <text>1.2 Manufacture of electrical and electronic equipment CE 1.2 1 692 5% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>134</page_number>
+    </evidence>
+    <evidence>
+      <text>4.1 Provision of IT/OT data-driven solutions and software CE 4.1 35 0% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>134</page_number>
+    </evidence>
+    <evidence>
+      <text>5.1 Repair, refurbishment and remanufacturing CE 5.1 464 1% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>134</page_number>
+    </evidence>
+    <evidence>
+      <text>5.2 Sale of spare-parts CE 5.2 767 2% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>134</page_number>
+    </evidence>
+    <evidence>
+      <text>5.3 Preparation of re-use of end-of-life products and product components CE 5.3 &lt;0.5 0% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>135</page_number>
+    </evidence>
+    <evidence>
+      <text>5.4 Sale of second-hand goods CE 5.4 &lt;0.5 0% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>135</page_number>
+    </evidence>
+    <evidence>
+      <text>1.2 Manufacture of electrical and electronic equipment CE 1.2 26 2% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>138</page_number>
+    </evidence>
+    <evidence>
+      <text>4.1 Provision of IT/OT data-driven solutions and software CE 4.1 &lt;0.5 0% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>139</page_number>
+    </evidence>
+    <evidence>
+      <text>5.1 Repair, refurbishment and remanufacturing CE 5.1 5 0% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>139</page_number>
+    </evidence>
+    <evidence>
+      <text>5.2 Sale of spare-parts CE 5.2 8 1% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>139</page_number>
+    </evidence>
+    <evidence>
+      <text>1.2 Manufacture of electrical and electronic equipment CE 1.2 99 5% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>141</page_number>
+    </evidence>
+    <evidence>
+      <text>4.1 Provision of IT/OT data-driven solutions and software CE 4.1 34 2% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>141</page_number>
+    </evidence>
+    <evidence>
+      <text>5.1 Repair, refurbishment and remanufacturing CE 5.1 13 1% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>142</page_number>
+    </evidence>
+    <evidence>
+      <text>5.2 Sale of spare-parts CE 5.2 9 0% N/EL N/EL N/EL N/EL EL N/EL N/A</text>
+      <page_number>142</page_number>
+    </evidence>
+    <evidence>
+      <text>By 2030, we aim to cover at least 80 percent of ABB’s portfolio of products and solutions with a Circularity Approach and send zero waste to landfill, while taking measures to prevent waste generation.</text>
+      <page_number>148</page_number>
+    </evidence>
+    <evidence>
+      <text>We track our scope 1, 2 and 3 emissions, as well as waste generation and water withdrawal, especially from water-stressed areas.</text>
+      <page_number>148</page_number>
+    </evidence>
+    <evidence>
+      <text>Hazardous Waste Management a.Amount of hazardous waste generated, percentage recycled Metric tons (t), Percentage (%) RT-EE-150a.1 5,321 metric tons; 40%</text>
+      <page_number>149</page_number>
+    </evidence>
+    <evidence>
+      <text>Hazardous Waste Management b.Number and aggregate quantity of reportable spills, quantity recovered Number, Kilogrammes (kg) RT-EE-150a.2 1 spill, 350 liters of oil, not recovered.</text>
+      <page_number>149</page_number>
+    </evidence>
+    <evidence>
+      <text>Product Lifecycle Management a.Percentage of products by revenue that contain IEC 62474 declarable substances Percentage (%) by revenue RT-EE-410a.1 As of 2023, we are unable to respond to this question. Please refer to the section “Circularity” in the Sustainability Report 2023.</text>
+      <page_number>149</page_number>
+    </evidence>
+    <evidence>
+      <text>Product Lifecycle Management b.Percentage of eligible products, by revenue, certified to an energy efficiency certification Percentage (%) by revenue RT-EE-410a.2 Only applicable to North America products. All ABB products are included in point c.</text>
+      <page_number>149</page_number>
+    </evidence>
+    <evidence>
+      <text>Materials sourcing a.Description of the management risks associated with the use of critical materials N/A RT-EE-440a.1 Please refer to the sections “Circularity” and “Responsible sourcing” in the Sustainability Report 2023.</text>
+      <page_number>149</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>To preserve resources, we have initiated our Circularity Approach, with the goal of having 80 percent of ABB’s products and solutions meet circularity requirements by 2030.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4258019030094147</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>This includes eliminating waste to landfill from our operations and helping our customers meet their own circularity commitments by offering retrofit, take-back and recycling services.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4209146797657013</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>In 2023, we increased the number of life cycle assessments (LCAs) for our products and solutions to promote eco-design principles and provide transparency to our customers.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.444654643535614</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>ABB’s Sustainability Agenda is structured around three pillars: enabling a low-carbon society, preserving resources and promoting social progress for a net-zero future.</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37640872597694397</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>To preserve resources, we consider the full life cycle of our products and apply our Circularity Approach, steadily cutting waste and water use while broadening our capabilities for reuse and recycling.</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45775502920150757</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Cover at least 80% of ABB’s portfolio of products and solutions with our Circularity Approach by 2030</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43231916427612305</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>31% (share of ABB’s products and solutions assessed)</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3468340039253235</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>Send zero waste to landfill while reducing waste generation by 2030</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3704815208911896</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>16.8 kilotons (2019), equivalent to 8.8% of total waste (adjusted for portfolio changes)</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38248956203460693</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>Circularity is identified as a key topic of interest to our stakeholders.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.46457427740097046</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>Responsible sourcing is identified as a key topic of interest to our stakeholders.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4298558831214905</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>some of the topics that scored lower and therefore have been deemed non-material, such as water and waste management, biodiversity and land use, partnerships and collaboration, and diversity and inclusion are relevant for ABB’s and the world’s collective future.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45702269673347473</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>In addition, we provide our customers with information about the power consumed and emissions avoided by our offerings, the outcome of Life Cycle Assessments (LCAs) performed, and third-party-verified Environmental Product Declarations (EPDs), which are accessible via QR codes on our products.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4285064935684204</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>Each business line assessed its respective contributions to customer emissions in a consistent, standardized manner and identified high-impact areas for improvement in the future. These efforts focused on assessing GHG emissions resulting from the use of our sold products and solutions (also known as “scope 3, category 11” emissions).</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43717727065086365</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Avoided emissions are the reduction in GHG emissions that occur because of the use of a product or solution. For both the product or solution and the reference scenario, we estimate life cycle GHG emissions.</evidence_text>
+      <page_number>23</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3898230195045471</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>74 MtCO₂e GHG emissions avoided by products sold in 2023 and using full life-time avoided emissions</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4233083128929138</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>Ambition to avoid 600 MtCO₂e by products sold from 2022 to 2030</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4353453516960144</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>As ABB is focusing its innovation efforts on increasing product lifetime and improving the circularity of its products and solutions, further data sets will become available, improving the quality of calculations and leading to improving the precision of the avoided emissions calculations.</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4580349624156952</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>To this end, we have set a target for at least 80 percent of our products and solutions to be covered by our Circularity Approach by 2030.</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.399273544549942</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>Based on our 2023 review of our scope 3 downstream emissions, some PA divisions began to work with customers to develop new business models that reduce their carbon footprints. Together, we will make system-level assessments of Tata’s manufacturing plants and production facilities, evaluating and co-developing short- and long-term options for energy efficiency, decarbonization and circularity.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37567222118377686</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>In 2023, we performed extensive life cycle assessments of our portfolio of robots, quantifying the up- and downstream scope 3 emissions associated with our products.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4220130443572998</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>Other actions aimed at reducing ABB’s scope 3 emissions include bringing increased volumes of low-carbon and recycled copper into our production cycles, while also committing to use more recycled steel.</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33804136514663696</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>Process Automation and Motion have also partnered with Swedish mining company Boliden to source certified low-carbon and recycled copper.</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30442872643470764</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>By circularity, we are referring to increasing the share of sustainable materials in our products and packaging, reducing waste, maximizing and enabling recyclability and reusability, and extending the lifetime of our products.</evidence_text>
+      <page_number>33</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4328598380088806</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>The ABB Circularity Approach is reshaping and improving our product portfolio by revealing the impact of our offerings through their complete life cycle.</evidence_text>
+      <page_number>33</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4376160502433777</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>Our second quantitative target is to send zero waste to landfill while reducing waste generation by 2030. ABB applies a rigorous approach to recycling and limiting waste generation in our operations and production processes.</evidence_text>
+      <page_number>33</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3406602442264557</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>Circularity was identified by the 2023 ABB double materiality assessment as one of our company’s 10 material topics. Our Circularity Approach encompasses our company-wide efforts to foster a circular economy.</evidence_text>
+      <page_number>34</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5078845024108887</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>50</evidence_index>
+      <evidence_text>Beginning with the design stage, we are committed to increasing the reusability and recyclability of our products and to making them more durable by means of our lifetime extension and modernization services.</evidence_text>
+      <page_number>34</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30174463987350464</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>Within our own operations, we avoid waste by making our processes more efficient, by increasing the use of sustainable materials in our products and packaging, and by expanding recycling activities at our sites.</evidence_text>
+      <page_number>34</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3713555335998535</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>By assessing the impact of our offerings through their complete life cycle, our product managers and relevant functions identify ways to improve circularity across our product portfolio.</evidence_text>
+      <page_number>34</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5204505324363708</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>This process encourages cooperation and partnerships with key stakeholders across industries and sectors on a wide range of activities – from recovering scrap from production to enabling take-back schemes in many markets.</evidence_text>
+      <page_number>34</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4110407829284668</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>Our Circularity Approach is managed by the ABB Circularity Working Group, which coordinates initiatives relating to circularity among our four business areas, clarifies and updates the Circularity Approach, defines circularity KPIs, and establishes the guidelines by which the KPIs are assessed.</evidence_text>
+      <page_number>34</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3986871838569641</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>55</evidence_index>
+      <evidence_text>In 2023, all four ABB business areas began assessing their products and setting baseline circularity scores for their portfolios.</evidence_text>
+      <page_number>34</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5175988674163818</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>At the end of 2023, 31 per cent of ABB’s products and solutions had been assessed.</evidence_text>
+      <page_number>34</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30059880018234253</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>In September 2023, we launched the updated ABB Product Development Gate Model, following a successful pilot phase. The model supports our new Group-wide requirement to consider circularity needs and expectations in the development of every new product. We also continue to review and modify existing product designs wherever practicable.</evidence_text>
+      <page_number>35</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37204283475875854</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>The Electrification Smart Buildings division expanded the implementation of mechanically recycled or bio-circular plastics to its wiring accessories portfolio of junction boxes, socket outlets and light switches. Overall, about 1,000 tons of fossil-fuel-derived raw materials per year have been progressively replaced with more sustainable alternatives.</evidence_text>
+      <page_number>35</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31232109665870667</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>63</evidence_index>
+      <evidence_text>A life cycle assessment carried out in 2021 indicated that robot refurbishment releases roughly 75 percent fewer GHG emissions than the manufacture of a new robot.</evidence_text>
+      <page_number>37</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30398499965667725</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>65</evidence_index>
+      <evidence_text>To reduce and, where possible, eliminate the use of hazardous materials in our operations, we rely on the ABB List of Prohibited and Restricted Substances. This list applies to every aspect of our operations, including procurement, product development, production processes, products, packaging materials, service activities and construction sites.</evidence_text>
+      <page_number>37</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.345062792301178</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>66</evidence_index>
+      <evidence_text>In 2023, ABB continued to track and report on its waste and water management processes. These include ABB’s water usage and the sustainable management of water, which is a scarce resource in many countries. It also includes recycling and the reduction of waste generation in our operations and production processes.</evidence_text>
+      <page_number>38</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34884512424468994</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>67</evidence_index>
+      <evidence_text>While ABB’s production processes consume relatively little water, we have prioritized the reuse and conservation of water and all other scarce material resources on a global basis.</evidence_text>
+      <page_number>38</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3534116744995117</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>68</evidence_index>
+      <evidence_text>Under ABB’s Sustainability Agenda, we have committed by 2030 to send zero waste to landfill while developing our capability to prevent waste generation.</evidence_text>
+      <page_number>38</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3367747664451599</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>69</evidence_index>
+      <evidence_text>This commitment applies to non-hazardous manufacturing waste that is disposed of via landfill or incineration without energy recovery. At the same time, our 2030 commitment to apply our Circularity Approach to more ABB products and solutions also impacts how we manage waste and water.</evidence_text>
+      <page_number>38</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4108331799507141</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>70</evidence_index>
+      <evidence_text>Our waste management standards require all ABB sites to continuously reduce the amount of waste generated, as well as to minimize waste at the source.</evidence_text>
+      <page_number>38</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.320509135723114</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>71</evidence_index>
+      <evidence_text>Our sites are presently at varying stages of implementing the procedures for segregating, reducing, reusing and recycling waste. Some are at the beginning of their journey while others have reached the end, such as our operations in Bangalore, which were externally certified in 2023 as “zero waste to landfill” by Intertek.</evidence_text>
+      <page_number>38</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3298148214817047</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>72</evidence_index>
+      <evidence_text>In a related field, we work with customers and suppliers to implement sustainable practices that address our complete value chain and the full life cycle of our products and solutions.</evidence_text>
+      <page_number>38</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3391818404197693</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>73</evidence_index>
+      <evidence_text>We have adopted a clear target for waste, which is to send zero waste to landfill by 2030.</evidence_text>
+      <page_number>39</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3231853246688843</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>77</evidence_index>
+      <evidence_text>ABB’s 2023 double materiality assessment identified responsible sourcing as one of ABB’s 10 material topics. This topic addresses the sustainable and responsible sourcing of materials, products and services.</evidence_text>
+      <page_number>73</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4760209321975708</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>78</evidence_index>
+      <evidence_text>To reflect our intensifying efforts to mitigate climate change, we also created a separate section entitled “Climate and environment” and expanded the list of potential environmental impacts to include topics of growing interest to our stakeholders, such as GHG emissions, circularity, biodiversity and deforestation.</evidence_text>
+      <page_number>73</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47549742460250854</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>79</evidence_index>
+      <evidence_text>Our Sustainable Supply Base Management (SSBM) program, which addresses sustainability topics and performance at each stage of the supplier life cycle, forms part of our “Beyond Audit” initiative. The SSBM program integrates sustainability principles comprehensively into ABB’s supplier selection and qualification processes.</evidence_text>
+      <page_number>73</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.319931298494339</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>80</evidence_index>
+      <evidence_text>Responsibly sourcing conflict minerals and other minerals of interest is part of our responsible sourcing commitment.</evidence_text>
+      <page_number>75</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3761010766029358</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>81</evidence_index>
+      <evidence_text>In addition to carefully tracking our sources for tantalum, tin, tungsten and gold, in 2023, we expanded our survey to cover the use of other minerals in ABB products. Using the Extended Minerals Reporting Template developed by the RMI, we identified pinch points and conducted due diligence on our cobalt supply chains.</evidence_text>
+      <page_number>75</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3890392780303955</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>83</evidence_index>
+      <evidence_text>This refers to ABB’s company-wide efforts to invest in the circular economy. We aim to cut waste, increase recyclability and reusability and make our products more durable. Additionally, we work closely with customers and suppliers to embed circularity across our value chain. Within our own operations, we strive to avoid waste by making our products and processes more efficient and maximizing the use of sustainable materials for packaging.</evidence_text>
+      <page_number>84</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4019075036048889</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>84</evidence_index>
+      <evidence_text>We can support economic growth by developing innovative and “retrofitted” products and services that promote the circular economy. We aim to help protect the environment by reducing waste through our products and services, which in turn lowers environmental impacts such as air and water pollution.</evidence_text>
+      <page_number>85</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3959690034389496</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>85</evidence_index>
+      <evidence_text>Our efforts to increase recyclability and reusability can reduce waste and conserve resources, while also reducing costs. Furthermore, by demonstrating our commitment to the circular economy, we can differentiate ourselves from competitors, positively impacting our business and brand reputation while opening up new opportunities for growth and innovation. When it comes to take-back systems, which are increasingly in demand from customers, there is a risk of missing out on a business opportunity because these offerings are not yet mature. Finally, being less dependent on scarce raw materials would improve the resilience of our supply chain.</evidence_text>
+      <page_number>85</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4833090305328369</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>86</evidence_index>
+      <evidence_text>Possible shortages of components and raw materials due to high dependency on few suppliers, supply chain shortages or inability to adapt or comply with changes in import regulations. Example of risk responses: • Development of alternative materials with the support of R&amp;D • Extensive activity to minimize single source components.</evidence_text>
+      <page_number>91</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3885350525379181</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>87</evidence_index>
+      <evidence_text>This refers to ABB’s water usage as well as its sustainable and proper management of water, which is a dwindling resource in many countries. Even though we use relatively little water in our production processes, proper water management as well as recycling and the reduction of waste generation in our own operations as well as during production processes are priorities for ABB. This also includes our efforts to reuse materials.</evidence_text>
+      <page_number>93</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32632654905319214</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>88</evidence_index>
+      <evidence_text>Proper (waste) water and waste management can minimize the impact of our operations on the environment. By managing water sustainably, we can contribute to protecting scarce resources, even though our production processes use relatively little water. Additionally, we can reduce or eliminate the pollution of soil, water and air as well as the amount of waste we send to landfill. By acting as a role model with regard to waste management, we can contribute to an improved circular economy and encourage stakeholders follow suit, thereby increasing our positive impact in our supply chain.</evidence_text>
+      <page_number>93</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4171637296676636</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>89</evidence_index>
+      <evidence_text>Sustainable water management and reuse as well as the recycling of waste can reduce costs for ABB. This helps to ensure business continuity and improves our reputation. If we did not engage in recycling, we would likely have higher manufacturing costs, which would negatively impact our business. Additionally, if water and waste are not managed properly, it could have a negative impact on our reputation and lead to fines.</evidence_text>
+      <page_number>93</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38866859674453735</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>91</evidence_index>
+      <evidence_text>We publish the weight of the four main material groups which make up the main share of our products’ weight. Other materials are omitted due to their insignificance in weight. The requirement to distinguish the materials into renewable/non-renewable was reviewed; as the ABB Circularity framework requires us to report data on material flows at a higher level, it was agreed not to integrate such a distinction into the framework, and we therefore report accordingly. In light of upcoming regulations with similar requirements, we will evaluate this decision again when needed and based on these requirements’ materiality to ABB.</evidence_text>
+      <page_number>108</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.48570626974105835</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>92</evidence_index>
+      <evidence_text>301-2 Recycled input materials used: a.Percentage of recycled input materials used to manufacture the organization's primary products and services. Information unavailable/incomplete. A review of this indicator for integration into the ABB Circularity framework has been conducted. As the ABB Circularity framework requires us to report data on material flows at a higher level, it was agreed not to integrate such a distinction into the framework, and we therefore report accordingly. In light of upcoming regulations with similar requirements, we will evaluate this decision again when needed and based on these requirements’ materiality to ABB.</evidence_text>
+      <page_number>109</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.48481887578964233</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>93</evidence_index>
+      <evidence_text>301-3 Reclaimed products and their packaging materials: a.Percentage of reclaimed products and their packaging materials for each product category. b.How the data for this disclosure have been collected. Information unavailable/incomplete. A review of this indicator for integration into the ABB Circularity framework has been conducted. As the ABB Circularity framework requires us to report data on material flows at a higher level, it was agreed not to integrate such a distinction into the framework, and we therefore report accordingly. In light of upcoming regulations with similar requirements, we will evaluate this decision again when needed and based on these requirements’ materiality to ABB.</evidence_text>
+      <page_number>109</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5051813125610352</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>94</evidence_index>
+      <evidence_text>The EU Taxonomy defines “environmentally sustainable” business activities, based on the six pre-defined environmental objectives1. 1 Climate change mitigation, climate change adaptation, sustainable use and protection of water and marine resources, transition to a circular economy, pollution prevention and control, and protection and restoration of biodiversity and ecosystem.</evidence_text>
+      <page_number>120</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3719719648361206</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>95</evidence_index>
+      <evidence_text>In addition, some of our activities are eligible under the environmental objective of transitioning to a circular economy.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45048096776008606</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>100</evidence_index>
+      <evidence_text>5.3 Preparation for re-use of end-of-life products and product components • Preparation for re-use of products and components at the end of life</evidence_text>
+      <page_number>125</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3472059965133667</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>102</evidence_index>
+      <evidence_text>To help preserve the Earth’s resources for future generations, ABB takes a company-wide approach to circularity.</evidence_text>
+      <page_number>126</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4167982041835785</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>103</evidence_index>
+      <evidence_text>We leverage the ABB Circularity Approach to meet the requirements of DNSH. By 2030, at least 80 percent of our products and solutions will be covered by our Circularity Approach and evaluated against a clear set of KPIs, corresponding to each stage of the product life cycle.</evidence_text>
+      <page_number>126</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4073891043663025</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>108</evidence_index>
+      <evidence_text>5.3 Preparation of re-use of end-of-life products and product components CE 5.3 &lt;0.5 0% N/EL N/EL N/EL N/EL EL N/EL N/A</evidence_text>
+      <page_number>135</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3479669988155365</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>118</evidence_index>
+      <evidence_text>By 2030, we aim to cover at least 80 percent of ABB’s portfolio of products and solutions with a Circularity Approach and send zero waste to landfill, while taking measures to prevent waste generation.</evidence_text>
+      <page_number>148</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40062594413757324</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>119</evidence_index>
+      <evidence_text>We track our scope 1, 2 and 3 emissions, as well as waste generation and water withdrawal, especially from water-stressed areas.</evidence_text>
+      <page_number>148</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4150424003601074</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>120</evidence_index>
+      <evidence_text>Hazardous Waste Management a.Amount of hazardous waste generated, percentage recycled Metric tons (t), Percentage (%) RT-EE-150a.1 5,321 metric tons; 40%</evidence_text>
+      <page_number>149</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31101930141448975</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>121</evidence_index>
+      <evidence_text>Hazardous Waste Management b.Number and aggregate quantity of reportable spills, quantity recovered Number, Kilogrammes (kg) RT-EE-150a.2 1 spill, 350 liters of oil, not recovered.</evidence_text>
+      <page_number>149</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30499979853630066</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>122</evidence_index>
+      <evidence_text>Product Lifecycle Management a.Percentage of products by revenue that contain IEC 62474 declarable substances Percentage (%) by revenue RT-EE-410a.1 As of 2023, we are unable to respond to this question. Please refer to the section “Circularity” in the Sustainability Report 2023.</evidence_text>
+      <page_number>149</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42726626992225647</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>123</evidence_index>
+      <evidence_text>Product Lifecycle Management b.Percentage of eligible products, by revenue, certified to an energy efficiency certification Percentage (%) by revenue RT-EE-410a.2 Only applicable to North America products. All ABB products are included in point c.</evidence_text>
+      <page_number>149</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32438015937805176</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>124</evidence_index>
+      <evidence_text>Materials sourcing a.Description of the management risks associated with the use of critical materials N/A RT-EE-440a.1 Please refer to the sections “Circularity” and “Responsible sourcing” in the Sustainability Report 2023.</evidence_text>
+      <page_number>149</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5909630060195923</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from resource use and circular economy-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>125</total_evidences>
+    <evidences_with_matches>74</evidences_with_matches>
+    <total_matches_found>74</total_matches_found>
+    <coverage_rate>0.592</coverage_rate>
+    <avg_matches_per_evidence>0.592</avg_matches_per_evidence>
+    <processing_time>18.221952199935913</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

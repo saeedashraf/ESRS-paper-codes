@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="CREDIT SUISSE GRP" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>sustainability-report-2024.pdf</file_name>
+  <processing_time>242.2779242992401</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>239.50896501541138</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>184.26492881774902</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

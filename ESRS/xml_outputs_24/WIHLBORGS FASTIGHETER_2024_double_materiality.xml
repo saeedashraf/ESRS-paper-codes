@@ -1,0 +1,942 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="WIHLBORGS FASTIGHETER" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>20250401-wihlborgs-publishes-annual-and-sustainability-report-2024-ca152877-617e-45ed-a8a5-18ba7e29d2ef.pdf</file_name>
+  <processing_time>206.57573699951172</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>196.82189202308655</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>52</total>
+      <processing_time>115.45202302932739</processing_time>
+      <evidence>
+        <text>Wihlborgs’ principal business is to own, manage and develop commercial properties in the Öresund region. Properties are managed in-house by employed property managers and property caretakers. The development of new and existing properties is managed by Wihlborgs’ project managers, but implemented by procured construction contractors. The upstream value chain mainly consists of local suppliers of various services required for the management and development of Wihlborgs’ properties. Construction contractors and property upkeep suppliers are also strategically important partners. Wihlborgs’ downstream value chain includes customers, who comprise some 2,000 companies and other organisations that are tenants in our approximately 300 properties.</text>
+        <page_number>135</page_number>
+      </evidence>
+      <evidence>
+        <text>Workplace controls have been implemented based on the higher expectation that we take responsibility in the value chain, which also requires that we have better insight into the entire value chain. The controls can also help ensure that competition is healthy and that fair terms and conditions are applied in the industry.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Reporting on Wihlborgs’ emissions covers the operations’ direct and indirect GHG emissions based on the Greenhouse Gas Protocol. Follow-up and reporting include Scope 1 emissions (direct emissions from operations), Scope 2 emissions (indirect emissions from purchased energy), and Scope 3 emissions (other indirect emissions in the value chain) that are assessed as relevant considering our operations.</text>
+        <page_number>143</page_number>
+      </evidence>
+      <evidence>
+        <text>The assessment has been analysed with respect to the value chain, which is why the value chain was mapped upstream and downstream. See the illustration on page 135.</text>
+        <page_number>136</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2021, Wihlborgs performed a climate risk and vulnerability assessment of all properties in order to identify the most significant physical climate risks and the properties that are most exposed to climate-related risks. In 2024, the climate risk assessment was updated with a climate scenario and the latest data from national authorities. The assessment has been followed up with detailed climate risk and vulnerability assessments of those properties assessed as having a higher climate-related risk.</text>
+        <page_number>138</page_number>
+      </evidence>
+      <evidence>
+        <text>The analysis demonstrates that there are both climate-related risks and opportunities present in these two different scenarios. The risks can, in line with the TCFD, be divided into transition risks – political, technological and regulatory risks as a result of society attempting to limit climate change – and physical climate risks such as floods, heat stress and other types of extreme weather.</text>
+        <page_number>155</page_number>
+      </evidence>
+      <evidence>
+        <text>Wihlborgs has chosen to group in the following overarching categories: • Financial risks – risks to the company’s financing and financial stability. • Operational risks – risks in project design and daily management of our properties. • Regulatory risks – risks related to lack of compliance with laws and regulations. • Strategic risks – risks linked to our operating environment and market developments.</text>
+        <page_number>84</page_number>
+      </evidence>
+      <evidence>
+        <text>The climate has changed and we are experiencing more frequent extreme weather events. For example, storms and torrential rain, higher temperatures and rising groundwater levels entail the risk of rising maintenance costs and increased cooling needs. In the long term, investments to adapt properties to a changing climate are also likely to increase. More extreme weather could also result in the need for more maintenance and repairs. Furthermore, there is a risk of new rules, taxes, customer behaviour and other changes in society as a result of physical climate change.</text>
+        <page_number>89</page_number>
+      </evidence>
+      <evidence>
+        <text>Transition risks, in the form of political decisions and technological innovations that compel society to reduce its climate impact, have been deemed to impact Wihlborgs. These could involve, for example, price hikes for building materials, energy and transportation due to political restrictions and taxes.</text>
+        <page_number>155</page_number>
+      </evidence>
+      <evidence>
+        <text>Political decisions such as changes in company taxation and tax legislation, and interpretations of that legislation, may either favourably or adversely impact Wihlborgs’ tax situation.</text>
+        <page_number>80</page_number>
+      </evidence>
+      <evidence>
+        <text>Regulatory risks – risks related to lack of compliance with laws and regulations.</text>
+        <page_number>84</page_number>
+      </evidence>
+      <evidence>
+        <text>Laws, regulations and other rules govern many aspects of Wihlborgs’ daily operations – from what and how we build to our management of the properties to reporting formats for the operations’ performance. Lack of compliance with these regulations could lead to economic sanctions and damage confidence in Wihlborgs.</text>
+        <page_number>87</page_number>
+      </evidence>
+      <evidence>
+        <text>Wihlborgs continuously monitors regulatory developments in different areas, including through participation in various forums and collaboration with industry associations and other business organisations. The tasks of the central support functions include monitoring new or updated laws and other regulations. Other methods for reducing risks comprise good internal control of essential processes and employees’ continuous skills development.</text>
+        <page_number>87</page_number>
+      </evidence>
+      <evidence>
+        <text>Wihlborgs’ financial strength is a crucial factor in terms of our continued growth and the company being an attractive investment. A strong financial position enables us to acquire properties and invest in new projects when the market situation feels right.</text>
+        <page_number>21</page_number>
+      </evidence>
+      <evidence>
+        <text>Project investments create value for Wihlborgs through potential profits and by providing the conditions for higher rental income over time. Wihlborgs will monitor market conditions in order to continuously invest in new projects that will yield healthy returns.</text>
+        <page_number>20</page_number>
+      </evidence>
+      <evidence>
+        <text>In addition, we see opportunities in terms of Wihlborgs’ conscious investment in the environmental certification of our property portfolio. Environmental certification efforts are future-proofing our properties, increasing knowledge and developing commitment in our own organisation. This is appreciated by tenants as well as financiers, which could potentially lead to higher rental income and market value moving forward.</text>
+        <page_number>155</page_number>
+      </evidence>
+      <evidence>
+        <text>Whether a topic is deemed material from a financial perspective, and thereby generates risks or opportunities for the company, is based on the (potential) impact of the sustainability matters on Wihlborgs’ financial position, financial performance, cash flow, access to finance or cost of capital. The likelihood of the risk/opportunity having a financial impact and the impact in the short, medium and long term is also included.</text>
+        <page_number>136</page_number>
+      </evidence>
+      <evidence>
+        <text>The market value is considered to correspond to the yield value that is normally calculated from five-year cash-flow forecasts by calculating the present value of projected annual net payments over the calculation period and the present value of the calculated market value at the end of the calculation period. The cost of capital, which comprises the total yield requirement for property investments, is derived from the relationships: Cost of capital = risk-free real interest rate + compensation for inflation + property risk or Cost of capital = investment yield + long-term trend for net operating income (changes in value).</text>
+        <page_number>82</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group’s equity increased SEK 765 million (decrease: 989) to SEK 23,156 million, giving an equity/assets ratio of 38.1 percent (39.0) at year end. Interest-bearing liabilities at year end totalled SEK 30,091 million (27,949), resulting in a loan-to-value ratio of 50.9 percent (50.0). The Group’s financial targets for the equity/assets ratio, interest coverage ratio and loan-to-value ratio were met at the end of 2024, but not the target for return on equity.</text>
+        <page_number>78</page_number>
+      </evidence>
+      <evidence>
+        <text>The market value is considered to correspond to the yield value that is normally calculated from five-year cash-flow forecasts by calculating the present value of projected annual net payments over the calculation period and the present value of the calculated market value at the end of the calculation period.</text>
+        <page_number>106</page_number>
+      </evidence>
+      <evidence>
+        <text>The risk assessment is based on available climate scenarios, data from national authorities and operational knowledge of the properties. Evaluating and implementing possible adaptation solutions is ongoing. With these factors in mind, we consider all of Wihlborgs’ existing and newly built properties to be aligned with the DNSH criteria for CCM 7.4–7.7.</text>
+        <page_number>138</page_number>
+      </evidence>
+      <evidence>
+        <text>In cases where it is considered justified in view of long-term leases, longer estimate periods are used. In some cases, a lower cost of capital is applied when calculating the present value of the annual net payments for properties where tenants are dominated by public-sector tenants with longer leases.</text>
+        <page_number>82</page_number>
+      </evidence>
+      <evidence>
+        <text>Over the calculation period, the CPI for Sweden was assessed to be 1.0 percent in 2025, and thereafter to follow Riksbanken’s (the Swedish Central Bank) long-term target of 2 percent. Inflation in Denmark is estimated at 2 percent.</text>
+        <page_number>83</page_number>
+      </evidence>
+      <evidence>
+        <text>The climate scenario for the entire portfolio was updated during the year. It shows which properties are exposed to a higher climate-related risk. A more in-depth analysis of these properties will be conducted to identify climate change adaptation measures that could possibly be implemented to lower the risk. Planning and work in this area has begun to adapt more properties for climate change by lowering the risk of water-related damage.</text>
+        <page_number>89</page_number>
+      </evidence>
+      <evidence>
+        <text>The property values are affected by the assumed market parameters that are applied. By varying a number of parameters, a measure of the sensitivity of the valuation is obtained. For example, lowering the investment yield requirement by 0.5 percentage points results in an increase of 7.1 percent in the yield value for the developed properties in Sweden. A corresponding increase results in a reduction of 6.6 percent in the yield value. For respective sensitivity analyses for Sweden and Denmark, see the tables below.</text>
+        <page_number>83</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, changes in value for Wihlborgs totalled an increase of SEK 585 million (decrease: 1,212). All properties had been externally valued at year end. During the year, the yield requirement when calculating the residual value has decreased 0.01 percentage points in Sweden and 0.16 percentage points in Denmark. The inflation assumption for 2025 is 1 percent in Sweden and thereafter to 2 percent. In Denmark, 2 percent is assumed. Positive net lettings and project completions have positively impacted, while maintenance investments and certain relocation risks have impacted negatively. The table below shows Wihlborgs’ earnings and financial position if the property value were to change +/-5–10 percent.</text>
+        <page_number>88</page_number>
+      </evidence>
+      <evidence>
+        <text>Careful work in choosing the right materials with a low climate footprint and close collaboration with everyone involved in the project has resulted in emissions of 201 kg CO2 equivalents per square metre compared with the Swedish National Board of Housing, Building and Planning’s proposed limit value of 385 kg.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, SEK 2,204 million (1,862) was invested in redevelopment, extensions and new builds. For a more detailed description of project activities, see pages 68–75.</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>The emissions intensity within these scopes has also decreased markedly, amounting to 1.02 CO2e/m2 NFA compared with 1.28 kg the previous year.</text>
+        <page_number>143</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions from refrigerants decreased 17 percent compared with 2023. Active efforts are ongoing to replace conventional refrigerants with the natural refrigerant propane, which has a significantly lower impact on the greenhouse effect. The potential emissions reduction with the switch from conventional refrigerants in 2024 is 386 tonnes of CO2e (436).</text>
+        <page_number>143</page_number>
+      </evidence>
+      <evidence>
+        <text>Wihlborgs’ Sustainability Manager is responsible for managing by objectives (MBO), coordinating and following up climate change adaptation together with Group Management, ESG controllers, property directors, project managers and operation managers by region. Wihlborgs’ Group Management, property directors, purchasing managers and project managers are responsible for realising actions to proactively implement climate change adaptations in their properties or projects.</text>
+        <page_number>144</page_number>
+      </evidence>
+      <evidence>
+        <text>Wihlborgs’ corporate culture stresses the importance of honesty in our core values and the importance of clear business conduct guidelines is regularly showcased at internal gatherings. All new employees are trained in business conduct with a foundation in Wihlborgs’ ethical guidelines.</text>
+        <page_number>87</page_number>
+      </evidence>
+      <evidence>
+        <text>We have ethical guidelines and a Code of Conduct that apply for employees and Board members. There is also a Code of Conduct for suppliers and contractors.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Customers: Productivity, contentment and security, Energy efficiency and sustainable choices</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>Employees: Jobs, Stimulating workplace, Equal opportunities</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>Suppliers: Jobs and revenue, Development via set requirements</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>Cities and regions: Establishment of businesses, Local/regional jobs, Vibrant cities, city districts and street level, Entrepreneurship and innovation, Meaningful leisure activities for youth</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>Wihlborgs’ financial strength is a crucial factor in terms of our continued growth and the company being an attractive investment. A strong financial position enables us to acquire properties and invest in new projects when the market situation feels right. It also means we are well-equipped to tackle various challenges and changes relating to economic conditions and demand. We have four overall financial targets that are continuously monitored. We fulfilled most of our financial targets in 2024.</text>
+        <page_number>21</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, Wihlborgs signed its first sustainability-linked loan with Handelsbanken, where the financial cost depends on the outcome of three ESG-related key performance indicators (KPIs), which are directly linked to reduced climate impact.</text>
+        <page_number>36</page_number>
+      </evidence>
+      <evidence>
+        <text>The following tables compile the results of this year’s risk analysis. The risks are described and graded based on their assessed impact on operations and the likelihood of the risk incurring (scale 1–5, where 5 entails a significant impact/high likelihood). Based on this analysis, risks are prioritised for monitoring and where actions could be needed (given using a scale of Low – Medium – High in the table, where high priority risks are given most focus and followed up more often by management during the year).</text>
+        <page_number>84</page_number>
+      </evidence>
+      <evidence>
+        <text>Wihlborgs has set several targets that aim to reduce our energy consumption and climate impact. • By 2025, total energy consumption in our properties to be not more than 85 kWh/m2 Atemp, per year • By 2030, total energy consumption in our properties to be not more than 75 kWh/m2 Atemp, per year • By 2025, the output of our own solar power systems should reach a total of 10 MWp • By 2025, all energy performance certificates should be in the range of A–E</text>
+        <page_number>145</page_number>
+      </evidence>
+      <evidence>
+        <text>Wihlborgs’ consolidated accounts are prepared in accordance with International Financial Reporting Standards (IFRS) and report the properties at fair value, that is, at their market value.</text>
+        <page_number>82</page_number>
+      </evidence>
+      <evidence>
+        <text>The consolidated accounts have been prepared in accordance with the International Financial Reporting Standards (IFRS) issued by the International Accounting Standards Board (IASB), as well as interpretations issued by the IFRS Interpretations Committee (IFRIC) as endorsed by the European Union.</text>
+        <page_number>98</page_number>
+      </evidence>
+      <evidence>
+        <text>IFRS 18, “Presentation and Disclosure in Financial Statements” (effective for fiscal years beginning January 1, 2027, or later). IFRS 18 will replace IAS 1 Presentation of financial statements, introducing new requirements to improve comparability in income reporting for similar companies, providing users with more relevant information and transparency. While it won’t affect the accounting or valuation of items in financial reports, its impact on presentation and disclosures, particularly regarding income statement groupings and management-defined performance measures, could be significant. Management will evaluate the consequences of applying the new standard to group reporting in 2025.</text>
+        <page_number>98</page_number>
+      </evidence>
+      <evidence>
+        <text>The sustainability report also discloses information about climate-related risks in line with the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD) on pages 154–155.</text>
+        <page_number>134</page_number>
+      </evidence>
+      <evidence>
+        <text>The information in the Sustainability Report has been the subject of a limited assurance engagement by Wihlborgs’ auditors elected by the Annual General Meeting. Their statement is found on page 159.</text>
+        <page_number>134</page_number>
+      </evidence>
+      <evidence>
+        <text>The preparation of financial statements in accordance with IFRS requires that the management and Board make judgements and assumptions that affect the amounts recognised for assets, liabilities, income and expenses, as well as other information disclosed. These judgements are based on experience and the various assumptions that are considered reasonable by the management and the Board in view of the prevailing circumstances. Actual outcomes may differ from these judgements if other assumptions are made or if the conditions change.</text>
+        <page_number>98</page_number>
+      </evidence>
+      <evidence>
+        <text>The valuations are based on data including quality-assured contract and property-related information from Wihlborgs, data obtained from public sources and relevant market information. All developed properties were inspected in the 2022–2024 period.</text>
+        <page_number>82</page_number>
+      </evidence>
+      <evidence>
+        <text>For all transactions, calculations are made of the estimated cost and the yield. These calculations are subject to approval via set internal procedures. Property transaction risks are limited through a well-established due diligence process, which is driven by competent and experienced personnel with the support of external expertise.</text>
+        <page_number>87</page_number>
+      </evidence>
+      <evidence>
+        <text>Wihlborgs works continuously to ensure that we have a high security levels in the various IS/IT systems, where both the technical and human perspectives are important. In 2023, we added an external SOC service to help us continuously analyse risks and to implement necessary actions, while constantly monitoring our IT environment to stop and manage activities that could affect our business.</text>
+        <page_number>87</page_number>
+      </evidence>
+      <evidence>
+        <text>We prevent unethical behaviour and undue influence through, for example, recurring training initiatives, systematic procurement processes and internal authorisation rules.</text>
+        <page_number>153</page_number>
+      </evidence>
+      <evidence>
+        <text>All stakeholders must be able to safely and easily report any suspicions they may have of a breach of our Code of Conduct or other irregularities in our operations. We encourage dialogue and prefer that the relevant individuals at Wihlborgs are contacted to start with. If this is not possible, a whistle-blower function managed by an external party is available via the Wihlborgs intranet and website. The whistle-blower function can be used by employees and people outside the company, and the whistle-blower can choose to remain anonymous.</text>
+        <page_number>153</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>Workplace controls have been implemented based on the higher expectation that we take responsibility in the value chain, which also requires that we have better insight into the entire value chain. The controls can also help ensure that competition is healthy and that fair terms and conditions are applied in the industry.</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35560083389282227</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35560083389282227</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35560083389282227</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>Reporting on Wihlborgs’ emissions covers the operations’ direct and indirect GHG emissions based on the Greenhouse Gas Protocol. Follow-up and reporting include Scope 1 emissions (direct emissions from operations), Scope 2 emissions (indirect emissions from purchased energy), and Scope 3 emissions (other indirect emissions in the value chain) that are assessed as relevant considering our operations.</evidence_text>
+        <page_number>143</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3049452602863312</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>The assessment has been analysed with respect to the value chain, which is why the value chain was mapped upstream and downstream. See the illustration on page 135.</evidence_text>
+        <page_number>136</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.45670583844184875</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4094616174697876</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4094616174697876</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>In 2021, Wihlborgs performed a climate risk and vulnerability assessment of all properties in order to identify the most significant physical climate risks and the properties that are most exposed to climate-related risks. In 2024, the climate risk assessment was updated with a climate scenario and the latest data from national authorities. The assessment has been followed up with detailed climate risk and vulnerability assessments of those properties assessed as having a higher climate-related risk.</evidence_text>
+        <page_number>138</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4263942241668701</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3886986970901489</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3886986970901489</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>The analysis demonstrates that there are both climate-related risks and opportunities present in these two different scenarios. The risks can, in line with the TCFD, be divided into transition risks – political, technological and regulatory risks as a result of society attempting to limit climate change – and physical climate risks such as floods, heat stress and other types of extreme weather.</evidence_text>
+        <page_number>155</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5400479435920715</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5400479435920715</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5400479435920715</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>Wihlborgs has chosen to group in the following overarching categories: • Financial risks – risks to the company’s financing and financial stability. • Operational risks – risks in project design and daily management of our properties. • Regulatory risks – risks related to lack of compliance with laws and regulations. • Strategic risks – risks linked to our operating environment and market developments.</evidence_text>
+        <page_number>84</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43945109844207764</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.43945109844207764</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.43945109844207764</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>The climate has changed and we are experiencing more frequent extreme weather events. For example, storms and torrential rain, higher temperatures and rising groundwater levels entail the risk of rising maintenance costs and increased cooling needs. In the long term, investments to adapt properties to a changing climate are also likely to increase. More extreme weather could also result in the need for more maintenance and repairs. Furthermore, there is a risk of new rules, taxes, customer behaviour and other changes in society as a result of physical climate change.</evidence_text>
+        <page_number>89</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34991002082824707</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34991002082824707</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34991002082824707</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>Transition risks, in the form of political decisions and technological innovations that compel society to reduce its climate impact, have been deemed to impact Wihlborgs. These could involve, for example, price hikes for building materials, energy and transportation due to political restrictions and taxes.</evidence_text>
+        <page_number>155</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.47637704014778137</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.47637704014778137</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.47637704014778137</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>Political decisions such as changes in company taxation and tax legislation, and interpretations of that legislation, may either favourably or adversely impact Wihlborgs’ tax situation.</evidence_text>
+        <page_number>80</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3495383858680725</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3495383858680725</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3495383858680725</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>Regulatory risks – risks related to lack of compliance with laws and regulations.</evidence_text>
+        <page_number>84</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36235570907592773</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36235570907592773</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36235570907592773</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>Laws, regulations and other rules govern many aspects of Wihlborgs’ daily operations – from what and how we build to our management of the properties to reporting formats for the operations’ performance. Lack of compliance with these regulations could lead to economic sanctions and damage confidence in Wihlborgs.</evidence_text>
+        <page_number>87</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3016553819179535</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3016553819179535</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3016553819179535</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>Wihlborgs continuously monitors regulatory developments in different areas, including through participation in various forums and collaboration with industry associations and other business organisations. The tasks of the central support functions include monitoring new or updated laws and other regulations. Other methods for reducing risks comprise good internal control of essential processes and employees’ continuous skills development.</evidence_text>
+        <page_number>87</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3384081721305847</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3384081721305847</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3384081721305847</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>In addition, we see opportunities in terms of Wihlborgs’ conscious investment in the environmental certification of our property portfolio. Environmental certification efforts are future-proofing our properties, increasing knowledge and developing commitment in our own organisation. This is appreciated by tenants as well as financiers, which could potentially lead to higher rental income and market value moving forward.</evidence_text>
+        <page_number>155</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32659977674484253</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32659977674484253</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32659977674484253</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>Whether a topic is deemed material from a financial perspective, and thereby generates risks or opportunities for the company, is based on the (potential) impact of the sustainability matters on Wihlborgs’ financial position, financial performance, cash flow, access to finance or cost of capital. The likelihood of the risk/opportunity having a financial impact and the impact in the short, medium and long term is also included.</evidence_text>
+        <page_number>136</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5729162693023682</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5729162693023682</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5729162693023682</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>The risk assessment is based on available climate scenarios, data from national authorities and operational knowledge of the properties. Evaluating and implementing possible adaptation solutions is ongoing. With these factors in mind, we consider all of Wihlborgs’ existing and newly built properties to be aligned with the DNSH criteria for CCM 7.4–7.7.</evidence_text>
+        <page_number>138</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4282093644142151</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38037848472595215</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38037848472595215</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>The climate scenario for the entire portfolio was updated during the year. It shows which properties are exposed to a higher climate-related risk. A more in-depth analysis of these properties will be conducted to identify climate change adaptation measures that could possibly be implemented to lower the risk. Planning and work in this area has begun to adapt more properties for climate change by lowering the risk of water-related damage.</evidence_text>
+        <page_number>89</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4383006691932678</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4264654517173767</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4264654517173767</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>Careful work in choosing the right materials with a low climate footprint and close collaboration with everyone involved in the project has resulted in emissions of 201 kg CO2 equivalents per square metre compared with the Swedish National Board of Housing, Building and Planning’s proposed limit value of 385 kg.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31584906578063965</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>Wihlborgs’ Sustainability Manager is responsible for managing by objectives (MBO), coordinating and following up climate change adaptation together with Group Management, ESG controllers, property directors, project managers and operation managers by region. Wihlborgs’ Group Management, property directors, purchasing managers and project managers are responsible for realising actions to proactively implement climate change adaptations in their properties or projects.</evidence_text>
+        <page_number>144</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3539176881313324</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3539176881313324</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3539176881313324</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>Customers: Productivity, contentment and security, Energy efficiency and sustainable choices</evidence_text>
+        <page_number>18</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36964553594589233</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36964553594589233</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36964553594589233</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>Suppliers: Jobs and revenue, Development via set requirements</evidence_text>
+        <page_number>18</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34646767377853394</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3448736071586609</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3448736071586609</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>The following tables compile the results of this year’s risk analysis. The risks are described and graded based on their assessed impact on operations and the likelihood of the risk incurring (scale 1–5, where 5 entails a significant impact/high likelihood). Based on this analysis, risks are prioritised for monitoring and where actions could be needed (given using a scale of Low – Medium – High in the table, where high priority risks are given most focus and followed up more often by management during the year).</evidence_text>
+        <page_number>84</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.48956298828125</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4738030433654785</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4738030433654785</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>The sustainability report also discloses information about climate-related risks in line with the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD) on pages 154–155.</evidence_text>
+        <page_number>134</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3994474411010742</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37895846366882324</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37895846366882324</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>46</evidence_index>
+        <evidence_text>The preparation of financial statements in accordance with IFRS requires that the management and Board make judgements and assumptions that affect the amounts recognised for assets, liabilities, income and expenses, as well as other information disclosed. These judgements are based on experience and the various assumptions that are considered reasonable by the management and the Board in view of the prevailing circumstances. Actual outcomes may differ from these judgements if other assumptions are made or if the conditions change.</evidence_text>
+        <page_number>98</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32456648349761963</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32456648349761963</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32456648349761963</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>For all transactions, calculations are made of the estimated cost and the yield. These calculations are subject to approval via set internal procedures. Property transaction risks are limited through a well-established due diligence process, which is driven by competent and experienced personnel with the support of external expertise.</evidence_text>
+        <page_number>87</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.348524272441864</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>52</total_evidences>
+      <evidences_with_matches>24</evidences_with_matches>
+      <total_matches_found>66</total_matches_found>
+      <coverage_rate>0.46153846153846156</coverage_rate>
+      <avg_matches_per_evidence>1.2692307692307692</avg_matches_per_evidence>
+      <processing_time>7.829994440078735</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

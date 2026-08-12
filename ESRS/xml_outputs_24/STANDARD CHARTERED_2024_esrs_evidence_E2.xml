@@ -1,0 +1,993 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="STANDARD CHARTERED" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>environmental-reporting-criteria-2024.pdf</file_name>
+  <processing_time>49.601380348205566</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>97</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>This document sets out the principles and methodology used to report the greenhouse gas (GHG) emissions of Standard Chartered PLC and its subsidiaries (the Group) within the Group's Annual Report (Reporting Criteria).</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>This document excludes the Group's methodology used to calculate and report the Group's Scope 3 – Category 15 Financed and Facilitated emissions.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Our reporting methodology is based upon the WRI &amp; WBCSD Greenhouse Gas Protocol (GHG Protocol) Corporate Accounting and Reporting Standard (revised edition) and the Corporate Value Chain (Scope 3) Accounting and Reporting Standard¹.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We report on all emission sources required under the Companies Act 2006 (Strategic Report and Directors' Reports) Regulations, using the International Energy Agency's (IEA) GHG conversion factors and the Department for Energy Security and Net Zero (DESNZ) conversion factors.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions are reported in metric tonnes of carbon dioxide equivalent (tCO2e)2.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Reported information is relevant to both external and internal stakeholders.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>All known material sources of greenhouse gas (GHG) emissions within the Group's boundary, based on the GHG Protocol, are reported and accounted for.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Any exclusions are disclosed and justified.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Should industry standards evolve and additional sources of GHG emissions be identified in the future, we will refine our methodology accordingly.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>A consistent methodology is used to calculate GHG emissions across our reporting period and between separate years³.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Significant changes to the Reporting Criteria are clearly documented.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>All relevant decisions and assumptions made in the course of reporting are clearly disclosed.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Sources of data are identified.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Reported GHG emissions are as close to the actual total as reasonably practicable.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Despite our best efforts, supply chain emissions calculations are evolving and remain heavily dependent on supplier-provided information.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>As part of our continuous improvement process, we continue to work with our suppliers on data quality and our own internal stakeholders to continually improve and enhance our GHG emissions reporting accuracy.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>As underlying data evolves, we will refine our methodology to improve accuracy and align to evolving industry standards.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>A tonne of carbon dioxide equivalent means one metric tonne of carbon dioxide or an amount of any other greenhouse gas with an equivalent global warming potential (calculated consistently with international carbon reporting practice).</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>GHGs include those listed by Kyoto Protocol: carbon dioxide (CO₂); methane (CH4); nitrous oxide (N₂O); hydrofluorocarbons (HFCs); perfluorocarbons (PFCs) and sulphur hexafluoride (SF).</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Table 2: Our emissions reporting periods</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 and 2 emissions reporting period: 1 October - 30 September</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 - category 5, 7 and 13 emissions reporting period: 1 October - 30 September</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 - category 1, 2, 4, 64 and 15 emissions reporting period: 1 January – 31 December</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>For Scope 3 upstream supplier5 emissions estimations we follow the full calendar year reporting cycle based on supplier spend given the data points used for calculations (i.e., supplier emission reports, etc.).</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>It is noted that there is a one-year lag on data obtained for supplier emissions.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>This is a result of necessary time taken for our suppliers to calculate and report their own carbon emission information.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>For Scope 3 financed emissions there is a one-to two-year lag on data used.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>The Group has set its inventory boundary using the control approach.6</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>The Group defines control by the operational criterion; requiring emissions to be reported from sources where the Group has full authority to introduce and implement its own operating policies.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions arising from the operation of assets in which the Group owns an interest but has no control are excluded.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>We refine our data collection and reporting methods (including our reporting boundaries) where necessary to improve data accuracy and transparency.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>The Group defines and aims to achieve net zero in line with the International Organization for Standardization's (ISO) International Workshop Agreement (IWA) 42 as a condition in which human-caused residual greenhouse gas emissions are balanced by human-led removals over a specified period and within specified boundaries whereby residual emissions are those greenhouse gas emissions that remain after taking all possible actions to implement emissions reductions.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions are categorised as arising from both direct and indirect sources, in line with the categories set out in ISO 16064-1.7</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>These are equivalent to the emission sources legally required to be reported by listed companies in the UK from 2013.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>In accordance with the GHG Protocol, emission sources are classified as Scope 1, Scope 2 and Scope 3.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 emissions arise from the consumption of energy from direct sources, during the use of properties occupied by the Group.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>On-site combustion of fuels including diesel, liquefied petroleum gas (LPG) and natural gas, is recorded using meters, or where metering is not available, collated from fuel vendor's invoices.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>We have extended our reporting boundary to include our leased vehicle fleet emissions in 2024, and fugitive emissions since 2023.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 emissions arise from the consumption of indirect sources of energy, during the use of property occupied by the Group.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy generated off-site in the form of purchased electricity, heat, steam or cooling is collected as kilowatt hours (kWh) consumed using meters or where metering is not available, collated from vendor's invoices.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>These are multiplied by the appropriate emissions factor of the relevant country to calculate carbon dioxide equivalent emissions.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 emissions occur in the value chain of the Group, including both upstream and downstream emissions but are from sources not controlled by the Group.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>These include emissions from Purchased goods and services, Capital goods, Upstream transportation and distribution, Waste generated in operations, Business travel, Employee commuting, Downstream leased assets, and Investing and financing.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Reported ratios for GHG emissions currently include ‘Total Scope 1, Scope 2 tonnes CO2e/$million operating income.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste generated in operations: This includes emissions from third-party disposal and treatment of waste that is generated in the Group's owned or controlled operations during the year.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>To calculate the emissions associated with the disposal of waste, we have measured the volume of general waste generated by the Group in kilograms and multiplied this by the UK Government DESNZ emissions factor for landfill waste.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste produced and disposed of by either landfill or recycling has been measured on a sample of sites across the regions in which the Group operates, and results have been extrapolated to the rest of the Group.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>When calculating the emissions produced from the disposal of waste created from our operations, we were not able to source data from all of our facilities.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Due to this the reported emissions from waste disposal were calculated by extrapolating the average waste per facility from measured facilities to those where no data was available.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>We obtained independent limited assurance on the Group's Scope 1 and 2 GHG emissions and Scope 3 data centres GHG Emissions by Global Documentation Ltd.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>We also obtained independent verification of the Group's Scope 3 emissions associated with business travel (air travel) from EcoAct.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>These verifications were conducted in accordance with the ISO 14064-3 Greenhouse gases standard and are also available at sc.com/sustainabilitylibrary.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>GHG conversion factors provided by DESNZ are used to convert direct and indirect energy data to tCO2e.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions from direct sources (i.e., fuel combusted on-site) are calculated using a single set of fuel conversion factors in tCO2e terms.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Factors are specific to the year of reporting and are universal rather than country specific.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions from indirect sources (i.e., grid electricity) are calculated using country specific conversion factors, wherever published by the IEA.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>A zero-carbon conversion factor is applied to renewable energy generated from on-site sources under the operational control of the Group.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>To reduce our Scope 1 and Scope 2 GHG emissions the Group uses (in order of preference) clean power purchase agreements, renewable power from utility companies and Energy Attribute Certificates (EACs).13</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>We have purchased and retired carbon credits to mitigate our residual operational Scope 1 and 2 emissions for 2024 and Scope 3 emissions associated with air travel and outsourced on-premise data centres.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Purchase of electricity from off-site renewable sources is only considered zero carbon if an abatement instrument from those sources is “retired” by the Group, or where we have a robust audit trail to demonstrate carbon emissions savings have not been double counted by any other organisation, compliance or voluntary system.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>The Group's reporting is based on the yearly-specific conversion factors published by the IEA.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>For business travel we use the UK Governments DESNZ factors.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>For Scope 3 upstream supplier emissions we use a hybrid methodology, using either vendor-specific data or spend-based emissions factors.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>This methodology aligns to the requirements of GHG Protocol, the most widely adopted standard used by corporations for the calculation of GHG emissions.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Spend based emissions factors, on a CO2e/USD basis, have been applied across suppliers for transactions dated in 2023.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>These emissions factors are derived from the Comprehensive Environmental Data Archive (CEDA), an environmentally extended input-output (EEIO) database published by Watershed.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Table 3: Emission factors and their source</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Natural Gas Factor: 2.04542 kg CO₂e / m3 Reference: DESNZ - UK Government GHG conversion factors for company reporting 15</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Liquefied Petroleum Gas Factor: 1.55713 kg CO₂e / litre Reference: DESNZ - UK Government GHG conversion factors for company reporting 15</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Diesel Fuel Oil Factor: 2.51279 kg CO2e / litre Reference: DESNZ - UK Government GHG conversion factors for company reporting 15</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Purchased Electricity (UK) Factor: 0.1967 kg CO₂e / kWh Reference: IEA Emissions Factors 2024 edition</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Purchased Electricity (non-UK) Factor: Varies by country (kg CO2 / kWh) Reference: IEA Emissions Factors 2024 edition</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>SHORTCOACH Factor: 0.18287 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>SHORTECONOMY Factor: 0.18287 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>SHORTPREMIUM ECONOMY Factor: 0.18287 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>SHORTBUSINESS Factor: 0.2743 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>SHORTFIRST Factor: 0.2743 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>MEDIUMCOACH Factor: 0.13464 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>MEDIUMECONOMY Factor: 0.13464 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>MEDIUMPREMIUM ECONOMY Factor: 0.21542 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>MEDIUMBUSINESS Factor: 0.39044 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>MEDIUMFIRST Factor: 0.53854 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>LONGCOACH Factor: 0.13464 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>LONGECONOMY Factor: 0.13464 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>LONGPREMIUM ECONOMY Factor: 0.21542 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>LONGBUSINESS Factor: 0.39044 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>LONGFIRST Factor: 0.53854 kg CO2e/passenger.km</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste disposal – commercial and industrial waste Landfill Factor: 520.33420 kg CO₂e Reference: DESNZ - UK Government GHG conversion factors for company reporting 17</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Employee commuting Train/underground Factor: 0.03546 kg CO₂e / passenger.km</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Car (Driver) Factor: 0.1645 kg CO₂e / km</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Walk Factor: 0 kg CO₂e / km</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Cycle Factor: 0 kg CO₂e / km</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Bus Factor: 0.10846 kg CO₂e / km</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Hybrid Car (Driver) Factor: 0.12607 kg CO₂e / passenger.km</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Electric Car (Driver) Factor: 0.04745 kg CO₂e / km</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Car (Passenger Factor: 0 kg CO₂e / km</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Motorcycle Factor: 0.11367 kg CO₂e / km</text>
+      <page_number>10</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>This document sets out the principles and methodology used to report the greenhouse gas (GHG) emissions of Standard Chartered PLC and its subsidiaries (the Group) within the Group's Annual Report (Reporting Criteria).</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38180801272392273</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>This document excludes the Group's methodology used to calculate and report the Group's Scope 3 – Category 15 Financed and Facilitated emissions.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40476885437965393</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Our reporting methodology is based upon the WRI &amp; WBCSD Greenhouse Gas Protocol (GHG Protocol) Corporate Accounting and Reporting Standard (revised edition) and the Corporate Value Chain (Scope 3) Accounting and Reporting Standard¹.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3143491744995117</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>We report on all emission sources required under the Companies Act 2006 (Strategic Report and Directors' Reports) Regulations, using the International Energy Agency's (IEA) GHG conversion factors and the Department for Energy Security and Net Zero (DESNZ) conversion factors.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33348459005355835</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Reported information is relevant to both external and internal stakeholders.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33913758397102356</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>All known material sources of greenhouse gas (GHG) emissions within the Group's boundary, based on the GHG Protocol, are reported and accounted for.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3507901728153229</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>Any exclusions are disclosed and justified.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3176104426383972</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>Significant changes to the Reporting Criteria are clearly documented.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3958961069583893</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>All relevant decisions and assumptions made in the course of reporting are clearly disclosed.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39949387311935425</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Table 2: Our emissions reporting periods</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3357492685317993</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>Scope 1 and 2 emissions reporting period: 1 October - 30 September</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35178282856941223</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>Scope 3 - category 5, 7 and 13 emissions reporting period: 1 October - 30 September</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4021403193473816</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>Scope 3 - category 1, 2, 4, 64 and 15 emissions reporting period: 1 January – 31 December</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.397591769695282</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>For Scope 3 upstream supplier5 emissions estimations we follow the full calendar year reporting cycle based on supplier spend given the data points used for calculations (i.e., supplier emission reports, etc.).</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31557410955429077</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>26</evidence_index>
+      <evidence_text>For Scope 3 financed emissions there is a one-to two-year lag on data used.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3185121715068817</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>The Group defines control by the operational criterion; requiring emissions to be reported from sources where the Group has full authority to introduce and implement its own operating policies.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3277067244052887</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>Emissions arising from the operation of assets in which the Group owns an interest but has no control are excluded.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38813042640686035</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>The Group defines and aims to achieve net zero in line with the International Organization for Standardization's (ISO) International Workshop Agreement (IWA) 42 as a condition in which human-caused residual greenhouse gas emissions are balanced by human-led removals over a specified period and within specified boundaries whereby residual emissions are those greenhouse gas emissions that remain after taking all possible actions to implement emissions reductions.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31778350472450256</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>Emissions are categorised as arising from both direct and indirect sources, in line with the categories set out in ISO 16064-1.7</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3816913068294525</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>These are equivalent to the emission sources legally required to be reported by listed companies in the UK from 2013.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37848442792892456</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>Scope 1 emissions arise from the consumption of energy from direct sources, during the use of properties occupied by the Group.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.338417649269104</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Scope 2 emissions arise from the consumption of indirect sources of energy, during the use of property occupied by the Group.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33679962158203125</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>Scope 3 emissions occur in the value chain of the Group, including both upstream and downstream emissions but are from sources not controlled by the Group.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3732343316078186</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>These include emissions from Purchased goods and services, Capital goods, Upstream transportation and distribution, Waste generated in operations, Business travel, Employee commuting, Downstream leased assets, and Investing and financing.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3997300863265991</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>Reported ratios for GHG emissions currently include ‘Total Scope 1, Scope 2 tonnes CO2e/$million operating income.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3326547145843506</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>Waste generated in operations: This includes emissions from third-party disposal and treatment of waste that is generated in the Group's owned or controlled operations during the year.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40791985392570496</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>To calculate the emissions associated with the disposal of waste, we have measured the volume of general waste generated by the Group in kilograms and multiplied this by the UK Government DESNZ emissions factor for landfill waste.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3312394618988037</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>Waste produced and disposed of by either landfill or recycling has been measured on a sample of sites across the regions in which the Group operates, and results have been extrapolated to the rest of the Group.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.387740820646286</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>When calculating the emissions produced from the disposal of waste created from our operations, we were not able to source data from all of our facilities.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33385008573532104</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>Due to this the reported emissions from waste disposal were calculated by extrapolating the average waste per facility from measured facilities to those where no data was available.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31079918146133423</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>We obtained independent limited assurance on the Group's Scope 1 and 2 GHG emissions and Scope 3 data centres GHG Emissions by Global Documentation Ltd.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34164759516716003</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>These verifications were conducted in accordance with the ISO 14064-3 Greenhouse gases standard and are also available at sc.com/sustainabilitylibrary.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3386094570159912</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>To reduce our Scope 1 and Scope 2 GHG emissions the Group uses (in order of preference) clean power purchase agreements, renewable power from utility companies and Energy Attribute Certificates (EACs).13</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32429349422454834</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>We have purchased and retired carbon credits to mitigate our residual operational Scope 1 and 2 emissions for 2024 and Scope 3 emissions associated with air travel and outsourced on-premise data centres.</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34283673763275146</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>62</evidence_index>
+      <evidence_text>For Scope 3 upstream supplier emissions we use a hybrid methodology, using either vendor-specific data or spend-based emissions factors.</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3211197853088379</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>64</evidence_index>
+      <evidence_text>Spend based emissions factors, on a CO2e/USD basis, have been applied across suppliers for transactions dated in 2023.</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3244221806526184</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>65</evidence_index>
+      <evidence_text>These emissions factors are derived from the Comprehensive Environmental Data Archive (CEDA), an environmentally extended input-output (EEIO) database published by Watershed.</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33142799139022827</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>66</evidence_index>
+      <evidence_text>Table 3: Emission factors and their source</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32322195172309875</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>87</evidence_index>
+      <evidence_text>Waste disposal – commercial and industrial waste Landfill Factor: 520.33420 kg CO₂e Reference: DESNZ - UK Government GHG conversion factors for company reporting 17</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3522566556930542</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>97</total_evidences>
+    <evidences_with_matches>39</evidences_with_matches>
+    <total_matches_found>39</total_matches_found>
+    <coverage_rate>0.4020618556701031</coverage_rate>
+    <avg_matches_per_evidence>0.4020618556701031</avg_matches_per_evidence>
+    <processing_time>13.035395860671997</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

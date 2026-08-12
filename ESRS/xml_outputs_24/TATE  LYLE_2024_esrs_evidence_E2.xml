@@ -1,0 +1,667 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="TATE  LYLE" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>ehs-reporting-criteria-2024-annual-report-final.pdf</file_name>
+  <processing_time>40.87991690635681</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>68</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>This document sets out the scope, principles, and methodologies used in reporting environment, health, &amp; safety (EH&amp;S) metrics in the Environment, Health &amp; Safety section of Tate &amp; Lyle's 2024 Annual Report.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental, Health &amp; Safety related performance data is reported by calendar year (i.e., 01 January 2023 through 31 December 2023) to ensure compliance with regulatory reporting requirements.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental performance data is reported from Tate &amp; Lyle-owned and joint-venture manufacturing sites where Tate &amp; Lyle has operational control or responsibility for environmental compliance.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>All EH&amp;S facility data referred to herein, except Scope 3 GHG emissions, is audited pursuant to internal procedure which requires internal EH&amp;S professionals to review performance data on a regular basis.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>All publicly reported environmental data is audited by Tate &amp; Lyle's internal audit team and third-party auditors annually with the exception of Scope 3 for which select categories are selected for audit.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>The scope of all environmental data is defined in the Reporting Boundaries section above.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>DEFINITION: The consumption of fuel, steam, and electricity.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>SCOPE: Tate &amp; Lyle-controlled manufacturing sites per the Reporting Boundaries section above.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>DATA SOURCE: Primarily based on third party invoices or, in their absence, from calibrated meter readings associated with the consumption of: Natural gas, gasoline/petrol, gas/diesel oil, residual fuel oil, liquified petroleum gas (LPG), and biomass</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Onsite Combined Heat and Power (CHP) plants</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Purchased electricity – Where process and non-process energy uses are metered separately, only the process energy is reported; where process and non-process electricity uses are metered together, both are reported.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Purchased steam</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Fuel for onsite mobile equipment</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>UNITS: Gigajoules (GJ)</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>METHOD: Invoiced fuel, steam and electricity usage is entered into Benchmark, which converts reported units (e.g., m3, scf, kg, short tons, litres, kWh, mmBtu, etc.) to GJ by applying the most appropriate and recent calorific conversion factors from the sources given and in accordance with the reporting guidance.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Where more accurate, specific energy values of fuel sources are known, these are calculated at the site-level prior to entry into Benchmark and these calculations are provided as supporting evidence within Benchmark.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>CONVERSION FACTOR SOURCES The International System of Units (SI) – Conversion Factors for General Use, U.S. Dept. of Commerce, Technology Administration, National Institute of Standards and Technology, 2006</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, U.S. Environmental Protection Agency (EPA), revised 08 Feb 2019</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Annex II: Metrics &amp; Methodology. In: Climate Change 2014: Mitigation of Climate Change. Contribution of Working Group III to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change, 2014</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Reporting Guidelines: Including streamlined energy and carbon reporting guidance, HM Government, March 2019</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>DEFINITION: The GHG emissions resulting from onsite energy consumption</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>GREENHOUSE GASES: carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFC), perfluorocarbons (PFC), sulfur hexafluoride (SF6) and nitrogen trifluoride (NF3)</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>SCOPE 1 EMISSIONS: emissions from the onsite combustion of fuel</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>SCOPE 2 EMISSIONS: emissions from purchased electricity, steam, heat or cooling</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>BIOENERGY: energy generated from the conversion of solid, liquid, and gaseous products derived from biomass</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>BIOMASS: any organic matter (i.e., biological material) available on a renewable basis. This includes feedstock derived from animals or plants, such as wood and agricultural crops, and organic waste from municipal and industrial sources.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>LOCATION-BASED METHOD: a method to calculate Scope 2 emissions which reflects the average emissions intensity of grids on which energy consumption occurs over a defined time period (using mostly grid-average emission factor data).</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>MARKET-BASED METHOD: a method to calculate Scope 2 emissions which reflects emissions from electricity that companies have purposefully chosen (or their lack of choice).</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Tate &amp; Lyle PLC commits to reduce absolute scope 1 and 2 GHG emissions 30% by 2030 from a 2019 base year.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>The target boundary includes biogenic emissions and removals from bioenergy feedstocks.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>DATA SOURCE: Energy usage</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Contractual instruments for the sale and purchase of energy where available (i.e., renewable energy certificates)</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>UNITS: Tonnes carbon dioxide equivalent (CO2e)</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>A tonne of carbon dioxide equivalent (CO2e) comprises one metric tonne of carbon dioxide or an amount of any other GHG with an equivalent global warming potential, calculated consistently with international carbon reporting practice.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>METHOD: Benchmark converts reported fuel and energy quantities to tonnes CO2e by applying the most relevant emission factors available at the time of reporting from the sources below and in accordance with the calculation sources below.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 emissions are reported according to both the location- and market-based methods.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>EMISSION FACTOR SOURCE Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, US EPA, revised 08 Feb 2019</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>The Netherlands: list of fuels and standard CO2 emission factors, Netherlands Enterprise Agency, 2020</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>U.S. Environmental Protection Agency Emissions and Generation Integrated Database (eGRID)</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>International Energy Authority (IEA), January 2024</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Greenhouse gas reporting: conversion factors 2023, UK Government, Department for Business, Energy &amp; Industrial Strategy, June 2024</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>The Greenhouse Gas Protocol, a corporate Accounting and Reporting Standard, WBCSD/WRI, Revised 2015</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>GHG Protocol Scope 2 Guidance: An amendment to the GHG Protocol Corporate Standard, WBCSD/WRI, 2015</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, US EPA, revised 08 Feb 2019</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>SBTI Corporate Near-term Criteria and Recommendations, Version 5.2, March 2024</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>DEFINITION: The GHG emissions arising from Tate &amp; Lyle's value chain, which include carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFC), perfluorocarbons (PFC), sulfur hexafluoride (SF6) and nitrogen trifluoride (NF3) as applicable.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Tate &amp; Lyle PLC also commits to reduce absolute scope 3 GHG emissions 15% over the same target period [by 2030 from a 2019 base year].</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>WASTE GENERATED IN OPERATIONS (Category 5): Emissions from solid waste disposal.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>WASTE GENERATED IN OPERATIONS: Updated with 2023 activity data for waste disposal using the following sources: U.S. EPA factors (2023 GHG emission factors hub) for all reporting facilities in the United States</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>WATER USE: The total amount of water brought onsite and withdrawn from a well/groundwater, municipality/public water source, and surface water/lake/river per the Scope below.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Where process and non-process water uses are metered separately, only the water consumed in the process is reported.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Where process and non-process water uses are metered together, both are reported.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-contact cooling water is reported unless the non-contact cooling water is returned to its original source (e.g., river to river).</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>DATA SOURCE: Invoices for purchased water and calibrated meter readings for onsite water withdraws.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>UNITS: WATER USE: Cubic meters (m³)</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>METHOD: Invoiced quantities of purchased water or calibrated meter readings for onsite water withdraws are used to calculate the water use intensity in Benchmark.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>WASTE: Anything for which Tate &amp; Lyle has no further use and that is intended for disposal with the following exceptions:</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Wastewater authorized to be directly discharged to the environment (e.g. rivers, lakes, groundwater, or the land) or discharged or transported to an approved wastewater treatment facility (e.g., public, or regional wastewater treatment plant).</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>BENEFICIAL USE: Waste from Tate &amp; Lyle-controlled manufacturing sites, per the Reporting Boundaries, that is disposed of in a way that provides a functional benefit, meets material specifications as applicable, and does not pose concerns to human health or the environment.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Beneficial use of waste may be achieved through, but not limited to land application, recycling, composting, or recovery, including energy recovery.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-beneficial use of waste (incineration and landfilling without waste-to-energy recovery) is excluded from this definition.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>ENERGY RECOVERY: The conversion of waste materials into useable heat, electricity, or fuel through a variety of processes, including combustion, gasification, pyrolization, anaerobic digestion, and landfill gas (LFG) recovery.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>This process is often called waste-to-energy (WTE).</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>RECOVERY: Waste management method by which the value of waste is retained so that it can be used to substitute materials which would otherwise have been used to fulfill a particular function.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>RECYCLING: Waste management method wherein waste materials are reprocessed into products or materials to be used either for the same purpose for which they were intended or another purpose.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>DATA SOURCE: Invoices from waste service providers or weighbridge records from the operations of Tate &amp; Lyle-controlled manufacturing sites, per the Reporting Boundaries.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>UNITS: Waste beneficially used (metric tonnes) divided by total waste generated (metric tonnes)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>METHOD: Benchmark converts input waste quantities or volumes to metric tonnes and then conducts the beneficial use division</text>
+      <page_number>7</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>This document sets out the scope, principles, and methodologies used in reporting environment, health, &amp; safety (EH&amp;S) metrics in the Environment, Health &amp; Safety section of Tate &amp; Lyle's 2024 Annual Report.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39847052097320557</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Environmental, Health &amp; Safety related performance data is reported by calendar year (i.e., 01 January 2023 through 31 December 2023) to ensure compliance with regulatory reporting requirements.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4142564833164215</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Environmental performance data is reported from Tate &amp; Lyle-owned and joint-venture manufacturing sites where Tate &amp; Lyle has operational control or responsibility for environmental compliance.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3513813614845276</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>All EH&amp;S facility data referred to herein, except Scope 3 GHG emissions, is audited pursuant to internal procedure which requires internal EH&amp;S professionals to review performance data on a regular basis.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3525674045085907</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>All publicly reported environmental data is audited by Tate &amp; Lyle's internal audit team and third-party auditors annually with the exception of Scope 3 for which select categories are selected for audit.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34216997027397156</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>The scope of all environmental data is defined in the Reporting Boundaries section above.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32141607999801636</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, U.S. Environmental Protection Agency (EPA), revised 08 Feb 2019</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.300595223903656</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Environmental Reporting Guidelines: Including streamlined energy and carbon reporting guidance, HM Government, March 2019</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3690471351146698</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>SCOPE 1 EMISSIONS: emissions from the onsite combustion of fuel</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32400307059288025</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>SCOPE 2 EMISSIONS: emissions from purchased electricity, steam, heat or cooling</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3181552290916443</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>BIOMASS: any organic matter (i.e., biological material) available on a renewable basis. This includes feedstock derived from animals or plants, such as wood and agricultural crops, and organic waste from municipal and industrial sources.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3308769464492798</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>The target boundary includes biogenic emissions and removals from bioenergy feedstocks.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32674533128738403</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>EMISSION FACTOR SOURCE Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, US EPA, revised 08 Feb 2019</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3276239037513733</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>The Greenhouse Gas Protocol, a corporate Accounting and Reporting Standard, WBCSD/WRI, Revised 2015</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33786264061927795</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>GHG Protocol Scope 2 Guidance: An amendment to the GHG Protocol Corporate Standard, WBCSD/WRI, 2015</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3228222131729126</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>SBTI Corporate Near-term Criteria and Recommendations, Version 5.2, March 2024</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3181837201118469</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>WASTE GENERATED IN OPERATIONS (Category 5): Emissions from solid waste disposal.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.418037474155426</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>WASTE GENERATED IN OPERATIONS: Updated with 2023 activity data for waste disposal using the following sources: U.S. EPA factors (2023 GHG emission factors hub) for all reporting facilities in the United States</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3422037959098816</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>WASTE: Anything for which Tate &amp; Lyle has no further use and that is intended for disposal with the following exceptions:</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33748170733451843</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>Wastewater authorized to be directly discharged to the environment (e.g. rivers, lakes, groundwater, or the land) or discharged or transported to an approved wastewater treatment facility (e.g., public, or regional wastewater treatment plant).</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32245248556137085</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>BENEFICIAL USE: Waste from Tate &amp; Lyle-controlled manufacturing sites, per the Reporting Boundaries, that is disposed of in a way that provides a functional benefit, meets material specifications as applicable, and does not pose concerns to human health or the environment.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37790828943252563</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>59</evidence_index>
+      <evidence_text>Beneficial use of waste may be achieved through, but not limited to land application, recycling, composting, or recovery, including energy recovery.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3152678906917572</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>60</evidence_index>
+      <evidence_text>Non-beneficial use of waste (incineration and landfilling without waste-to-energy recovery) is excluded from this definition.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.355571448802948</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>63</evidence_index>
+      <evidence_text>RECOVERY: Waste management method by which the value of waste is retained so that it can be used to substitute materials which would otherwise have been used to fulfill a particular function.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31451594829559326</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>65</evidence_index>
+      <evidence_text>DATA SOURCE: Invoices from waste service providers or weighbridge records from the operations of Tate &amp; Lyle-controlled manufacturing sites, per the Reporting Boundaries.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32637983560562134</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>68</total_evidences>
+    <evidences_with_matches>25</evidences_with_matches>
+    <total_matches_found>25</total_matches_found>
+    <coverage_rate>0.36764705882352944</coverage_rate>
+    <avg_matches_per_evidence>0.36764705882352944</avg_matches_per_evidence>
+    <processing_time>9.75141191482544</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

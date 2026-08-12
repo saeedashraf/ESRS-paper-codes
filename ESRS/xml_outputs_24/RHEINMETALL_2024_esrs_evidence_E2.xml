@@ -1,0 +1,843 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="RHEINMETALL" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>Rheinmetall-ESG Factbook Reporting year 2024-2022-EN.pdf</file_name>
+  <processing_time>51.43669629096985</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>127</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Certifications | Environmental management | ISO 14001 Coverage workforce Percent 81.6</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Certifications | Environmental management | ISO 14001 Coverage workforce Percent 67.6</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Certifications | Environmental management | ISO 14001 Coverage workforce Percent 81.7</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Total amount of fresh water m³ 3,789,051</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Total amount of fresh water m³ 4,112,269</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Total amount of fresh water m³ 3,706,402</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Germany m³ 375,101</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Germany m³ 779,913</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Germany m³ 680,532</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Other Europe m³ 1,957,620</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Other Europe m³ 1,804,658</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Other Europe m³ 1,596,511</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions North-, Middle- and South America m³ 94,903</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions North-, Middle- and South America m³ 278,155</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions North-, Middle- and South America m³ 320,697</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Asia and the Near East m³ 48,561</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Asia and the Near East m³ 85,287</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Asia and the Near East m³ 114,565</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Other regions m³ 1,312,866</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Other regions m³ 1,164,256</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (fresh water) | by regions Other regions m³ 994,098</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Total amount of wastewater m³ 3,334,665</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Total amount of wastewater m³ 3,544,076</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Total amount of wastewater m³ 2,751,570</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-hazardous waste for disposal t 4,146</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-hazardous waste for disposal t 5,561</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-hazardous waste for disposal t 3,925</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-hazardous waste for recycling (excluding scrap) t 18,216</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-hazardous waste for recycling (excluding scrap) t 15,552</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-hazardous waste for recycling (excluding scrap) t 11,267</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Scrap for recycling t 23,326</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Scrap for recycling t 26,658</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Scrap for recycling t 26,840</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Hazardous waste for disposal t 7,065</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Hazardous waste for disposal t 6,411</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Hazardous waste for disposal t 6,601</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Hazardous waste for recycling t 6,543</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Hazardous waste for recycling t 6,235</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Hazardous waste for recycling t 5,406</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Rheinmetall Group t 59,296</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Rheinmetall Group t 60,417</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Rheinmetall Group t 54,039</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Germany t 18,309</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Germany t 21,723</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Germany t 20,042</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Other Europe t 27,621</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Other Europe t 19,554</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Other Europe t 11,944</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions North-, Middle- and South America t 4,485</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions North-, Middle- and South America t 9,037</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions North-, Middle- and South America t 15,794</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Asia and the Near East t 3,512</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Asia and the Near East t 2,691</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Asia and the Near East t 3,362</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Other regions t 5,369</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Other regions t 7,413</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Volume of waste | by regions Other regions t 2,897</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Vehicles | Scope 1 Vehicles | Diesel fuel t CO2e 7,479</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Vehicles | Scope 1 Vehicles | Diesel fuel t CO2e 5,484</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Vehicles | Scope 1 Vehicles | Diesel fuel t CO2e 4,694</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Vehicles | Scope 1 Vehicles | Gasoline fuel t CO2e 1,532</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Vehicles | Scope 1 Vehicles | Gasoline fuel t CO2e 1,179</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Vehicles | Scope 1 Vehicles | Gasoline fuel t CO2e 758</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Vehicles | Scope 1 Rheinmetall Group t CO2e 9,011</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Vehicles | Scope 1 Rheinmetall Group t CO2e 6,663</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Vehicles | Scope 1 Rheinmetall Group t CO2e 5,452</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Heating oil t CO2e 11,533</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Heating oil t CO2e 11,568</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Heating oil t CO2e 9,733</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Diesel t CO2e 5,836</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Diesel t CO2e 7,200</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Diesel t CO2e 4,290</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Natural gas t CO2e 39,066</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Natural gas t CO2e 43,331</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Natural gas t CO2e 41,183</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Coal t CO2e 59,055</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Coal t CO2e 55,205</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Coal t CO2e 48,945</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Liquid gas t CO2e 2,701</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Liquid gas t CO2e 4,075</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Liquid gas t CO2e 3,557</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Petrol (excluding vehicles) t CO2e 262</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Petrol (excluding vehicles) t CO2e 223</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Petrol (excluding vehicles) t CO2e 67</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Coolants t CO2e 12,338</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Coolants t CO2e 15,121</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Coolants t CO2e 2,351</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Rheinmetall Group t CO2e 130,791</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Rheinmetall Group t CO2e 136,723</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct greenhouse gas emissions | Scope 1 Rheinmetall Group t CO2e 110,126</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 emissions (location-based) were calculated using emission factors from the database of the Intergovernmental Panel on Climate Change.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Vehicles | Scope 2 Vehicles Hybrid and Electric t CO2e 71,830</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Vehicles | Scope 2 Vehicles Hybrid and Electric t CO2e 16,574</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Vehicles | Scope 2 Vehicles Hybrid and Electric t CO2e 4,895</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 Electricity (procured) t CO2e 142,328</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 Electricity (procured) t CO2e 184,400</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 Electricity (procured) t CO2e 207,249</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 District heating (procured) t CO2e 8,138</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 District heating (procured) t CO2e 10,024</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 District heating (procured) t CO2e 10,886</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 Steam (procured) t CO2e 2,383</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 Steam (procured) t CO2e 3,906</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 Steam (procured) t CO2e 3,192</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 Rheinmetall Group t CO2e 152,849</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 Rheinmetall Group t CO2e 198,330</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 2 Rheinmetall Group t CO2e 221,327</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 emissions (location-based) were calculated using emission factors from the database of IEA, World Energy Balances.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1and Scope 2 emissions were calculated using emission factors from the database of the Intergovernmental Panel on Climate Change, IEA, World Energy Balances.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 3 Category 1: Purchased goods and services t CO2e 2,100,461</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 3 Category 1: Purchased goods and services t CO2e 1,870,909</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 3 Category 11: Use of sold products t CO2e 3,738,020</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 3 Category 11: Use of sold products t CO2e 4,094,304</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 3 Rheinmetall Group t CO2e 5,838,481</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect greenhouse gas emissions | Scope 3 Rheinmetall Group t CO2e 5,965,213</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>The year 2023 is defined as the base year for significant Scope 3 greenhouse gas emissions.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>The greenhouse gas emissions for 2022 and 2023 were retrospectively adjusted to include emissions from acquired companies (Expal Systems) and to exclude divestures (large and small piston business).</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>The greenhouse gas emissions for the fiscal year 2024 include the emissions of the small piston business up to the date of divesture and the emissions of Loc Performance from the date of acquisition.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>The CDP is an independent, non-profit organization which states it maintains the world's biggest database on the environmental impact of major corporations. The organization aims to establish the management of greenhouse gas emissions as a key economic success and risk factor in companies.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Each year, on behalf of more than 500 institutional investors, the CDP collects information on corporate strategies to combat climate change and company-specific greenhouse emissions.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>In the Climate Change Questionnaire, alongside questions on the organization, targets, projects and programs, companies are surveyed in respect to information about risks and opportunities of climate changes and measures in the area of climate protection.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>In the year under review, Rheinmetall took part in this demanding CDP sustainability ranking for the second time. As in the previous year, our climate protection activities up to now were assessed with the grade &quot;B-&quot; on a scale from &quot;A&quot; to &quot;F.”</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>(1) Amount of hazardous waste generated (1) 9,772 tons</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>(2) percentage recycled (2) 75.8%</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>(1) Number and aggregate quantity of reportable spills, (2) quantity recovered Not reported</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>07 Business should support a precautionary approach to environmental challenges.</text>
+      <page_number>54</page_number>
+    </evidence>
+    <evidence>
+      <text>08 Undertake initiatives to promote greater environmental responsibility.</text>
+      <page_number>54</page_number>
+    </evidence>
+    <evidence>
+      <text>09 Encourage the development and diffusion of environmentally friendly technologies.</text>
+      <page_number>54</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>24</evidence_index>
+      <evidence_text>Non-hazardous waste for disposal t 4,146</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3141241669654846</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>26</evidence_index>
+      <evidence_text>Non-hazardous waste for disposal t 3,925</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3392297625541687</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>Non-hazardous waste for recycling (excluding scrap) t 11,267</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3037186861038208</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>Hazardous waste for disposal t 7,065</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3203815817832947</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>Hazardous waste for disposal t 6,411</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3234434127807617</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>Hazardous waste for disposal t 6,601</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31837159395217896</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>Hazardous waste for recycling t 6,543</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31755876541137695</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>Hazardous waste for recycling t 6,235</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3035757541656494</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Hazardous waste for recycling t 5,406</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3057110905647278</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>90</evidence_index>
+      <evidence_text>Scope 1 emissions (location-based) were calculated using emission factors from the database of the Intergovernmental Panel on Climate Change.</evidence_text>
+      <page_number>29</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31983330845832825</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>107</evidence_index>
+      <evidence_text>Scope 1and Scope 2 emissions were calculated using emission factors from the database of the Intergovernmental Panel on Climate Change, IEA, World Energy Balances.</evidence_text>
+      <page_number>29</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3012419044971466</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>114</evidence_index>
+      <evidence_text>The year 2023 is defined as the base year for significant Scope 3 greenhouse gas emissions.</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3235483169555664</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>115</evidence_index>
+      <evidence_text>The greenhouse gas emissions for 2022 and 2023 were retrospectively adjusted to include emissions from acquired companies (Expal Systems) and to exclude divestures (large and small piston business).</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3477846384048462</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>116</evidence_index>
+      <evidence_text>The greenhouse gas emissions for the fiscal year 2024 include the emissions of the small piston business up to the date of divesture and the emissions of Loc Performance from the date of acquisition.</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3180629014968872</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>117</evidence_index>
+      <evidence_text>The CDP is an independent, non-profit organization which states it maintains the world's biggest database on the environmental impact of major corporations. The organization aims to establish the management of greenhouse gas emissions as a key economic success and risk factor in companies.</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3315827548503876</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>118</evidence_index>
+      <evidence_text>Each year, on behalf of more than 500 institutional investors, the CDP collects information on corporate strategies to combat climate change and company-specific greenhouse emissions.</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32748642563819885</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>119</evidence_index>
+      <evidence_text>In the Climate Change Questionnaire, alongside questions on the organization, targets, projects and programs, companies are surveyed in respect to information about risks and opportunities of climate changes and measures in the area of climate protection.</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31759288907051086</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>121</evidence_index>
+      <evidence_text>(1) Amount of hazardous waste generated (1) 9,772 tons</evidence_text>
+      <page_number>50</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3294318616390228</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>123</evidence_index>
+      <evidence_text>(1) Number and aggregate quantity of reportable spills, (2) quantity recovered Not reported</evidence_text>
+      <page_number>50</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3818526268005371</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>124</evidence_index>
+      <evidence_text>07 Business should support a precautionary approach to environmental challenges.</evidence_text>
+      <page_number>54</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4257182776927948</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>125</evidence_index>
+      <evidence_text>08 Undertake initiatives to promote greater environmental responsibility.</evidence_text>
+      <page_number>54</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36106252670288086</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>127</total_evidences>
+    <evidences_with_matches>21</evidences_with_matches>
+    <total_matches_found>21</total_matches_found>
+    <coverage_rate>0.16535433070866143</coverage_rate>
+    <avg_matches_per_evidence>0.16535433070866143</avg_matches_per_evidence>
+    <processing_time>21.926889419555664</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

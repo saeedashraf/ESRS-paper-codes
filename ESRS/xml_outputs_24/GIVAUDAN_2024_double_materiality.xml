@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="GIVAUDAN" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>giv-2024-integrated-report.pdf</file_name>
+  <processing_time>245.06000232696533</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>242.6727855205536</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>201.4904773235321</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

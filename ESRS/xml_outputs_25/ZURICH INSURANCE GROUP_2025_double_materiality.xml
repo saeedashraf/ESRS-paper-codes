@@ -1,0 +1,2238 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ZURICH INSURANCE GROUP" year="2025" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>3544.sar.en.2025.pdf</file_name>
+  <processing_time>277.69979763031006</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>264.14156126976013</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>74</total>
+      <processing_time>217.1940610408783</processing_time>
+      <evidence>
+        <text>Our journey on sustainability reporting continues to evolve with our ambition to provide clear, comprehensive and decision-useful information on our progress along our key sustainability indicators on page 128. This year's report marks important progress in implementing our climate transition plan¹ towards our ambition to become a net-zero business by 2050, across insurance, investments and operations.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>This sustainability report is based on applicable Swiss legal requirements, including under Article 964a-964c of the Swiss Code of Obligations and the Swiss Ordinance on Climate Disclosures, mandating compliance with TCFD requirements. It is also based on internationally recognized standards and frameworks, including the Sustainability Accounting Standards Board (SASB). It also provides interoperability with global standards while recognizing the continued challenges of diverging jurisdictional reporting requirements.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>We use our expertise as a risk manager to enhance resilience to natural, societal, economic and financial risks. For us, sustainability is a business opportunity as well as an urgent global imperative. That is why we have integrated sustainability across our business, both globally and locally.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Overall, our 2025 review findings confirmed no significant changes to the overarching materiality established in 2024, despite the evolving external landscape. When considering the developments over the past 12 months, our 2025 review has reinforced the importance of three key material subtopics: Climate change mitigation (E1) - Diverging global transition trajectories and varying national climate commitments present challenges to customer engagement on climate action, potentially impacting progress toward our emissions reduction targets. Escalating projected economic losses arising from the impacts of climate change reinforce the critical importance of proactive mitigation measures across our business. Climate change adaptation (E1) - Increased public focus on climate adaptation and resilience building in the face of physical climate risks intensifying, has reinforced this topic's materiality. Stakeholder expectations for insurers to actively contribute to adaptation planning continue to grow alongside projections of increasing climate volatility and impact severity.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Moving forward, we will continue to monitor ongoing and emerging trends that likely influence the risks, opportunities and impacts associated with the specific subtopics that affect our business and stakeholders.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Our key stakeholder groups: Customers, Shareholders, Employees, Suppliers, Asset managers, Governments, regulators and standard setting bodies, Local communities.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Actively participating in sector initiatives and standard setting bodies, such as the PRI, NZAOA, ICMA and OPIM.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Effectively managing environmental, social, ethical, and human rights risks in our supply chain.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>Shaping development of supportive policy frameworks. Limiting risk of unintended consequences from new regulations.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>Our shareholders and leading ESG agencies recognized our continued effort. We earned a third place among insurers in Forbes' Best Employers and were recognized by CDP as Supply Chain Climate Change Engagement Leader for the third consecutive year. We advanced our sustainability engagement, influenced policy on climate resilience, and delivered impactful partnerships and volunteering initiatives that enhanced resilience.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>Engaged with asset managers who fell short of our expectations regarding the consistent integration of ESG and climate-related considerations into their investment progress, ensuring they take corrective action and align with our principles.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>The Board of Zurich Insurance Group Ltd has the ultimate responsibility for the Group's success, for delivering long-term sustainable value. It sets our values and standards, and establishes a framework of effective controls. As part of its strategic responsibility, the Board approves our sustainability strategy and objectives (including the Sustainability Framework), including non-financial targets with a material impact on the Group.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>The Risk and Investment Committee exercises oversight of risks, including sustainability risks.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Oversight with respect to sustainability risks, including risks associated with environmental topics such as climate change and nature loss, is achieved through regular updates to the Risk and Investment Committee from the Group Head of Sustainability Risk.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Outcomes of scenario-based climate risk assessments inform our assessment of strategic resilience, with the Group CSO reporting the consolidated set of material actions arising from the scenario-based climate risk analysis to the GNSC after confirming with the ExCo for Group CEO approval.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Our long-term incentive plan (LTIP) includes a sustainability performance metric focused on operational CO2e emissions, weighted at 10 percent. Starting with the 2025-2027 performance period, the LTIP also includes financed emissions intensity, weighted at 10 percent. This metric focuses on metric tons of CO2e emissions (scope 1 and 2) per USD million invested of our listed equity and corporate bond holdings. This increased the total weighting of sustainability-related performance metrics within the LTIP from 10 to 20 percent, underscoring our role in facilitating a low-carbon economy.</text>
+        <page_number>16</page_number>
+      </evidence>
+      <evidence>
+        <text>Environmental challenges, including climate change and nature loss, impact the real economy which we insure and invest in, and ultimately can impact on our long-term value. Understanding, measuring and managing these impacts – while seizing the opportunities that arise from the transition, is essential to creating sustainable value for our stakeholders.</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>The actual and potential impacts of climate-related risks and opportunities on the organization's businesses, strategy and financial planning</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2025, we did so by: Conducting engagements with 76 large corporate customers and by engaging with 4 investee companies on their transitions. Scaling climate solutions to 6.9 percent of AUM in our proprietary investment portfolio. Reducing the intensity of insurance-associated emissions in our large corporate customer portfolio by 10.6 percent¹ compared with the 2022 baseline. Reducing the emissions intensity of our listed equity and corporate bond investments by 59 percent, and the emissions intensity of our direct real estate investments by 36 percent in 2024 compared with the 2019 baseline.</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>Physical and transition risk will play out over coming decades with pervasive impacts to the global economy and potentially our business, if they are not adequately managed. Understanding and managing potential impacts is an important aspect of maintaining our short- and longer-term profitability.</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>As the global economy evolves in response to the changing climate, our business will be impacted, most notably through shifts in demand for our products, evolving loss patterns associated with those products and changes to the value of our assets and liabilities.</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>Over the short term, we use sophisticated natural catastrophe modeling, with a focus on underwriting activities, to support profitability and management of accumulation risk. The models account for changes in frequency and severity of perils. The modelled outcomes inform our capital and solvency assessment, as well as our financial planning and reinsurance strategy. This approach is supplemented by our proprietary Total Risk Profiling™™ methodology, which allows us to assess risks in terms of severity and likelihood. This creates a relative rating for all risks, including specific aspects of climate risk (e.g., physical and transition risks), and supports the definition and implementation of mitigating actions.</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>For the medium to long term, we complement our short-term management of climate-related risks through the use of scenario-based climate risk analysis, which allows us to assess the strategic implications of climate change over time horizons extending beyond the financial cycle and assess the resilience of our strategy to potential climate risks. We employ a static balance sheet approach, fully recognizing that the analysis is a theoretical 'what if exercise, which is useful to stretch management thinking about the medium-to-long-term outlook.</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>Our net-zero commitment requires that we extend our time horizons beyond 10 years to consider more fully the potential risks and opportunities associated with aligning our business with a net-zero future. Such time horizons are well suited to certain long-term assets such as real estate investments and life insurance risks. Our view on the resilience of our business strategy over the long term is informed through the use of scenario analysis.</text>
+        <page_number>20</page_number>
+      </evidence>
+      <evidence>
+        <text>Current exposures to physical climate risk are expressed through annual expected loss (AEL) and probable maximum loss (PML).</text>
+        <page_number>21</page_number>
+      </evidence>
+      <evidence>
+        <text>Monetary losses: Amount of monetary losses attributable to insurance payouts from natural catastrophes.</text>
+        <page_number>21</page_number>
+      </evidence>
+      <evidence>
+        <text>Our modeled AEL from climate-related natural catastrophes provides an indicator of our current exposure to perils that might be affected by climate change. The AEL analysis above reflects our current top five peril regions, net of reinsurance, before tax and excluding unallocated loss adjustment expenses. This analysis helps us manage risks related to insuring these perils, such as accumulation risk. Risk appetite limits by peril region are in place and exposure is currently within appetite.</text>
+        <page_number>21</page_number>
+      </evidence>
+      <evidence>
+        <text>The net annual aggregate 50- and 100-year PML numbers reflect the potential annual loss caused by severe events that we expect to be exceeded once every 50 or 100 years, respectively. We rely on advanced natural catastrophe modelling capabilities for a reliable quantification of such rare losses. These capabilities allow us to consider not only severe historic events, but also a variety of possible scenarios that are even more extreme but have not happened yet.</text>
+        <page_number>22</page_number>
+      </evidence>
+      <evidence>
+        <text>We perform an annual scenario-based climate risk analysis to assess the resilience of our business model in relation to longer-term (medium and long term) impacts of climate change, considering our underwriting and investment activities as well as our own operations. An integrated modeling approach is adopted for the analysis of our underwriting and proprietary investment portfolios² to ensure a consistent approach to the climate risk assessment. To complete our analysis, we consider potential impacts to our own offices, strategic data centers, and supply chain.</text>
+        <page_number>23</page_number>
+      </evidence>
+      <evidence>
+        <text>The scenarios used to assess our underwriting and investment activities are sourced from the Network for Greening the Financial System (NGFS) scenario suite, and are chosen to allow us to consider a broad range of risks and opportunities of varying degrees of physical and transition risk. This approach supports a robust assessment of our strategy's resilience under net-zero aligned pathways as well as high physical risk conditions.</text>
+        <page_number>23</page_number>
+      </evidence>
+      <evidence>
+        <text>Net-zero 2050: Net-zero 2050 is an ambitious scenario in which global warming is limited to 1.5°C by 2100 through the immediate implementation of stringent climate policies – most notably carbon pricing – and technological innovation, with net emissions falling to zero by 2050. Physical risks remain, but are markedly lower than in the current policies scenario. This transition risk scenario is associated with a sharp, but relatively short-lived rise in inflation in the short term as carbon pricing is implemented. In the longer term, the economic impact is expected to be limited, as significant and transformative measures to reduce carbon emissions prove successful in decoupling economic activity from emissions. This, in turn, helps limit the rise in global average temperature and mitigates associated negative economic effects. Overall, the scenario is seen as more disruptive in the short term but leading to more limited long-term economic impacts as compared to the current policies scenario.</text>
+        <page_number>24</page_number>
+      </evidence>
+      <evidence>
+        <text>The scenario-based climate risk analysis covers: Our full P&amp;C portfolio, including personal lines and commercial business. Our full life protection portfolio (representing approximately 72 percent of our life portfolio).</text>
+        <page_number>25</page_number>
+      </evidence>
+      <evidence>
+        <text>Demand impact: Percentage change in demand is the estimated impact on size and composition of demand for insurance products due to the drivers of physical and transition climate risk, against a baseline scenario with no additional physical or transition risk.</text>
+        <page_number>25</page_number>
+      </evidence>
+      <evidence>
+        <text>Change in expected losses: Percentage change in expected losses is the estimated impact on claims due to the drivers of physical and transition climate risk, against a baseline scenario with no additional physical or transition risk.</text>
+        <page_number>25</page_number>
+      </evidence>
+      <evidence>
+        <text>Loss impacts: High, medium and low as above relate to the potential increase in losses in each sector if no strategic or mitigating action is taken as part of the underwriting strategy.</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>Insurance losses may increase as new low-carbon technologies are adopted and deployed quickly. The risks associated with these new technologies are difficult to price due to the lack of historical claims data. This could result in higher claims during the transition period.</text>
+        <page_number>27</page_number>
+      </evidence>
+      <evidence>
+        <text>In general, the diversification of our P&amp;C business in terms of geographic footprint, industry mix and line of business limits our potential exposure. Our ability to annually re-underwrite and adapt our pricing and risk selection criteria to evolving trends allows us to respond to emerging climate trends and balance near-term market movement against mid-term strategic scenario possibilities.</text>
+        <page_number>28</page_number>
+      </evidence>
+      <evidence>
+        <text>To quantify the potential economic impact of climate events, a financial analysis is conducted. Currently, this is only done for the flood peril – one of the most significant risks impacting real estate asset values for investors – by estimating losses for each asset from 100-year climate tail risk events. This includes estimating losses from property damage and business interruption due to flood events. The primary driver of damage is flood height, while key influencing factors include the number of stories below ground, stories above ground, building material, and building age. For all other perils (including flood), vulnerability quantifications are based on market values.</text>
+        <page_number>36</page_number>
+      </evidence>
+      <evidence>
+        <text>For transition risk assessment, we used the real estate industry benchmark Carbon Risk Real Estate Monitor (CRREM) version 2, 1.5°C scenario, aligned with the Science Based Targets Initiative's (SBTi) net-zero targets. The CRREM model allocates energy and carbon budgets (kg CO2e/m²) based on each asset's country and type. We apply a carbon cost to any excess emissions, and project these figures through to 2050. The analysis assumes a business-as-usual approach, with no further asset-level optimization to reduce carbon footprint. On the qualitative side, we identify each asset's CRREM misalignment year – the first year in which a building's carbon intensity is expected to exceed its allocated 1.5°C target. This science-based indicator serves as an early warning, helping us to proactively address potential transition risks.</text>
+        <page_number>36</page_number>
+      </evidence>
+      <evidence>
+        <text>Our management of climate risk considers both litigation risk and reputational consequences.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Reputational consequences: We recognize the heightened public scrutiny that accompanies our climate-related ambitions and that any failure (real or perceived) to deliver on our objectives and targets could have an impact on our reputation. We believe our approach and clearly defined supporting activities, as outlined in our transition plan, our strong internal focus on delivery, monitoring through the governance structures described in Chapter 2. Governance (see pages 138 to 140) and transparent public disclosure on progress, mitigate this risk.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>We use numerous indicators across our underwriting and investment activities, as well as our own operations and supply chain, to monitor, assess and manage climate-related impacts to, and of, our business. This section outlines the main targets underpinning our climate transition plan and lists the key performance indicators (KPIs) we track.</text>
+        <page_number>38</page_number>
+      </evidence>
+      <evidence>
+        <text>We also set an internal price on carbon. In 2025, the price remained stable at USD 55 per metric ton, with a planned progressive increase through to 2030. The price is applied to actual emissions to determine the value of our carbon fund which supports our carbon neutrality and net-zero carbon commitments, and other innovative solutions to drive down emissions from operations, as well as those from other sources related to our business.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>Building on the experience gained in our baseline calculation, we further developed and strengthened our data quality assurance process to enhance the quality of external data feeding into both the baseline and subsequent annual emission calculations.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>Limitations caused by the systematic lag in publication of customer emission and revenue data, as well as the non-linear nature of customer transition plans, and the impact of external market dynamics such as insurance cycles and inflation, impact IAE intensity and year-on-year progress against targets over time. Therefore, while we expect to achieve our 'by 2030 target', this will likely not follow a linear reduction path.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>We engage our insurance customers to better understand where they are in their transition, their needs and priorities, and to deepen our understanding of the technologies, barriers and dependencies involved in their industries' transitions. The insights we gather inform where we need to further develop our capabilities so that we can offer appropriate insurance solutions and expertise to support our customers.</text>
+        <page_number>41</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2025, to break ground when it comes to resilient infrastructure investments, we, alongside other Insurance Development Forum (IDF) members, played a key role in developing the Infrastructure Resilience Development Fund (IRDF) blueprint, supporting its successful launch and first close at USD 340 million. The IRDF targets resilient infrastructure projects in emerging and developing economies, including clean water, energy, and healthcare facilities. The innovative fund structure is designed to meet insurance sector investment criteria, aiming to close natural catastrophe protection gaps while delivering positive social and environmental impacts. The first investment will provide financing for the company operating the power transmission system in Guatemala.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>We use a data-driven approach to assess companies' emissions profiles and transition strategies as the basis for our engagement.</text>
+        <page_number>43</page_number>
+      </evidence>
+      <evidence>
+        <text>Our experience demonstrated the need to consider both absolute and relative indicators when measuring the emission performance of portfolios. Relative indicators are sensitive to changes in company valuation, whereas absolute emissions are sensitive to strategic shifts in asset allocation. It is important to reiterate that capital market price changes have a significant impact on reported financed emissions based on the formula applied, resulting in the sensitivity of reported targets. In the long run, it remains our view that alignment with the NZAOA methodology will provide us with a stable and robust metric describing the trajectory of our emission reduction pathway, but we expect a high level of volatility of intensity and financed emissions numbers driven by the current political sentiment and potential for financial market volatility.</text>
+        <page_number>45</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2025, we began enhancing our direct real estate emission data collection process by using Al technologies, such as invoice-scraping tools, to further automate our data collection. To address the inherent delays in processing energy invoices, we also initiated the implementation of an estimation methodology. While the methodology is still being refined, it already provides a reliable basis for generating preliminary emissions figures and strengthens the overall reporting process.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>Impact measurement helps us make better investment decisions and reinforces that financial performance can go hand in hand with positive environmental and social outcomes. In 2025, our impact investing portfolio of USD 11 billion helped avoid a total of 3.4 million metric tons of CO2e emissions and benefited 5.4 million people. As in previous years, we see the majority of 'avoided emission' coming from our green, social and sustainability bond portfolio, while private equity is a large contributor to 'people benefited'. As last year, we achieved our ambition through impact investing that delivered benefits to 5 million people, demonstrating our ability to support community resilience through, for example, access to clean energy, affordable housing, access to education and financial inclusion.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Our approach to a safe, responsible, and customer-centric use of Al technologies is based on the following guiding principles: Safety: Our use of Al is governed by our robust risk management framework, including data privacy and protection, and adheres to industry best practices. We operate Al models and their data in safe and protected environments. Transparency: We disclose to our customers when they are interacting with Al, using clear labels or disclaimers, and providing explanations of Al outcomes. Accountability: In line with our Code of Conduct, we act with integrity and do the right thing, including appropriate Customer Facing Conduct and responsible use of Al. Reliability: Our use of Al is subject to human oversight that identifies and mitigates potential risks, including the prevention of harmful biases.</text>
+        <page_number>63</page_number>
+      </evidence>
+      <evidence>
+        <text>The cyber threat landscape has transformed dramatically in the past decade. Simple phishing scams and basic malware have increasingly given way to highly sophisticated and persistent threats – ransomware, advanced persistent threats, supply chain compromises, and nation-state-backed espionage. These evolving risks bring greater potential for financial loss, reputational harm, and regulatory exposure. Attackers now target sensitive data, disrupt essential services, and seek to undermine trust.</text>
+        <page_number>64</page_number>
+      </evidence>
+      <evidence>
+        <text>As a global financial services provider, we hold vast amounts of sensitive information – making us a key target for cyber criminals and nation-state actors. The increasing complexity of cyber attacks, combined with intricate IT environments and extended supply chains, calls for more than just tactical fixes. Instead, we need a robust, strategic, and forward-looking governance model. This means integrating proactive threat detection, automated prevention, tested incident response plans, and ongoing employee awareness.</text>
+        <page_number>64</page_number>
+      </evidence>
+      <evidence>
+        <text>Business Resilience refers to an organization's capacity to absorb disruptions and adapt to changing conditions, ensuring it can continue to meet its objectives and thrive over time.</text>
+        <page_number>65</page_number>
+      </evidence>
+      <evidence>
+        <text>As part of this review, Business Impact Assessments (BIAs) were updated to reflect any changes in internal operations or the external environment. These assessments evaluate the potential consequences of disruptions across three key dimensions: Financial Impact: Each country or Group Function defines its own financial impact thresholds, representing the maximum acceptable direct financial loss from operational disruptions. Reputational and customer impact: Standardized rating scales for these categories are provided centrally to ensure consistency in the organization. Customer impact: Alongside financial and reputational considerations, customer impact plays a central role in determining the scope and prioritization of resilience activities.</text>
+        <page_number>65</page_number>
+      </evidence>
+      <evidence>
+        <text>We annually assess our human capital risks via our Total Risk Profiling™™ methodology and conduct quarterly reviews to follow up on mitigation actions, so that we manage risks effectively and support our business.</text>
+        <page_number>66</page_number>
+      </evidence>
+      <evidence>
+        <text>In the UK, we are leading the insurance sector in social mobility, becoming the first UK insurer to publish its socioeconomic pay gap. Analysis shows that employees from lower socioeconomic backgrounds earn 4.2 percent more at the mid-point than peers from professional backgrounds. However, they earn 10.5 percent less on average due to underrepresentation in higher-paid roles. Currently, one in five senior leaders at Zurich UK come from lower socioeconomic backgrounds.</text>
+        <page_number>73</page_number>
+      </evidence>
+      <evidence>
+        <text>We advocate for pay equity, fairness and pay transparency, and actively promote it in countries where we operate. We regularly monitor our processes to achieve a future with no pay gap. We already pay our workforce at or above minimum wage, in line with local regulations, applicable insurance labor law or insurance collective agreements. As part of the annual remuneration cycle, the majority of our countries with 100 or more employees¹ perform a pay equity analysis to measure any potential gender pay gap, and to maintain a continued focus on pay equity. This process has successfully generated engaged conversations across our organization, and our leaders are fully dedicated to promoting equal pay for equal work across genders or any other demographic (which may apply locally). In 2025, we further analyzed in depth the equal pay results and recommended that our countries set themselves a pay equity target of ±5 percent, unless differently required by local legislation.</text>
+        <page_number>74</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial resilience is fostered through our global Total Rewards Framework, which aligns all plans and programs to the Zurich Remuneration Rules while allowing flexibility for adaptation to local market practices. We offer financial education (e.g., budgeting, financial literacy),¹¹ retirement planning, discount schemes, income protection solutions and, in some markets, financial advisory services.</text>
+        <page_number>74</page_number>
+      </evidence>
+      <evidence>
+        <text>We are committed to fully complying with local and international anti-bribery and anti-corruption laws and to maintaining strong and effective compliance controls. The Group Policy Anti-Bribery and Anti-Corruption (Group Policy ABC) is designed to help us, and our employees, adhere to these laws some with extraterritorial reach including the United States Foreign Corrupt Practices Act and the United Kingdom's Bribery Act. We adhere to a risk-based approach for the development and implementation of our global ABC Framework which is designed, in particular, to prevent and detect acts of bribery and corruption.</text>
+        <page_number>75</page_number>
+      </evidence>
+      <evidence>
+        <text>We assess possible adverse human rights impacts within our sphere of activity, which includes our role as an employer, as an insurer, and as an investor as well as our own operations and supply chain, and our position within society.</text>
+        <page_number>77</page_number>
+      </evidence>
+      <evidence>
+        <text>Our responsibility as an investor: We consider principal adverse impacts of prospective and active investments. We have a framework in place to identify and assess those impacts.⁷ Examples of principle adverse impacts that can also represent material sustainability risks include, but are not limited to: Climate change risks (transition risks, physical risks and litigation risks). Activities negatively affecting biodiversity or increasing water stress. Deforestation, land degradation, and depletion of natural resources. Raw material sourcing. Environmental and health impacts of hazardous chemicals, waste and pollution. Exposure to banned cluster munitions and anti-personnel land mines. Human rights including labor rights in the supply chain.</text>
+        <page_number>77</page_number>
+      </evidence>
+      <evidence>
+        <text>We have established a framework of minimum standards to be applied to the onboarding and management of third parties with which we work, including suppliers. The framework adopts a risk-based approach to establish onboarding and management measures, such as third-party due diligence processes, that are relevant and proportionate to the nature and risk of any particular transaction. We consider supplier alignment with our SCOC as part of our due diligence processes and request selected suppliers to complete a self-assessment. We have a referral process in place to investigate or resolve, as appropriate, any red flags identified during the due diligence process. We also use a software tool that uses artificial intelligence to screen news reports, social media posts and NGO reports to monitor potential sustainability-related (including human rights) supply chain issues. We additionally seek to include specific provisions within our supplier contracts requiring alignment with our SCOC.</text>
+        <page_number>78</page_number>
+      </evidence>
+      <evidence>
+        <text>We have been engaged to perform assurance procedures to provide limited and reasonable assurance on selected indicators (including GHG emissions) included in Zurich Insurance Group Ltd and its consolidated subsidiaries' (the Group's) Sustainability Report, integrated in the Annual Report 2025 for the year ended 31 December 2025 (the Report).</text>
+        <page_number>95</page_number>
+      </evidence>
+      <evidence>
+        <text>Our limited and reasonable assurance engagement focused on selected indicators (including GHG emissions) as presented in Appendix 6.8 - table 39 in the Report (the Appendix).</text>
+        <page_number>95</page_number>
+      </evidence>
+      <evidence>
+        <text>Applicable criteria: The Group defined as applicable criteria (the Applicable Criteria): . Global Reporting Initiative Standards (GRI) complemented by the Group's methodology for environmental indicators having 'Reasonable' as assurance degree in the Appendix. A description of the methodology is available under 'Our approach to operational sustainability' at: https://www.zurich.com/sustainability/planet/sustainable-operations, 'Own operations and supply chain'. SASB Insurance reporting standard for indicators having 'SASB Standards' as framework/standard in the Appendix. The guideline is presented on the SASB webpage at: https://navigator.sasb.ifrs.org/. The Group's own methodology for indicators having 'Zurich Insurance Group's methodology' as framework/standard in the Appendix. A description of the methodology for these selected indicators is included in the section 6.3 &quot;Methodologies&quot; and within relevant sections of the sustainability report as listed in the Appendix. Partnership for Carbon Accounting Financials (PCAF) for indicators having 'PCAF methodology' as framework/standard in the Appendix. The guideline is presented on the PCAF webpage at https://carbonaccountingfinancials.com/en/standard. Bloomberg GEI methodology for indicators having 'Bloomberg GEI methodology' as framework/standard in the Appendix. The guideline is presented on the Bloomberg GEI webpage: Gender Reporting Framework at https://assets.bbhub.io/company/sites/46/2022/05/Bloomberg-Gender-Reporting-Framework.pdf.</text>
+        <page_number>95</page_number>
+      </evidence>
+      <evidence>
+        <text>Inherent limitations: The accuracy and completeness of selected indicators (including GHG emissions) are subject to inherent limitations given their nature and methods for determining, calculating and estimating such data. In addition, the quantification of the non-financial matters indicators is subject to inherent uncertainty because of incomplete scientific knowledge used to determine factors related to the emissions factors and the values needed to combine e.g. emissions of different gases. Our assurance report should therefore be read in connection with the Report, its definitions and procedures on non-financial matters reporting therein.</text>
+        <page_number>96</page_number>
+      </evidence>
+      <evidence>
+        <text>Responsibility of the Management: The management is responsible for the selection of the Applicable Criteria and for the preparation and presentation, in all material respects, of the selected indicators (including GHG emissions) in accordance with the Applicable Criteria. This responsibility includes the design, implementation, and maintenance of internal controls relevant to the preparation of the Report that are free from material misstatement, whether due to fraud or error.</text>
+        <page_number>96</page_number>
+      </evidence>
+      <evidence>
+        <text>Independence and quality management: We have complied with the independence and other ethical requirements of the International Code of Ethics for Professional Accountants (including International Independence Standards) of the International Ethics Standards Board for Accountants (IESBA Code), which is founded on fundamental principles of integrity, objectivity, professional competence and due care, confidentiality and professional behavior. Our firm applies ISQM 1, which requires the firm to design, implement and operate a system of quality management including policies or procedures regarding compliance with ethical requirements, professional standards and applicable legal and regulatory requirements.</text>
+        <page_number>96</page_number>
+      </evidence>
+      <evidence>
+        <text>Our responsibility: Limited assurance: Our responsibility is to express a conclusion on the selected indicators (including GHG emissions) based on the evidence we have obtained. Reasonable assurance: Our responsibility is to express an opinion on the presentation of the selected indicators (including GHG emissions) based on the evidence we have obtained. We believe that the evidence we have obtained is sufficient and appropriate to provide a reasonable basis for our opinion.</text>
+        <page_number>96</page_number>
+      </evidence>
+      <evidence>
+        <text>We conducted our limited and reasonable assurance engagement in accordance with International Standard on Assurance Engagements (ISAE) 3000 Assurance Engagements Other than Audits or Reviews of Historical Financial Information. This standard requires that we plan and perform this engagement to obtain limited and reasonable assurance about whether the selected indicators (including GHG emissions) are free from material misstatement, whether due to fraud or error.</text>
+        <page_number>96</page_number>
+      </evidence>
+      <evidence>
+        <text>Our limited assurance procedures included, amongst others, the following work: . Assessment of the suitability of the Applicable Criteria and their consistent application Interviews with relevant personnel to understand the business and reporting process, including the sustainability strategy, principles and management Interviews with the Group's key personnel to understand the sustainability or non-financial reporting system during the reporting period, including the process for collecting, collating and reporting the indicators and non-financial information Checking that the calculation criteria have been correctly applied in accordance with the methodologies outlined in the Applicable Criteria Analytical review procedures to support the reasonableness of the data Identifying and testing assumptions supporting calculations</text>
+        <page_number>97</page_number>
+      </evidence>
+      <evidence>
+        <text>Our reasonable assurance procedures included, amongst others, in addition to the procedures listed above for the limited assurance engagement, the following work: . Site visits (physical or virtual) in selected countries to (visually) inspect operations, perform inquiries and inspect documents on a sample basis Testing, on a sample basis, of underlying source information to check the accuracy of the data Evaluation of the overall presentation, structure and content of the environmental disclosures</text>
+        <page_number>97</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>Our journey on sustainability reporting continues to evolve with our ambition to provide clear, comprehensive and decision-useful information on our progress along our key sustainability indicators on page 128. This year's report marks important progress in implementing our climate transition plan¹ towards our ambition to become a net-zero business by 2050, across insurance, investments and operations.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3696061372756958</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3696061372756958</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3696061372756958</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>This sustainability report is based on applicable Swiss legal requirements, including under Article 964a-964c of the Swiss Code of Obligations and the Swiss Ordinance on Climate Disclosures, mandating compliance with TCFD requirements. It is also based on internationally recognized standards and frameworks, including the Sustainability Accounting Standards Board (SASB). It also provides interoperability with global standards while recognizing the continued challenges of diverging jurisdictional reporting requirements.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32524964213371277</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30918818712234497</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30918818712234497</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>We use our expertise as a risk manager to enhance resilience to natural, societal, economic and financial risks. For us, sustainability is a business opportunity as well as an urgent global imperative. That is why we have integrated sustainability across our business, both globally and locally.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4905693233013153</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4905693233013153</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4905693233013153</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>Overall, our 2025 review findings confirmed no significant changes to the overarching materiality established in 2024, despite the evolving external landscape. When considering the developments over the past 12 months, our 2025 review has reinforced the importance of three key material subtopics: Climate change mitigation (E1) - Diverging global transition trajectories and varying national climate commitments present challenges to customer engagement on climate action, potentially impacting progress toward our emissions reduction targets. Escalating projected economic losses arising from the impacts of climate change reinforce the critical importance of proactive mitigation measures across our business. Climate change adaptation (E1) - Increased public focus on climate adaptation and resilience building in the face of physical climate risks intensifying, has reinforced this topic's materiality. Stakeholder expectations for insurers to actively contribute to adaptation planning continue to grow alongside projections of increasing climate volatility and impact severity.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5033583641052246</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5033583641052246</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5033583641052246</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>Moving forward, we will continue to monitor ongoing and emerging trends that likely influence the risks, opportunities and impacts associated with the specific subtopics that affect our business and stakeholders.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.521180272102356</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.521180272102356</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.521180272102356</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>Our key stakeholder groups: Customers, Shareholders, Employees, Suppliers, Asset managers, Governments, regulators and standard setting bodies, Local communities.</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4018988013267517</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4018988013267517</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4018988013267517</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>Actively participating in sector initiatives and standard setting bodies, such as the PRI, NZAOA, ICMA and OPIM.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3215770721435547</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3046955466270447</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3046955466270447</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>Effectively managing environmental, social, ethical, and human rights risks in our supply chain.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4610450863838196</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.449402391910553</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.449402391910553</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>Shaping development of supportive policy frameworks. Limiting risk of unintended consequences from new regulations.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35603493452072144</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3387625813484192</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3387625813484192</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>Our shareholders and leading ESG agencies recognized our continued effort. We earned a third place among insurers in Forbes' Best Employers and were recognized by CDP as Supply Chain Climate Change Engagement Leader for the third consecutive year. We advanced our sustainability engagement, influenced policy on climate resilience, and delivered impactful partnerships and volunteering initiatives that enhanced resilience.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3139951825141907</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3139951825141907</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3139951825141907</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>Engaged with asset managers who fell short of our expectations regarding the consistent integration of ESG and climate-related considerations into their investment progress, ensuring they take corrective action and align with our principles.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33549243211746216</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3243275582790375</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3243275582790375</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>The Board of Zurich Insurance Group Ltd has the ultimate responsibility for the Group's success, for delivering long-term sustainable value. It sets our values and standards, and establishes a framework of effective controls. As part of its strategic responsibility, the Board approves our sustainability strategy and objectives (including the Sustainability Framework), including non-financial targets with a material impact on the Group.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34674808382987976</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34674808382987976</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34674808382987976</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>The Risk and Investment Committee exercises oversight of risks, including sustainability risks.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43147045373916626</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.43147045373916626</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.43147045373916626</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>Oversight with respect to sustainability risks, including risks associated with environmental topics such as climate change and nature loss, is achieved through regular updates to the Risk and Investment Committee from the Group Head of Sustainability Risk.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4394643008708954</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4394643008708954</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4394643008708954</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>Outcomes of scenario-based climate risk assessments inform our assessment of strategic resilience, with the Group CSO reporting the consolidated set of material actions arising from the scenario-based climate risk analysis to the GNSC after confirming with the ExCo for Group CEO approval.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.480411171913147</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4446718394756317</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4446718394756317</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>Our long-term incentive plan (LTIP) includes a sustainability performance metric focused on operational CO2e emissions, weighted at 10 percent. Starting with the 2025-2027 performance period, the LTIP also includes financed emissions intensity, weighted at 10 percent. This metric focuses on metric tons of CO2e emissions (scope 1 and 2) per USD million invested of our listed equity and corporate bond holdings. This increased the total weighting of sustainability-related performance metrics within the LTIP from 10 to 20 percent, underscoring our role in facilitating a low-carbon economy.</evidence_text>
+        <page_number>16</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3184782564640045</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3184782564640045</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3184782564640045</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>Environmental challenges, including climate change and nature loss, impact the real economy which we insure and invest in, and ultimately can impact on our long-term value. Understanding, measuring and managing these impacts – while seizing the opportunities that arise from the transition, is essential to creating sustainable value for our stakeholders.</evidence_text>
+        <page_number>17</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5385738611221313</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5385738611221313</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5385738611221313</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>The actual and potential impacts of climate-related risks and opportunities on the organization's businesses, strategy and financial planning</evidence_text>
+        <page_number>17</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.6957871913909912</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.6957871913909912</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.6957871913909912</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>In 2025, we did so by: Conducting engagements with 76 large corporate customers and by engaging with 4 investee companies on their transitions. Scaling climate solutions to 6.9 percent of AUM in our proprietary investment portfolio. Reducing the intensity of insurance-associated emissions in our large corporate customer portfolio by 10.6 percent¹ compared with the 2022 baseline. Reducing the emissions intensity of our listed equity and corporate bond investments by 59 percent, and the emissions intensity of our direct real estate investments by 36 percent in 2024 compared with the 2019 baseline.</evidence_text>
+        <page_number>18</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34238746762275696</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34238746762275696</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34238746762275696</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>Physical and transition risk will play out over coming decades with pervasive impacts to the global economy and potentially our business, if they are not adequately managed. Understanding and managing potential impacts is an important aspect of maintaining our short- and longer-term profitability.</evidence_text>
+        <page_number>19</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.6024656891822815</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.6024656891822815</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.6024656891822815</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>As the global economy evolves in response to the changing climate, our business will be impacted, most notably through shifts in demand for our products, evolving loss patterns associated with those products and changes to the value of our assets and liabilities.</evidence_text>
+        <page_number>19</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5264098644256592</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5264098644256592</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5264098644256592</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>Over the short term, we use sophisticated natural catastrophe modeling, with a focus on underwriting activities, to support profitability and management of accumulation risk. The models account for changes in frequency and severity of perils. The modelled outcomes inform our capital and solvency assessment, as well as our financial planning and reinsurance strategy. This approach is supplemented by our proprietary Total Risk Profiling™™ methodology, which allows us to assess risks in terms of severity and likelihood. This creates a relative rating for all risks, including specific aspects of climate risk (e.g., physical and transition risks), and supports the definition and implementation of mitigating actions.</evidence_text>
+        <page_number>19</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4259195625782013</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4259195625782013</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4259195625782013</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>For the medium to long term, we complement our short-term management of climate-related risks through the use of scenario-based climate risk analysis, which allows us to assess the strategic implications of climate change over time horizons extending beyond the financial cycle and assess the resilience of our strategy to potential climate risks. We employ a static balance sheet approach, fully recognizing that the analysis is a theoretical 'what if exercise, which is useful to stretch management thinking about the medium-to-long-term outlook.</evidence_text>
+        <page_number>19</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4619773030281067</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4619773030281067</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4619773030281067</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>Our net-zero commitment requires that we extend our time horizons beyond 10 years to consider more fully the potential risks and opportunities associated with aligning our business with a net-zero future. Such time horizons are well suited to certain long-term assets such as real estate investments and life insurance risks. Our view on the resilience of our business strategy over the long term is informed through the use of scenario analysis.</evidence_text>
+        <page_number>20</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4286046028137207</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4286046028137207</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4286046028137207</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>Current exposures to physical climate risk are expressed through annual expected loss (AEL) and probable maximum loss (PML).</evidence_text>
+        <page_number>21</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3468039631843567</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33399903774261475</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33399903774261475</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>Our modeled AEL from climate-related natural catastrophes provides an indicator of our current exposure to perils that might be affected by climate change. The AEL analysis above reflects our current top five peril regions, net of reinsurance, before tax and excluding unallocated loss adjustment expenses. This analysis helps us manage risks related to insuring these perils, such as accumulation risk. Risk appetite limits by peril region are in place and exposure is currently within appetite.</evidence_text>
+        <page_number>21</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34172773361206055</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34172773361206055</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34172773361206055</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>The net annual aggregate 50- and 100-year PML numbers reflect the potential annual loss caused by severe events that we expect to be exceeded once every 50 or 100 years, respectively. We rely on advanced natural catastrophe modelling capabilities for a reliable quantification of such rare losses. These capabilities allow us to consider not only severe historic events, but also a variety of possible scenarios that are even more extreme but have not happened yet.</evidence_text>
+        <page_number>22</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30158859491348267</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30158859491348267</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30158859491348267</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>We perform an annual scenario-based climate risk analysis to assess the resilience of our business model in relation to longer-term (medium and long term) impacts of climate change, considering our underwriting and investment activities as well as our own operations. An integrated modeling approach is adopted for the analysis of our underwriting and proprietary investment portfolios² to ensure a consistent approach to the climate risk assessment. To complete our analysis, we consider potential impacts to our own offices, strategic data centers, and supply chain.</evidence_text>
+        <page_number>23</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5301022529602051</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5301022529602051</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5301022529602051</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>The scenarios used to assess our underwriting and investment activities are sourced from the Network for Greening the Financial System (NGFS) scenario suite, and are chosen to allow us to consider a broad range of risks and opportunities of varying degrees of physical and transition risk. This approach supports a robust assessment of our strategy's resilience under net-zero aligned pathways as well as high physical risk conditions.</evidence_text>
+        <page_number>23</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4463759958744049</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4463759958744049</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4463759958744049</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>Net-zero 2050: Net-zero 2050 is an ambitious scenario in which global warming is limited to 1.5°C by 2100 through the immediate implementation of stringent climate policies – most notably carbon pricing – and technological innovation, with net emissions falling to zero by 2050. Physical risks remain, but are markedly lower than in the current policies scenario. This transition risk scenario is associated with a sharp, but relatively short-lived rise in inflation in the short term as carbon pricing is implemented. In the longer term, the economic impact is expected to be limited, as significant and transformative measures to reduce carbon emissions prove successful in decoupling economic activity from emissions. This, in turn, helps limit the rise in global average temperature and mitigates associated negative economic effects. Overall, the scenario is seen as more disruptive in the short term but leading to more limited long-term economic impacts as compared to the current policies scenario.</evidence_text>
+        <page_number>24</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3384758234024048</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3384758234024048</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3384758234024048</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>The scenario-based climate risk analysis covers: Our full P&amp;C portfolio, including personal lines and commercial business. Our full life protection portfolio (representing approximately 72 percent of our life portfolio).</evidence_text>
+        <page_number>25</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3707856833934784</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3707856833934784</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3707856833934784</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>Demand impact: Percentage change in demand is the estimated impact on size and composition of demand for insurance products due to the drivers of physical and transition climate risk, against a baseline scenario with no additional physical or transition risk.</evidence_text>
+        <page_number>25</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.44681018590927124</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.44681018590927124</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.44681018590927124</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>Change in expected losses: Percentage change in expected losses is the estimated impact on claims due to the drivers of physical and transition climate risk, against a baseline scenario with no additional physical or transition risk.</evidence_text>
+        <page_number>25</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4096825420856476</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4096825420856476</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4096825420856476</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>34</evidence_index>
+        <evidence_text>Loss impacts: High, medium and low as above relate to the potential increase in losses in each sector if no strategic or mitigating action is taken as part of the underwriting strategy.</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.48244714736938477</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.48244714736938477</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.48244714736938477</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>Insurance losses may increase as new low-carbon technologies are adopted and deployed quickly. The risks associated with these new technologies are difficult to price due to the lack of historical claims data. This could result in higher claims during the transition period.</evidence_text>
+        <page_number>27</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3505401313304901</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3505401313304901</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3505401313304901</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>In general, the diversification of our P&amp;C business in terms of geographic footprint, industry mix and line of business limits our potential exposure. Our ability to annually re-underwrite and adapt our pricing and risk selection criteria to evolving trends allows us to respond to emerging climate trends and balance near-term market movement against mid-term strategic scenario possibilities.</evidence_text>
+        <page_number>28</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34903985261917114</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34903985261917114</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34903985261917114</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>To quantify the potential economic impact of climate events, a financial analysis is conducted. Currently, this is only done for the flood peril – one of the most significant risks impacting real estate asset values for investors – by estimating losses for each asset from 100-year climate tail risk events. This includes estimating losses from property damage and business interruption due to flood events. The primary driver of damage is flood height, while key influencing factors include the number of stories below ground, stories above ground, building material, and building age. For all other perils (including flood), vulnerability quantifications are based on market values.</evidence_text>
+        <page_number>36</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41165706515312195</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.41165706515312195</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.41165706515312195</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>For transition risk assessment, we used the real estate industry benchmark Carbon Risk Real Estate Monitor (CRREM) version 2, 1.5°C scenario, aligned with the Science Based Targets Initiative's (SBTi) net-zero targets. The CRREM model allocates energy and carbon budgets (kg CO2e/m²) based on each asset's country and type. We apply a carbon cost to any excess emissions, and project these figures through to 2050. The analysis assumes a business-as-usual approach, with no further asset-level optimization to reduce carbon footprint. On the qualitative side, we identify each asset's CRREM misalignment year – the first year in which a building's carbon intensity is expected to exceed its allocated 1.5°C target. This science-based indicator serves as an early warning, helping us to proactively address potential transition risks.</evidence_text>
+        <page_number>36</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4058254063129425</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3991745710372925</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3991745710372925</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Our management of climate risk considers both litigation risk and reputational consequences.</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4690883159637451</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4690883159637451</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4690883159637451</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>Reputational consequences: We recognize the heightened public scrutiny that accompanies our climate-related ambitions and that any failure (real or perceived) to deliver on our objectives and targets could have an impact on our reputation. We believe our approach and clearly defined supporting activities, as outlined in our transition plan, our strong internal focus on delivery, monitoring through the governance structures described in Chapter 2. Governance (see pages 138 to 140) and transparent public disclosure on progress, mitigate this risk.</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.466819703578949</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.466819703578949</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.466819703578949</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>We use numerous indicators across our underwriting and investment activities, as well as our own operations and supply chain, to monitor, assess and manage climate-related impacts to, and of, our business. This section outlines the main targets underpinning our climate transition plan and lists the key performance indicators (KPIs) we track.</evidence_text>
+        <page_number>38</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4132632315158844</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4132632315158844</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4132632315158844</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>Building on the experience gained in our baseline calculation, we further developed and strengthened our data quality assurance process to enhance the quality of external data feeding into both the baseline and subsequent annual emission calculations.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33781176805496216</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>Limitations caused by the systematic lag in publication of customer emission and revenue data, as well as the non-linear nature of customer transition plans, and the impact of external market dynamics such as insurance cycles and inflation, impact IAE intensity and year-on-year progress against targets over time. Therefore, while we expect to achieve our 'by 2030 target', this will likely not follow a linear reduction path.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36103105545043945</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36103105545043945</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36103105545043945</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>45</evidence_index>
+        <evidence_text>We engage our insurance customers to better understand where they are in their transition, their needs and priorities, and to deepen our understanding of the technologies, barriers and dependencies involved in their industries' transitions. The insights we gather inform where we need to further develop our capabilities so that we can offer appropriate insurance solutions and expertise to support our customers.</evidence_text>
+        <page_number>41</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.400331050157547</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.400331050157547</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.400331050157547</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>We use a data-driven approach to assess companies' emissions profiles and transition strategies as the basis for our engagement.</evidence_text>
+        <page_number>43</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4482809603214264</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42782628536224365</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.42782628536224365</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>Our experience demonstrated the need to consider both absolute and relative indicators when measuring the emission performance of portfolios. Relative indicators are sensitive to changes in company valuation, whereas absolute emissions are sensitive to strategic shifts in asset allocation. It is important to reiterate that capital market price changes have a significant impact on reported financed emissions based on the formula applied, resulting in the sensitivity of reported targets. In the long run, it remains our view that alignment with the NZAOA methodology will provide us with a stable and robust metric describing the trajectory of our emission reduction pathway, but we expect a high level of volatility of intensity and financed emissions numbers driven by the current political sentiment and potential for financial market volatility.</evidence_text>
+        <page_number>45</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36952370405197144</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36952370405197144</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36952370405197144</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>In 2025, we began enhancing our direct real estate emission data collection process by using Al technologies, such as invoice-scraping tools, to further automate our data collection. To address the inherent delays in processing energy invoices, we also initiated the implementation of an estimation methodology. While the methodology is still being refined, it already provides a reliable basis for generating preliminary emissions figures and strengthens the overall reporting process.</evidence_text>
+        <page_number>46</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.336109459400177</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>50</evidence_index>
+        <evidence_text>Impact measurement helps us make better investment decisions and reinforces that financial performance can go hand in hand with positive environmental and social outcomes. In 2025, our impact investing portfolio of USD 11 billion helped avoid a total of 3.4 million metric tons of CO2e emissions and benefited 5.4 million people. As in previous years, we see the majority of 'avoided emission' coming from our green, social and sustainability bond portfolio, while private equity is a large contributor to 'people benefited'. As last year, we achieved our ambition through impact investing that delivered benefits to 5 million people, demonstrating our ability to support community resilience through, for example, access to clean energy, affordable housing, access to education and financial inclusion.</evidence_text>
+        <page_number>47</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39832445979118347</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39832445979118347</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39832445979118347</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>51</evidence_index>
+        <evidence_text>Our approach to a safe, responsible, and customer-centric use of Al technologies is based on the following guiding principles: Safety: Our use of Al is governed by our robust risk management framework, including data privacy and protection, and adheres to industry best practices. We operate Al models and their data in safe and protected environments. Transparency: We disclose to our customers when they are interacting with Al, using clear labels or disclaimers, and providing explanations of Al outcomes. Accountability: In line with our Code of Conduct, we act with integrity and do the right thing, including appropriate Customer Facing Conduct and responsible use of Al. Reliability: Our use of Al is subject to human oversight that identifies and mitigates potential risks, including the prevention of harmful biases.</evidence_text>
+        <page_number>63</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31936973333358765</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31603217124938965</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31603217124938965</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>52</evidence_index>
+        <evidence_text>The cyber threat landscape has transformed dramatically in the past decade. Simple phishing scams and basic malware have increasingly given way to highly sophisticated and persistent threats – ransomware, advanced persistent threats, supply chain compromises, and nation-state-backed espionage. These evolving risks bring greater potential for financial loss, reputational harm, and regulatory exposure. Attackers now target sensitive data, disrupt essential services, and seek to undermine trust.</evidence_text>
+        <page_number>64</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3331676125526428</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3331676125526428</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3331676125526428</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>53</evidence_index>
+        <evidence_text>As a global financial services provider, we hold vast amounts of sensitive information – making us a key target for cyber criminals and nation-state actors. The increasing complexity of cyber attacks, combined with intricate IT environments and extended supply chains, calls for more than just tactical fixes. Instead, we need a robust, strategic, and forward-looking governance model. This means integrating proactive threat detection, automated prevention, tested incident response plans, and ongoing employee awareness.</evidence_text>
+        <page_number>64</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37362393736839294</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37362393736839294</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37362393736839294</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>54</evidence_index>
+        <evidence_text>Business Resilience refers to an organization's capacity to absorb disruptions and adapt to changing conditions, ensuring it can continue to meet its objectives and thrive over time.</evidence_text>
+        <page_number>65</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36796194314956665</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36796194314956665</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36796194314956665</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>55</evidence_index>
+        <evidence_text>As part of this review, Business Impact Assessments (BIAs) were updated to reflect any changes in internal operations or the external environment. These assessments evaluate the potential consequences of disruptions across three key dimensions: Financial Impact: Each country or Group Function defines its own financial impact thresholds, representing the maximum acceptable direct financial loss from operational disruptions. Reputational and customer impact: Standardized rating scales for these categories are provided centrally to ensure consistency in the organization. Customer impact: Alongside financial and reputational considerations, customer impact plays a central role in determining the scope and prioritization of resilience activities.</evidence_text>
+        <page_number>65</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5083465576171875</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5083465576171875</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5083465576171875</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>56</evidence_index>
+        <evidence_text>We annually assess our human capital risks via our Total Risk Profiling™™ methodology and conduct quarterly reviews to follow up on mitigation actions, so that we manage risks effectively and support our business.</evidence_text>
+        <page_number>66</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43701866269111633</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4114421010017395</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4114421010017395</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>61</evidence_index>
+        <evidence_text>We assess possible adverse human rights impacts within our sphere of activity, which includes our role as an employer, as an insurer, and as an investor as well as our own operations and supply chain, and our position within society.</evidence_text>
+        <page_number>77</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.47735434770584106</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.47735434770584106</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.47735434770584106</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>62</evidence_index>
+        <evidence_text>Our responsibility as an investor: We consider principal adverse impacts of prospective and active investments. We have a framework in place to identify and assess those impacts.⁷ Examples of principle adverse impacts that can also represent material sustainability risks include, but are not limited to: Climate change risks (transition risks, physical risks and litigation risks). Activities negatively affecting biodiversity or increasing water stress. Deforestation, land degradation, and depletion of natural resources. Raw material sourcing. Environmental and health impacts of hazardous chemicals, waste and pollution. Exposure to banned cluster munitions and anti-personnel land mines. Human rights including labor rights in the supply chain.</evidence_text>
+        <page_number>77</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5622402429580688</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5358203649520874</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5358203649520874</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>63</evidence_index>
+        <evidence_text>We have established a framework of minimum standards to be applied to the onboarding and management of third parties with which we work, including suppliers. The framework adopts a risk-based approach to establish onboarding and management measures, such as third-party due diligence processes, that are relevant and proportionate to the nature and risk of any particular transaction. We consider supplier alignment with our SCOC as part of our due diligence processes and request selected suppliers to complete a self-assessment. We have a referral process in place to investigate or resolve, as appropriate, any red flags identified during the due diligence process. We also use a software tool that uses artificial intelligence to screen news reports, social media posts and NGO reports to monitor potential sustainability-related (including human rights) supply chain issues. We additionally seek to include specific provisions within our supplier contracts requiring alignment with our SCOC.</evidence_text>
+        <page_number>78</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42084670066833496</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35257238149642944</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35257238149642944</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>65</evidence_index>
+        <evidence_text>Our limited and reasonable assurance engagement focused on selected indicators (including GHG emissions) as presented in Appendix 6.8 - table 39 in the Report (the Appendix).</evidence_text>
+        <page_number>95</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3356267511844635</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>66</evidence_index>
+        <evidence_text>Applicable criteria: The Group defined as applicable criteria (the Applicable Criteria): . Global Reporting Initiative Standards (GRI) complemented by the Group's methodology for environmental indicators having 'Reasonable' as assurance degree in the Appendix. A description of the methodology is available under 'Our approach to operational sustainability' at: https://www.zurich.com/sustainability/planet/sustainable-operations, 'Own operations and supply chain'. SASB Insurance reporting standard for indicators having 'SASB Standards' as framework/standard in the Appendix. The guideline is presented on the SASB webpage at: https://navigator.sasb.ifrs.org/. The Group's own methodology for indicators having 'Zurich Insurance Group's methodology' as framework/standard in the Appendix. A description of the methodology for these selected indicators is included in the section 6.3 &quot;Methodologies&quot; and within relevant sections of the sustainability report as listed in the Appendix. Partnership for Carbon Accounting Financials (PCAF) for indicators having 'PCAF methodology' as framework/standard in the Appendix. The guideline is presented on the PCAF webpage at https://carbonaccountingfinancials.com/en/standard. Bloomberg GEI methodology for indicators having 'Bloomberg GEI methodology' as framework/standard in the Appendix. The guideline is presented on the Bloomberg GEI webpage: Gender Reporting Framework at https://assets.bbhub.io/company/sites/46/2022/05/Bloomberg-Gender-Reporting-Framework.pdf.</evidence_text>
+        <page_number>95</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3950929045677185</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35371309518814087</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35371309518814087</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>67</evidence_index>
+        <evidence_text>Inherent limitations: The accuracy and completeness of selected indicators (including GHG emissions) are subject to inherent limitations given their nature and methods for determining, calculating and estimating such data. In addition, the quantification of the non-financial matters indicators is subject to inherent uncertainty because of incomplete scientific knowledge used to determine factors related to the emissions factors and the values needed to combine e.g. emissions of different gases. Our assurance report should therefore be read in connection with the Report, its definitions and procedures on non-financial matters reporting therein.</evidence_text>
+        <page_number>96</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.350929856300354</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30707839131355286</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30707839131355286</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>68</evidence_index>
+        <evidence_text>Responsibility of the Management: The management is responsible for the selection of the Applicable Criteria and for the preparation and presentation, in all material respects, of the selected indicators (including GHG emissions) in accordance with the Applicable Criteria. This responsibility includes the design, implementation, and maintenance of internal controls relevant to the preparation of the Report that are free from material misstatement, whether due to fraud or error.</evidence_text>
+        <page_number>96</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4374787211418152</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32559913396835327</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32559913396835327</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>71</evidence_index>
+        <evidence_text>We conducted our limited and reasonable assurance engagement in accordance with International Standard on Assurance Engagements (ISAE) 3000 Assurance Engagements Other than Audits or Reviews of Historical Financial Information. This standard requires that we plan and perform this engagement to obtain limited and reasonable assurance about whether the selected indicators (including GHG emissions) are free from material misstatement, whether due to fraud or error.</evidence_text>
+        <page_number>96</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3421395719051361</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>72</evidence_index>
+        <evidence_text>Our limited assurance procedures included, amongst others, the following work: . Assessment of the suitability of the Applicable Criteria and their consistent application Interviews with relevant personnel to understand the business and reporting process, including the sustainability strategy, principles and management Interviews with the Group's key personnel to understand the sustainability or non-financial reporting system during the reporting period, including the process for collecting, collating and reporting the indicators and non-financial information Checking that the calculation criteria have been correctly applied in accordance with the methodologies outlined in the Applicable Criteria Analytical review procedures to support the reasonableness of the data Identifying and testing assumptions supporting calculations</evidence_text>
+        <page_number>97</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4551105201244354</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3155563473701477</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3155563473701477</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>73</evidence_index>
+        <evidence_text>Our reasonable assurance procedures included, amongst others, in addition to the procedures listed above for the limited assurance engagement, the following work: . Site visits (physical or virtual) in selected countries to (visually) inspect operations, perform inquiries and inspect documents on a sample basis Testing, on a sample basis, of underlying source information to check the accuracy of the data Evaluation of the overall presentation, structure and content of the environmental disclosures</evidence_text>
+        <page_number>97</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42742928862571716</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>74</total_evidences>
+      <evidences_with_matches>64</evidences_with_matches>
+      <total_matches_found>182</total_matches_found>
+      <coverage_rate>0.8648648648648649</coverage_rate>
+      <avg_matches_per_evidence>2.4594594594594597</avg_matches_per_evidence>
+      <processing_time>10.571033954620361</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

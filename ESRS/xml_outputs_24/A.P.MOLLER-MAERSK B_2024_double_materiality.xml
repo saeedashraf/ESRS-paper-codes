@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="A.P.MOLLER-MAERSK B" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>Maersk2024.pdf</file_name>
+  <processing_time>274.50835275650024</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>44.58737325668335</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>272.011905670166</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

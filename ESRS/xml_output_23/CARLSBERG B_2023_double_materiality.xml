@@ -1,0 +1,1402 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="CARLSBERG B" year="2023" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>carlsberg-group-2023-esg-report.pdf</file_name>
+  <processing_time>229.36408853530884</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>215.5452573299408</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>78</total>
+      <processing_time>191.66676998138428</processing_time>
+      <evidence>
+        <text>This ESG Report describes our approach to and performance on our most material ESG issues – confirmed through our latest materiality assessment – for the financial year 1 January to 31 December 2023. It covers companies with continuing operations that the Carlsberg Group directly or indirectly owns, in which it controls more than 50% of the voting rights or that it otherwise controls. This scope includes 83 breweries and soft drinks production sites (together referred to as “breweries” in this report) across our markets.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>In the face of geopolitical uncertainties, we remain committed to modelling good global citizenship and meeting the high standards we set for ourselves, our suppliers and other business partners across the value chain and across our markets.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Together Towards ZERO and Beyond supports our purpose with ambitious targets and commitments across 11 focus areas to deliver positive impact for people and the planet, help us manage social and environmental impacts, and support sustainable business growth. Meeting these targets and commitments will be challenging and demands transformative change – across our operations and value chain – that we cannot achieve alone. Partnering with suppliers, customers, consumers and communities remains central to our approach as we drive progress Together Towards ZERO and Beyond.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Our preliminary double materiality assessment this year (see page 93) confirmed that the TTZAB programme addresses the ESG risks and opportunities that are most material to the business financially, as well as the areas where we have material impacts on people and the environment and how these are concentrated along the steps of our value chain.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>We aim to eliminate carbon emissions from our breweries by 2030 and reach net ZERO for our entire value chain by 2040.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Both the 2030 and 2040 value chain targets include Scope 1, 2 and 3 CO2e emissions from: growing and processing raw materials; brewing, packaging, transporting, distributing and chilling our products; and handling used packaging. We measure progress through an analysis of our value chain emissions, to be completed annually from now on. The results of this analysis are disclosed in our ESG reporting for the following year due to the time required to collate value chain data. For more on the scope of our reporting and emissions tracking, see pages 120 and 160.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>In-depth analyses of Scope 1, 2 and 3 greenhouse gas emissions at each key stage of our value chain – from growing barley in the field to recycling bottles and cans after use – help us understand our value chain carbon footprint and measure progress towards our targets.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Suppliers play a critical role in helping us reduce our carbon footprint at every stage of the value chain.</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>Our commitment to respect human rights applies to all our activities and relationships – with employees, contractors, suppliers, licensees and others – throughout the value chain.</text>
+        <page_number>71</page_number>
+      </evidence>
+      <evidence>
+        <text>Our human rights requirements also apply to all our business partners – including distributors, vendors and other partners further down the value chain. Suppliers and licensees must comply with the requirements of our Supplier &amp; Licensee Code of Conduct. Our Responsible Sourcing programme supports our efforts to identify and mitigate human rights risks in our supply chain, and we build supplier capacity through training (see page 78).</text>
+        <page_number>75</page_number>
+      </evidence>
+      <evidence>
+        <text>Total CO2e emissions is the sum of Scope 1, Scope 2 – market-based – and Scope 3 emissions in scope. Value chain footprint analysis in accordance with the Greenhouse Gas Protocol for Scope 1, 2 and 3 emissions, the European Commission’s Product Environmental Footprint guidelines, including the category rules for beer, and the Beverage Industry Greenhouse Gas Emissions Sector Guidance. Read more about our methodology on page 160. Scope: All majority-owned companies and production sites as defined on page 3. For 2030, near-term SBT: Scope 1, 2 and 3 emissions for total beer, soft drinks and malt production as defined on page 3. Material Scope 3 emissions (&gt;75% of the total value chain emissions, exceeding the GHG Protocol requirement to cover more than two thirds of total Scope 3 emissions) as defined on page 160. For 2040, long-term SBT, net ZERO: Scope 1, 2 and 3 emissions for all beverages and all Scope 3 categories, for example emissions related to licensees' volume or third-party products are to be included. In the disclosures to the CDP, the emissions “not in scope” of the near-term target are reported.</text>
+        <page_number>141</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2023, we delivered solid financial results in the context of a difficult trading environment across our regions as well as adverse weather and the ongoing war in Ukraine.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>More extreme weather events and record temperatures around the world this year underline the urgent need for action on climate change.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Today’s farming and food systems are accelerating the biodiversity loss that is threatening the health of the planet and having knock-on effects for businesses, with half the world’s economy under threat.</text>
+        <page_number>22</page_number>
+      </evidence>
+      <evidence>
+        <text>The effects of climate change and population growth are putting stress on water supplies around the world, with the effects felt most acutely in certain high-risk river basins.</text>
+        <page_number>38</page_number>
+      </evidence>
+      <evidence>
+        <text>The assessment using WWF’s Water Risk Filter tool is based on three types of water risk: physical, regulatory and reputational. The resulting score used to identify breweries in high-risk areas is based on four weighted parameters. One third of the score is allocated to water risks within a given river basin and one third to operational risks for our industry. Each of these two risk parameters is based on: a holistic view of the physical risks of water scarcity, flooding and water quality, as well as the impact of degradation of ecosystems and the services they provide; regulatory risks tied to good governance in line with the UN Sustainable Development Goal (SDG) target 6.5; and reputational risks related to impacts on the cultural good of water, media scrutiny and conflict. The final third of the score is split equally between two parameters that are specific to each Carlsberg brewery: its current size (based on production volumes) and its projected growth.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>In a separate analysis, using WWF’s water scenario analysis tool, we modelled scenarios in 2030 and 2050 based on current trends, as well as both optimistic and pessimistic pathways to model the potential future impact of climate change and socioeconomic developments on water risk for our business. This analysis showed that sites identified as at highest risk for water in 2020 are generally the same ones projected to experience the greatest increase in risk in all modelled pathways. The main water risks at our three most at-risk breweries – Hyderabad in India, Lao in Laos and Sihanoukville in Cambodia – concern changes in water quality, scarcity and flooding as a result of climate change.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>We integrate ESG risks into the assessment and management of business risks, including in relation to legal and regulatory compliance, regulatory changes and consumer action in the event of non-performance on ESG matters. Our approach integrates a focus on longer-term ESG challenges, such as an evaluation of climate-related financial risks (see page 20) that includes mapping of risks to our physical operations against the climate scenarios RCP 2.6, 4.5 and 8.51 (see right). In addition, we assess water risks for our breweries and key crops (see page 40) as part of our TTZAB programme, and we plan to conduct an in-depth climate- and nature-related scenario analysis in 2024.</text>
+        <page_number>90</page_number>
+      </evidence>
+      <evidence>
+        <text>EMERGING AND LONG-TERM RISKS IDENTIFIED IN 2023: TOP ESG RISKS Future implementation of carbon pricing and other regulatory ESG mechanisms leading to unfavourable changes to profitability Physical operational interruptions due to climate change, and notably those related to water scarcity and quality, leading to production disruptions and sales losses Rising likelihoods of storms or flooding due to climate change, leading to brewery and/or wider supply chain disruptions and sales losses</text>
+        <page_number>90</page_number>
+      </evidence>
+      <evidence>
+        <text>E1: Climate change Yes Positive &amp; negative Short-, medium- &amp; long-term Yes Risk Long-term</text>
+        <page_number>93</page_number>
+      </evidence>
+      <evidence>
+        <text>Next year, we will align our ESG reporting approach and format with the forthcoming EU Corporate Sustainability Reporting Directive (CSRD) and the corresponding European Sustainability Reporting Standards (ESRS). As part of our preparations, we have completed a preliminary double materiality assessment in line with the requirements and are disclosing a summary of the results voluntarily in 2023 (see page 93). Starting in 2024, we will conduct yearly materiality assessments as input to our CSRD-aligned reporting.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Regulatory scrutiny is increasing and stakeholders expect companies to take action and enhance disclosures on material ESG issues.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Marketing Communication Policy lays out strict controls with a focus on appealing to, and reaching, adult audiences only. These apply not only to our own marketing teams but also the advertising, communications and retail agencies that help promote our products. Every contract with these business partners highlights the importance of complying with the policy and we are developing e-learning training on its provisions, for both internal and external use.</text>
+        <page_number>51</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Code of Ethics &amp; Conduct is fundamental to our culture and ethical values – to be honest, compliant, responsible and show people respect. Updated in 2023, it forms the foundation of our compliance programme, guiding the daily decisions made by our employees and contract workers around the world.</text>
+        <page_number>71</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Anti-bribery &amp; Corruption Policy provides additional guidance on how to identify and avoid higher-risk situations – such as those related to gifts and hospitality or when dealing with governments. In addition to mandatory anti-bribery e-learning for all relevant employees, we also provide annual in-depth training on anti-bribery and corruption for employees in higher-risk roles who regularly interact with government representatives.</text>
+        <page_number>71</page_number>
+      </evidence>
+      <evidence>
+        <text>This year, we continued to roll out our enhanced anti-bribery and trade sanctions screening process, which was launched in 2022, evaluating 19,474 of our higher-risk new and existing business partners, including agents, consultants and service providers (including screenings of 5,400 third parties in 2023). The new automated online risk screening form is available in 27 languages. If the screening process raises any red flags, we take appropriate follow-up action, including a detailed review by our Legal and Compliance teams at Group or local level.</text>
+        <page_number>72</page_number>
+      </evidence>
+      <evidence>
+        <text>We take every alleged breach of our Code of Ethics &amp; Conduct seriously. Either our Group Internal Audit team or trained local representatives investigate each complaint received. Our Integrity Committee, chaired by the Chief Financial Officer, oversees and monitors the investigation of the most serious allegations.</text>
+        <page_number>73</page_number>
+      </evidence>
+      <evidence>
+        <text>From 2024, we will align our ESG reporting with the requirements set out by the EU Corporate Sustainability Reporting Directive (CSRD). The CSRD increases the breadth and granularity of ESG disclosures to enhance transparency. It provides a standardised framework designed to make it easier for investors and other stakeholders to understand and compare different companies' approaches and performance on ESG topics.</text>
+        <page_number>92</page_number>
+      </evidence>
+      <evidence>
+        <text>TTZAB is integral to our business success and our SAIL‘27 corporate strategy. The programme enables us to mitigate ESG risks and capitalise on opportunities for business growth – for example, by expanding our portfolio of no- and low-alcohol brews, which now makes up 28.5% of our global sales volumes, as part of our commitment to ZERO Irresponsible Drinking. Growth of this portfolio supported broader commercial successes this year. In 2023, we delivered solid financial results in the context of a difficult trading environment across our regions as well as adverse weather and the ongoing war in Ukraine. The Group’s organic revenue growth was 9.2%, driven by a strong 10% revenue/hl improvement, and operating profit grew organically by 5.2%.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>By 2030, we are committed to sourcing all our renewable electricity from new assets that support investment in additional renewable energy capacity. We will achieve this by installing on-site renewables at our breweries where feasible and investing in power purchase agreements (PPAs) to source energy from new off-site and/or new on-site renewable assets.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>“Our biomass solution will play a key role in reducing the brewery's carbon emissions and this project will be a win-win scenario for our companies and wider society. We are very pleased to have taken the first steps in our new partnership and look forward to maintaining a strong working relationship for many years to come.”</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>Replacing diesel trucks with electric models for these journeys will reduce carbon emissions by over 4,600 tonnes over five years.</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>Our ZERO Irresponsible Drinking ambition is good for society, supporting the UN and World Health Organization goal to reduce harmful alcohol consumption. It is also good for our business, with continued growth in our no- and low-alcohol sales. In 2023, 28.5% of all the brews we sold contained no more than 3.5% alcohol by volume (ABV) and we aim to increase this to 35% by 2030.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>E5: Resource use &amp; circular economy Yes Positive &amp; negative Short-, medium- &amp; long-term Yes Opportunity Long-term</text>
+        <page_number>93</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Annual Report focuses on our financial performance. It includes sustainability information relevant to investors, including our annual disclosures to the Task Force on Climate-related Financial Disclosures (TCFD).</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>“I believe that our example will encourage other Lithuanian businesses to take similar actions, because by investing in new green energy capacities we are not only getting involved in the green transformation but also taking care of Lithuania's energy security, which, as the events of recent years show, is extremely important.&quot;</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>We analyse and report on the risks to our business from climate change in line with the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD).</text>
+        <page_number>20</page_number>
+      </evidence>
+      <evidence>
+        <text>The software enables us to take a climate data-based approach to identifying where risks can emerge and to quantifying their magnitude (i.e. the financial value of total asset replacement), and through annual assessments we continuously monitor how the physical risk landscape evolves. While individual sites may be at physical risk under different simulations, currently we do not see any cluster of sites that are at physical risk(s) that would cause substantial financial impact(s).</text>
+        <page_number>90</page_number>
+      </evidence>
+      <evidence>
+        <text>A double materiality assessment considers the materiality of each ESRS topic, sub-topic and sub-sub topic based on the impact our business can have on people and the environment, and on the financial risks and opportunities to our business stemming from these same topics.</text>
+        <page_number>93</page_number>
+      </evidence>
+      <evidence>
+        <text>Investors want to know that we are committed to ESG and meet related requirements. They want to understand how investments in ESG and our TTZAB programme will support our business goals and help deliver sustainable financial returns in the long term.</text>
+        <page_number>96</page_number>
+      </evidence>
+      <evidence>
+        <text>Over time towards 2030, with proper monitoring and maintenance, these projects can replenish 100% of the water we use at our three breweries in China and our brewery in Laos situated in these high-risk areas. They will also contribute to the improvement of local freshwater ecosystems and basin resilience.</text>
+        <page_number>43</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2023, we revisited our longer-term target of 40% to make it more ambitious and time-bound. In January 2024, our updated target of 40% women in senior leadership roles by 2030 was approved.</text>
+        <page_number>67</page_number>
+      </evidence>
+      <evidence>
+        <text>This year, we enhanced our approach to assessing the physical risks that climate change poses to the breweries we operate. For several years we have been using a software tool to run our sites, based on their geo-codes, through an annual analysis that simulates the physical risk they are exposed to under different climate scenarios and along different time horizons. We enhanced our assessment by building longer time horizons into the model to give us a fuller picture of the physical risks, and ran simulations according to: • Three climate scenarios1: RCP 2.6 (1.5°C), RCP 4.5 (2-3°C) and RCP 8.5 (4°C) • Four time horizons: 2023 (current), 2030, 2050 and 2100</text>
+        <page_number>90</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2023, we delivered solid financial results in the context of a difficult trading environment across our regions as well as adverse weather and the ongoing war in Ukraine. The Group’s organic revenue growth was 9.2%, driven by a strong 10% revenue/hl improvement, and operating profit grew organically by 5.2%.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Our latest analysis shows we achieved a 16% reduction in value chain emissions per hectolitre of beer between 2015 and 2022, putting us on track to meet our 30% relative reduction target by 2030.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Our brewery in Vientiane, Laos, is currently the single biggest contributor to our direct (Scope 1) emissions globally. By the end of 2024, we will reduce its carbon emissions by 96%.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>Our analysis, based on the latest available data, found that total use of virgin fossil-based plastic in 2022 amounted to roughly 58,000 tonnes, representing a 3% reduction versus 2019 (see page 33).</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2023, we delivered a further 25% year-on-year reduction in the lost-time accident rate for employees, which fell to 3.6. We also reduced total lost-time accidents for employees by 25% to 110.</text>
+        <page_number>56</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2023, we received reports of 188 suspected cases of misconduct across Carlsberg, up from 157 in 2022, with bribery, conflicts of interest and other integrity breaches making up the majority of cases. Of 183 cases closed in 2023, 55% were fully or partially upheld following investigation. As a result, 62 employees were dismissed, 50 received a verbal or written warning, and 30 were required to attend feedback meetings.</text>
+        <page_number>73</page_number>
+      </evidence>
+      <evidence>
+        <text>This year our business continued to demonstrate resilience despite a challenging consumer environment, significant inflationary pressure and currency headwinds. In 2023, the economic value we generated amounted to DKK 100bn and our tax contribution amounted to DKK 40bn.</text>
+        <page_number>84</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Sustainability Scorecard ensures that environmental criteria are considered in the development of all new products – and their packaging – across our markets. This year, we trained our Innovation Board and project teams on the scorecard to help them assess the environmental impact of a product at key stages of development. The scorecard helps us understand and balance complex considerations in our choice of packaging (see page 33). It also enables the Innovation Board to halt a development project if sustainability criteria are not met.</text>
+        <page_number>34</page_number>
+      </evidence>
+      <evidence>
+        <text>In cases of notable site-specific risks being found, risk-mitigating actions are triggered. For example, when we found individual sites at notable risk of flooding in China and India, we engaged local authorities to better understand the public flood defences and response capabilities, and took actions to adapt our management of flood risks and enhance our flood defences at the relevant breweries. We also adapted our Capital Expenditure Manual to require that an analysis be run with the software when making investment proposals above certain investment thresholds in order to adequately consider physical risks in longer-term investment decisions.</text>
+        <page_number>90</page_number>
+      </evidence>
+      <evidence>
+        <text>Ultimate accountability for ESG at Carlsberg, including our Together Towards ZERO and Beyond (TTZAB) ESG programme, lies with our Supervisory Board. Our CEO and Executive Committee (ExCom) provide strategic guidance and approval on policies, targets and resources to support TTZAB implementation and ExCom is responsible for the programme’s performance.</text>
+        <page_number>88</page_number>
+      </evidence>
+      <evidence>
+        <text>Executive remuneration is linked to ESG performance and progress on TTZAB. Previously, 20% of our short-term incentive scheme for the Executive Board was linked to ESG-related KPIs. In 2023, we expanded ESG-linked remuneration to include our global Extended Leadership Team by integrating specific targets related to TTZAB topics into our long-term incentive scheme, approved by the Supervisory Board. ESG performance now accounts for 20% of the LTI scheme for 2023-2025. This shift aims to incentivise the longer-term investments needed across the business to meet our ambitious TTZAB targets for 2030 and 2040 on topics such as carbon emissions, water efficiency and diversity, equity and inclusion. Specific metrics include our value chain carbon footprint, number of carbon-neutral breweries, brewery water usage, water replenishment in high-risk areas and share of women in senior management.</text>
+        <page_number>89</page_number>
+      </evidence>
+      <evidence>
+        <text>The Carlsberg Group also makes a wider positive contribution to economies and communities around the world through job creation, the taxes we pay and local initiatives that support local causes (see pages 81 and 84).</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>We are also partnering with WWF to support farmers to implement water-sensitive farming measures (see page 43).</text>
+        <page_number>24</page_number>
+      </evidence>
+      <evidence>
+        <text>Choosing drought-tolerant fonio as the key ingredient is helping to support climate-resilient small-scale farming with a crop that can grow in nutrient-poor soil without the use of fertilisers, pesticides or irrigation.</text>
+        <page_number>27</page_number>
+      </evidence>
+      <evidence>
+        <text>“Our partnership with Carlsberg India furthers our common goal of ensuring assured availability of water, especially in water stressed regions in India. WaterAid India’s holistic and participatory approach, steered by communities’ collective commitment and action to conserve water and protect water sources through conservation, groundwater recharge measures, greywater management and efficient water use for agriculture will create a more resilient and water-secure future.”</text>
+        <page_number>44</page_number>
+      </evidence>
+      <evidence>
+        <text>Our well-known, trusted brands around the world work with local partners – including government and education agencies, police and fire departments, NGOs and ride-sharing companies – to encourage responsible behaviour.</text>
+        <page_number>51</page_number>
+      </evidence>
+      <evidence>
+        <text>The Carlsberg Foundation receives almost 30% of the Carlsberg Group dividends and distributes this revenue to benefit society. The Foundation supports basic research within natural sciences, social sciences and humanities. It also provides funding for its three additional departments – the Carlsberg Research Laboratory, the Museum of National History at Frederiksborg and the Tuborg Foundation – as well as funding for the New Carlsberg Foundation, which is an independent foundation under the Carlsberg Foundation. The New Carlsberg Foundation supports the arts and the Ny Carlsberg Glyptotek art museum. In 2023, the three foundations collectively distributed DKK 1.004bn to support scientific research and science communications, the arts and civil society (see page 81).</text>
+        <page_number>89</page_number>
+      </evidence>
+      <evidence>
+        <text>Selected data on key performance indicators is subject to limited assurance by PwC (see page 163).</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>By 2040, we aim to achieve net ZERO carbon emissions in our value chain. Our net ZERO pathway follows the guidance set out by the Science Based Targets initiative (SBTi), with the focus on reducing greenhouse gas emissions by at least 90%, before removing or offsetting any residual emissions. As an interim target, we aim to reduce our value chain emissions per hectolitre (hundred litres or hl) of beer and beverages produced by 30% by 2030 from a 2015 baseline.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Much of our transport is by road, and efficiency measures in our own fleets have contributed to a 12% reduction in fuel consumption per 100 km driven over the last six years in Denmark, Norway and Switzerland (having cut consumption from roughly 32 litres in 2017 to 28 litres in 2023). Use of telematics and changes to driver behaviour have aided year-on-year reductions in these three markets and demonstrate solutions for application in other markets.</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>ZERO carbon emissions at our breweries</text>
+        <page_number>21</page_number>
+      </evidence>
+      <evidence>
+        <text>We aim to reduce our use of virgin fossil-based plastic by 50% by 2030 compared with 2019. This can be achieved by reducing the amount of plastic needed through lightweighting, or by replacing virgin fossil-based plastic with recycled content or renewable materials (as defined above), such as recycled PET or PEF.</text>
+        <page_number>30</page_number>
+      </evidence>
+      <evidence>
+        <text>Water usage efficiency of 2.0 hl/hl globally and 1.7 hl/hl at breweries in high-risk areas</text>
+        <page_number>38</page_number>
+      </evidence>
+      <evidence>
+        <text>By 2030: &gt; ZERO lost-time accidents &gt; A year-on-year reduction in the accident rate</text>
+        <page_number>54</page_number>
+      </evidence>
+      <evidence>
+        <text>We define these as workplace lost-time accidents that result in an injured or ill person being medically considered unable to work for at least one day, starting the day after the incident and ending the day before return to work, and including time away from work for rest, recovery or treatment. We report total lost-time accidents for employees and contractors, and we are targeting ZERO by 2030.</text>
+        <page_number>56</page_number>
+      </evidence>
+      <evidence>
+        <text>Percentage of women in senior leadership roles is calculated by dividing the number of women in senior leadership roles by the total number of employees in senior leadership roles. Senior leadership roles are defined as all employees in band 7+ (Director, Senior Director, VP, MD, SVP, EVP, CFO, CEO). Performance is measured at year-end. Scope: All majority-owned companies and production sites as defined on page 3.</text>
+        <page_number>150</page_number>
+      </evidence>
+      <evidence>
+        <text>Our commitment to transparency is unwavering, and we strive to provide our stakeholders with both financial and non-financial information that meets their needs, adds value and fosters trust.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The European Sustainability Reporting Standards (ESRS), which form part of the CSRD, provide a detailed reporting framework. They define general requirements and disclosures, as well as ten specific ESG topics each with their own sub-topics and datapoints. Each reporting company is required to disclose the topics, sub-topics and datapoints that are material to its business, based on a double materiality assessment that identifies material business impacts and financially material risks and opportunities.</text>
+        <page_number>92</page_number>
+      </evidence>
+      <evidence>
+        <text>Our CSRD-compliant ESG disclosures for the 2024 reporting year will be presented in the Sustainability Statement in our next Annual Report, to be published in early 2025.</text>
+        <page_number>92</page_number>
+      </evidence>
+      <evidence>
+        <text>We have been working in partnership with the Carbon Trust since 2016 (see quote right) to continually refine our methodology and improve the quality of data we use to calculate our value chain carbon emissions. We have developed a bespoke emissions calculator, and established a system to make sure the calculation model is up to date.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>We have improved the quality of data in our latest analysis by including more primary data from suppliers. We sourced data directly from 50 primary suppliers, covering 50% of our direct spend. The majority of data on emissions from packaging – the single biggest contributor to our value chain footprint – came directly from suppliers. In China, more than 80% of emissions from direct materials are now calculated using primary data.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>We are committed to transparent reporting and environmental claims based on robust data and methodologies. Our Environmental Claims Guidance builds on advice from the World Federation of Advertisers (WFA) and Denmark’s Consumer Ombudsman. Carlsberg is also a signatory to the WFA’s Planet Pledge, committing us to use our brands as a positive force to help consumers make informed choices that are less damaging to the environment.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Based on market-level recycling rates used in our latest analysis of our value chain carbon footprint, we estimate that 74% of our bottles and cans were collected and recycled in 2022, and they included 34% recycled content on average (see page 33). We do not yet have suitable data to report progress on our target for 100% recyclable, reusable or renewable packaging. We will expand data collection and improve data quality in order to report accurately against all of our targets, as well as live up to new EU reporting requirements from 2024 (see page 92).</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2023, we achieved 96.4% compliance with our contractor management standard and 98.0% compliance with our temporary labour standard, meeting our target to maintain at least 95% compliance across our sites globally.</text>
+        <page_number>58</page_number>
+      </evidence>
+      <evidence>
+        <text>PwC has been appointed to obtain independent assurance regarding selected social, environmental and safety indicators. In each section of the report, we indicate which data has been assured. For further details, see pages 113-119.</text>
+        <page_number>121</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>This ESG Report describes our approach to and performance on our most material ESG issues – confirmed through our latest materiality assessment – for the financial year 1 January to 31 December 2023. It covers companies with continuing operations that the Carlsberg Group directly or indirectly owns, in which it controls more than 50% of the voting rights or that it otherwise controls. This scope includes 83 breweries and soft drinks production sites (together referred to as “breweries” in this report) across our markets.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3449115455150604</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33333542943000793</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33333542943000793</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>In the face of geopolitical uncertainties, we remain committed to modelling good global citizenship and meeting the high standards we set for ourselves, our suppliers and other business partners across the value chain and across our markets.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.371534526348114</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.371534526348114</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.371534526348114</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>Together Towards ZERO and Beyond supports our purpose with ambitious targets and commitments across 11 focus areas to deliver positive impact for people and the planet, help us manage social and environmental impacts, and support sustainable business growth. Meeting these targets and commitments will be challenging and demands transformative change – across our operations and value chain – that we cannot achieve alone. Partnering with suppliers, customers, consumers and communities remains central to our approach as we drive progress Together Towards ZERO and Beyond.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3769781291484833</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3769781291484833</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3769781291484833</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>Our preliminary double materiality assessment this year (see page 93) confirmed that the TTZAB programme addresses the ESG risks and opportunities that are most material to the business financially, as well as the areas where we have material impacts on people and the environment and how these are concentrated along the steps of our value chain.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5853660106658936</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5004134178161621</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5004134178161621</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>Both the 2030 and 2040 value chain targets include Scope 1, 2 and 3 CO2e emissions from: growing and processing raw materials; brewing, packaging, transporting, distributing and chilling our products; and handling used packaging. We measure progress through an analysis of our value chain emissions, to be completed annually from now on. The results of this analysis are disclosed in our ESG reporting for the following year due to the time required to collate value chain data. For more on the scope of our reporting and emissions tracking, see pages 120 and 160.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3728945553302765</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35613566637039185</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35613566637039185</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>In-depth analyses of Scope 1, 2 and 3 greenhouse gas emissions at each key stage of our value chain – from growing barley in the field to recycling bottles and cans after use – help us understand our value chain carbon footprint and measure progress towards our targets.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35934486985206604</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3225615620613098</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3225615620613098</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>Suppliers play a critical role in helping us reduce our carbon footprint at every stage of the value chain.</evidence_text>
+        <page_number>17</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34837257862091064</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34837257862091064</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34837257862091064</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>Our commitment to respect human rights applies to all our activities and relationships – with employees, contractors, suppliers, licensees and others – throughout the value chain.</evidence_text>
+        <page_number>71</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30965566635131836</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30965566635131836</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30965566635131836</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>Our human rights requirements also apply to all our business partners – including distributors, vendors and other partners further down the value chain. Suppliers and licensees must comply with the requirements of our Supplier &amp; Licensee Code of Conduct. Our Responsible Sourcing programme supports our efforts to identify and mitigate human rights risks in our supply chain, and we build supplier capacity through training (see page 78).</evidence_text>
+        <page_number>75</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32753586769104004</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32753586769104004</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32753586769104004</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>Total CO2e emissions is the sum of Scope 1, Scope 2 – market-based – and Scope 3 emissions in scope. Value chain footprint analysis in accordance with the Greenhouse Gas Protocol for Scope 1, 2 and 3 emissions, the European Commission’s Product Environmental Footprint guidelines, including the category rules for beer, and the Beverage Industry Greenhouse Gas Emissions Sector Guidance. Read more about our methodology on page 160. Scope: All majority-owned companies and production sites as defined on page 3. For 2030, near-term SBT: Scope 1, 2 and 3 emissions for total beer, soft drinks and malt production as defined on page 3. Material Scope 3 emissions (&gt;75% of the total value chain emissions, exceeding the GHG Protocol requirement to cover more than two thirds of total Scope 3 emissions) as defined on page 160. For 2040, long-term SBT, net ZERO: Scope 1, 2 and 3 emissions for all beverages and all Scope 3 categories, for example emissions related to licensees' volume or third-party products are to be included. In the disclosures to the CDP, the emissions “not in scope” of the near-term target are reported.</evidence_text>
+        <page_number>141</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3442608118057251</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3442608118057251</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3442608118057251</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>Today’s farming and food systems are accelerating the biodiversity loss that is threatening the health of the planet and having knock-on effects for businesses, with half the world’s economy under threat.</evidence_text>
+        <page_number>22</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3725898861885071</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3725898861885071</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3725898861885071</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>The assessment using WWF’s Water Risk Filter tool is based on three types of water risk: physical, regulatory and reputational. The resulting score used to identify breweries in high-risk areas is based on four weighted parameters. One third of the score is allocated to water risks within a given river basin and one third to operational risks for our industry. Each of these two risk parameters is based on: a holistic view of the physical risks of water scarcity, flooding and water quality, as well as the impact of degradation of ecosystems and the services they provide; regulatory risks tied to good governance in line with the UN Sustainable Development Goal (SDG) target 6.5; and reputational risks related to impacts on the cultural good of water, media scrutiny and conflict. The final third of the score is split equally between two parameters that are specific to each Carlsberg brewery: its current size (based on production volumes) and its projected growth.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3942146301269531</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3942146301269531</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3942146301269531</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>In a separate analysis, using WWF’s water scenario analysis tool, we modelled scenarios in 2030 and 2050 based on current trends, as well as both optimistic and pessimistic pathways to model the potential future impact of climate change and socioeconomic developments on water risk for our business. This analysis showed that sites identified as at highest risk for water in 2020 are generally the same ones projected to experience the greatest increase in risk in all modelled pathways. The main water risks at our three most at-risk breweries – Hyderabad in India, Lao in Laos and Sihanoukville in Cambodia – concern changes in water quality, scarcity and flooding as a result of climate change.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4480673372745514</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4480673372745514</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4480673372745514</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>We integrate ESG risks into the assessment and management of business risks, including in relation to legal and regulatory compliance, regulatory changes and consumer action in the event of non-performance on ESG matters. Our approach integrates a focus on longer-term ESG challenges, such as an evaluation of climate-related financial risks (see page 20) that includes mapping of risks to our physical operations against the climate scenarios RCP 2.6, 4.5 and 8.51 (see right). In addition, we assess water risks for our breweries and key crops (see page 40) as part of our TTZAB programme, and we plan to conduct an in-depth climate- and nature-related scenario analysis in 2024.</evidence_text>
+        <page_number>90</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5032879114151001</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.48889249563217163</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.48889249563217163</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>EMERGING AND LONG-TERM RISKS IDENTIFIED IN 2023: TOP ESG RISKS Future implementation of carbon pricing and other regulatory ESG mechanisms leading to unfavourable changes to profitability Physical operational interruptions due to climate change, and notably those related to water scarcity and quality, leading to production disruptions and sales losses Rising likelihoods of storms or flooding due to climate change, leading to brewery and/or wider supply chain disruptions and sales losses</evidence_text>
+        <page_number>90</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4976276755332947</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4976276755332947</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4976276755332947</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>E1: Climate change Yes Positive &amp; negative Short-, medium- &amp; long-term Yes Risk Long-term</evidence_text>
+        <page_number>93</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4277999997138977</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4277999997138977</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4277999997138977</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>Next year, we will align our ESG reporting approach and format with the forthcoming EU Corporate Sustainability Reporting Directive (CSRD) and the corresponding European Sustainability Reporting Standards (ESRS). As part of our preparations, we have completed a preliminary double materiality assessment in line with the requirements and are disclosing a summary of the results voluntarily in 2023 (see page 93). Starting in 2024, we will conduct yearly materiality assessments as input to our CSRD-aligned reporting.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.45841076970100403</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.343829870223999</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.343829870223999</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>Regulatory scrutiny is increasing and stakeholders expect companies to take action and enhance disclosures on material ESG issues.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4396892488002777</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4026731848716736</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4026731848716736</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>This year, we continued to roll out our enhanced anti-bribery and trade sanctions screening process, which was launched in 2022, evaluating 19,474 of our higher-risk new and existing business partners, including agents, consultants and service providers (including screenings of 5,400 third parties in 2023). The new automated online risk screening form is available in 27 languages. If the screening process raises any red flags, we take appropriate follow-up action, including a detailed review by our Legal and Compliance teams at Group or local level.</evidence_text>
+        <page_number>72</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36255723237991333</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>From 2024, we will align our ESG reporting with the requirements set out by the EU Corporate Sustainability Reporting Directive (CSRD). The CSRD increases the breadth and granularity of ESG disclosures to enhance transparency. It provides a standardised framework designed to make it easier for investors and other stakeholders to understand and compare different companies' approaches and performance on ESG topics.</evidence_text>
+        <page_number>92</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3077821731567383</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>E5: Resource use &amp; circular economy Yes Positive &amp; negative Short-, medium- &amp; long-term Yes Opportunity Long-term</evidence_text>
+        <page_number>93</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.450253427028656</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4426174759864807</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4426174759864807</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>34</evidence_index>
+        <evidence_text>Our Annual Report focuses on our financial performance. It includes sustainability information relevant to investors, including our annual disclosures to the Task Force on Climate-related Financial Disclosures (TCFD).</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3490103483200073</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33481884002685547</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33481884002685547</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>We analyse and report on the risks to our business from climate change in line with the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD).</evidence_text>
+        <page_number>20</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4675207734107971</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4675207734107971</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4675207734107971</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>The software enables us to take a climate data-based approach to identifying where risks can emerge and to quantifying their magnitude (i.e. the financial value of total asset replacement), and through annual assessments we continuously monitor how the physical risk landscape evolves. While individual sites may be at physical risk under different simulations, currently we do not see any cluster of sites that are at physical risk(s) that would cause substantial financial impact(s).</evidence_text>
+        <page_number>90</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.49098044633865356</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4669962525367737</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4669962525367737</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>A double materiality assessment considers the materiality of each ESRS topic, sub-topic and sub-sub topic based on the impact our business can have on people and the environment, and on the financial risks and opportunities to our business stemming from these same topics.</evidence_text>
+        <page_number>93</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5707666873931885</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.49988821148872375</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.49988821148872375</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Investors want to know that we are committed to ESG and meet related requirements. They want to understand how investments in ESG and our TTZAB programme will support our business goals and help deliver sustainable financial returns in the long term.</evidence_text>
+        <page_number>96</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3521750569343567</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3517494201660156</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3517494201660156</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>This year, we enhanced our approach to assessing the physical risks that climate change poses to the breweries we operate. For several years we have been using a software tool to run our sites, based on their geo-codes, through an annual analysis that simulates the physical risk they are exposed to under different climate scenarios and along different time horizons. We enhanced our assessment by building longer time horizons into the model to give us a fuller picture of the physical risks, and ran simulations according to: • Three climate scenarios1: RCP 2.6 (1.5°C), RCP 4.5 (2-3°C) and RCP 8.5 (4°C) • Four time horizons: 2023 (current), 2030, 2050 and 2100</evidence_text>
+        <page_number>90</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4229874014854431</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4229874014854431</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4229874014854431</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>This year our business continued to demonstrate resilience despite a challenging consumer environment, significant inflationary pressure and currency headwinds. In 2023, the economic value we generated amounted to DKK 100bn and our tax contribution amounted to DKK 40bn.</evidence_text>
+        <page_number>84</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3163231313228607</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3163231313228607</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3163231313228607</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>50</evidence_index>
+        <evidence_text>Our Sustainability Scorecard ensures that environmental criteria are considered in the development of all new products – and their packaging – across our markets. This year, we trained our Innovation Board and project teams on the scorecard to help them assess the environmental impact of a product at key stages of development. The scorecard helps us understand and balance complex considerations in our choice of packaging (see page 33). It also enables the Innovation Board to halt a development project if sustainability criteria are not met.</evidence_text>
+        <page_number>34</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41356948018074036</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37579071521759033</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37579071521759033</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>51</evidence_index>
+        <evidence_text>In cases of notable site-specific risks being found, risk-mitigating actions are triggered. For example, when we found individual sites at notable risk of flooding in China and India, we engaged local authorities to better understand the public flood defences and response capabilities, and took actions to adapt our management of flood risks and enhance our flood defences at the relevant breweries. We also adapted our Capital Expenditure Manual to require that an analysis be run with the software when making investment proposals above certain investment thresholds in order to adequately consider physical risks in longer-term investment decisions.</evidence_text>
+        <page_number>90</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5009000301361084</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.45265185832977295</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.45265185832977295</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>64</evidence_index>
+        <evidence_text>We aim to reduce our use of virgin fossil-based plastic by 50% by 2030 compared with 2019. This can be achieved by reducing the amount of plastic needed through lightweighting, or by replacing virgin fossil-based plastic with recycled content or renewable materials (as defined above), such as recycled PET or PEF.</evidence_text>
+        <page_number>30</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3094804883003235</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>69</evidence_index>
+        <evidence_text>Our commitment to transparency is unwavering, and we strive to provide our stakeholders with both financial and non-financial information that meets their needs, adds value and fosters trust.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31089717149734497</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31089717149734497</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31089717149734497</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>70</evidence_index>
+        <evidence_text>The European Sustainability Reporting Standards (ESRS), which form part of the CSRD, provide a detailed reporting framework. They define general requirements and disclosures, as well as ten specific ESG topics each with their own sub-topics and datapoints. Each reporting company is required to disclose the topics, sub-topics and datapoints that are material to its business, based on a double materiality assessment that identifies material business impacts and financially material risks and opportunities.</evidence_text>
+        <page_number>92</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.397255003452301</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33974653482437134</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33974653482437134</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>72</evidence_index>
+        <evidence_text>We have been working in partnership with the Carbon Trust since 2016 (see quote right) to continually refine our methodology and improve the quality of data we use to calculate our value chain carbon emissions. We have developed a bespoke emissions calculator, and established a system to make sure the calculation model is up to date.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3232080340385437</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30911311507225037</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30911311507225037</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>73</evidence_index>
+        <evidence_text>We have improved the quality of data in our latest analysis by including more primary data from suppliers. We sourced data directly from 50 primary suppliers, covering 50% of our direct spend. The majority of data on emissions from packaging – the single biggest contributor to our value chain footprint – came directly from suppliers. In China, more than 80% of emissions from direct materials are now calculated using primary data.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3279838263988495</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3116424083709717</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3116424083709717</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>77</evidence_index>
+        <evidence_text>PwC has been appointed to obtain independent assurance regarding selected social, environmental and safety indicators. In each section of the report, we indicate which data has been assured. For further details, see pages 113-119.</evidence_text>
+        <page_number>121</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34998074173927307</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>78</total_evidences>
+      <evidences_with_matches>36</evidences_with_matches>
+      <total_matches_found>100</total_matches_found>
+      <coverage_rate>0.46153846153846156</coverage_rate>
+      <avg_matches_per_evidence>1.2820512820512822</avg_matches_per_evidence>
+      <processing_time>10.827927112579346</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

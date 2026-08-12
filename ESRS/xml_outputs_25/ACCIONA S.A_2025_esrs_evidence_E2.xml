@@ -1,0 +1,602 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ACCIONA S.A" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>acciona-sustainability-report-h1-2025.pdf</file_name>
+  <processing_time>46.643878698349</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>78</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Avoided emissions (tCO₂e) 7.55</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>GHG emissions scope 1+2 tCO₂e 160,063</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Weighted average carbon intensity tCO2/M€ turnover 18.19</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption hm³ 3.81</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Water production in water-stressed areas hm³ 453</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste destined for landfill Kt 412</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Percentage of waste recovery % 95.20</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Total voluntary plantings Number of trees 156,868</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA Energía's renewable energy production increased by 1.34% in this semester compared to the first half of the previous year. This growth is mainly due to greater installed capacity in Australia and the United States, which offset the drop in production in Spain caused by the sale of hydroelectric assets.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>This increase in production, entirely from renewable sources, has helped avoid the emission of 7,545,559 tonnes of CO2 into the atmosphere.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Construction and Industrial Scope 1 (Tm CO2 e) 84,470</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Construction and Industrial Scope 2 (Tm CO2 e) 18,573</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Water Scope 1 (Tm CO2 e) 3,878</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Water Scope 2 (Tm CO2 e) 830</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>ASUMA Scope 1 (Tm CO2 e) 6,157</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>ASUMA Scope 2 (Tm CO2 e) 45</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Concessions Scope 1 (Tm CO2 e) 50</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Concessions Scope 2 (Tm CO2 e) 722</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Total Infrastructure Scope 1 (Tm CO2 e) 94,555</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Total Infrastructure Scope 2 (Tm CO2 e) 20,171</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA Energía Scope 1 (Tm CO2 e) 5,139</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA Energía Scope 2 (Tm CO2 e) 14,215</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordex Scope 1 (Tm CO2 e) 18,786</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordex Scope 2 (Tm CO2 e) 2,696</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA Facility Services Scope 1 (Tm CO2 e) 1,513</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA Facility Services Scope 2 (Tm CO2 e) 362</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA HealthCare Scope 1 (Tm CO2 e) 335</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA HealthCare Scope 2 (Tm CO2 e) 0</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA Airports Scope 1 (Tm CO2 e) 1,751</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA Airports Scope 2 (Tm CO2 e) 0</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Logistics Scope 1 (Tm CO2 e) 0</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Logistics Scope 2 (Tm CO2 e) 0</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Living Scope 1 (Tm CO2 e) 24</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Living Scope 2 (Tm CO2 e) 21</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Culture Scope 1 (Tm CO2 e) 9</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Culture Scope 2 (Tm CO2 e) 2</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Forwarding Scope 1 (Tm CO2 e) 22</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Forwarding Scope 2 (Tm CO2 e) 0</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Silence Scope 1 (Tm CO2 e) 303</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Silence Scope 2 (Tm CO2 e) 68</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Mobility 44 0</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Other 46 2</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>TOTAL EMISIONES DE GASES DE EFECTO INVERNADERO PROPIAS 122,527 37,536</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>There has been a 29% increase in emissions compared to the same period of the previous year, attributable to three main factors: Increased activity in emission-intensive construction works in Chile: In 2025, projects in the mining sector at Talabre and Caren have entered phases involving intensive use of high diesel-consuming machinery. These works accounted for 30% of CO₂e emissions in the Construction business during the first half of the year.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste combustion at Kwinana Waste to Energy: In Australia, the commissioning of the Kwinana Waste to Energy plant involves the combustion of fossil-origin waste, which generates emissions. This plant has been responsible for over 40% of CO2e emissions in the Construction business in the first half of the year.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 emissions can be offset with certificates such as I-RECs or similar instruments. The company offsets part of its emissions using these instruments at year-end. The company offsets part of its emissions using these instruments at year-end, which will result in a significant reduction.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2025, a total of 14 initiatives were selected for funding through the Decarbonization Fund, with a potential emissions reduction of nearly 5,000 tCO2e/year.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Funding for decarbonization initiatives through the Fund is awarded via an internal competitive process. In the first phase, a selection committee prioritizes proposals based on their impact and cost-effectiveness.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>During this semester, water consumption increased by 20.2% compared to the first half of the previous year, largely due to greater water usage in treatment processes at plants such as Gabal El Asfar (Egypt).</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Potable water production decreased by 40% compared to the beginning of the previous year, mainly due to the cessation of operations at desalination plants such as Torrevieja (Spain) and Al-Khobar and Jubail 3B (Saudi Arabia).</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Of the total potable water produced, 77% came from countries experiencing water stress.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA has been honored at the prestigious Global Water Intelligence (GWI) awards, held in London, for its excellence in developing sustainable water infrastructure on a global scale.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>The company received two major accolades: Water Company of the Year (finalist) and Desalination Plant of the Year for the Tseung Kwan O plant in Hong Kong, a technological and environmental benchmark in reverse osmosis desalination.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>These recognitions highlight ACCIONA's commitment to innovation, energy efficiency, and climate resilience in its water projects, which benefit over 100 million people across 30 countries.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>The GWI Awards are a global benchmark in the sector, spotlighting initiatives that drive transformative solutions in the full water cycle.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>To mark World Water Day, ACCIONA launched a global awareness campaign to promote the conscious and sustainable use of water—one of the most threatened resources due to climate change and human pressure.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>the campaign reinforces ACCIONA's commitment to efficient and regenerative water cycle management, aligned with the Sustainable Development Goals (SDGs).</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>As a key player in the development of water infrastructure, the company promotes solutions that ensure universal access to this essential resource without compromising its future availability.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>In the first half of 2025, the number of voluntary trees planted has grown significantly by 65.98% compared to the same period last year, reaching a total of 156,868 trees planted during this semester.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Over the course of two weeks, participants explored one of the planet's most fragile ecosystems, engaging in training sessions and collaborative work focused on solutions to climate change and biodiversity loss. The experience highlighted the importance of protecting critical environments like Antarctica, whose health is vital to the planet's balance.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>As a company committed to nature regeneration, ACCIONA promoted this initiative to empower women in decision-making processes that directly impact global ecosystems.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA has successfully developed and tested a new type of 3D-printed concrete in Gijón, designed to promote the regeneration of marine ecosystems, in collaboration with the Spanish Institute of Oceanography and the University of Cantabria.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>The structures, installed at the port of El Musel, replicate natural shapes and textures that facilitate the settlement of species such as algae, mollusks, and crustaceans. This biomimetic approach creates artificial habitats that strengthen local biodiversity and help restore environments degraded by human activity.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>In terms of landfill waste, the figure has decreased by 34.1%. This reduction is mainly due to lower landfill disposal from projects such as the Estrellín quarry (Spain).</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Of the total waste generated by the company, 90% comes from excavated soil and construction debris. During the first half of the year, excavation work continued on São Paulo Metro Line 6, generating approximately 1.32 Mt of soil, all of which was recovered.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Hazardous waste generation, however, was nearly four times higher than in the same period last year. This increase is primarily linked to the handling of materials containing asbestos as part of construction activities. Nevertheless, the total amount of hazardous waste generated was 131 Kt, representing less than 1.5% of the company's total waste.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>The overall waste recovery rate rose by 5 percentage points compared to the first half of 2024, reaching 95% this semester.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>The share of recycled or renewable resources consumed by the company increased by 16 percentage points, mainly due to greater use of reused soil, particularly in projects in Oceania.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA and AENA have reached an agreement to use low-carbon circular steel in the renovation and expansion works of Son Sant Joan Airport in Palma de Mallorca, a project awarded to ACCIONA in 2023. Approximately 7,000 tonnes of rebar steel—one of the main construction materials—will be used.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>As part of its sustainability commitment, ACCIONA established the supplier's ability to provide low-emission steel as a key selection criterion.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Reducing CO2 emissions by more than 40% compared to the average of similar plants in Spain—avoiding over 1,900 tonnes of CO2 equivalent compared to conventional steel use.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>ACCIONA Energía has developed an innovative process to reuse biomass slag—a solid by-product from its plants—as base and sub-base material in roads and logistics platforms.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Since the first trials four years ago, over 5,000 tonnes of slag have been recovered and applied in real projects such as the Celada wind farm, the A-68 highway, and the Logrosán plant's storage platform, helping to reduce natural aggregate extraction and the carbon footprint of construction processes.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>The project has resulted in a patent application and represents a major step forward in industrial circularity—demonstrating how waste can be transformed into raw material for new infrastructure without compromising quality or execution timelines.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>In Morocco, early work around the Casablanca desalination plant (Water business) has connected local needs with project-specific opportunities, promoting youth employment initiatives and strengthening women seaweed gatherers.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>In the first half of the year, 4,109 volunteers dedicated 16,070 hours to various initiatives, such as projects for access to energy, water, and sanitation; support for university students; labor integration of women in vulnerable situations; education on the Sustainable Development Goals; beach cleanups; recycling; reforestation; donations; and awareness-raising, benefiting more than 25,600 people.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>In several countries, including Mexico, Brazil, and Panama, the day was further enriched with high-impact local initiatives, such as: - Recycling campaigns and environmental education activities.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>Additionally, on Volunteer Day 2025, the Foundation promoted the participation of 25 company volunteers in an activity held in Mexico as part of this initiative. The activity involved reforesting the area surrounding a local water source with native species, with the aim of restoring ecological balance, regenerating soil, and promoting local biodiversity.</text>
+      <page_number>15</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Weighted average carbon intensity tCO2/M€ turnover 18.19</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33038514852523804</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Waste destined for landfill Kt 412</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36059534549713135</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>Concessions Scope 2 (Tm CO2 e) 722</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3101937174797058</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Total Infrastructure Scope 1 (Tm CO2 e) 94,555</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.321334570646286</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>24</evidence_index>
+      <evidence_text>ACCIONA Facility Services Scope 1 (Tm CO2 e) 1,513</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.324271023273468</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>ACCIONA Facility Services Scope 2 (Tm CO2 e) 362</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3281317353248596</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>26</evidence_index>
+      <evidence_text>ACCIONA HealthCare Scope 1 (Tm CO2 e) 335</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32080090045928955</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>ACCIONA HealthCare Scope 2 (Tm CO2 e) 0</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34089553356170654</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>ACCIONA Airports Scope 2 (Tm CO2 e) 0</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3159385919570923</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>Logistics Scope 1 (Tm CO2 e) 0</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3206934630870819</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>Logistics Scope 2 (Tm CO2 e) 0</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30950069427490234</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>Culture Scope 1 (Tm CO2 e) 9</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33779752254486084</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>Culture Scope 2 (Tm CO2 e) 2</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33189401030540466</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>Forwarding Scope 1 (Tm CO2 e) 22</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30886417627334595</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>TOTAL EMISIONES DE GASES DE EFECTO INVERNADERO PROPIAS 122,527 37,536</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30554333329200745</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>Scope 2 emissions can be offset with certificates such as I-RECs or similar instruments. The company offsets part of its emissions using these instruments at year-end. The company offsets part of its emissions using these instruments at year-end, which will result in a significant reduction.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35628101229667664</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>65</evidence_index>
+      <evidence_text>Hazardous waste generation, however, was nearly four times higher than in the same period last year. This increase is primarily linked to the handling of materials containing asbestos as part of construction activities. Nevertheless, the total amount of hazardous waste generated was 131 Kt, representing less than 1.5% of the company's total waste.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3261786103248596</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>73</evidence_index>
+      <evidence_text>The project has resulted in a patent application and represents a major step forward in industrial circularity—demonstrating how waste can be transformed into raw material for new infrastructure without compromising quality or execution timelines.</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31187182664871216</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>78</total_evidences>
+    <evidences_with_matches>18</evidences_with_matches>
+    <total_matches_found>18</total_matches_found>
+    <coverage_rate>0.23076923076923078</coverage_rate>
+    <avg_matches_per_evidence>0.23076923076923078</avg_matches_per_evidence>
+    <processing_time>11.444370985031128</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

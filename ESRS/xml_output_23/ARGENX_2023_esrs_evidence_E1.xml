@@ -1,0 +1,2438 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ARGENX" year="2023" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>ESG_Report_2023_argenx.pdf</file_name>
+  <processing_time>47.78673720359802</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>70</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>As we center patient needs in everything we do, we recognize our responsibility to act as good stewards of the planet we all share. We are committed to measure and manage our impact on the environment, from improving energy efficiency and minimizing waste within our sites to reducing the use of hazardous materials in our operations.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Tokyo, Japan offices are LEED certified and received the Minato Model Carbon Dioxide Fixation Certification, and received the highest rating (S/excellent) from CASBEE, the Comprehensive Assessment System for Built Environment Efficiency in Japan</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Boston, United States office has received the BOMA 360 Performance Program designation. BOMA 360 is a globally recognized standard for operational best practices and is validated by GRESB</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy Consumption Location Zwijnaarde 814,362 kWh</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy Consumption Location Tokyo 39,177 kWh</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy Consumption Location Boston 87,108 kWh</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>Gas Consumption Location Zwijnaarde 52,427 m³</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>We calculated our greenhouse gas (GHG) emissions for the first time in its entirety for 2023.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>We completed these calculations as a first iteration and on a voluntary basis for the general requirements of a GHG emissions calculation.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>Reporting on our GHG emissions will be mandatory as of January 1, 2024 under the CSRD for fiscal year 2024.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>The GHG footprint was calculated using the GHG Protocol as guidance for the methodological approach followed.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>Emission factors were sourced from publicly available databases including the French database: ADEME (Base Empreinte (2) and, where needed, the UK database: DEFRA 2023 emission factors.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>When necessary, reference was made to the IPCC Sixth Assessment report for the Global Warming Potential factors.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>This GHG footprint covers the emissions of argenx SE and all of its subsidiaries for the timeframe 1 January 2023 to 31 December 2023.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>argenx Spain S.L. was incorporated in October 2023. Emissions generated from this entity have therefore been accounted for where appropriate.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>Since this is the first GHG footprint calculation for us, this calculation was completed using readily available actual data alongside industry-specific averages and assumptions, which is likely to be adapted in the future reporting years.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>Total GHG emissions (location based) 433,347</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Total GHG emissions (market based) 433,353</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 378</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Fuel-related emissions based on HR insights and proxy calculations done using the employee number, where no data was available</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Assumed petrol use for company cars</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Gas-related emissions based on actual data and proxy calculations done using the number of desks, where no data was available</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Assumed negligible refrigerant use</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 (location based) 183</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 (market based) 189</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on actual electricity consumption and proxy calculations done using the number of desks, where no data was available</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Location factors = generation/most recent</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Market factors = residual/default to location</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Total¹ 432,786</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Category 1: Purchased Goods and Services 378,956</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Detailed until €1 million (and others where possible) and thereafter split emissions factor (50:50) between Pharmaceutical products and Research and development</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Category 2: Capital goods 28,054</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on actual fixed asset spend data for applicable entities, using the most appropriate emission factors available according to the item purchased</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Category 3: Fuel related 97</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on data used for scope 1&amp;2 calculations</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Category 4&amp;9: Upstream and Downstream Transportation and Distribution² 18,563</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on spend-related data only</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Breakdown per transport mode based on argenx's insights</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Category 5: Waste 90</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on EU waste trends assumptions and the number of employees</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>It is noted that the estimate for Zwijnaarde might be inaccurate considering it has a laboratory and it is not differentiated from the office uses. This will be refined in future reporting years</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Category 6: Business Travels 5,328</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on travel agent spend-related data and using the most conservative emission factor (associating all spend with air travel)</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Category 7: Employee Commuting 538</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on HR insights and SDWorx research assumptions and using the most appropriate and conservative emissions factors to account for car, public transport or other travel mediums</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Category 12: End of life treatment of sold product 29</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on revenue generated and cost of product</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on disposal methods per product sold (as calculated)</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Category 15: Investments 1,130.98</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on % ownership and employee ratio</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on own emissions calculations (peer)</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>1) The scope 3 categories left off from this disclosure have been identified as immaterial or not significant to the overall GHG emissions associated with argenx SE.</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>2) The GHG emissions associated with Transportation and Distribution could not be distinguished between upstream and downstream in this reporting year.</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>The overall GHG emissions intensity (total GHG emissions per $ net revenue, which covers net product sales and collaboration revenue) of the Group is noted as 0.0004 tCO₂e/$, using the location-based total GHG emissions and 0.0004 tCO₂e/$, using the market-based total GHG emissions.</text>
+      <page_number>54</page_number>
+    </evidence>
+    <evidence>
+      <text>Total group Total Emissions (location based) 433,347</text>
+      <page_number>54</page_number>
+    </evidence>
+    <evidence>
+      <text>Total group Scope 1 378</text>
+      <page_number>54</page_number>
+    </evidence>
+    <evidence>
+      <text>Total group Scope 2 (location based) 183</text>
+      <page_number>54</page_number>
+    </evidence>
+    <evidence>
+      <text>Total group Scope 2 (market based) 189</text>
+      <page_number>54</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Total GHG emissions (location based) tCO₂e 433,347</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Total GHG emissions (market based) tCO₂e 433,353</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Scope 1 tCO₂e 378</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Scope 2 (Location based) tCO₂e 183</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Scope 2 (Market based) tCO₂e 189</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Scope 3 Total tCO₂e 432,7861)</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Location based GHG emissions intensity tCO2e/$ 0.0004</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Market based GHG emissions intensity tCO₂e/$ 0.0004</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Zwijnaarde office energy consumption kWh 814,362</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Tokyo office energy consumption kWh 39,177</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Boston office energy consumption kWh 87,108</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Impact Zwijnaarde office gas consumption m³ 52,427</text>
+      <page_number>59</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>As we center patient needs in everything we do, we recognize our responsibility to act as good stewards of the planet we all share. We are committed to measure and manage our impact on the environment, from improving energy efficiency and minimizing waste within our sites to reducing the use of hazardous materials in our operations.</evidence_text>
+      <page_number>50</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4211806654930115</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.38891005516052246</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3541095554828644</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Our Tokyo, Japan offices are LEED certified and received the Minato Model Carbon Dioxide Fixation Certification, and received the highest rating (S/excellent) from CASBEE, the Comprehensive Assessment System for Built Environment Efficiency in Japan</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34426331520080566</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.32187706232070923</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3137843608856201</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Our Boston, United States office has received the BOMA 360 Performance Program designation. BOMA 360 is a globally recognized standard for operational best practices and is validated by GRESB</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3209342360496521</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3114814758300781</similarity_score>
+          <label>E1-15</label>
+          <name>Undertaking is excluded from EU Paris-aligned Benchmarks</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>Energy Consumption Location Zwijnaarde 814,362 kWh</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41854146122932434</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.35798072814941406</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.35172611474990845</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Energy Consumption Location Tokyo 39,177 kWh</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40775245428085327</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3827956020832062</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3580797016620636</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Energy Consumption Location Boston 87,108 kWh</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41093355417251587</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.35325831174850464</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.34607237577438354</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>Gas Consumption Location Zwijnaarde 52,427 m³</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41264182329177856</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.37218695878982544</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3632420301437378</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>We calculated our greenhouse gas (GHG) emissions for the first time in its entirety for 2023.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6185559034347534</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.49997803568840027</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.48890456557273865</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>We completed these calculations as a first iteration and on a voluntary basis for the general requirements of a GHG emissions calculation.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.552009642124176</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.48557454347610474</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.465579092502594</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>Reporting on our GHG emissions will be mandatory as of January 1, 2024 under the CSRD for fiscal year 2024.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4906303286552429</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.42903852462768555</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.42805421352386475</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>The GHG footprint was calculated using the GHG Protocol as guidance for the methodological approach followed.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5919959545135498</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5015310049057007</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.48547837138175964</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>Emission factors were sourced from publicly available databases including the French database: ADEME (Base Empreinte (2) and, where needed, the UK database: DEFRA 2023 emission factors.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.459237277507782</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4345620274543762</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4257797300815582</similarity_score>
+          <label>E1-33</label>
+          <name>Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>When necessary, reference was made to the IPCC Sixth Assessment report for the Global Warming Potential factors.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4928363561630249</similarity_score>
+          <label>E1-33</label>
+          <name>Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.47628551721572876</similarity_score>
+          <label>E1-39</label>
+          <name>Identification of transition events and assessment of exposure has been informed by climate-related scenario analysis</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4239216446876526</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>This GHG footprint covers the emissions of argenx SE and all of its subsidiaries for the timeframe 1 January 2023 to 31 December 2023.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4852207601070404</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4529682397842407</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4505113959312439</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>argenx Spain S.L. was incorporated in October 2023. Emissions generated from this entity have therefore been accounted for where appropriate.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3602466583251953</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.35311514139175415</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.34196460247039795</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>Since this is the first GHG footprint calculation for us, this calculation was completed using readily available actual data alongside industry-specific averages and assumptions, which is likely to be adapted in the future reporting years.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5702756643295288</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5094422101974487</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4670204818248749</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>Total GHG emissions (location based) 433,347</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.8262556791305542</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.691332995891571</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5672644376754761</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>Total GHG emissions (market based) 433,353</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.826021134853363</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6823915243148804</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5776886940002441</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Scope 1 378</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5792188048362732</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.48682326078414917</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4666619300842285</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Fuel-related emissions based on HR insights and proxy calculations done using the employee number, where no data was available</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5262541770935059</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.504501461982727</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.47548437118530273</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>Assumed petrol use for company cars</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3810865879058838</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3724268674850464</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3572891056537628</similarity_score>
+          <label>E1-13</label>
+          <name>Significant CapEx for oil-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>Gas-related emissions based on actual data and proxy calculations done using the number of desks, where no data was available</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5442237257957458</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.529594898223877</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5141821503639221</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>Assumed negligible refrigerant use</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39291447401046753</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3748929500579834</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3453833758831024</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>Scope 2 (location based) 183</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7188345193862915</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5559362173080444</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5353633165359497</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>24</evidence_index>
+      <evidence_text>Scope 2 (market based) 189</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7086356282234192</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.590883731842041</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5752056241035461</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>Based on actual electricity consumption and proxy calculations done using the number of desks, where no data was available</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.398737370967865</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3660944700241089</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3411644697189331</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>26</evidence_index>
+      <evidence_text>Location factors = generation/most recent</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3058484196662903</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3016332983970642</similarity_score>
+          <label>E1-24</label>
+          <name>Time horizons applied for resilience analysis</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>Market factors = residual/default to location</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3548440933227539</similarity_score>
+          <label>E1-24</label>
+          <name>Time horizons applied for resilience analysis</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.34668049216270447</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3363443613052368</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>Scope 3 Total¹ 432,786</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5677891969680786</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5676910877227783</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5639257431030273</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>Scope 3 Category 1: Purchased Goods and Services 378,956</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.512732744216919</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5123788118362427</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5057475566864014</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>Detailed until €1 million (and others where possible) and thereafter split emissions factor (50:50) between Pharmaceutical products and Research and development</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44625723361968994</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4359058141708374</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4242086410522461</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>Scope 3 Category 2: Capital goods 28,054</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5430353879928589</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.508014976978302</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5051260590553284</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>Based on actual fixed asset spend data for applicable entities, using the most appropriate emission factors available according to the item purchased</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4522421360015869</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.450711727142334</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4402017593383789</similarity_score>
+          <label>E1-9</label>
+          <name>Financial resources allocated to action plan (CapEx)</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>Scope 3 Category 3: Fuel related 97</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.49463093280792236</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4933660626411438</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4907234311103821</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>Based on data used for scope 1&amp;2 calculations</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6287044286727905</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6135187149047852</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5749303698539734</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>Scope 3 Category 4&amp;9: Upstream and Downstream Transportation and Distribution² 18,563</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5216267108917236</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5194876194000244</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.510992705821991</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>Based on spend-related data only</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41198110580444336</similarity_score>
+          <label>E1-7</label>
+          <name>Disclosure of significant operational expenditures (Opex) and (or) capital expenditures (Capex) required for implementation of action plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4064632058143616</similarity_score>
+          <label>E1-9</label>
+          <name>Financial resources allocated to action plan (CapEx)</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3980622887611389</similarity_score>
+          <label>E1-8</label>
+          <name>Financial resources allocated to action plan (OpEx)</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>Breakdown per transport mode based on argenx's insights</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30015671253204346</similarity_score>
+          <label>E1-25</label>
+          <name>Description of results of resilience analysis</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Scope 3 Category 5: Waste 90</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5523844957351685</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5135306715965271</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5125046968460083</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>Based on EU waste trends assumptions and the number of employees</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3745047450065613</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3740215301513672</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3730824589729309</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>It is noted that the estimate for Zwijnaarde might be inaccurate considering it has a laboratory and it is not differentiated from the office uses. This will be refined in future reporting years</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3662011921405792</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.34548401832580566</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.33099833130836487</similarity_score>
+          <label>E1-49</label>
+          <name>Disclosure of past progress made in meeting target before current base year</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>Scope 3 Category 6: Business Travels 5,328</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4974583387374878</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4722863435745239</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.47028255462646484</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>Based on travel agent spend-related data and using the most conservative emission factor (associating all spend with air travel)</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4553040862083435</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.44814008474349976</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4459957778453827</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>Scope 3 Category 7: Employee Commuting 538</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47585856914520264</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4209866523742676</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4176008701324463</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>Based on HR insights and SDWorx research assumptions and using the most appropriate and conservative emissions factors to account for car, public transport or other travel mediums</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43315398693084717</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4325275123119354</similarity_score>
+          <label>E1-33</label>
+          <name>Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4293418526649475</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>Scope 3 Category 12: End of life treatment of sold product 29</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4295710325241089</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.40646079182624817</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3874635100364685</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>Based on revenue generated and cost of product</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38668251037597656</similarity_score>
+          <label>E1-11</label>
+          <name>Explanation of any objective or plans (CapEx, CapEx plans, OpEx) for aligning economic activities (revenues, CapEx, OpEx) with criteria established in Commission Delegated Regulation 2021/2139</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3821796476840973</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3666974604129791</similarity_score>
+          <label>E1-8</label>
+          <name>Financial resources allocated to action plan (OpEx)</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>Based on disposal methods per product sold (as calculated)</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39493271708488464</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3756389617919922</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.36146920919418335</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>Scope 3 Category 15: Investments 1,130.98</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.49820664525032043</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.46289700269699097</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4584802985191345</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>Based on % ownership and employee ratio</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40629953145980835</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3487672209739685</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.335482120513916</similarity_score>
+          <label>E1-3</label>
+          <name>Explanation of climate-related considerations that are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>50</evidence_index>
+      <evidence_text>Based on own emissions calculations (peer)</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.560211718082428</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5413100719451904</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5379605293273926</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>1) The scope 3 categories left off from this disclosure have been identified as immaterial or not significant to the overall GHG emissions associated with argenx SE.</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5192233920097351</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5057085752487183</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.49157392978668213</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>2) The GHG emissions associated with Transportation and Distribution could not be distinguished between upstream and downstream in this reporting year.</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5734288692474365</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4941905736923218</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4876157343387604</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>The overall GHG emissions intensity (total GHG emissions per $ net revenue, which covers net product sales and collaboration revenue) of the Group is noted as 0.0004 tCO₂e/$, using the location-based total GHG emissions and 0.0004 tCO₂e/$, using the market-based total GHG emissions.</evidence_text>
+      <page_number>54</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.644102156162262</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5850822329521179</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.530968427658081</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>Total group Total Emissions (location based) 433,347</evidence_text>
+      <page_number>54</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6476283073425293</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6204761266708374</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5230675339698792</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>55</evidence_index>
+      <evidence_text>Total group Scope 1 378</evidence_text>
+      <page_number>54</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6133966445922852</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5391756296157837</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5185309648513794</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>Total group Scope 2 (location based) 183</evidence_text>
+      <page_number>54</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7075622081756592</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.545808732509613</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5450704097747803</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>Total group Scope 2 (market based) 189</evidence_text>
+      <page_number>54</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7120304107666016</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5805404186248779</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5800528526306152</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>Environmental Impact Total GHG emissions (location based) tCO₂e 433,347</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7322174310684204</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6469920873641968</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5681560635566711</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>59</evidence_index>
+      <evidence_text>Environmental Impact Total GHG emissions (market based) tCO₂e 433,353</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7201946973800659</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6461151838302612</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.568004846572876</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>60</evidence_index>
+      <evidence_text>Environmental Impact Scope 1 tCO₂e 378</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6818168759346008</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5953657627105713</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5910224914550781</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>61</evidence_index>
+      <evidence_text>Environmental Impact Scope 2 (Location based) tCO₂e 183</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7250708937644958</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6518220901489258</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6364920139312744</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>62</evidence_index>
+      <evidence_text>Environmental Impact Scope 2 (Market based) tCO₂e 189</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7387052774429321</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6298940181732178</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6192700862884521</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>63</evidence_index>
+      <evidence_text>Environmental Impact Scope 3 Total tCO₂e 432,7861)</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5994183421134949</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5810689926147461</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5798670053482056</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>64</evidence_index>
+      <evidence_text>Environmental Impact Location based GHG emissions intensity tCO2e/$ 0.0004</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6510488986968994</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6338939666748047</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5424094200134277</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>65</evidence_index>
+      <evidence_text>Environmental Impact Market based GHG emissions intensity tCO₂e/$ 0.0004</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6484407186508179</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6279339790344238</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5429646968841553</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>66</evidence_index>
+      <evidence_text>Environmental Impact Zwijnaarde office energy consumption kWh 814,362</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4109705686569214</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.384075403213501</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.37133681774139404</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>67</evidence_index>
+      <evidence_text>Environmental Impact Tokyo office energy consumption kWh 39,177</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41353216767311096</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3610275089740753</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.36037883162498474</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>68</evidence_index>
+      <evidence_text>Environmental Impact Boston office energy consumption kWh 87,108</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3865169286727905</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.36873164772987366</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.35982340574264526</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>69</evidence_index>
+      <evidence_text>Environmental Impact Zwijnaarde office gas consumption m³ 52,427</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4377439022064209</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4123980700969696</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4086330831050873</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>70</total_evidences>
+    <evidences_with_matches>70</evidences_with_matches>
+    <total_matches_found>206</total_matches_found>
+    <coverage_rate>1.0</coverage_rate>
+    <avg_matches_per_evidence>2.942857142857143</avg_matches_per_evidence>
+    <processing_time>11.1976318359375</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

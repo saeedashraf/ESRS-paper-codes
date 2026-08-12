@@ -1,0 +1,553 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="MILLICOM INTL.CELU. SDR" year="2024" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>millicom-sustainability-bond-2023-20240516.pdf</file_name>
+  <processing_time>60.754488468170166</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>17</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Our ESG strategy articulates our approach to improving lives, strengthening communities, reducing our environmental impact and governing our business with integrity.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2022 we applied concrete actions (such as announcing new 2030 GHG emissions reduction and DE&amp;I targets) to hold ourselves accountable to the environmental and social progress and continued progress in key priority areas such as energy efficiency, digital education, talent strategy, information security, supplier engagement, and ethics and compliance.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>We have also issued our first Report on eligibility and alignment with the EU Taxonomy regulation, launched a group-wide Human Rights Policy, which highlights our commitment to protecting the rights of our customers, workforce, and stakeholders and followed our roadmap to align our ESG disclosures with current changes to the EU Taxonomy, the effective CSRD legislation (that would become applicable for us for financial year 2024) and upcoming SEC climate-disclosure proposed rules.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>This contributes to improving energy efficiency, reducing carbon emissions, and foster socio-economic advancement and empowerment for people at risk of digital exclusion in emerging markets.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>To this end, on April 30, 2019, Millicom published a Sustainability Framework.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Sustainalytics, a leading independent ESG ratings, research and analytics firm certified by the Climate Bonds Standards Board issued a Second Party Opinion confirming that Millicom's Sustainability Framework is credible and impactful and aligns with the four core components of the 2018 Green Bond Principles and Social Bond Principles published by the International Capital Markets Association.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>For the SEK 2 billion notes due May 2024 (approximately $214 million)¹, the Sustainable Bond Committee approved the allocation of the proceeds to finance and refinance Social and Environmental projects identified under the Sustainability Framework as detailed also in previous progress reports.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>As Millicom continues its journey to further develop the digital highways in Latin America, the company issued a second sustainability bond in January 2022 for SEK 2,250 million due in January 2027, for which the Sustainable Bond Committee approved the allocation of 2,250 million SEK (approximately $250 million)² proceeds to finance and refinance Social and Environmental projects identified under the Sustainability Framework.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>1. Projects with Environmental Benefits: Energy Efficiency</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>• Datacenter improvements: $22.5 million</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>1. Projects with Environmental Benefits: Energy Efficiency These investments are aimed at increasing efficiency and reducing the consumption of energy throughout Millicom's operations to mitigate the company's environmental impact.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Investments and related expenditures in new data centers and upgrades to existing data centers to facilitate greater data exchange and storage and employing state of the art and high efficiency technology to reduce energy consumption and GHG emissions.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>With the development completion in 2023 of two Data Centers in Guatemala and Paraguay (already UPTIME Tier III Design compliant) designed to operate at PUE 1.5; we will obtain an estimated energy reduction of 20% compared to our previously existing traditional data centers in those countries.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Investments and related expenditures to reduce network energy consumption by replacing old infrastructure with more efficient configurations and systems and the introduction of 4G LTE as a more efficient technology that utilizes less resources per unit of data traffic when compared to 2G and 3G and delivers an improved customer experience.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Investments aimed at reducing energy consumption and environmental impact per mobile node through the replacement of legacy technology and improved monitoring process to be able to measure consumption more accurately to implement optimization actions.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Additionally, investments in the continued reconfiguration and optimization of the network layout based on spectrum acquisitions to be able to provide services more efficiently and utilizing less resources and infrastructure.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Modernizing networks, which increase overall network capacity and performance, reduces the number of required points of presence and our environmental footprint.</text>
+      <page_number>6</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Our ESG strategy articulates our approach to improving lives, strengthening communities, reducing our environmental impact and governing our business with integrity.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4294087886810303</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3746427893638611</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3697844445705414</similarity_score>
+          <label>E1-26</label>
+          <name>Description of ability to adjust or adapt strategy and business model to climate change</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>In 2022 we applied concrete actions (such as announcing new 2030 GHG emissions reduction and DE&amp;I targets) to hold ourselves accountable to the environmental and social progress and continued progress in key priority areas such as energy efficiency, digital education, talent strategy, information security, supplier engagement, and ethics and compliance.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5542114973068237</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4756202697753906</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.47186315059661865</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>We have also issued our first Report on eligibility and alignment with the EU Taxonomy regulation, launched a group-wide Human Rights Policy, which highlights our commitment to protecting the rights of our customers, workforce, and stakeholders and followed our roadmap to align our ESG disclosures with current changes to the EU Taxonomy, the effective CSRD legislation (that would become applicable for us for financial year 2024) and upcoming SEC climate-disclosure proposed rules.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44164252281188965</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.44050922989845276</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4227929711341858</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>This contributes to improving energy efficiency, reducing carbon emissions, and foster socio-economic advancement and empowerment for people at risk of digital exclusion in emerging markets.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3523804843425751</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3412732481956482</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.32176029682159424</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>To this end, on April 30, 2019, Millicom published a Sustainability Framework.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33959662914276123</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3374325931072235</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3368259072303772</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Sustainalytics, a leading independent ESG ratings, research and analytics firm certified by the Climate Bonds Standards Board issued a Second Party Opinion confirming that Millicom's Sustainability Framework is credible and impactful and aligns with the four core components of the 2018 Green Bond Principles and Social Bond Principles published by the International Capital Markets Association.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42523786425590515</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3891831338405609</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3767867088317871</similarity_score>
+          <label>E1-42</label>
+          <name>Explanation of how climate scenarios used are compatible with critical climate-related assumptions made in financial statements</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>For the SEK 2 billion notes due May 2024 (approximately $214 million)¹, the Sustainable Bond Committee approved the allocation of the proceeds to finance and refinance Social and Environmental projects identified under the Sustainability Framework as detailed also in previous progress reports.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3703352212905884</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.36807510256767273</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3488001227378845</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>As Millicom continues its journey to further develop the digital highways in Latin America, the company issued a second sustainability bond in January 2022 for SEK 2,250 million due in January 2027, for which the Sustainable Bond Committee approved the allocation of 2,250 million SEK (approximately $250 million)² proceeds to finance and refinance Social and Environmental projects identified under the Sustainability Framework.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33805033564567566</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3052755296230316</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3039852976799011</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>1. Projects with Environmental Benefits: Energy Efficiency</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.402776837348938</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.38564708828926086</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.38490402698516846</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>• Datacenter improvements: $22.5 million</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4091762900352478</similarity_score>
+          <label>E1-12</label>
+          <name>Significant CapEx for coal-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3995998799800873</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3858867287635803</similarity_score>
+          <label>E1-9</label>
+          <name>Financial resources allocated to action plan (CapEx)</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>1. Projects with Environmental Benefits: Energy Efficiency These investments are aimed at increasing efficiency and reducing the consumption of energy throughout Millicom's operations to mitigate the company's environmental impact.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3973284065723419</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3708222508430481</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.36658477783203125</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>Investments and related expenditures in new data centers and upgrades to existing data centers to facilitate greater data exchange and storage and employing state of the art and high efficiency technology to reduce energy consumption and GHG emissions.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47641420364379883</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.451587975025177</similarity_score>
+          <label>E1-12</label>
+          <name>Significant CapEx for coal-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.42092210054397583</similarity_score>
+          <label>E1-7</label>
+          <name>Disclosure of significant operational expenditures (Opex) and (or) capital expenditures (Capex) required for implementation of action plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>Investments and related expenditures to reduce network energy consumption by replacing old infrastructure with more efficient configurations and systems and the introduction of 4G LTE as a more efficient technology that utilizes less resources per unit of data traffic when compared to 2G and 3G and delivers an improved customer experience.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40545782446861267</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3828689455986023</similarity_score>
+          <label>E1-7</label>
+          <name>Disclosure of significant operational expenditures (Opex) and (or) capital expenditures (Capex) required for implementation of action plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3727884292602539</similarity_score>
+          <label>E1-12</label>
+          <name>Significant CapEx for coal-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>Investments aimed at reducing energy consumption and environmental impact per mobile node through the replacement of legacy technology and improved monitoring process to be able to measure consumption more accurately to implement optimization actions.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3959435820579529</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.38220080733299255</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3715171813964844</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>Additionally, investments in the continued reconfiguration and optimization of the network layout based on spectrum acquisitions to be able to provide services more efficiently and utilizing less resources and infrastructure.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35054659843444824</similarity_score>
+          <label>E1-8</label>
+          <name>Financial resources allocated to action plan (OpEx)</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3472825884819031</similarity_score>
+          <label>E1-11</label>
+          <name>Explanation of any objective or plans (CapEx, CapEx plans, OpEx) for aligning economic activities (revenues, CapEx, OpEx) with criteria established in Commission Delegated Regulation 2021/2139</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.33454465866088867</similarity_score>
+          <label>E1-9</label>
+          <name>Financial resources allocated to action plan (CapEx)</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>17</total_evidences>
+    <evidences_with_matches>15</evidences_with_matches>
+    <total_matches_found>45</total_matches_found>
+    <coverage_rate>0.8823529411764706</coverage_rate>
+    <avg_matches_per_evidence>2.6470588235294117</avg_matches_per_evidence>
+    <processing_time>2.539734363555908</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

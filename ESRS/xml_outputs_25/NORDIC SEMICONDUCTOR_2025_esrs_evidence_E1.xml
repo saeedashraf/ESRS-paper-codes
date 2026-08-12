@@ -1,0 +1,79 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="NORDIC SEMICONDUCTOR" year="2025" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>Q4_Quarterly_Report_2025.pdf</file_name>
+  <processing_time>56.73756670951843</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>7</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Nordic's technologies enable secure, scalable, and energy-efficient solutions across consumer, healthcare, and industrial markets, supporting the growth of a smarter, more connected world.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>The nRF54 Series represents a significant leap in performance, processing power and energy-efficiency, and is set to become a key long-term growth driver for Nordic.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>A newly announced smart ring based on nRF54L15 illustrated how the nRF54 Series architecture supports local edge processing, ultra-low-power operation, and advanced sensing in highly compact wearable designs, enabling long battery life without compromising performance or security.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>The new nRF54LM20B SOC provides the hardware foundation with an integrated NPU based on technology from Nordic's 2023 Atlazo acquisition, enabling Al tasks to run in milliseconds while consuming dramatically less energy than competing solutions.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>With this ultra-low-power edge Al solution, Nordic establishes a clear presence in the edge Al market, enabling local, on-device Al processing in energy-constrained loT products where cloud-based intelligence is impractical.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>customer solutions combining short-range, cellular connectivity, and power management to support continuous monitoring in non-critical care settings.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>In conducting our business, Nordic faces risks that may interfere with our business objectives. Nordic outlines our main strategic, operational, financial, legal, climate &amp; environmental, and social risks in the risk section of our Annual Report and the information of this section should be carefully considered.</text>
+      <page_number>26</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>In conducting our business, Nordic faces risks that may interfere with our business objectives. Nordic outlines our main strategic, operational, financial, legal, climate &amp; environmental, and social risks in the risk section of our Annual Report and the information of this section should be carefully considered.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.49892669916152954</similarity_score>
+          <label>E1-28</label>
+          <name>Description of process in relation to climate-related physical risks in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.48785239458084106</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4838990867137909</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>7</total_evidences>
+    <evidences_with_matches>1</evidences_with_matches>
+    <total_matches_found>3</total_matches_found>
+    <coverage_rate>0.14285714285714285</coverage_rate>
+    <avg_matches_per_evidence>0.42857142857142855</avg_matches_per_evidence>
+    <processing_time>1.1262121200561523</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="JUST EAT TAKEAWAY.COM NV" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>AR2024_JET-com.pdf</file_name>
+  <processing_time>231.1605565547943</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>212.61048293113708</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>228.72990036010742</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

@@ -1,0 +1,2185 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ITALGAS" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>Italgas-Sustainability-KPIs-Report-2024.pdf</file_name>
+  <processing_time>95.42740726470947</processing_time>
+  <impact_materiality>
+    <success>True</success>
+    <evidences>
+      <total>53</total>
+      <processing_time>73.85697221755981</processing_time>
+      <evidence>
+        <text>The scope of the information included in this Sustainability KPIs Report coincides with the consolidation perimeter of the Integrated Annual Report 2024. In particular, the data and information reported in this Report, refer to the performance of the Italgas Group including the following subsidiaries: Italgas SpA, Italgas Reti, Medea, Toscana Energia, Italgas Newco, Enaon, Enaon EDA, Nepta, Idrolatina, Idrosicilia, Acqua Campania, Laboratorio Acqua Campania, Geoside, Bludigit and Immogas and refers to the 2024 financial year from 1st January 2024 to 31st December 2024. Any different scope or limitation for specific KPIs is explicitly stated in the disclosure of the KPIs themselves.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Supplier Screening</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>1.1 The total number of Tier-1 suppliers includes data from all three clusters mentioned above, each of which adopts specific methodologies and tools to monitor their suppliers.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>For Italian companies – excluding water businesses – the criterion used to define &quot;Tier-1 suppliers&quot; is based on ERP (SAP) data, specifically by extracting all suppliers with a record of &quot;goods receipt in 2024&quot;.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>1.4 Total number of significant suppliers in non Tier-1: are Identified considering only indirect suppliers/subcontractors (with no direct turnover value with the Group).</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>1.5 Total number of significant suppliers (Tier-1 and non Tier-1): Sum of 1.2 and 1.4, that is the total number of direct and indirect suppliers impacting the business in terms of: nature of the business, complexity, strategic relevance, high volumes, and technological impact.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>The data presented in the table includes the lost-time injury frequency rate, with a specific split on employees and contractors.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Suppliers' workers operating at Italgas' Group assets and construction sites, including consolidated entities' sites.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>All Italgas Group suppliers are considered to have actual or potential negative impacts and are therefore subject to ESG assessment. This approach ensures that suppliers with the greatest potential influence on environmental, social, or governance (ESG) outcomes are effectively monitored and managed.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>As regards civil drains, most of the wastewater generated is of domestic origin and is discharged into the sewage system without prior treatment, in compliance with local regulations.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group's production processes do not involve the use of water for industrial purposes, except for limited quantities used to top up gas preheating systems located within pressure reduction cabins connected to the high-pressure gas network, to vaporize Medea's LPG during its transition phase as it exits the storage tanks, and in some firefighting systems.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>high-precision leak detection, such as Picarro's Cavity Ring-Down Spectroscopy system.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group companies' environmental analyses, prepared in accordance with standard UNI EN ISO 14001, have indicated that the use of water resources is not a significant environmental aspect. Nevertheless, the HSEQ Policy provides for the safeguarding and rational use of resources, and therefore the Group remains committed to minimizing water consumption.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>The following key performance indicators (KPIs) are provided, with their calculation and reporting methodologies grounded in leading international standards, as GRI Global Reporting Initiative (hereinafter also &quot;GRI Standards&quot; or &quot;GRI”) and GHG Protocol Corporate Accounting and Reporting Standard - Revised Edition released by Greenhouse Gas Protocol (hereinafter also &quot;GHG Protocol&quot;) and recognized ESG best practices:</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Where a specific reference standard is not explicitly indicated, the calculation and reporting methodology has been defined by the Directors based on internal methodology on the basis of what is required by the main worldwide recognized sustainability questionnaires. The methodology applied is explicitly stated in the disclosure of the KPIs themselves reported below.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Any different scope or limitation for specific KPIs is explicitly stated in the disclosure of the KPIs themselves.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>CALCULATION METHODOLOGY 1. Fleet Emissions: NOx emissions from the Group's vehicle fleet are calculated using a bottom-up approach, based on kilometers traveled (directly recorded in the specific monitoring and reporting system¹) and technology-specific emission factors.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Formula: NOx Fleet Emissions (g) = ∑ (km traveled × emission factor per fuel and Euro category²)</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Formula: NOx Industrial Emissions (g) = Gas Consumption (TJ) × Industrial NOx Emission Factor³ (g/TJ)</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Formula: NOx Civil Emissions (g) = Gas Consumption (TJ) × Civil NOx Emission Factor³ (g/TJ)</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>CALCULATION METHODOLOGY Water withdrawals are regularly monitored through monthly water meter readings5. When readings are unavailable, estimates are based on data from previous months. Since no water consumption occurrs within the Group's activities, discharges are assumed to be equal to withdrawals.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>A Lost-Time injury is considered to be any work-related injury that results in the company employee or third-party contractor employee not being able to return to work the next scheduled work day/shift. The LTIFR is the number of lost-time injuries per 1 million hours worked, calculated using this formula: LTIFR=(number of lost-time injuries) / (total hours worked in accounting period) x 1,000,000</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>CALCULATION METHODOLOGY The amount presented in the table includes the total sum of training hours provided in 2024 about topics that are linked to digitization. Participation in training activities within the Group is tracked through various methods, including signing an attendance sheet, confirmation of presence by the instructor or automatic tracking for online training.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>1.2 Significant suppliers in Tier-1 are identified based on the following parameters, provided that at least one of the criteria is met. The fifth parameter is a discretionary assessment made by the Commodity Manager, drawing on their professional knowledge of the business.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>SIGNIFICANT &quot;Strong&quot; Complexity &gt; 0,2% &gt;= 6 &gt;= 4 Commodity manager evaluation</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>For those subcotractors related to subcontracted works, the criterion used to define &quot;significant suppliers in non Tier-1&quot; is based on subcontracted works that have a total value grather than 100,000 €.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>For those subcotractors related to goods, the criterion used to define &quot;significant suppliers in non Tier-1&quot; in based on the strategic importance of the supplied good for the Group.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Significant suppliers are required to complete the ESG questionnaire (CRIF-Synesgy) during the initial qualification process, at qualification renewal, and when participating in tenders. The ESG questionnaire is valid for two years and does not renew automatically.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>All Italgas Group suppliers are considered to have actual or potential negative impacts and are therefore subject to ESG assessment.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>At Italgas, each supplier identified as having substantial actual and/or potential negative impacts is monitored through the annual update of the ESG questionnaire (CRIF-Synesgy). The questionnaire consists of three sections: the ESG score, a sector benchmark that positions the supplier relative to its industry peers, and a Corrective Action Plan (CAP).</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions considered in the item &quot;Fugitive emissions&quot; include fugitive, venting, pneumatic and unburned emissions. More specifically, pneumatic and unburned emissions are zero. Fugitive emissions calcutation is based on the implementation of advanced and innovative tools for high-precision leak detection, such as Picarro's Cavity Ring-Down Spectroscopy system.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>For the calculation of those Scope 1 emissions, the latest available factors from ISPRA and DEFRA sources were used.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>By completing the CRIF-Synesgy Questionnaire, the supplier gains insight into both the overall and specific levels of sustainability within their organization through the CAP. The supplier is expected to adopt a responsible business approach by completing and updating the ESG questionnaire annually and actively engaging in the improvement initiatives outlined in the CAP.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>The data and information reported in this Report, refer to the performance of the Italgas Group... and refers to the 2024 financial year from 1st January 2024 to 31st December 2024.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The ESG questionnaire is valid for two years and does not renew automatically.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>At Italgas, each supplier identified as having substantial actual and/or potential negative impacts is monitored through the annual update of the ESG questionnaire (CRIF-Synesgy).</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>NOx emissions (Main reference standard: GRI 305-7)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Water withdrawal, water discharge and water consumption (Main reference standard: GRI 303-3, GRI 303-4, GRI 303-5)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Main reference standard: GRI 305-7 Nitrogen oxides (NOx), sulfur oxides (SOx), and other significant air emissions.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Main reference standard: GRI 303-3 Water withdrawal; GRI 303-4 Water discharge; GRI 303-5 Water consumption</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group companies' environmental analyses, prepared in accordance with standard UNI EN ISO 14001, have indicated that the use of water resources is not a significant environmental aspect.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>In February 2025, Italgas Group published its Integrated Annual Report 2024, which includes both financial and non-financial information. The report includes the Directors' Report - which covers financial and non-financial disclosures, in accordance with Legislative Decree no. 125/2024 and in order to implement the Corporate Sustainability Reporting Directive 2022/2464/EU (CSRD) — as well as the Consolidated Financial Statements and the Separate Financial Statements of Italgas S.p.A.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Suppliers exempt from the standard qualification process are not included in the assessment, as they are also exempt from completing the ESG questionnaire (see list of exemption cases below):</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Nevertheless, the HSEQ Policy provides for the safeguarding and rational use of resources, and therefore the Group remains committed to minimizing water consumption.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>The methodology applied is explicitly stated in the disclosure of the KPIs themselves reported below. In order to ensure the reliability of the information provided, the usage of estimates has been limited as much as possible. Where estimates are necessary, they are based on the best available information. Any significant estimations made for reporting specific data are clearly indicated in the description or in the notes to the table of each KPI.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>1 When data are not available from real measurements, estimated data from previous periods are used. For mixed use cars only km for operational use have been considered</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>2 Emission factor by European Environmental Agency 2023 Table 3-17: Tier 2 exhaust emission factors for passenger cars, NFR 1.A.3.b.i.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>3 Emission factor by European Environmental Agency 2023.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>5 When readings are unavailable, estimates are based on data from previous months.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Participation in training activities within the Group is tracked through various methods, including signing an attendance sheet, confirmation of presence by the instructor or automatic tracking for online training. For training provided by external organizations, certificates are issued directly by the providers and then shared with staff and archived.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Data refers only to Italian companies - excluding water businesses, since Italian water companies and Greek gas distribution companies do not monitor subcontractors.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>The Sustainability KPIs Report 2024 was subject to a limited assurance activities (&quot;Limited assurance engagement&quot;) according to the criteria established in the ISAE 3000 Revised, carried out by the auditor Deloitte &amp; Touche S.p.A.. The audit was carried out according to the procedures indicated in the &quot;Independent Auditor's Report&quot; at the end of this document.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The supplier is expected to adopt a responsible business approach by completing and updating the ESG questionnaire annually and actively engaging in the improvement initiatives outlined in the CAP.</text>
+        <page_number>11</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>The scope of the information included in this Sustainability KPIs Report coincides with the consolidation perimeter of the Integrated Annual Report 2024. In particular, the data and information reported in this Report, refer to the performance of the Italgas Group including the following subsidiaries: Italgas SpA, Italgas Reti, Medea, Toscana Energia, Italgas Newco, Enaon, Enaon EDA, Nepta, Idrolatina, Idrosicilia, Acqua Campania, Laboratorio Acqua Campania, Geoside, Bludigit and Immogas and refers to the 2024 financial year from 1st January 2024 to 31st December 2024. Any different scope or limitation for specific KPIs is explicitly stated in the disclosure of the KPIs themselves.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3586314916610718</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3020716905593872</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>Supplier Screening</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38477247953414917</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3232622742652893</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31458401679992676</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>1.1 The total number of Tier-1 suppliers includes data from all three clusters mentioned above, each of which adopts specific methodologies and tools to monitor their suppliers.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3338792324066162</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3128444254398346</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3055936098098755</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>All Italgas Group suppliers are considered to have actual or potential negative impacts and are therefore subject to ESG assessment. This approach ensures that suppliers with the greatest potential influence on environmental, social, or governance (ESG) outcomes are effectively monitored and managed.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40375974774360657</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3927406668663025</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3846476674079895</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>The Group's production processes do not involve the use of water for industrial purposes, except for limited quantities used to top up gas preheating systems located within pressure reduction cabins connected to the high-pressure gas network, to vaporize Medea's LPG during its transition phase as it exits the storage tanks, and in some firefighting systems.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3035092055797577</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>The Group companies' environmental analyses, prepared in accordance with standard UNI EN ISO 14001, have indicated that the use of water resources is not a significant environmental aspect. Nevertheless, the HSEQ Policy provides for the safeguarding and rational use of resources, and therefore the Group remains committed to minimizing water consumption.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.45366784930229187</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.43535876274108887</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4176405966281891</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>The following key performance indicators (KPIs) are provided, with their calculation and reporting methodologies grounded in leading international standards, as GRI Global Reporting Initiative (hereinafter also &quot;GRI Standards&quot; or &quot;GRI”) and GHG Protocol Corporate Accounting and Reporting Standard - Revised Edition released by Greenhouse Gas Protocol (hereinafter also &quot;GHG Protocol&quot;) and recognized ESG best practices:</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.45281559228897095</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3462640643119812</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3411335051059723</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>Where a specific reference standard is not explicitly indicated, the calculation and reporting methodology has been defined by the Directors based on internal methodology on the basis of what is required by the main worldwide recognized sustainability questionnaires. The methodology applied is explicitly stated in the disclosure of the KPIs themselves reported below.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5226166248321533</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39052242040634155</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37472259998321533</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>Any different scope or limitation for specific KPIs is explicitly stated in the disclosure of the KPIs themselves.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3069854974746704</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>CALCULATION METHODOLOGY Water withdrawals are regularly monitored through monthly water meter readings5. When readings are unavailable, estimates are based on data from previous months. Since no water consumption occurrs within the Group's activities, discharges are assumed to be equal to withdrawals.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35615992546081543</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>1.2 Significant suppliers in Tier-1 are identified based on the following parameters, provided that at least one of the criteria is met. The fifth parameter is a discretionary assessment made by the Commodity Manager, drawing on their professional knowledge of the business.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3358216881752014</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3277396559715271</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3217357397079468</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>SIGNIFICANT &quot;Strong&quot; Complexity &gt; 0,2% &gt;= 6 &gt;= 4 Commodity manager evaluation</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3355295658111572</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32443419098854065</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30713367462158203</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>For those subcotractors related to goods, the criterion used to define &quot;significant suppliers in non Tier-1&quot; in based on the strategic importance of the supplied good for the Group.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3271467685699463</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>Significant suppliers are required to complete the ESG questionnaire (CRIF-Synesgy) during the initial qualification process, at qualification renewal, and when participating in tenders. The ESG questionnaire is valid for two years and does not renew automatically.</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.435439795255661</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.349248468875885</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34434783458709717</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>All Italgas Group suppliers are considered to have actual or potential negative impacts and are therefore subject to ESG assessment.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40114355087280273</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39435887336730957</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38357359170913696</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>At Italgas, each supplier identified as having substantial actual and/or potential negative impacts is monitored through the annual update of the ESG questionnaire (CRIF-Synesgy). The questionnaire consists of three sections: the ESG score, a sector benchmark that positions the supplier relative to its industry peers, and a Corrective Action Plan (CAP).</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39530789852142334</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3895431160926819</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3729196786880493</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>For the calculation of those Scope 1 emissions, the latest available factors from ISPRA and DEFRA sources were used.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3527795672416687</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3505943715572357</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3483927249908447</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>By completing the CRIF-Synesgy Questionnaire, the supplier gains insight into both the overall and specific levels of sustainability within their organization through the CAP. The supplier is expected to adopt a responsible business approach by completing and updating the ESG questionnaire annually and actively engaging in the improvement initiatives outlined in the CAP.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4572499692440033</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4149267077445984</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38512933254241943</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>34</evidence_index>
+        <evidence_text>The ESG questionnaire is valid for two years and does not renew automatically.</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3248711824417114</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>At Italgas, each supplier identified as having substantial actual and/or potential negative impacts is monitored through the annual update of the ESG questionnaire (CRIF-Synesgy).</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.408012330532074</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4071476459503174</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3928413987159729</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>NOx emissions (Main reference standard: GRI 305-7)</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37819671630859375</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3356412947177887</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>Water withdrawal, water discharge and water consumption (Main reference standard: GRI 303-3, GRI 303-4, GRI 303-5)</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4781121015548706</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.410101056098938</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3955557942390442</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>Main reference standard: GRI 305-7 Nitrogen oxides (NOx), sulfur oxides (SOx), and other significant air emissions.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4060910642147064</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36070436239242554</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31226563453674316</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Main reference standard: GRI 303-3 Water withdrawal; GRI 303-4 Water discharge; GRI 303-5 Water consumption</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4796316623687744</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.46271413564682007</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3961793780326843</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>The Group companies' environmental analyses, prepared in accordance with standard UNI EN ISO 14001, have indicated that the use of water resources is not a significant environmental aspect.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43188634514808655</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4076113998889923</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39292195439338684</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>In February 2025, Italgas Group published its Integrated Annual Report 2024, which includes both financial and non-financial information. The report includes the Directors' Report - which covers financial and non-financial disclosures, in accordance with Legislative Decree no. 125/2024 and in order to implement the Corporate Sustainability Reporting Directive 2022/2464/EU (CSRD) — as well as the Consolidated Financial Statements and the Separate Financial Statements of Italgas S.p.A.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35877734422683716</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>Suppliers exempt from the standard qualification process are not included in the assessment, as they are also exempt from completing the ESG questionnaire (see list of exemption cases below):</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36941224336624146</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32075023651123047</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3117522597312927</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>Nevertheless, the HSEQ Policy provides for the safeguarding and rational use of resources, and therefore the Group remains committed to minimizing water consumption.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3899158537387848</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3807254135608673</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36853939294815063</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>The methodology applied is explicitly stated in the disclosure of the KPIs themselves reported below. In order to ensure the reliability of the information provided, the usage of estimates has been limited as much as possible. Where estimates are necessary, they are based on the best available information. Any significant estimations made for reporting specific data are clearly indicated in the description or in the notes to the table of each KPI.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3671148419380188</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3502446711063385</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34354135394096375</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>3 Emission factor by European Environmental Agency 2023.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3570079505443573</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3376381993293762</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.328621506690979</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>51</evidence_index>
+        <evidence_text>The Sustainability KPIs Report 2024 was subject to a limited assurance activities (&quot;Limited assurance engagement&quot;) according to the criteria established in the ISAE 3000 Revised, carried out by the auditor Deloitte &amp; Touche S.p.A.. The audit was carried out according to the procedures indicated in the &quot;Independent Auditor's Report&quot; at the end of this document.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4592820405960083</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3211148977279663</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31105485558509827</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>52</evidence_index>
+        <evidence_text>The supplier is expected to adopt a responsible business approach by completing and updating the ESG questionnaire annually and actively engaging in the improvement initiatives outlined in the CAP.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.48555582761764526</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.41612106561660767</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3944389224052429</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>53</total_evidences>
+      <evidences_with_matches>32</evidences_with_matches>
+      <total_matches_found>82</total_matches_found>
+      <coverage_rate>0.6037735849056604</coverage_rate>
+      <avg_matches_per_evidence>1.5471698113207548</avg_matches_per_evidence>
+      <processing_time>7.057482004165649</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>93</total>
+      <processing_time>63.213775634765625</processing_time>
+      <evidence>
+        <text>Supplier Screening</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>1.1 The total number of Tier-1 suppliers includes data from all three clusters mentioned above, each of which adopts specific methodologies and tools to monitor their suppliers.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>For Italian companies – excluding water businesses – the criterion used to define &quot;Tier-1 suppliers&quot; is based on ERP (SAP) data, specifically by extracting all suppliers with a record of &quot;goods receipt in 2024&quot;.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>1.4 Total number of significant suppliers in non Tier-1: are Identified considering only indirect suppliers/subcontractors (with no direct turnover value with the Group).</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>1.5 Total number of significant suppliers (Tier-1 and non Tier-1): Sum of 1.2 and 1.4, that is the total number of direct and indirect suppliers impacting the business in terms of: nature of the business, complexity, strategic relevance, high volumes, and technological impact.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>The data presented in the table includes the lost-time injury frequency rate, with a specific split on employees and contractors.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Suppliers' workers operating at Italgas' Group assets and construction sites, including consolidated entities' sites.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>As regards civil drains, most of the wastewater generated is of domestic origin and is discharged into the sewage system without prior treatment, in compliance with local regulations.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Any different scope or limitation for specific KPIs is explicitly stated in the disclosure of the KPIs themselves.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Formula: NOx Fleet Emissions (g) = ∑ (km traveled × emission factor per fuel and Euro category²)</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Formula: NOx Industrial Emissions (g) = Gas Consumption (TJ) × Industrial NOx Emission Factor³ (g/TJ)</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>For those subcotractors related to subcontracted works, the criterion used to define &quot;significant suppliers in non Tier-1&quot; is based on subcontracted works that have a total value grather than 100,000 €.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>All Italgas Group suppliers are considered to have actual or potential negative impacts and are therefore subject to ESG assessment.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>For the calculation of those Scope 1 emissions, the latest available factors from ISPRA and DEFRA sources were used.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>At Italgas, each supplier identified as having substantial actual and/or potential negative impacts is monitored through the annual update of the ESG questionnaire (CRIF-Synesgy).</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>NOx emissions (Main reference standard: GRI 305-7)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Water withdrawal, water discharge and water consumption (Main reference standard: GRI 303-3, GRI 303-4, GRI 303-5)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group companies' environmental analyses, prepared in accordance with standard UNI EN ISO 14001, have indicated that the use of water resources is not a significant environmental aspect.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Nevertheless, the HSEQ Policy provides for the safeguarding and rational use of resources, and therefore the Group remains committed to minimizing water consumption.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Italgas Group published its Integrated Annual Report 2024, which includes both financial and non-financial information.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>The report includes the Directors' Report - which covers financial and non-financial disclosures, in accordance with Legislative Decree no. 125/2024 and in order to implement the Corporate Sustainability Reporting Directive 2022/2464/EU (CSRD) — as well as the Consolidated Financial Statements and the Separate Financial Statements of Italgas S.p.A.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>To provide stakeholders with deeper insight into the Group's sustainability performance, Italgas has chosen to publish this additional report, which includes some sustainability indicators and information not previously included in the Integrated Annual Report 2024, or not included with the same level of granularity.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>this document provides a specific focus on ESG information regarding NOx emissions, water consumption, Lost-Time Injury Frequency Rate, training hours on digitization topics, sustainable supply chain, GHG Emissions Scope 1 (including a split between methane fugitive emissions and energy-consumption-based emissions), and related methodologies used to calculate the indicators.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>The following key performance indicators (KPIs) are provided, with their calculation and reporting methodologies grounded in leading international standards, as GRI Global Reporting Initiative (hereinafter also &quot;GRI Standards&quot; or &quot;GRI”) and GHG Protocol Corporate Accounting and Reporting Standard - Revised Edition released by Greenhouse Gas Protocol (hereinafter also &quot;GHG Protocol&quot;) and recognized ESG best practices</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Lost-Time Injury Frequency Rate (LTIFR)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Training hours on digitization topics</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Supplier Assessment and/or Development</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>GHG Emissions Scope 1 (including a split between methane fugitive emissions and energy-consumption-based emissions)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Where a specific reference standard is not explicitly indicated, the calculation and reporting methodology has been defined by the Directors based on internal methodology on the basis of what is required by the main worldwide recognized sustainability questionnaires.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The methodology applied is explicitly stated in the disclosure of the KPIs themselves reported below.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In order to ensure the reliability of the information provided, the usage of estimates has been limited as much as possible.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Where estimates are necessary, they are based on the best available information.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Any significant estimations made for reporting specific data are clearly indicated in the description or in the notes to the table of each KPI.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The scope of the information included in this Sustainability KPIs Report coincides with the consolidation perimeter of the Integrated Annual Report 2024.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>the data and information reported in this Report, refer to the performance of the Italgas Group including the following subsidiaries: Italgas SpA, Italgas Reti, Medea, Toscana Energia, Italgas Newco, Enaon, Enaon EDA, Nepta, Idrolatina, Idrosicilia, Acqua Campania, Laboratorio Acqua Campania, Geoside, Bludigit and Immogas and refers to the 2024 financial year from 1st January 2024 to 31st December 2024.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The Sustainability KPIs Report 2024 was subject to a limited assurance activities (&quot;Limited assurance engagement&quot;) according to the criteria established in the ISAE 3000 Revised, carried out by the auditor Deloitte &amp; Touche S.p.A..</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The audit was carried out according to the procedures indicated in the &quot;Independent Auditor's Report&quot; at the end of this document.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Direct NOx emissions metric tonnes 12.8</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Data coverage % Consolidated revenues 100%</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Formula: NOx Civil Emissions (g) = Gas Consumption (TJ) × Civil NOx Emission Factor3 (g/TJ)</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>When data are not available from real measurements, estimated data from previous periods are used.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>A. Water withdrawal (excluding saltwater+) Million m³ 0.07074</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>B. Water discharge (excluding saltwater) Million m³ 0.07074</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Total net fresh water consumption (A-B) Million m³ 0.00</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Freshwater is withdrawn from the public aqueduct and used primarily for hygiene and sanitary purposes in changing rooms and offices, as well as for the fire-fighting system.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Water withdrawals are regularly monitored through monthly water meter readings5.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>When readings are unavailable, estimates are based on data from previous months.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Since no water consumption occurrs within the Group's activities, discharges are assumed to be equal to withdrawals.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>LTIFR=(number of lost-time injuries) / (total hours worked in accounting period) x 1,000,000</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Training on digitization topics hours 29,313</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Participation in training activities within the Group is tracked through various methods, including signing an attendance sheet, confirmation of presence by the instructor or automatic tracking for online training.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Training on digitization topics includes training courses on the following areas: Educational and informational content, through various formats and digital platforms; Al-related training, focusing on artificial intelligence and its application in business processes; Digital products developed by the Digital Factory, Italgas' innovation hub New technologies and digital systems that support the digital transformation of operational and management processes.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>1.1 Total number of Tier-1 suppliers # 2,350</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>1.2 Total number of significant suppliers in Tier-1 # 275</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>1.3 % of total spend on significant suppliers in Tier-1 % 80</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>1.4 Total number of significant suppliers in non Tier-1 # 74</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>1.5 Total number of significant suppliers (Tier-1 and non Tier-1) # 349</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Regarding these KPIs, data are collected differently depending on the companies. Three clusters can be identified: Italian companies – excluding water businesses, Italian water companies, Greek gas distribution companies</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>For Italian water companies, the criterion used to define &quot;Tier-1 suppliers&quot; is based on invoiced revenue in FY 2024.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>For Greek gas distribution companies, the criterion used to define &quot;Tier-1 suppliers&quot; on payment records in FY 2024.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>1.2 Significant suppliers in Tier-1 are identified based on the following parameters, provided that at least one of the criteria is met.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Supplier Revenue as a Percentage of Total ITG Revenue SIGNIFICANT: &gt; 0,2%</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Number of active contracts SIGNIFICANT: &gt;= 6</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Supplier Presence Across Multiple ITG Group Companies with Active Contracts SIGNIFICANT: &gt;= 4</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>1.1 Total number of suppliers assessed via desk assessments / on-site assessments # 247</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>1.2 % of unique significant suppliers assessed % 70.77</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>1.3 Number of suppliers assessed with substantial actual / potential negative impacts # 247</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>1.4 % of suppliers with substantial actual / potential negative impacts with agreed corrective action/improvement plan % 70.77</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>1.5 Number of suppliers with substantial actual / potential negative impacts that were terminated # 4</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Significant suppliers are required to complete the ESG questionnaire (CRIF-Synesgy) during the initial qualification process, at qualification renewal, and when participating in tenders.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Entities operating in areas regulated by law (e.g., suppliers involved in the &quot;110% Superbonus&quot; scheme);</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>1.5 Number of suppliers with substantial actual/potential negative impacts that were terminated: number of suppliers with temporary suspensions due to contractual breaches and professional misconduct.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Fugitive emissions tCO2eq 100,800</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Energy-consumption-based emissions tCO2eq 17,970</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Total scope 1 emissions tCO2eq 118,770</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions considered in the item &quot;Fugitive emissions&quot; include fugitive, venting, pneumatic and unburned emissions.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Fugitive emissions calcutation is based on the implementation of advanced and innovative tools for high-precision leak detection, such as Picarro's Cavity Ring-Down Spectroscopy system.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>&quot;Energy-consumption-based emissions” include emissions from the Group's vehicle fleet (based on kilometers travelled as already described under paragrafh &quot;NOX Emissions&quot;) and emission from industrial and civil use of Natural gas (based on total gas volumes consumed as already described under paragrafh &quot;NOX Emissions&quot;).</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>We carried out a limited assurance engagement of specific sustainability indicators (hereinafter also &quot;KPIs&quot;) included in the attached report of those indicators (hereinafter also &quot;Sustainability KPIs Report” or “KPIs Report&quot;) of Italgas S.p.A. (hereinafter the “Company”) and its subsidiaries (hereinafter also the “Group” or “Italgas Group&quot;) as of December 31, 2024, prepared on a voluntary basis, in accordance with the criteria defined by the Directors and described in the paragraph &quot;Methodological Note&quot; of the KPIs Report itself.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>The Directors of Italgas S.p.A. are responsible for the reporting of the indicators, included in the KPIs Report, in accordance with the criteria defined by the Directors itself and described in the paragraph &quot;Methodological Note” of the Report itself, and for the preparation of the KPIs Report.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>They are also responsible for such internal control as they determine is necessary to enable the preparation of the KPIs Report that is free from material misstatement, whether due to fraud or error.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>We have complied with the independence and other ethical requirements of the International Code of Ethics for Professional Accountants (including International Independence Standards) (IESBA Code) issued by the International Ethics Standards Board for Accountants, which is founded on fundamental principles of integrity, objectivity, professional competence and due care, confidentiality and professional behaviour.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Our firm applies International Standard on Quality Management 1, which requires the firm to design, implement and operate a system of quality management including policies or procedures regarding compliance with ethical requirements, professional standards and applicable legal and regulatory requirements.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Our responsibility is to express our conclusion about the compliance of the indicators reported in the KPIs Report with the criteria defined by the Directors and described in the paragraph &quot;Methodological Note&quot; of the KPIs Report, based on the procedures performed.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>We conducted our work in accordance with the criteria established in the &quot;International Standard on Assurance Engagements ISAE 3000 (Revised) – Assurance Engagements Other than Audits or Reviews of Historical Financial Information” (hereinafter “ISAE 3000 Revised”), issued by the International Auditing and Assurance Standards Board (IAASB) for limited assurance engagements.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>The standard requires that we plan and perform the engagement to obtain a limited assurance whether the information is free from material misstatement.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>The procedures performed on the information subject to limited assurance are based on our professional judgement and included inquiries, primarily with company personnel responsible for the preparation of information under limited assurance, analysis of documents, recalculations and other procedures aimed to obtain evidence as appropriate.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>o obtaining the KPIs Report, provided by the Company, which includes the reporting values of the KPIs subject to assurance as at December 31, 2024 and, for each of them, the description of the criteria used for reporting;</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>o understanding and analysis of the criteria used for KPIs reporting, included in the paragraph &quot;Methodological Note” of the KPIs Report;</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>o where applicable, comparison between the data and information related to KPIs included in the KPIs Report and the respective data and information included in the Consolidated Sustainability Statements as at December 31, 2024, where reported;</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>o analysis and understanding, through interviews, of the processes and procedures that support the collection, aggregation, elaboration and transmission of KPIs data reported in the KPIs Report;</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>o carrying out meetings with the Company in order to obtain information and documentary evidence, on a sample basis, about the correct application of the procedures and calculation methods adopted for each of the KPIs reported in the KPIs Report, with respect to the criteria defined by the Directors.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Based on the work performed, nothing has come to our attention that causes us to believe that information subject to limited assurance presented in the KPIs Report of the Italgas Group as of December 31, 2024 is not prepared, in all material respects, in accordance with the criteria defined by the Directors and reported in the paragraph “Methodological Note&quot;.</text>
+        <page_number>16</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>Supplier Screening</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3847668170928955</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>1.1 The total number of Tier-1 suppliers includes data from all three clusters mentioned above, each of which adopts specific methodologies and tools to monitor their suppliers.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30562078952789307</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>1.5 Total number of significant suppliers (Tier-1 and non Tier-1): Sum of 1.2 and 1.4, that is the total number of direct and indirect suppliers impacting the business in terms of: nature of the business, complexity, strategic relevance, high volumes, and technological impact.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3531903028488159</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3531903028488159</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3531903028488159</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>All Italgas Group suppliers are considered to have actual or potential negative impacts and are therefore subject to ESG assessment.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40114355087280273</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3931438624858856</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3931438624858856</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>At Italgas, each supplier identified as having substantial actual and/or potential negative impacts is monitored through the annual update of the ESG questionnaire (CRIF-Synesgy).</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4071476459503174</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3680322468280792</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3680322468280792</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>Water withdrawal, water discharge and water consumption (Main reference standard: GRI 303-3, GRI 303-4, GRI 303-5)</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34229764342308044</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>The Group companies' environmental analyses, prepared in accordance with standard UNI EN ISO 14001, have indicated that the use of water resources is not a significant environmental aspect.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34911882877349854</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>Nevertheless, the HSEQ Policy provides for the safeguarding and rational use of resources, and therefore the Group remains committed to minimizing water consumption.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3058813810348511</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>To provide stakeholders with deeper insight into the Group's sustainability performance, Italgas has chosen to publish this additional report, which includes some sustainability indicators and information not previously included in the Integrated Annual Report 2024, or not included with the same level of granularity.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3035320043563843</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>this document provides a specific focus on ESG information regarding NOx emissions, water consumption, Lost-Time Injury Frequency Rate, training hours on digitization topics, sustainable supply chain, GHG Emissions Scope 1 (including a split between methane fugitive emissions and energy-consumption-based emissions), and related methodologies used to calculate the indicators.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4205041527748108</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3270000219345093</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3270000219345093</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>The following key performance indicators (KPIs) are provided, with their calculation and reporting methodologies grounded in leading international standards, as GRI Global Reporting Initiative (hereinafter also &quot;GRI Standards&quot; or &quot;GRI”) and GHG Protocol Corporate Accounting and Reporting Standard - Revised Edition released by Greenhouse Gas Protocol (hereinafter also &quot;GHG Protocol&quot;) and recognized ESG best practices</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31533682346343994</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3015316128730774</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3015316128730774</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>Supplier Assessment and/or Development</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.47735488414764404</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3337959349155426</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3337959349155426</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>Where a specific reference standard is not explicitly indicated, the calculation and reporting methodology has been defined by the Directors based on internal methodology on the basis of what is required by the main worldwide recognized sustainability questionnaires.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36752772331237793</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>The methodology applied is explicitly stated in the disclosure of the KPIs themselves reported below.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.374319851398468</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>Any significant estimations made for reporting specific data are clearly indicated in the description or in the notes to the table of each KPI.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3166866898536682</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>The scope of the information included in this Sustainability KPIs Report coincides with the consolidation perimeter of the Integrated Annual Report 2024.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33505547046661377</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33106908202171326</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33106908202171326</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>The Sustainability KPIs Report 2024 was subject to a limited assurance activities (&quot;Limited assurance engagement&quot;) according to the criteria established in the ISAE 3000 Revised, carried out by the auditor Deloitte &amp; Touche S.p.A..</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3178328275680542</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>60</evidence_index>
+        <evidence_text>1.2 Significant suppliers in Tier-1 are identified based on the following parameters, provided that at least one of the criteria is met.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3118196725845337</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>64</evidence_index>
+        <evidence_text>1.1 Total number of suppliers assessed via desk assessments / on-site assessments # 247</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34915193915367126</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>65</evidence_index>
+        <evidence_text>1.2 % of unique significant suppliers assessed % 70.77</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3467226028442383</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>66</evidence_index>
+        <evidence_text>1.3 Number of suppliers assessed with substantial actual / potential negative impacts # 247</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4580376148223877</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3991475999355316</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3991475999355316</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>67</evidence_index>
+        <evidence_text>1.4 % of suppliers with substantial actual / potential negative impacts with agreed corrective action/improvement plan % 70.77</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4337000548839569</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37922173738479614</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37922173738479614</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>68</evidence_index>
+        <evidence_text>1.5 Number of suppliers with substantial actual / potential negative impacts that were terminated # 4</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37308013439178467</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3342812657356262</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3342812657356262</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>69</evidence_index>
+        <evidence_text>Significant suppliers are required to complete the ESG questionnaire (CRIF-Synesgy) during the initial qualification process, at qualification renewal, and when participating in tenders.</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3806937336921692</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>71</evidence_index>
+        <evidence_text>1.5 Number of suppliers with substantial actual/potential negative impacts that were terminated: number of suppliers with temporary suspensions due to contractual breaches and professional misconduct.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.305797815322876</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>82</evidence_index>
+        <evidence_text>Our firm applies International Standard on Quality Management 1, which requires the firm to design, implement and operate a system of quality management including policies or procedures regarding compliance with ethical requirements, professional standards and applicable legal and regulatory requirements.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31058552861213684</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>83</evidence_index>
+        <evidence_text>Our responsibility is to express our conclusion about the compliance of the indicators reported in the KPIs Report with the criteria defined by the Directors and described in the paragraph &quot;Methodological Note&quot; of the KPIs Report, based on the procedures performed.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3365596830844879</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>85</evidence_index>
+        <evidence_text>The standard requires that we plan and perform the engagement to obtain a limited assurance whether the information is free from material misstatement.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32423433661460876</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>87</evidence_index>
+        <evidence_text>o obtaining the KPIs Report, provided by the Company, which includes the reporting values of the KPIs subject to assurance as at December 31, 2024 and, for each of them, the description of the criteria used for reporting;</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3026568293571472</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>88</evidence_index>
+        <evidence_text>o understanding and analysis of the criteria used for KPIs reporting, included in the paragraph &quot;Methodological Note” of the KPIs Report;</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.327117919921875</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>89</evidence_index>
+        <evidence_text>o where applicable, comparison between the data and information related to KPIs included in the KPIs Report and the respective data and information included in the Consolidated Sustainability Statements as at December 31, 2024, where reported;</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3004850447177887</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>90</evidence_index>
+        <evidence_text>o analysis and understanding, through interviews, of the processes and procedures that support the collection, aggregation, elaboration and transmission of KPIs data reported in the KPIs Report;</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37470030784606934</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30042871832847595</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30042871832847595</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>91</evidence_index>
+        <evidence_text>o carrying out meetings with the Company in order to obtain information and documentary evidence, on a sample basis, about the correct application of the procedures and calculation methods adopted for each of the KPIs reported in the KPIs Report, with respect to the criteria defined by the Directors.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35897815227508545</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>93</total_evidences>
+      <evidences_with_matches>33</evidences_with_matches>
+      <total_matches_found>55</total_matches_found>
+      <coverage_rate>0.3548387096774194</coverage_rate>
+      <avg_matches_per_evidence>0.5913978494623656</avg_matches_per_evidence>
+      <processing_time>12.360847234725952</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

@@ -1,0 +1,726 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ARM" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>arm-sustainable-business-report-2024.pdf</file_name>
+  <processing_time>78.41418266296387</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>79</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Arm supports UNICEF's flood modeling programs to create climate-resilient communities and support the Government's policy-making and planning.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>This includes identifying flood-prone areas, vulnerable households, and infrastructure to develop comprehensive flood risk forecasting and predictive modeling for the Rumphi and Karonga districts in northern Malawi.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>The project uses digital sensors and data analysis to create a single, sustainable monitoring and early warning system.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>The water systems utilize solar energy to draw water from deep aquifers and feature built-in mechanisms for remotely monitoring water quality and detecting malfunctions.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm's support is enabling Makerere University, Uganda, to build low-cost hardware and software to track vehicle emissions as part of its AirQount project.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>This AI-driven solution aims to equip governments with insights on air quality issues so they can direct improvement measures.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>AirQount has been testing a prototype device in Kampala, Uganda, and building vehicle-recognition capabilities, training its AI tools to build a strong estimate and quantification of emissions from various vehicle types and help pinpoint particular emission sources and hotspots.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>DSA's deployment of machine learning-enabled sensor systems for water resource monitoring.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm's environmental impacts include GHG emissions, energy consumption, water, and waste.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our primary focus is progressing toward our 2030 net zero commitment.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our targets to deliver on our commitment to reach net zero GHG emissions by 2030 include: maintain 100% of electricity consumption from renewable sources.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our targets to deliver on our commitment to reach net zero GHG emissions by 2030 include: absolute reduction in energy use across office estate from an FYE20 baseline.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our targets to deliver on our commitment to reach net zero GHG emissions by 2030 include: absolute emissions reduction from supply chain relative to a FYE20 baseline.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our targets to deliver on our commitment to reach net zero GHG emissions by 2030 include: absolute emissions reduction from business travel relative to a FYE20 baseline.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>In FYE24, we achieved a 77 percent reduction in GHG emissions across Scopes 1, 2, and 3 against our FYE20 baseline.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>The increase over FYE24 was due to increases in Scope 3 emissions: From waste-related emissions, as more employees returned to our offices under our hybrid working policy.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>We are seeking new ways to reduce these emissions as we work with suppliers to increase their datacenters' energy efficiency, including through the use of Arm products.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>This includes our commitment to 100 percent renewable electricity in our own operations, which covers on-premises and co-located datacenters.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>We continued to implement new processes and policies to support overall progress toward our 2030 target.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Engaging with our supply chain.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>We invite our top suppliers who represent 90 percent of annual spend to complete the CDP Supply Chain questionnaire annually.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>In FYE24 we received emissions data from requested suppliers covering 59 percent of that annual spend, identifying the suppliers that contribute most to our Scope 3 category 1 and 2 emissions.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>We engaged these suppliers directly to understand what they are doing to reduce their carbon footprint and identify opportunities to work together to reduce those emissions.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>In FYE24, we created a checklist to support teams to make low-carbon procurement decisions.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Procured 100 percent renewable electricity, FYE24 target achieved.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Achieved a 77 percent reduction (Arm's Scope 3 categories 1 and 2), surpassing our pro-rated plan to reach a 16.8 percent reduction in FYE24.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Achieved a 19 percent electricity reduction, surpassing our pro-rated plan to reach an 8 percent reduction in FYE24.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>We continue to review opportunities to develop, track, and report on energy reduction projects.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Achieved a 57 percent reduction, surpassing our plan to achieve and maintain a 7 percent reduction until FYE30.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>We encourage employees to reduce emissions from business travel through communications and other tools, and the Arm Executive Committee reviews business travel data on a monthly basis.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>We have committed to cut our absolute GHG emissions by 50 percent from an FYE20 baseline across all emissions sources¹ by FYE30.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>At the point of net zero, after achieving our absolute reduction commitment, we will use carbon removal offsets to balance remaining GHG emissions.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 Categories Relevant to Arm: 4. Waste generated in operations.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>To understand the climate impact of our business we must measure our GHG emissions footprint.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>Tracking Scope 1 and 2 emissions, we can pinpoint where in our direct operations we can make reductions.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>We obtained an external limited assurance review with RSM UK Risk Assurance Services LLP, to the International Standard on Assurance Engagements (ISAE) 3000/3410, of our Scope 1 (excluding green gas certificates) and 2 emissions again in FYE24.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>We have set reduction targets for three Scope 3 categories to date: + 42 percent for purchased goods and services, and for capital goods, supported by our work with CDP Supply Chain.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>Carbon emissions data (metric tons CO₂e) Scope 1 841.63 (FYE24).</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>Carbon emissions data (metric tons CO₂e) Scope 2 (market-based) 0.03 (FYE24).</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>Carbon emissions data (metric tons CO₂e) Scope 3 emissions¹ 100,881.81 (FYE24).</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste generated in operations (tCO₂e) in FYE24 was 1,178.00.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>Renewable electricity usage as a percentage of total electricity consumption was 100% in FYE24.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>Our approach to net zero¹ prioritizes emission reductions.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>From 2023, Arm began investing in avoided emissions offsets to balance emissions from Scopes 1, 2, and category 6 of Scope 3 (business travel).</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>We have reported to CDP since 2010 and in 2023 our CDP Climate response received a B grade.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>Under U.K. regulations, we also report in accordance with the: + Climate-related Financial Disclosure (CFD) regulations.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>We use the GHG Protocol to calculate and report our GHG emissions.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm recognizes that its day-to-day activities impact the environment and considers environmental management to be an integral part of good business practice.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Environmental Policy Statement establishes expectations for environmental practices and applies to all employees.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>We believe in using water resources as responsibly as possible.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Where available, we collect site-specific water consumption data.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Globally, the wastewater from our offices is treated in line with local laws and regulations through domestic wastewater systems.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Water Consumption (cubic meters) FYE24 35,532.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Our office spaces are our main source of waste production.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Where recycling facilities are available, we try to use them for all recyclable waste, including food waste.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>We have waste electrical and electronic equipment (WEEE) recycling programs for IT equipment.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm's responsible procurement strategy supports the purchase of products, goods, and services that are legal and in compliance with applicable regulations.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>The procurement team was trained to have meaningful conversations with suppliers on sustainability topics, including DEI and carbon emissions reductions.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Following our implementation of EcoVadis, we have established three priority areas for supplier engagement in FYE25: + Carbon emission reductions, with a focus on renewable energy consumption.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Following our implementation of EcoVadis, we have established three priority areas for supplier engagement in FYE25: + Progress on wider environmental considerations.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>A full risk assessment is completed at locations, such as labs and data centers, with hazardous materials or a higher chance of an H&amp;S incident.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm records H&amp;S incidents and prepares complete and timely reports to adhere to best practices and applicable regulations.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>Online courses are available to everyone on various subjects including hazardous substances.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>The Compliance Committee ensures all necessary compliance issues, such as environmental processes, are resolved appropriately according to the needs of the business.</text>
+      <page_number>41</page_number>
+    </evidence>
+    <evidence>
+      <text>The CoC guides how we operate as a responsible business, from data privacy to human rights to the environment.</text>
+      <page_number>42</page_number>
+    </evidence>
+    <evidence>
+      <text>All suppliers must comply with the Supplier CoC and all supplier contracts include obligations relating to Supplier CoC requirements on responsible business practices.</text>
+      <page_number>42</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm conducts business with integrity, and this extends to how we engage in public policy. We carefully consider the most recent legislation, regional regulations, and industry best practice guidelines to keep our compliance approach up to date.</text>
+      <page_number>43</page_number>
+    </evidence>
+    <evidence>
+      <text>We had no significant instances of non-compliance with laws and regulations in FYE24.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>We continued to partner with CDP to capture carbon emissions data from our top circa 500 suppliers.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>This year we used data to initiate more detailed conversations with some suppliers with the highest emissions to identify opportunities to jointly seek reductions.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>The information for Emissions of ozone-depleting substances (ODS) is not currently available however, ODS emissions are not material to Arm.</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>The information for Nitrogen oxides (NOx), sulfur oxides (SOx), and other significant air emissions is not currently available. Arm has no plans to start measuring.</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm has very little interaction with water outside of normal office use (sanitation, drinking water, small kitchens, and HVAC). There has been no known impact to Arm or the environment around Arm due to water use or waste.</text>
+      <page_number>60</page_number>
+    </evidence>
+    <evidence>
+      <text>Arm maintains all appliances within their control in good working condition and proactive maintenance plans.</text>
+      <page_number>60</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste generated by Arm in its own activities is managed by a third party. Waste management company scopes differ between each location, region, and country and waste type. Arm ensures that all third parties used comply with local laws and are licensed for waste disposal.</text>
+      <page_number>61</page_number>
+    </evidence>
+    <evidence>
+      <text>While reliable data is only available for some U.K. sites, we do know what is generated is primarily in the form of general office waste, food waste where recycling facilities are not provided, recyclable waste, and non-recyclable waste.</text>
+      <page_number>61</page_number>
+    </evidence>
+    <evidence>
+      <text>19% of new suppliers were screened using environmental criteria.</text>
+      <page_number>62</page_number>
+    </evidence>
+    <evidence>
+      <text>72 Suppliers were assessed for environmental impacts.</text>
+      <page_number>62</page_number>
+    </evidence>
+    <evidence>
+      <text>During FYE24, Arm did not identify any materially significant negative environmental impacts in our supply chain that exist as a direct consequence of our operations.</text>
+      <page_number>62</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>Arm's environmental impacts include GHG emissions, energy consumption, water, and waste.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3463979959487915</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>The increase over FYE24 was due to increases in Scope 3 emissions: From waste-related emissions, as more employees returned to our offices under our hybrid working policy.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3105110228061676</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>In FYE24 we received emissions data from requested suppliers covering 59 percent of that annual spend, identifying the suppliers that contribute most to our Scope 3 category 1 and 2 emissions.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3262065351009369</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>In FYE24, we created a checklist to support teams to make low-carbon procurement decisions.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34654906392097473</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>Achieved a 77 percent reduction (Arm's Scope 3 categories 1 and 2), surpassing our pro-rated plan to reach a 16.8 percent reduction in FYE24.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3113619089126587</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>Scope 3 Categories Relevant to Arm: 4. Waste generated in operations.</evidence_text>
+      <page_number>23</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4298584461212158</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>Tracking Scope 1 and 2 emissions, we can pinpoint where in our direct operations we can make reductions.</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3387533724308014</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>We obtained an external limited assurance review with RSM UK Risk Assurance Services LLP, to the International Standard on Assurance Engagements (ISAE) 3000/3410, of our Scope 1 (excluding green gas certificates) and 2 emissions again in FYE24.</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32043367624282837</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>We have set reduction targets for three Scope 3 categories to date: + 42 percent for purchased goods and services, and for capital goods, supported by our work with CDP Supply Chain.</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.321600079536438</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>Carbon emissions data (metric tons CO₂e) Scope 1 841.63 (FYE24).</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3076968789100647</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Carbon emissions data (metric tons CO₂e) Scope 2 (market-based) 0.03 (FYE24).</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30090612173080444</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>Carbon emissions data (metric tons CO₂e) Scope 3 emissions¹ 100,881.81 (FYE24).</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30357182025909424</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>Waste generated in operations (tCO₂e) in FYE24 was 1,178.00.</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3279166519641876</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>We have reported to CDP since 2010 and in 2023 our CDP Climate response received a B grade.</evidence_text>
+      <page_number>25</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.322444349527359</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>Under U.K. regulations, we also report in accordance with the: + Climate-related Financial Disclosure (CFD) regulations.</evidence_text>
+      <page_number>25</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3949781656265259</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>Arm recognizes that its day-to-day activities impact the environment and considers environmental management to be an integral part of good business practice.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3400570750236511</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>Our Environmental Policy Statement establishes expectations for environmental practices and applies to all employees.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37843549251556396</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>Following our implementation of EcoVadis, we have established three priority areas for supplier engagement in FYE25: + Carbon emission reductions, with a focus on renewable energy consumption.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35685816407203674</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>59</evidence_index>
+      <evidence_text>Following our implementation of EcoVadis, we have established three priority areas for supplier engagement in FYE25: + Progress on wider environmental considerations.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3757564127445221</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>60</evidence_index>
+      <evidence_text>A full risk assessment is completed at locations, such as labs and data centers, with hazardous materials or a higher chance of an H&amp;S incident.</evidence_text>
+      <page_number>35</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39790070056915283</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>63</evidence_index>
+      <evidence_text>The Compliance Committee ensures all necessary compliance issues, such as environmental processes, are resolved appropriately according to the needs of the business.</evidence_text>
+      <page_number>41</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36441439390182495</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>69</evidence_index>
+      <evidence_text>This year we used data to initiate more detailed conversations with some suppliers with the highest emissions to identify opportunities to jointly seek reductions.</evidence_text>
+      <page_number>50</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3121957778930664</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>70</evidence_index>
+      <evidence_text>The information for Emissions of ozone-depleting substances (ODS) is not currently available however, ODS emissions are not material to Arm.</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34568095207214355</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>76</evidence_index>
+      <evidence_text>19% of new suppliers were screened using environmental criteria.</evidence_text>
+      <page_number>62</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30691301822662354</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>77</evidence_index>
+      <evidence_text>72 Suppliers were assessed for environmental impacts.</evidence_text>
+      <page_number>62</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36896201968193054</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>78</evidence_index>
+      <evidence_text>During FYE24, Arm did not identify any materially significant negative environmental impacts in our supply chain that exist as a direct consequence of our operations.</evidence_text>
+      <page_number>62</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43954625725746155</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>79</total_evidences>
+    <evidences_with_matches>26</evidences_with_matches>
+    <total_matches_found>26</total_matches_found>
+    <coverage_rate>0.3291139240506329</coverage_rate>
+    <avg_matches_per_evidence>0.3291139240506329</avg_matches_per_evidence>
+    <processing_time>10.488641262054443</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

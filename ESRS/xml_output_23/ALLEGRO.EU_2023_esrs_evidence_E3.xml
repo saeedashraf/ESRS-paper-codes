@@ -1,0 +1,419 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ALLEGRO.EU" year="2023" endpoint="esrs_evidence" standard_code="E3">
+  <success>True</success>
+  <file_name>allegro-2023.pdf</file_name>
+  <processing_time>31.56441855430603</processing_time>
+  <standard_code>E3</standard_code>
+  <total_preliminary_evidences>21</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>No relevant evidence found in the document that specifically addresses water consumption, protection of aquatic ecosystems, or marine resource management (E3) requirements, including total water withdrawal, water consumption intensity, operations in water-stressed areas, effluent quality, measures to protect biodiversity, or engagement on water stewardship.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No specific evidence found in the document regarding total water withdrawal by source (surface, groundwater, municipal) for E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No specific evidence found in the document regarding water consumption intensity (m³ per unit of production) for E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No specific evidence found in the document regarding assessment of operations in water-stressed or water-scarce areas for E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No specific evidence found in the document regarding effluent quality and compliance with discharge standards for E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No specific evidence found in the document regarding measures to protect freshwater and marine biodiversity (e.g., buffer zones) for E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No specific evidence found in the document regarding engagement with local communities on water stewardship initiatives for E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The document is a high-level press release announcing an ESG report, and does not contain detailed information on water-related metrics or initiatives relevant to E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>While the document mentions 'how Allegro influences the environment' and 'All4Planet' as part of its ESG strategy, these are too general to constitute specific evidence for E3's detailed water requirements.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>No quantitative data or qualitative descriptions related to water withdrawal, consumption, or discharge are present in the provided text for E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The document does not provide any policies or metrics specifically addressing the protection of aquatic ecosystems or marine resource management as required by E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>There is no mention of water-stressed regions or specific actions taken by Allegro to manage water resources in such areas, as per E3 requirements.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The text does not include any details on effluent quality, discharge standards, or compliance, which are key aspects of E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No information is provided on buffer zones or other measures implemented to protect freshwater and marine biodiversity, as outlined in E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The document lacks any discussion of engagement with local communities on water stewardship initiatives, a component of E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The ESG report mentioned is a 'dress rehearsal' for CSRD, but the provided press release does not elaborate on E3 specific disclosures.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>The document focuses on general ESG strategy, GHG emissions, and sustainable packaging, without specific details on water management for E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The document does not contain any specific data points or commitments related to water usage or conservation efforts relevant to E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No information is provided on Allegro's water footprint or strategies to reduce water consumption, which are central to E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The text does not discuss any risks or opportunities related to water resources that would be relevant for E3 disclosure.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The document does not mention any water-related targets, goals, or performance indicators relevant to E3.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>No relevant evidence found in the document that specifically addresses water consumption, protection of aquatic ecosystems, or marine resource management (E3) requirements, including total water withdrawal, water consumption intensity, operations in water-stressed areas, effluent quality, measures to protect biodiversity, or engagement on water stewardship.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4855636954307556</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>No specific evidence found in the document regarding total water withdrawal by source (surface, groundwater, municipal) for E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3732162117958069</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>No specific evidence found in the document regarding water consumption intensity (m³ per unit of production) for E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35272717475891113</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>No specific evidence found in the document regarding assessment of operations in water-stressed or water-scarce areas for E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4700881838798523</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>No specific evidence found in the document regarding effluent quality and compliance with discharge standards for E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3101496398448944</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>No specific evidence found in the document regarding measures to protect freshwater and marine biodiversity (e.g., buffer zones) for E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4419705271720886</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>No specific evidence found in the document regarding engagement with local communities on water stewardship initiatives for E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4179600477218628</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>The document is a high-level press release announcing an ESG report, and does not contain detailed information on water-related metrics or initiatives relevant to E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.48729512095451355</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>While the document mentions 'how Allegro influences the environment' and 'All4Planet' as part of its ESG strategy, these are too general to constitute specific evidence for E3's detailed water requirements.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4521806240081787</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>No quantitative data or qualitative descriptions related to water withdrawal, consumption, or discharge are present in the provided text for E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4530767500400543</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>The document does not provide any policies or metrics specifically addressing the protection of aquatic ecosystems or marine resource management as required by E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43674054741859436</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>There is no mention of water-stressed regions or specific actions taken by Allegro to manage water resources in such areas, as per E3 requirements.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4425816237926483</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>The text does not include any details on effluent quality, discharge standards, or compliance, which are key aspects of E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3670433759689331</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>No information is provided on buffer zones or other measures implemented to protect freshwater and marine biodiversity, as outlined in E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44702404737472534</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>The document lacks any discussion of engagement with local communities on water stewardship initiatives, a component of E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45601654052734375</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>The ESG report mentioned is a 'dress rehearsal' for CSRD, but the provided press release does not elaborate on E3 specific disclosures.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.413502037525177</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>The document focuses on general ESG strategy, GHG emissions, and sustainable packaging, without specific details on water management for E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4770258069038391</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>The document does not contain any specific data points or commitments related to water usage or conservation efforts relevant to E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4660350978374481</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>No information is provided on Allegro's water footprint or strategies to reduce water consumption, which are central to E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42385151982307434</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>The text does not discuss any risks or opportunities related to water resources that would be relevant for E3 disclosure.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6142297387123108</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>The document does not mention any water-related targets, goals, or performance indicators relevant to E3.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4055452048778534</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>21</total_evidences>
+    <evidences_with_matches>21</evidences_with_matches>
+    <total_matches_found>21</total_matches_found>
+    <coverage_rate>1.0</coverage_rate>
+    <avg_matches_per_evidence>1.0</avg_matches_per_evidence>
+    <processing_time>2.9746124744415283</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

@@ -1,0 +1,436 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="NORDNET" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>Annual-and-sustainability-report-Nordnet-2024.pdf</file_name>
+  <processing_time>66.32235860824585</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>59</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>In 2024, our total greenhouse gas emissions amounted to 602 (719) tons, corresponding to a reduction of 16 percent.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>We report our greenhouse gas emissions annually according to the Greenhouse Gas Protocol standard and work continuously to improve our method.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>Our emissions decreased with 16 percent in 2024. The largest contributor is that emissions from business travel decreased by 55 percent with comparable figures.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>Other explanations for the reduction in addition to air travel are emissions from transportation, which decreased as a result of our unusually high emissions in 2023 due to a move to a new office in Norway.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>For energy, emissions have decreased mainly as a result of a move to a more energy-efficient office in Finland.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>The calculation of emissions within the category “purchased goods and services” includes emissions that occur in the supply chain for the products and services Nordnet has purchased, including what is usually reported in category 2, Capital goods.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet derives 5 (8) percent of emissions from Scope 2, which includes the category &quot;electricity, district heating and district cooling&quot;.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>95 (92) percent of emissions are attributable to Scope 3, which includes the remaining categories.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>To calculate our greenhouse gas emissions, we use, as far as possible, conversion factors that include all relevant greenhouse gases, i.e. CO2, CH4, N2O, HFCs, PFCs, SF6 and NF3.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Electricity consumption: Data per respective office and data centre. Market-based: Sweden average: 7,67g CO₂e/kWh. Source: AIB (2021) Renewable: 0g CO₂e/kWh. Source: GHG Protocol Location-based: Denmark: 73,88g CO₂e/kWh Finland: 45,17g CO₂e/kWh Sweden: 6,52g CO₂e/kWh Norway: 0g CO₂e/kWh Source: AIB (2024)</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>District heating: Stockholm: 42 g CO₂e/kWh. Source: Energiföretagen (2021) Copenhagen: 72,0 g CO₂e/kWh. Source: Energistyrelsen (2020) Oslo: 5,3 g CO₂e/kWh. Source: Norsk Fjernverme (2021) Helsinki: 110 g CO₂e/kWh. Source: Finnish Agency (2020)</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>District cooling: Stockholm: 0 g CO₂e/kWh Source: Fortum (2020) Data centres: 170,3 g 0 g CO₂e/kWh Source: DEFRA (2022) Helsinki, Copenhagen and Oslo: 29g CO₂e/kWh Source: Nordiskt medelvärde (2019)</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Business travel with company cars: The result refers to driving distance and average consumption for mixed driving for each car in combination with the following conversion factors. Petrol: 2 360 g CO₂/liter Source: SBPI (2019) Diesel: 2 560 g CO₂/liter Source SBPI (2019)</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Business travel private bil: Assumptions on petrol cars: Consumption: 0,58 l/Swedish mile. Emissions: 36,88 gram CO₂e/km Source: Naturvårdsverket, SBPI (2019)</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Business travel taxi: Metrics based on booked taxi costs. Assumption on travel with Taxi Stockholm: 8 g CO₂e/SEK. Source: Taxi Stockholm</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Business travel airlines: Metrics based on booked airline costs. Distance based calculations based on total travel distance. Emissions: 185,92g CO₂e/per kilometer. Source: DEFRA (2023)</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Employee commuting: Average distance traveled per vechicle type. Calculated based on employee survey to all employees Petrol car: 2 360 g CO₂e/liter Diesel car: 2 560 g CO₂e/liter Ethanol car: 1 000 g CO₂e/liter Biogas car: 0 g CO₂e/liter Hybrid car: 40 g CO₂e/liter MC/scooter: 2 360 g CO₂e/liter Rail: 0,3 g CO₂e/km Bus: 70 g CO₂e/km Electric car: 372g CO₂e/kWh Source: Transportstyrelsen (2020), SPBI (2019), SJ (2020), Ei (2021), Utsläppsrätt</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Purchased goods and services: Emissions for services, based on calculations for largest suppliers and on standard amounts. IT and data-related services: 0,078 t CO₂e / MSEK spent Cloud services and suppliers: 1,036 t CO₂e / MSEK spent Financial services: 0,026 t CO₂e / MSEK spent Nnon-categorized: 0,115 t CO₂e / MSEK spent Hardware: Mobile phones: 0,061t CO₂e / unit Laptops: 0,167 t CO₂e / unit Computer screens: 0,481 t CO₂e / unit Source: Apple Product Environmental report 2022</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Fuel- and energy related activities: Electricity: 20,8 g CO₂e/kWh, Source: SMED &amp; IVL Report C 619 (2021) Heating: 33,41 g CO₂e/kWh, Source: DEFRA (2023) Cooling: 33,41 g CO₂e/kWh, Source: DEFRA (2023) Petrol car: 500 g CO₂e/liter, Source: NTM Diesel vst: 630 g CO₂e/liter, Source: NTM</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Upstream transportation and distribution: Examples of emissions can be when Nordnet purchases a transportation service, e.g. tied to an office move. 169,6 g CO₂e / EUR spent. Source: Exiobase (2019)</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet's Sustainability and Environmental Policy states that Nordnet should work to reduce our direct and indirect emissions in line with the Paris Agreement.</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>This means, among other things, that we will actively work to reduce Nordnet's direct impact on the environment, for example by striving to run our office space with 100 percent renewable energy and reducing the use of paper and recycling waste.</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet has a climate transition plan that describes at a more detailed level how Nordnet will work to achieve the goals that have been set. The climate transition plan is published on Nordnet's website.</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet has also adopted guidelines for business travel that apply to all employees or others who make business trips on behalf of Nordnet. The guidelines aim to steer business travel towards environmentally friendly alternatives, taking into account cost and employee safety.</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet's Supplier Code of Conduct demostrates a commitment to ethical practices and environmental responsibility.</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Code of Conduct also requires our most important suppliers to confirm our Supplier Code of Conduct or have their own equivalent code, ensuring that they meet our sustainability and climate requirements.</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>By implementing energy efficiency measures in our properties, Nordnet can reduce its direct carbon emissions and operating costs.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>By using 100 percent renewable energy and optimizing the systems for heating and cooling, Nordnet's carbon footprint is reduced while improving operational efficiency.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Collecting more reliable data from landlords on consumption data allows Nordnet to track their progress over time.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>We have also continued our work to move to Java as our primary programming language. Since Java is an energy-efficient programming language compared to many other languages, this saves us energy.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>We are also gradually moving our programming code to energy-efficient cloud services.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet has introduced a set of requirements in our purchasing process that means that all new agreements with data centers include requirements for energy efficiency in data centers (PUE1 ≤ 1.3), use of 100 percent renewable electricity and a requirement that the supplier has set a goal to deliver climate-neutral services by 2030.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet has various activities to reduce emissions from business travel.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Overall, this means that local trips should be made by public transport, domestic trips should be made by train, while international trips should be planned well in advance and that direct flights should be prioritized over flights with connections.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Internal events such as conferences should be planned so that the majority of participants can be transported by train rather than by plane.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet offers its staff car leasing. Nordnet requires that these cars be either fully electric or electric hybrids.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Every year we measure and offset our greenhouse gas emissions, including parts of scope 3 emissions such as employee commuting.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Our policy is to offset 110 percent of what we emit in the categories we offset.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>The offset in 2024 was made through a Plan Vivo-certified project in central Kenya.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet has a potential exposure to credit losses in the event of climate change, which is assessed regularly through, among other things, scenario analyses.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>The risk areas are based on a report from the Swedish Civil Contingencies Agency where ten national risk areas have been identified and ranked based on a combined assessment of the probability and consequence of climate-related landslides, erosion and flooding occurring.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet monitors concentration risks, for example, against physical climate risks in the form of areas of risk for rockfalls, landslides, erosion and flooding linked to the collateral in Nordnet’s mortgage portfolio.</text>
+      <page_number>129</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, in 2024 Nordnet will investigate the possibility of incorporating climate risks into the bank’s credit assessments.</text>
+      <page_number>129</page_number>
+    </evidence>
+    <evidence>
+      <text>Total water consumption (m3) 5,142 4,227 4,692</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption is not a material topic for Nordnet, as Nordnet's water consumption only consists of normal office consumption and is therefore low compared to both the number of employees and turnover.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>For reasons of transparency, we want to report water consumption and strive to have limited water consumption.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>For 2024, water consumption is reported for all our offices.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste: Recycled wastel (kg) 15,790 10,850 5,860</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Other waste (kg) 18,440 13,110 2,420</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Total waste (kg) 34,230 23,960 8,280</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste is not a material topic for Nordnet, as Nordnet's waste only consists of office waste and is therefore low compared to both the number of employees and turnover.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>For 2024, we can present data on waste management for all of the offices.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>By improving waste data, streamlining recycling, and collaborating with property owners to optimize waste management, Nordnet can improve its waste management processes.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste Data per waste type. Household residual waste (landfill): 497kg CO₂e/ton waste Household residual waste (combustion) 21 CO₂e/ton waste Industrial waste: 520 kg CO₂e/ton waste Papper and board: 1 164kg CO₂e/ton waste Glass: 9kg CO₂e/ton waste Electrical items: 9kg CO₂e/ton waste Batteries: 9kg CO₂e/ton waste Metal: 9kg CO₂e/ton waste Plastics: 9kg CO₂e/ton waste Source: DEFRA (2023)</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>The undertaking carries out, funds or has exposures to construction and safe operation of new nuclear installations to produce electricity or process heat, including for the purposes of district heating or industrial processes such as hydrogen production, as well as their safety upgrades, using best available technologies (4.27 of Annexes I and II to Delegated Regulation 2021/2139). No</text>
+      <page_number>62</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet ensures that human rights, working conditions and environmental responsibility are complied with throughout the operations and supply chain through its adopted sustainability policy and internal governance documents for purchasing operations, in accordance with the Norwegian Transparency Act, the CSRD and our membership in the UN Global Compact1.</text>
+      <page_number>36</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordnet reports on sustainability in accordance with the GRI standards and prepares a Sustainability Report detailing the consequences of our operations (in accordance with ÅRL). Nordnet also reports in accordance with the Taxonomy Regulation, has made information available in line with the Disclosure Regulation and implements CSRD requirements.</text>
+      <page_number>138</page_number>
+    </evidence>
+    <evidence>
+      <text>The EU Taxonomy Regulation contains criteria for how economic activities are defined as environmentally sustainable. The criteria include significant contribution to one or more of the EU's six environmental objectives, no significant harm to the EU's other five environmental objectives, and minimum requirements regarding social issues.</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>EU’s environmental targets: 5. Pollution prevention and control</text>
+      <page_number>51</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>Nordnet's Sustainability and Environmental Policy states that Nordnet should work to reduce our direct and indirect emissions in line with the Paris Agreement.</evidence_text>
+      <page_number>45</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33070239424705505</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>This means, among other things, that we will actively work to reduce Nordnet's direct impact on the environment, for example by striving to run our office space with 100 percent renewable energy and reducing the use of paper and recycling waste.</evidence_text>
+      <page_number>45</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3075903058052063</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>Nordnet has a potential exposure to credit losses in the event of climate change, which is assessed regularly through, among other things, scenario analyses.</evidence_text>
+      <page_number>44</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3891557455062866</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>The risk areas are based on a report from the Swedish Civil Contingencies Agency where ten national risk areas have been identified and ranked based on a combined assessment of the probability and consequence of climate-related landslides, erosion and flooding occurring.</evidence_text>
+      <page_number>44</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3316545784473419</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>Nordnet monitors concentration risks, for example, against physical climate risks in the form of areas of risk for rockfalls, landslides, erosion and flooding linked to the collateral in Nordnet’s mortgage portfolio.</evidence_text>
+      <page_number>129</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3528655767440796</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>In addition, in 2024 Nordnet will investigate the possibility of incorporating climate risks into the bank’s credit assessments.</evidence_text>
+      <page_number>129</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33179032802581787</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>50</evidence_index>
+      <evidence_text>Waste is not a material topic for Nordnet, as Nordnet's waste only consists of office waste and is therefore low compared to both the number of employees and turnover.</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3103306293487549</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>Waste Data per waste type. Household residual waste (landfill): 497kg CO₂e/ton waste Household residual waste (combustion) 21 CO₂e/ton waste Industrial waste: 520 kg CO₂e/ton waste Papper and board: 1 164kg CO₂e/ton waste Glass: 9kg CO₂e/ton waste Electrical items: 9kg CO₂e/ton waste Batteries: 9kg CO₂e/ton waste Metal: 9kg CO₂e/ton waste Plastics: 9kg CO₂e/ton waste Source: DEFRA (2023)</evidence_text>
+      <page_number>50</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3205633759498596</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>The undertaking carries out, funds or has exposures to construction and safe operation of new nuclear installations to produce electricity or process heat, including for the purposes of district heating or industrial processes such as hydrogen production, as well as their safety upgrades, using best available technologies (4.27 of Annexes I and II to Delegated Regulation 2021/2139). No</evidence_text>
+      <page_number>62</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3040190637111664</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>Nordnet reports on sustainability in accordance with the GRI standards and prepares a Sustainability Report detailing the consequences of our operations (in accordance with ÅRL). Nordnet also reports in accordance with the Taxonomy Regulation, has made information available in line with the Disclosure Regulation and implements CSRD requirements.</evidence_text>
+      <page_number>138</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.338765025138855</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>The EU Taxonomy Regulation contains criteria for how economic activities are defined as environmentally sustainable. The criteria include significant contribution to one or more of the EU's six environmental objectives, no significant harm to the EU's other five environmental objectives, and minimum requirements regarding social issues.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35080093145370483</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>EU’s environmental targets: 5. Pollution prevention and control</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38206946849823</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>59</total_evidences>
+    <evidences_with_matches>12</evidences_with_matches>
+    <total_matches_found>12</total_matches_found>
+    <coverage_rate>0.2033898305084746</coverage_rate>
+    <avg_matches_per_evidence>0.2033898305084746</avg_matches_per_evidence>
+    <processing_time>9.081291675567627</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

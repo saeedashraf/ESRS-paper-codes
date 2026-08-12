@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="TELECOM ITALIA" year="2025" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>TIM-Sustainability-Reporting-2025.pdf</file_name>
+  <processing_time>199.58803725242615</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>195.11158561706543</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>197.82831072807312</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

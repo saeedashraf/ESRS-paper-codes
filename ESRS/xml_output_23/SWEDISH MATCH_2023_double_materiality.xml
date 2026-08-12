@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="SWEDISH MATCH" year="2023" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>SWEDISH_MATCH_sustainability_2023.pdf</file_name>
+  <processing_time>2.606168508529663</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>0.56368088722229</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>0.556415319442749</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

@@ -1,0 +1,2368 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ARM" year="2023" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>arm-sustainable-business-report-2023.pdf</file_name>
+  <processing_time>144.34663653373718</processing_time>
+  <impact_materiality>
+    <success>True</success>
+    <evidences>
+      <total>53</total>
+      <processing_time>78.80180263519287</processing_time>
+      <evidence>
+        <text>The scope of this report applies to Arm Limited.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>In alignment with best reporting practices, we have gathered content “with reference to” the Global Reporting Initiative (GRI) 2021 Universal Standards. Our FYE23 GRI Index is available to view in this report.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>For everyone means we see it as our responsibility to ensure we are a sustainable business that minimizes its negative environmental impact and maximizes its positive societal impact. In FYE2023, we continued our progress toward these goals with programs including Decarbonizing Compute, Closing the Digital Divide, and Responsible Technology.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>We're also reducing our own carbon emissions, targeting net zero carbon emissions by 2030. We made great progress this year, achieving an 86 percent reduction in emissions versus our baseline, and 100 percent renewable electricity consumption.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Our commitment to Closing the Digital Divide means working with private and public sector partners on social impact initiatives that leverage technology to address inequalities and provide technology access to underserved populations.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>87% reduction achieved in emissions in FYE23 versus net zero baseline (FYE20)1</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>100% renewable electricity consumption in FYE23</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Reviewed and increased our 2030 absolute emissions reduction commitment from a 42% reduction to a 50% reduction (versus a FYE20 baseline)</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>As a globally connected company, we know social advancement looks different in every country. It's why we work closely with partners and trade associations where we operate, such as: The Semiconductor Industry Association (SIA) The Coalition for Content Provenance and Authenticity (C2PA) techUK TechWorks DIGITALEUROPE (trade association) AIOTI (Alliance for Internet of Things and Edge Computing Innovation)</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>GRI: We report with reference to the GRI 2021 Universal Standards.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>CDP Supply Chain: Arm is a member of CDP Supply Chain, and we're working with our top 500 suppliers by spend.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Our global footprint helps keep us on the pulse of evolving markets. Headquartered in Cambridge, UK, we are spread across 27 offices in 14 countries as of March 31, 2023. We host our major R&amp;D centers in the UK, US, India, Israel, France, Norway, and Sweden.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Through materiality assessments, we identify the issues that are most important to our business and stakeholders.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Following a 2022 update to our materiality assessment and matrix, we adjusted and evolved our ESG approach. Based on short-, medium-, and long-term ESG strategies and industry insights, the materiality assessment included: Industry benchmarking to identify relevant frameworks and standards Identifying ESG areas of increasing importance through business unit workshops Locating gaps in previous assessments where additional topics have been introduced</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>To advance this process and better understand our value chain, we are now conducting a double materiality assessment. We aim to have actionable information to report on in FYE24.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Double materiality requires us to report not only on financial risks and opportunities (how ESG issues may impact Arm financially) but also impact risks and opportunities (how we impact people and the environment). This approach gives us a comprehensive view of our material issues from a range of perspectives and a refined understanding of what our company needs to prioritize.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Current Material Issues: Environmental Climate Crisis E-Waste Water Waste Clean Technology Social Employee Experience Diversity and Equal Opportunity Developing a Future Workforce Human Rights and Forced Labor Future of Work Privacy and Security Accessible and Inclusive Products Responsible Technology Indirect Economic Impacts Employee Health and Safety Governance Anti-Corruption and Anti-Competitive Behavior Public Policy Ethics and Integrity Value Chain Sustainability Economic Performance Business Resilience Responsible Procurement Practices Tax Product Design and Lifecycle Management Ownership and Control</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Increasing digital access and decarbonization are two global priorities that require constant action across all economies. Driven by our sustainability framework, Arm is working to enable cross-sector technology advancement and to reduce our own environmental footprint while increasing societal impact.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Decarbonizing Compute: We have a long-term ambition to contribute to decarbonizing compute, and we are working toward this goal by first seeking to reduce our own carbon emissions to achieve net zero by 2030. We recognize our power and energy-efficient products have a role to play in decarbonizing compute, and our longer-term aim is to explore how we can maximize the decarbonization potential of these initiatives within our ecosystem.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Responsible, ethical, and secure technology is critical to our license to operate as we seek to maximize positive impact. We seek to drive industry standards by building fair and inclusive products while considering issues such as Al ethics, security, human rights, and safety.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>At Arm, we take the environmental impact of our operations seriously, with a focus on our most material environmental issue: climate change.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm is aiming to cut absolute emissions by at least 50 percent (from a FYE20 baseline) to achieve net zero carbon across all emissions sources by 2030. We will make strategic investments in accredited carbon removal projects to offset emissions we can't avoid in order to reach the point of net zero.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Net Zero Commitments By 2030, we will: Continue to maintain 100% renewable electricity Achieve a 20% absolute reduction in energy use Achieve a 7% absolute reduction in emissions from travel for work Achieve a 42% absolute reduction in our supply chain emissions Support and drive innovation in nature and tech-based carbon removal solutions Empower our people to make low-carbon choices</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>We have set a pathway to net zero by 2030, informed by our progress today and the commitments we've set to drive future action.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>To achieve emissions reductions, we take a science-aligned approach, prioritizing the areas where we can have the greatest impact in collaboration with our employees and supply chain. We will use carbon-removal offsets to balance any residual emissions at the point of net zero and promote innovation in tech-based carbon-removal solutions.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>In FYE23, we reviewed our overall net zero carbon ambition and increased our reduction target from 42 percent to 50 percent (from an FYE20 baseline) by 2030. For FYE23 onward, we are measuring progress against this new target.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>We maintained our CDP Supply Chain membership, which helped us measure our supply chain footprint more accurately. Arm invited its top 500 suppliers to disclose their emissions again in FYE23 to help us gain a fuller understanding of our supply chain's environmental footprint—critical to us making meaningful changes.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>We contracted our first carbon-offset provider to enable support for tech-facilitated, nature-based carbon avoidance projects from end FYE23. This is additional to, and does not count toward, our net zero carbon reduction commitment. These offsets will balance, as a minimum, any FYE23 Scope 1, 2 and Scope 3 category 6 (business travel emissions) as we continue to work to reduce these emissions by 2030. We will retire our first carbon credits for FYE23 in FYE24.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm is planning to disclose relevant information based on the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD) in its FYE24 reporting (to be published in FYE25). This will enable us to make more informed decisions about any future business transition planning. We are already publicly committed to net zero carbon by 2030 across all emissions scopes, aligning our efforts with a global climate target of 1.5°C.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Where available, we collect site-specific water consumption data. Where data is not available, we estimate based on headcount.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Our main source of waste production is our office spaces, with waste reduction approaches differing between each location, region, and country.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Measuring our carbon footprint is critical to understanding the impact of our business. By tracking Scope 1 and 2 emissions, we can pinpoint areas of our direct operations where we can reduce our impact.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>To ensure we are as transparent as possible, we aim to have our Scope 1 and 2 emissions data externally assured as well as our use of renewable electricity and achievement of RE100. We have obtained an external limited assurance review with RSM UK Risk Assurance Services LLP, to International Standard on Assurance Engagements (ISAE) 3000/3410 standards, of our Scope 1 (excluding green gas certificates) and 2 emissions for the first time for FYE23.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>The majority of Arm's carbon footprint comes from Scope 3 emissions and relates to activities that are not owned or directly controlled by Arm. Six of the 15 Scope 3 categories are relevant to Arm.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>We have set targets for two Scope 3 categories to date; 42 percent for purchased goods and services and capital goods—supported by our work with CDP Supply Chain, and 7 percent for business travel—supported by our internal policies and carbon budgets.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Data restatement: We have amended the FYE21 figures in our environment data tables to reflect an update in our carbon emissions methodology and expansion of measurement to all scopes and all categories.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm actively and regularly engages with stakeholders to help inform how we as a company operate and create space for diverse thoughts and opinions.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Who Our Stakeholders Are: Our solutions affect billions of people daily—often without them even realizing. It's important we connect with as many of our stakeholders as we can to better understand their needs and expectations around sustainability. Arm's key stakeholders include: Shareholders Customers Employees Governments Suppliers Investors Local communities Partners Trade associations Education bodies International organizations and not-for-profit partners</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Our customers and partners are the driving force behind what we do and we are committed to collaborating efficiently with them to help tackle global challenges. In FYE23, Arm continued to engage customers globally. For example, in August 2022, we hosted our Arm Partner Meeting, an opportunity for us to build face-to-face connections with customers.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm is a responsible business, and our size and scope give us the opportunity to boost integrity throughout our supply chain. Our Procurement team supports Arm's wider strategic efforts to implement best practices across all Arm business units through projects and solutions.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm has developed a responsible procurement strategy which supports the UN SDGs and harnesses the potential of diversity, equity, and inclusion through working with our supplier base. We have also set supply chain sustainability targets, which cover our Scope 3 category 1 and 2 emissions, to support our 2030 commitment to net zero.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>Additionally, as members of CDP Supply Chain, we are gathering emissions data for our top 500 suppliers with the assistance of a specialist carbon data consultancy. This information will be used to identify areas where we can work with our suppliers to reduce Scope 3 emissions. Responses are due from our top 500 suppliers by the end of Q2 FYE24.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm has identified no materially significant negative environmental impacts in our supply chain as a direct consequence of operations. We continue working with CDP Supply Chain to gather carbon emissions data from our top spend suppliers, allowing us to identify areas to collaborate with our supply chain on ways to reduce those emissions. We have also included environmental impact and supplier diversity considerations into our Request for Proposal (RFP) process, which includes a requirement that a minimum weighting is applied to these elements when making the final purchasing decision.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>The GRI is an independent, international organization that helps businesses and other organizations take responsibility for their impacts, providing them with the global common language to communicate those impacts. The GRI provides the world's most widely used standards for sustainability reporting: the GRI Standards.</text>
+        <page_number>41</page_number>
+      </evidence>
+      <evidence>
+        <text>The Arm Board has delegated authority for sustainability-related issues to Arm's Sustainability Committee, a subset of our EC. The Sustainability Committee is responsible for making decisions on sustainability matters. Comprising senior executives and other senior individuals representing sustainability, legal, strategy, technology, and people (HR), it meets quarterly to review our approach and ensure we remain aligned with our sustainability framework.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>Our risk management framework is overseen by the Risk Review Committee, a subset of the Arm EC, which identifies and assesses the key risks to the business. Each corporate risk has an executive owner, and they are supported by subject matter experts within the business where necessary. Mitigating internal controls are identified for corporate risks, along with risk treatment plans to further reduce Arm's risk exposure where possible and desirable.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>The Arm risk management framework provides robust guidance on our processes, including those within legal, regulatory, and commercial areas such as tax compliance and public policy engagement, to manage both long-term risk and short-term business success. Internal Audit is responsible for regularly monitoring our financial control framework.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>When it comes to climate-related risks, our Sustainability team is responsible for reporting to the CPO and the Sustainability Committee. We consider a variety of risk types in our climate-related risk assessments, with the most prominent being current and emerging regulation, technology, reputation, and acute physical risks. Chronic physical risks are not currently included in our assessments due to their timescale. We will review this based on the results of a planned 2023 TCFD assessment. Following the assessment, we will also look to include TCFD in our disclosure scope and to add climate risk to our risk register.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Code of Conduct (CoC), which includes our approach to human rights, details how we operate as a responsible business. As part of mandatory training to reduce discrimination throughout our value chain—which includes data privacy, anti-bribery and anti-corruption—we require all employees across Arm to sign the CoC annually. Additionally, all suppliers are required to comply with our Supplier Code of Conduct (Supplier CoC), which includes our expectations regarding human rights, non-discrimination, and forced labor.</text>
+        <page_number>34</page_number>
+      </evidence>
+      <evidence>
+        <text>We assess risks related to corruption across all Arm locations. This is mainly done through policy sign-off. We assess risks in gifts and hospitality, conflicts of interests, and outside business interests.</text>
+        <page_number>34</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm's Health and Safety Policy requires everyone-including fixed-term contractors, contractors, interns, and work experience students-to report work-related accidents and near misses via the Arm online reporting tool. Individuals must be aware of the Health and Safety Management System and receive information, training, supervision, and tools as required.</text>
+        <page_number>53</page_number>
+      </evidence>
+      <evidence>
+        <text>The Arm Management System (AMS) sets out roles and responsibilities to guide our risk-management culture. It details the internal controls that Arm needs to manage both long-term risk and short-term success, see p.36.</text>
+        <page_number>55</page_number>
+      </evidence>
+      <evidence>
+        <text>The report as a whole has not been externally assured. Non-financial information is subject to measurement uncertainties resulting from limitations inherent in the nature and methods used for determining such data. The selection of different but acceptable measurement techniques can result in materially different measurements. Such information is non-GAAP and non-audited. Information concerning external initiatives, partnerships or strategic programs is based solely on publicly available materials and has not been prepared, compiled, independently verified, or assured by Arm. While such information is believed to be accurate and the sources from which it has been obtained are believed to be reliable, Arm does not accept any responsibility for the content of such information and does not guarantee the accuracy, adequacy, or completeness of any such third-party information.</text>
+        <page_number>56</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>In alignment with best reporting practices, we have gathered content “with reference to” the Global Reporting Initiative (GRI) 2021 Universal Standards. Our FYE23 GRI Index is available to view in this report.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4042685031890869</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>For everyone means we see it as our responsibility to ensure we are a sustainable business that minimizes its negative environmental impact and maximizes its positive societal impact. In FYE2023, we continued our progress toward these goals with programs including Decarbonizing Compute, Closing the Digital Divide, and Responsible Technology.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3825748860836029</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3123016059398651</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>We're also reducing our own carbon emissions, targeting net zero carbon emissions by 2030. We made great progress this year, achieving an 86 percent reduction in emissions versus our baseline, and 100 percent renewable electricity consumption.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30706706643104553</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>87% reduction achieved in emissions in FYE23 versus net zero baseline (FYE20)1</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3759251832962036</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>100% renewable electricity consumption in FYE23</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32079920172691345</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>Reviewed and increased our 2030 absolute emissions reduction commitment from a 42% reduction to a 50% reduction (versus a FYE20 baseline)</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3752700090408325</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3140527606010437</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>GRI: We report with reference to the GRI 2021 Universal Standards.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4360472559928894</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>Through materiality assessments, we identify the issues that are most important to our business and stakeholders.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5882878303527832</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5152764320373535</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5004016160964966</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>Following a 2022 update to our materiality assessment and matrix, we adjusted and evolved our ESG approach. Based on short-, medium-, and long-term ESG strategies and industry insights, the materiality assessment included: Industry benchmarking to identify relevant frameworks and standards Identifying ESG areas of increasing importance through business unit workshops Locating gaps in previous assessments where additional topics have been introduced</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.535982608795166</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.501636266708374</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.49319347739219666</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>To advance this process and better understand our value chain, we are now conducting a double materiality assessment. We aim to have actionable information to report on in FYE24.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5671671032905579</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.530478835105896</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4769282639026642</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>Double materiality requires us to report not only on financial risks and opportunities (how ESG issues may impact Arm financially) but also impact risks and opportunities (how we impact people and the environment). This approach gives us a comprehensive view of our material issues from a range of perspectives and a refined understanding of what our company needs to prioritize.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5503600835800171</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4900352358818054</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4874952435493469</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>Current Material Issues: Environmental Climate Crisis E-Waste Water Waste Clean Technology Social Employee Experience Diversity and Equal Opportunity Developing a Future Workforce Human Rights and Forced Labor Future of Work Privacy and Security Accessible and Inclusive Products Responsible Technology Indirect Economic Impacts Employee Health and Safety Governance Anti-Corruption and Anti-Competitive Behavior Public Policy Ethics and Integrity Value Chain Sustainability Economic Performance Business Resilience Responsible Procurement Practices Tax Product Design and Lifecycle Management Ownership and Control</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5311274528503418</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5278700590133667</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5221492648124695</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>Increasing digital access and decarbonization are two global priorities that require constant action across all economies. Driven by our sustainability framework, Arm is working to enable cross-sector technology advancement and to reduce our own environmental footprint while increasing societal impact.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3562532663345337</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34848618507385254</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31626784801483154</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>Responsible, ethical, and secure technology is critical to our license to operate as we seek to maximize positive impact. We seek to drive industry standards by building fair and inclusive products while considering issues such as Al ethics, security, human rights, and safety.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34803736209869385</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3108133375644684</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30247965455055237</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>At Arm, we take the environmental impact of our operations seriously, with a focus on our most material environmental issue: climate change.</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4889738857746124</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4045594036579132</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3962548077106476</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>Our Net Zero Commitments By 2030, we will: Continue to maintain 100% renewable electricity Achieve a 20% absolute reduction in energy use Achieve a 7% absolute reduction in emissions from travel for work Achieve a 42% absolute reduction in our supply chain emissions Support and drive innovation in nature and tech-based carbon removal solutions Empower our people to make low-carbon choices</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3837401568889618</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34711378812789917</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34399479627609253</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>We have set a pathway to net zero by 2030, informed by our progress today and the commitments we've set to drive future action.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33600378036499023</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30298417806625366</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>To achieve emissions reductions, we take a science-aligned approach, prioritizing the areas where we can have the greatest impact in collaboration with our employees and supply chain. We will use carbon-removal offsets to balance any residual emissions at the point of net zero and promote innovation in tech-based carbon-removal solutions.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36166223883628845</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34669971466064453</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3304978609085083</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>In FYE23, we reviewed our overall net zero carbon ambition and increased our reduction target from 42 percent to 50 percent (from an FYE20 baseline) by 2030. For FYE23 onward, we are measuring progress against this new target.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35405999422073364</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>We maintained our CDP Supply Chain membership, which helped us measure our supply chain footprint more accurately. Arm invited its top 500 suppliers to disclose their emissions again in FYE23 to help us gain a fuller understanding of our supply chain's environmental footprint—critical to us making meaningful changes.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3277181386947632</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31402063369750977</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3002166748046875</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>We contracted our first carbon-offset provider to enable support for tech-facilitated, nature-based carbon avoidance projects from end FYE23. This is additional to, and does not count toward, our net zero carbon reduction commitment. These offsets will balance, as a minimum, any FYE23 Scope 1, 2 and Scope 3 category 6 (business travel emissions) as we continue to work to reduce these emissions by 2030. We will retire our first carbon credits for FYE23 in FYE24.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3356335163116455</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31242215633392334</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>Arm is planning to disclose relevant information based on the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD) in its FYE24 reporting (to be published in FYE25). This will enable us to make more informed decisions about any future business transition planning. We are already publicly committed to net zero carbon by 2030 across all emissions scopes, aligning our efforts with a global climate target of 1.5°C.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43639275431632996</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39568087458610535</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3369765877723694</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>Where available, we collect site-specific water consumption data. Where data is not available, we estimate based on headcount.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3302496075630188</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>Our main source of waste production is our office spaces, with waste reduction approaches differing between each location, region, and country.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3895936608314514</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3333883285522461</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3284970223903656</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>Measuring our carbon footprint is critical to understanding the impact of our business. By tracking Scope 1 and 2 emissions, we can pinpoint areas of our direct operations where we can reduce our impact.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3902583122253418</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3594779372215271</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34832775592803955</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>To ensure we are as transparent as possible, we aim to have our Scope 1 and 2 emissions data externally assured as well as our use of renewable electricity and achievement of RE100. We have obtained an external limited assurance review with RSM UK Risk Assurance Services LLP, to International Standard on Assurance Engagements (ISAE) 3000/3410 standards, of our Scope 1 (excluding green gas certificates) and 2 emissions for the first time for FYE23.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40413403511047363</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35769373178482056</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35391682386398315</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>34</evidence_index>
+        <evidence_text>We have set targets for two Scope 3 categories to date; 42 percent for purchased goods and services and capital goods—supported by our work with CDP Supply Chain, and 7 percent for business travel—supported by our internal policies and carbon budgets.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40972721576690674</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3839374780654907</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34589987993240356</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>Data restatement: We have amended the FYE21 figures in our environment data tables to reflect an update in our carbon emissions methodology and expansion of measurement to all scopes and all categories.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42279690504074097</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31577807664871216</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>Arm actively and regularly engages with stakeholders to help inform how we as a company operate and create space for diverse thoughts and opinions.</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3543047308921814</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3107542395591736</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30347469449043274</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>Who Our Stakeholders Are: Our solutions affect billions of people daily—often without them even realizing. It's important we connect with as many of our stakeholders as we can to better understand their needs and expectations around sustainability. Arm's key stakeholders include: Shareholders Customers Employees Governments Suppliers Investors Local communities Partners Trade associations Education bodies International organizations and not-for-profit partners</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3944327235221863</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3438222110271454</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3328903317451477</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>Arm has developed a responsible procurement strategy which supports the UN SDGs and harnesses the potential of diversity, equity, and inclusion through working with our supplier base. We have also set supply chain sustainability targets, which cover our Scope 3 category 1 and 2 emissions, to support our 2030 commitment to net zero.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4029834568500519</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3404497504234314</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31862935423851013</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>Additionally, as members of CDP Supply Chain, we are gathering emissions data for our top 500 suppliers with the assistance of a specialist carbon data consultancy. This information will be used to identify areas where we can work with our suppliers to reduce Scope 3 emissions. Responses are due from our top 500 suppliers by the end of Q2 FYE24.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3701549768447876</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3556263744831085</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35279422998428345</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>Arm has identified no materially significant negative environmental impacts in our supply chain as a direct consequence of operations. We continue working with CDP Supply Chain to gather carbon emissions data from our top spend suppliers, allowing us to identify areas to collaborate with our supply chain on ways to reduce those emissions. We have also included environmental impact and supplier diversity considerations into our Request for Proposal (RFP) process, which includes a requirement that a minimum weighting is applied to these elements when making the final purchasing decision.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.45079854130744934</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4450046420097351</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4271431267261505</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>The GRI is an independent, international organization that helps businesses and other organizations take responsibility for their impacts, providing them with the global common language to communicate those impacts. The GRI provides the world's most widely used standards for sustainability reporting: the GRI Standards.</evidence_text>
+        <page_number>41</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3816235661506653</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>The Arm Board has delegated authority for sustainability-related issues to Arm's Sustainability Committee, a subset of our EC. The Sustainability Committee is responsible for making decisions on sustainability matters. Comprising senior executives and other senior individuals representing sustainability, legal, strategy, technology, and people (HR), it meets quarterly to review our approach and ensure we remain aligned with our sustainability framework.</evidence_text>
+        <page_number>32</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42725905776023865</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>45</evidence_index>
+        <evidence_text>Our risk management framework is overseen by the Risk Review Committee, a subset of the Arm EC, which identifies and assesses the key risks to the business. Each corporate risk has an executive owner, and they are supported by subject matter experts within the business where necessary. Mitigating internal controls are identified for corporate risks, along with risk treatment plans to further reduce Arm's risk exposure where possible and desirable.</evidence_text>
+        <page_number>32</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37899065017700195</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.324645072221756</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32244083285331726</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>46</evidence_index>
+        <evidence_text>The Arm risk management framework provides robust guidance on our processes, including those within legal, regulatory, and commercial areas such as tax compliance and public policy engagement, to manage both long-term risk and short-term business success. Internal Audit is responsible for regularly monitoring our financial control framework.</evidence_text>
+        <page_number>32</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3938920199871063</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.336912602186203</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33187636733055115</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>When it comes to climate-related risks, our Sustainability team is responsible for reporting to the CPO and the Sustainability Committee. We consider a variety of risk types in our climate-related risk assessments, with the most prominent being current and emerging regulation, technology, reputation, and acute physical risks. Chronic physical risks are not currently included in our assessments due to their timescale. We will review this based on the results of a planned 2023 TCFD assessment. Following the assessment, we will also look to include TCFD in our disclosure scope and to add climate risk to our risk register.</evidence_text>
+        <page_number>32</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5745869278907776</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4603416919708252</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4425618052482605</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>We assess risks related to corruption across all Arm locations. This is mainly done through policy sign-off. We assess risks in gifts and hospitality, conflicts of interests, and outside business interests.</evidence_text>
+        <page_number>34</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40441441535949707</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3829720914363861</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36062952876091003</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>51</evidence_index>
+        <evidence_text>The Arm Management System (AMS) sets out roles and responsibilities to guide our risk-management culture. It details the internal controls that Arm needs to manage both long-term risk and short-term success, see p.36.</evidence_text>
+        <page_number>55</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3467191755771637</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>52</evidence_index>
+        <evidence_text>The report as a whole has not been externally assured. Non-financial information is subject to measurement uncertainties resulting from limitations inherent in the nature and methods used for determining such data. The selection of different but acceptable measurement techniques can result in materially different measurements. Such information is non-GAAP and non-audited. Information concerning external initiatives, partnerships or strategic programs is based solely on publicly available materials and has not been prepared, compiled, independently verified, or assured by Arm. While such information is believed to be accurate and the sources from which it has been obtained are believed to be reliable, Arm does not accept any responsibility for the content of such information and does not guarantee the accuracy, adequacy, or completeness of any such third-party information.</evidence_text>
+        <page_number>56</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3225213885307312</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>53</total_evidences>
+      <evidences_with_matches>41</evidences_with_matches>
+      <total_matches_found>96</total_matches_found>
+      <coverage_rate>0.7735849056603774</coverage_rate>
+      <avg_matches_per_evidence>1.8113207547169812</avg_matches_per_evidence>
+      <processing_time>7.071492433547974</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>74</total>
+      <processing_time>124.128173828125</processing_time>
+      <evidence>
+        <text>Reviewed and increased our 2030 absolute emissions reduction commitment from a 42% reduction to a 50% reduction (versus a FYE20 baseline)</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>To advance this process and better understand our value chain, we are now conducting a double materiality assessment. We aim to have actionable information to report on in FYE24.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Responsible, ethical, and secure technology is critical to our license to operate as we seek to maximize positive impact. We seek to drive industry standards by building fair and inclusive products while considering issues such as Al ethics, security, human rights, and safety.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>We have set a pathway to net zero by 2030, informed by our progress today and the commitments we've set to drive future action.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>The majority of Arm's carbon footprint comes from Scope 3 emissions and relates to activities that are not owned or directly controlled by Arm. Six of the 15 Scope 3 categories are relevant to Arm.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>The Arm Management System (AMS) sets out roles and responsibilities to guide our risk-management culture. It details the internal controls that Arm needs to manage both long-term risk and short-term success, see p.36.</text>
+        <page_number>55</page_number>
+      </evidence>
+      <evidence>
+        <text>We are currently in the process of conducting a double materiality assessment to enhance our disclosures.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>FYE23 and comparative financial or market information have been presented to align key performance indicators (KPIs) and US Generally Accepted Accounting Principles (GAAP) accounting results with the content in Arm's public SEC filings.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We're also reducing our own carbon emissions, targeting net zero carbon emissions by 2030.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>We made great progress this year, achieving an 86 percent reduction in emissions versus our baseline, and 100 percent renewable electricity consumption.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm is providing technical and capacity-building support to UNHCR's Innovation Service, which works to ensure the agency's humanitarian response is fit for the future and covers a range of areas, including data, digital inclusion, refugee-led innovation, and environmental resilience.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>From building security into the core of the Armv9 architecture to leading industry-wide initiatives such as PSA Certified, we follow a multilayered approach to combating digital threats and helping our partners deliver secure experiences.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm is a member of CDP Supply Chain, and we're working with our top 500 suppliers by spend.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Double materiality requires us to report not only on financial risks and opportunities (how ESG issues may impact Arm financially) but also impact risks and opportunities (how we impact people and the environment).</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>We consider a variety of risk types in our climate-related risk assessments, with the most prominent being current and emerging regulation, technology, reputation, and acute physical risks.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>Chronic physical risks are not currently included in our assessments due to their timescale. We will review this based on the results of a planned 2023 TCFD assessment. Following the assessment, we will also look to include TCFD in our disclosure scope and to add climate risk to our risk register.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm is aiming to cut absolute emissions by at least 50 percent (from a FYE20 baseline) to achieve net zero carbon across all emissions sources by 2030.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>We will make strategic investments in accredited carbon removal projects to offset emissions we can't avoid in order to reach the point of net zero.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Achieve a 42% absolute reduction in our supply chain emissions</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>We will start carbon-removal offsetting from 2023</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>We maintained our CDP Supply Chain membership, which helped us measure our supply chain footprint more accurately.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>We continued to implement and track carbon travel budgets to help business groups manage travel-related emissions.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>We contracted our first carbon-offset provider to enable support for tech-facilitated, nature-based carbon avoidance projects from end FYE23. This is additional to, and does not count toward, our net zero carbon reduction commitment. These offsets will balance, as a minimum, any FYE23 Scope 1, 2 and Scope 3 category 6 (business travel emissions) as we continue to work to reduce these emissions by 2030.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm is planning to disclose relevant information based on the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD) in its FYE24 reporting (to be published in FYE25).</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>We are already publicly committed to net zero carbon by 2030 across all emissions scopes, aligning our efforts with a global climate target of 1.5°C.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>We leverage the latest UK Department for Energy Security and Net Zero missions factors and collate energy data to calculate our emissions and inform energy reductions.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Globally, the wastewater we produce in our offices is passed through domestic wastewater systems, ensuring appropriate treatment in line with local laws and regulations.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>To ensure we are as transparent as possible, we aim to have our Scope 1 and 2 emissions data externally assured as well as our use of renewable electricity and achievement of RE100.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>We have obtained an external limited assurance review with RSM UK Risk Assurance Services LLP, to International Standard on Assurance Engagements (ISAE) 3000/3410 standards, of our Scope 1 (excluding green gas certificates) and 2 emissions for the first time for FYE23.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>We have set targets for two Scope 3 categories to date; 42 percent for purchased goods and services and capital goods-supported by our work with CDP Supply Chain, and 7 percent for business travel-supported by our internal policies and carbon budgets.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Total Scope 1, 2, and 3 Emissions11 (using market-based Scope 2 emissions excluding green gas certificates) tCO2e FYE23 58,729</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Our SII strategy aims to extend the benefits of technology to the 2.5 billion people not currently prioritized in tech development by 2030.</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>The digital divide represents the inequality between nations and demographics who have access to technology, and those who do not. Arm's responsibility to close the digital divide lies in providing technology solutions that are accessible to a wide userbase, closing the cost-of-access gap to mobile technology.</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2022, we had the unique opportunity to collaborate with the GSMA on its 5G in Africa report, an 81-page report that highlights the societal benefits and economic outcomes of investment in 5G mobile infrastructure in Africa.</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>models that can deliver tangible solutions with potential commercial value. This could range from ways to measure products' carbon impact alongside power and performance, or how to tackle e-waste with mindful design.</text>
+        <page_number>20</page_number>
+      </evidence>
+      <evidence>
+        <text>The system utilizes Al and machine-learning algorithms to predict and assess farmland parameters, such as soil water level, temperature, and pH. Historical agricultural data is used to make predictions and inform crop and fertilizer recommendations, accessible through a mobile application.</text>
+        <page_number>21</page_number>
+      </evidence>
+      <evidence>
+        <text>In FYE23, results from our 2022 global pay equity analysis were reviewed by the EC, with support from external consultants.</text>
+        <page_number>27</page_number>
+      </evidence>
+      <evidence>
+        <text>The Arm Health and Safety Management System focuses on identifying hazards, assessing risks, and ensuring high health and safety standards for all employees globally. 13 The system is audited through a company-wide Enterprise Assurance ISO 9001 audit as well as regular internal audits.</text>
+        <page_number>27</page_number>
+      </evidence>
+      <evidence>
+        <text>Our governance framework evolves in line with our business needs and addresses legislation, regional regulations, and industry best practice guidelines.</text>
+        <page_number>30</page_number>
+      </evidence>
+      <evidence>
+        <text>Accountability starts at the top with our Board of Directors and informs our Code of Conduct (CoC) and other compliance programs.</text>
+        <page_number>30</page_number>
+      </evidence>
+      <evidence>
+        <text>To incentivize greater inclusion at Arm, we have incorporated DEI performance into our bonus structure.</text>
+        <page_number>31</page_number>
+      </evidence>
+      <evidence>
+        <text>The Arm Board delegates authority for the ongoing operation and improvement of the effectiveness of the Company to the CEO, who discharges this responsibility via our Executive Committee (EC). The EC is responsible for Arm's day-to-day functioning. This includes delivering the business strategy, embedding corporate culture, and allocating capital.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>The Compliance Committee ensures all necessary compliance issues, such as export control requirements, security policies, and environmental processes, are resolved appropriately according to the needs of the business.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>Our risk management framework is overseen by the Risk Review Committee, a subset of the Arm EC, which identifies and assesses the key risks to the business.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>Mitigating internal controls are identified for corporate risks, along with risk treatment plans to further reduce Arm's risk exposure where possible and desirable.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>Internal Audit is responsible for regularly monitoring our financial control framework.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Arm AI Trust Manifesto joins industry attempts to establish principles for ethical and trustworthy AI. Our manifesto outlines a &quot;chain of assurance,&quot; which would require any company in an AI supply chain to state what ethical risks it had identified and how it had addressed them.</text>
+        <page_number>33</page_number>
+      </evidence>
+      <evidence>
+        <text>In FYE23, there were no substantiated complaints issued to Arm from data protection authorities. No Arm customers made any material allegations concerning breaches of confidentiality.</text>
+        <page_number>33</page_number>
+      </evidence>
+      <evidence>
+        <text>As part of mandatory training to reduce discrimination throughout our value chain-which includes data privacy, anti-bribery and anti-corruption-we require all employees across Arm to sign the CoC annually.</text>
+        <page_number>34</page_number>
+      </evidence>
+      <evidence>
+        <text>All suppliers are required to comply with our Supplier Code of Conduct (Supplier CoC), which includes our expectations regarding human rights, non-discrimination, and forced labor.</text>
+        <page_number>34</page_number>
+      </evidence>
+      <evidence>
+        <text>During the reporting period in FYE2023, we have not had any significant instances of non-compliance with laws and regulations.</text>
+        <page_number>34</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm has a conflict of interest (COI) process which is managed by the Legal team. The Office of Ethics and Compliance receives and manages COI requests, which are investigated and approved (if there are no conflicts).</text>
+        <page_number>34</page_number>
+      </evidence>
+      <evidence>
+        <text>We monitor the effectiveness of our grievance mechanisms and other remediation processes through metrics, industry benchmarking, and auditing.</text>
+        <page_number>35</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm conducts business with integrity, remaining accountable for our actions. To help ensure our compliance approach is as relevant as possible, Arm considers the most recent legislation, regional regulations, and industry best practice guidelines.</text>
+        <page_number>36</page_number>
+      </evidence>
+      <evidence>
+        <text>To best serve our customers, our people, and our stakeholders, we developed the Arm Management System (AMS)-a framework that describes how Arm operates internally and aligns our actions with our key long-term initiatives.</text>
+        <page_number>36</page_number>
+      </evidence>
+      <evidence>
+        <text>We strive to comply with all relevant laws and seek to pay the right amount of tax, at the right time, and in the right place.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>Through our tax strategy, which applies to all Arm Group entities, we enhance shareholder value by managing tax liabilities through legitimate tax exemptions and reliefs as appropriate within the countries where we have a presence.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm does not engage in aggressive or artificial tax planning schemes or arrangements that serve no commercial purpose and does not tolerate any activities or behaviors that encourage tax evasion, nor withholding of revenues from government and regulatory authorities.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm proactively engages with tax authorities to resolve uncertainty over the treatment or administration of its tax affairs.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm has developed a responsible procurement strategy which supports the UN SDGs and harnesses the potential of diversity, equity, and inclusion through working with our supplier base.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm has identified no materially significant negative environmental impacts in our supply chain as a direct consequence of operations.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>We have also included environmental impact and supplier diversity considerations into our Request for Proposal (RFP) process, which includes a requirement that a minimum weighting is applied to these elements when making the final purchasing decision.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>Direct economic value generated (revenue of Arm Group), FYE23: $2,679m. Economic value distributed (R&amp;D and SG&amp;A costs), FYE23: $1,895m. Economic value retained: $784m.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>There were no confirmed incidents of corruption involving Arm or its employees during the year ending March 31, 2023. Additionally, there were no public legal cases regarding corruption brought against the organization or its employees during the reporting period.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm was not directly named in any legal actions relating to anti-competitive behavior, anti-trust, or monopoly practices during the year ending March 31, 2023.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm is committed to paying the correct taxes in each relevant jurisdiction and follows a policy of full disclosure in its dealings with tax authorities worldwide. Arm engages on a timely basis with all relevant tax authorities with integrity, transparency, and in a spirit of cooperative compliance.</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>The focus of our climate change targets is no longer on intensity metrics as we focus on achieving absolute reductions. Intensity was previously used as a metric for our 2010-2020 emissions and energy-consumption targets. It is no longer relevant to our new net zero targets for 2030 and our commitments to RE100 for 100 percent renewable-sourced electrical energy by 2023.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>We still calculate and report emissions intensity per headcount and report on emissions intensity per revenue in our CDP disclosure.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Scope 1 and 2 emissions reduced by 38 percent between FYE22 and FYE23 (1,369 tCO2e in FYE21 to 854 tCO2e in FYE23). This was due to the increase in use of renewable electricity between these years, which reduced Scope 2 emissions to zero. This calculation is based on location-based data for Scope 1 and market-based data for Scope 2.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm's Health and Safety Policy requires that all workplace accidents, incidents, and near misses must be logged centrally in our People Hub, and investigated by the Health and Safety team, which will ensure any remedial actions are carried out.</text>
+        <page_number>51</page_number>
+      </evidence>
+      <evidence>
+        <text>The Arm risk management framework provides robust guidance on our processes, including legal, regulatory, and commercial areas such as tax compliance. Internal Audit is responsible for regularly monitoring our tax control framework.</text>
+        <page_number>55</page_number>
+      </evidence>
+      <evidence>
+        <text>Arm's use of the materiality principle for purposes of this report is not the same materiality principle relevant for US federal securities laws purposes. Information deemed material for the purposes of this report is not an indication that such information is necessarily material as defined under the US federal securities laws and the applicable regulations thereunder.</text>
+        <page_number>56</page_number>
+      </evidence>
+      <evidence>
+        <text>The report as a whole has not been externally assured. Non-financial information is subject to measurement uncertainties resulting from limitations inherent in the nature and methods used for determining such data. The selection of different but acceptable measurement techniques can result in materially different measurements. Such information is non-GAAP and non-audited.</text>
+        <page_number>56</page_number>
+      </evidence>
+      <evidence>
+        <text>This report contains forward-looking statements that reflect Arm's plans, beliefs, expectations, and current views with respect to, among other things, future events and financial performance, climate change and its impact; Arm's future business plans, strategies, objectives, programs, products, and activities; the impact and benefits of Arm's plans, strategies, programs, products, and activities; and the risks to Arm's business and the factors that will impact them.</text>
+        <page_number>56</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>To advance this process and better understand our value chain, we are now conducting a double materiality assessment. We aim to have actionable information to report on in FYE24.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5671671032905579</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4044850766658783</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4044850766658783</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>Responsible, ethical, and secure technology is critical to our license to operate as we seek to maximize positive impact. We seek to drive industry standards by building fair and inclusive products while considering issues such as Al ethics, security, human rights, and safety.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36517515778541565</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36517515778541565</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36517515778541565</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>The majority of Arm's carbon footprint comes from Scope 3 emissions and relates to activities that are not owned or directly controlled by Arm. Six of the 15 Scope 3 categories are relevant to Arm.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3131486773490906</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3131486773490906</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3131486773490906</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>The Arm Management System (AMS) sets out roles and responsibilities to guide our risk-management culture. It details the internal controls that Arm needs to manage both long-term risk and short-term success, see p.36.</evidence_text>
+        <page_number>55</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34670281410217285</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33011794090270996</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33011794090270996</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>We are currently in the process of conducting a double materiality assessment to enhance our disclosures.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5599004626274109</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3898046612739563</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3898046612739563</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>Double materiality requires us to report not only on financial risks and opportunities (how ESG issues may impact Arm financially) but also impact risks and opportunities (how we impact people and the environment).</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5446674823760986</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5446674823760986</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5446674823760986</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>We consider a variety of risk types in our climate-related risk assessments, with the most prominent being current and emerging regulation, technology, reputation, and acute physical risks.</evidence_text>
+        <page_number>32</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4537786543369293</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4537786543369293</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4537786543369293</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>Chronic physical risks are not currently included in our assessments due to their timescale. We will review this based on the results of a planned 2023 TCFD assessment. Following the assessment, we will also look to include TCFD in our disclosure scope and to add climate risk to our risk register.</evidence_text>
+        <page_number>32</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4101671278476715</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3679482042789459</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3679482042789459</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>Achieve a 42% absolute reduction in our supply chain emissions</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3150840699672699</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>We continued to implement and track carbon travel budgets to help business groups manage travel-related emissions.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30428677797317505</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30428677797317505</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30428677797317505</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>Arm is planning to disclose relevant information based on the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD) in its FYE24 reporting (to be published in FYE25).</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3401833474636078</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>To ensure we are as transparent as possible, we aim to have our Scope 1 and 2 emissions data externally assured as well as our use of renewable electricity and achievement of RE100.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3203239440917969</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>We have obtained an external limited assurance review with RSM UK Risk Assurance Services LLP, to International Standard on Assurance Engagements (ISAE) 3000/3410 standards, of our Scope 1 (excluding green gas certificates) and 2 emissions for the first time for FYE23.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32601505517959595</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>We have set targets for two Scope 3 categories to date; 42 percent for purchased goods and services and capital goods-supported by our work with CDP Supply Chain, and 7 percent for business travel-supported by our internal policies and carbon budgets.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3061046600341797</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3061046600341797</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3061046600341797</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>Total Scope 1, 2, and 3 Emissions11 (using market-based Scope 2 emissions excluding green gas certificates) tCO2e FYE23 58,729</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3000986874103546</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>34</evidence_index>
+        <evidence_text>models that can deliver tangible solutions with potential commercial value. This could range from ways to measure products' carbon impact alongside power and performance, or how to tackle e-waste with mindful design.</evidence_text>
+        <page_number>20</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4775659739971161</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4775659739971161</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4775659739971161</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>The Arm Health and Safety Management System focuses on identifying hazards, assessing risks, and ensuring high health and safety standards for all employees globally. 13 The system is audited through a company-wide Enterprise Assurance ISO 9001 audit as well as regular internal audits.</evidence_text>
+        <page_number>27</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32092559337615967</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>Our governance framework evolves in line with our business needs and addresses legislation, regional regulations, and industry best practice guidelines.</evidence_text>
+        <page_number>30</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39650046825408936</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39650046825408936</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39650046825408936</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>The Compliance Committee ensures all necessary compliance issues, such as export control requirements, security policies, and environmental processes, are resolved appropriately according to the needs of the business.</evidence_text>
+        <page_number>32</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33768510818481445</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>Our risk management framework is overseen by the Risk Review Committee, a subset of the Arm EC, which identifies and assesses the key risks to the business.</evidence_text>
+        <page_number>32</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3745259642601013</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3745259642601013</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3745259642601013</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>Mitigating internal controls are identified for corporate risks, along with risk treatment plans to further reduce Arm's risk exposure where possible and desirable.</evidence_text>
+        <page_number>32</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39203038811683655</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3850119113922119</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3850119113922119</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>52</evidence_index>
+        <evidence_text>We monitor the effectiveness of our grievance mechanisms and other remediation processes through metrics, industry benchmarking, and auditing.</evidence_text>
+        <page_number>35</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3009030818939209</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>53</evidence_index>
+        <evidence_text>Arm conducts business with integrity, remaining accountable for our actions. To help ensure our compliance approach is as relevant as possible, Arm considers the most recent legislation, regional regulations, and industry best practice guidelines.</evidence_text>
+        <page_number>36</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3086830973625183</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3086830973625183</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3086830973625183</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>59</evidence_index>
+        <evidence_text>Arm has developed a responsible procurement strategy which supports the UN SDGs and harnesses the potential of diversity, equity, and inclusion through working with our supplier base.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3107990026473999</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3107990026473999</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3107990026473999</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>60</evidence_index>
+        <evidence_text>Arm has identified no materially significant negative environmental impacts in our supply chain as a direct consequence of operations.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40770941972732544</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3652550280094147</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3652550280094147</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>61</evidence_index>
+        <evidence_text>We have also included environmental impact and supplier diversity considerations into our Request for Proposal (RFP) process, which includes a requirement that a minimum weighting is applied to these elements when making the final purchasing decision.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4268936514854431</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35611486434936523</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35611486434936523</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>70</evidence_index>
+        <evidence_text>The Arm risk management framework provides robust guidance on our processes, including legal, regulatory, and commercial areas such as tax compliance. Internal Audit is responsible for regularly monitoring our tax control framework.</evidence_text>
+        <page_number>55</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34097588062286377</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33795395493507385</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33795395493507385</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>71</evidence_index>
+        <evidence_text>Arm's use of the materiality principle for purposes of this report is not the same materiality principle relevant for US federal securities laws purposes. Information deemed material for the purposes of this report is not an indication that such information is necessarily material as defined under the US federal securities laws and the applicable regulations thereunder.</evidence_text>
+        <page_number>56</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3844183683395386</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>73</evidence_index>
+        <evidence_text>This report contains forward-looking statements that reflect Arm's plans, beliefs, expectations, and current views with respect to, among other things, future events and financial performance, climate change and its impact; Arm's future business plans, strategies, objectives, programs, products, and activities; the impact and benefits of Arm's plans, strategies, programs, products, and activities; and the risks to Arm's business and the factors that will impact them.</evidence_text>
+        <page_number>56</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42147335410118103</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42147335410118103</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.42147335410118103</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>74</total_evidences>
+      <evidences_with_matches>29</evidences_with_matches>
+      <total_matches_found>69</total_matches_found>
+      <coverage_rate>0.3918918918918919</coverage_rate>
+      <avg_matches_per_evidence>0.9324324324324325</avg_matches_per_evidence>
+      <processing_time>10.054931402206421</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

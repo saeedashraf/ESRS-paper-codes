@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="TECHNIP" year="2023" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>TECHNIP_sustainability_2023.pdf</file_name>
+  <processing_time>248.20541667938232</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>222.4321641921997</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>245.6938886642456</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="UBISOFT ENTERTAINEMENT" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>Ent_AGM_2024.07.11_URD_GB_Interactif_def.pdf</file_name>
+  <processing_time>243.05541348457336</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>241.13012599945068</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>231.1526780128479</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

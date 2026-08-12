@@ -1,0 +1,1331 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="CASTELLUM" year="2025" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>castellum-annual-report-2025.pdf</file_name>
+  <processing_time>216.28571462631226</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>206.02165007591248</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>60</total>
+      <processing_time>185.72129344940186</processing_time>
+      <evidence>
+        <text>The double materiality assessment, which forms the basis of the disclosures in the Sustainability Report, took all of Castellum’s value chain into consideration, both upstream and downstream. For each material sustainability matter, Castellum describes impacts, risks and opportunities as well as actions and results.</text>
+        <page_number>25</page_number>
+      </evidence>
+      <evidence>
+        <text>In Castellum’s climate reporting, the value chain in the form of other indirect emissions (Scope 3) is included. All Scope 3 categories are calculated in accordance with the Greenhouse Gas Protocol, using different levels of methodology: primary data, secondary data and – in some cases – spend-based methods.</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum’s operations are conducted in the Nordic countries. The value chain includes suppliers and contractors, the company’s own operations, relationships with authorities and collaborations on industry initiatives, tenants and other users of the company’s properties. A large share of Castellum’s total GHG emissions comprise locked-in and embodied emissions in its properties.</text>
+        <page_number>53</page_number>
+      </evidence>
+      <evidence>
+        <text>Several activities take place upstream in Castellum’s value chain, from raw materials extraction to construction and purchase of properties. Upstream there are approximately 3,900 suppliers and contractors, as well as their sub-suppliers.</text>
+        <page_number>35</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum’s tenants and their employees can be found downstream in the value chain. The majority of the company’s properties comprise office and logistics properties. Castellum is active in the communities that surround the locations where the company operates. Sale and divestment of properties are also included downstream in the value chain.</text>
+        <page_number>35</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum performs climate risk assessments to identify, evaluate and manage climate-related physical risks and opportunities that may affect the company’s financial stability and operational capacity.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>For Castellum, this involves identifying and managing both physical risks – such as flooding and extreme weather, and including torrential rain and storms – and transition risks linked to changing regulations, technological development and shifting market requirements. More chronic climate-related changes such as increased precipitation, rising average temperatures and heat waves are also considered in the climate risk assessment.</text>
+        <page_number>50</page_number>
+      </evidence>
+      <evidence>
+        <text>Operational: Risks associated with routine property management such as fires, flooding, IT and information security, project implementation, skill supply and regulatory compliance. These risks could lead to financial losses, reduced profitability and legal penalties, and affect the company’s capacity for fulfilling regulatory requirements and customer expectations.</text>
+        <page_number>18</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum has also identified a number of transition risks that arise in pace with society moving towards a more sustainable economy. These risks are linked to changes in legislation, technology, market requirements and the expectations of investors and other stakeholders.</text>
+        <page_number>50</page_number>
+      </evidence>
+      <evidence>
+        <text>Regulatory compliance: Castellum is a listed property company with operations in Sweden, Denmark and Finland, and indirectly in Norway through associated companies, which means that the company is obligated to comply with laws and regulations – for example, regulations for listed companies, environmental legislation and tax legislation – in force at any given time. The inability to comply with these can lead to financial losses, unforeseen costs, sanctions, delisting or loss of reputation among tenants and shareholders.</text>
+        <page_number>21</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum has no ongoing tax disputes.</text>
+        <page_number>128</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2025, no business conduct cases were reported to the whistleblower function. The report covers only those cases and incidents where Castellum is directly involved. In recent years, neither Castellum nor any representative of the company have been sentenced for any crime that could be linked to a derogation from the company’s Code of Conduct, corruption, operations that inhibit competition or violations of anti-trust legislation. Nor was Castellum ordered to pay damages, corporate fines, or material penalties linked to violations of environmental, work environment, or competition legislation in 2025.</text>
+        <page_number>92</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial opportunity: Successfully adapting Castellum’s properties to climate change could create financial opportunities by increasing the value and attractiveness of these properties for both customers and investors.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial opportunity: Investments in energy optimisation such as better insulation, more efficient ventilation, window replacement and solar PV systems reduce own consumption. The investments enable lower energy costs, facilitate the sale of any surplus electricity and enhance the company’s long-term value creation, which all together represent a financial opportunity for Castellum.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum divested its wholly owned subsidiary United Spaces. The transaction is estimated to have a positive annual earnings effect of SEK 30 M for Castellum.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial materiality was assessed in terms of the magnitude of the financial effect and likelihood. Internal parameters for financial materiality were used to establish the basis for the assessment, including impact definitions, which were assessed on a scale of 1 to 5.</text>
+        <page_number>38</page_number>
+      </evidence>
+      <evidence>
+        <text>By definition, interest rate risk refers to a potentially negative impact on the income statement and balance sheet caused by a change in market interest rates.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Funding risk refers to the risk that financing is not available or is very unfavourable at a given time. It is by far the Group’s largest financial risk.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Credit and counterparty risk is the risk that the counterparty cannot fulfil its commitments, such as liquidity supply or payment. In financial operations, credit and counterparty risk arises primarily in connection with long-term credit agreements, derivative contracts and the investment of cash and cash equivalents.</text>
+        <page_number>16</page_number>
+      </evidence>
+      <evidence>
+        <text>The chosen capital structure is pivotal for the financial returns and risk exposure anticipated by owners. Among the factors influencing the choice are business risk and tax situation, as well as the risks and costs associated with increased borrowing. Back when Castellum was listed, it established that the company would have a low level of financial risk – expressed today in the formulation that the long-term loan-to-value ratio should not exceed 40 per cent and that the interest coverage ratio should be at least 3.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum uses climate scenarios to identify financial and operational risks and opportunities linked to climate change that impact the company over both the short and long term. The purpose is to ensure that both operations and the property portfolio have the conditions to manage the consequences of climate change. The analyses that were conducted to evaluate risks and opportunities are based on two different climate scenarios linked to how the world might look in 2050. The two climate scenarios used were developed by the UN Intergovernmental Panel on Climate Change (IPCC): ◼ “Fulfilling the Paris Agreement” (RCP 2.6) ◼ “On the beaten path” (RCP 8.5)</text>
+        <page_number>51</page_number>
+      </evidence>
+      <evidence>
+        <text>The climate risk assessment also included a long-term scenario assessment of costs up through the year 2100. In RCP 4.5, a scenario with a lesser temperature increase, there is a 10 per cent likelihood that climate-related risks in 2100 will cost a total of SEK 19.8 M per year. There is a 0.5 per cent likelihood that the costs for climate-related risks in 2100 will be SEK 1,574 M. In RCP 8.5, a scenario with a greater temperature increase, there is a 10 per cent likelihood that climate-related risks in 2100 will cost a total of SEK 23.2 M per year. There is a 0.5 per cent likelihood that the costs for climate-related risks in 2100 will be SEK 1,661 M. These scenarios illustrate how different climate trajectories can impact both the frequency and severity of damage and thereby Castellum’s future cost structure and need for adaptation investments.</text>
+        <page_number>50</page_number>
+      </evidence>
+      <evidence>
+        <text>According to the climate risk assessment, there is a 10 per cent likelihood that the climate-related costs in the short term will amount to just under SEK 17 M per year, corresponding to approximately SEK 3 per square metre. There is a 0.5 per cent likelihood that costs will total SEK 1,508 M per year, corresponding to approximately SEK 285 per square metre. The average outcome is estimated at SEK 38 M per year, or about SEK 7 per square metre, with flooding comprising the main risk factor.</text>
+        <page_number>50</page_number>
+      </evidence>
+      <evidence>
+        <text>Sensitivity analysis for climate-related catastrophes Castellum Cost (SEK M) 10-year event today 17 200-year event today 1,508</text>
+        <page_number>50</page_number>
+      </evidence>
+      <evidence>
+        <text>The sensitivity analyses illustrate the sensitivity in Castellum’s property valuations to changes in net operating income, economic occupancy rate and exit yield.</text>
+        <page_number>136</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum does not currently apply internal carbon pricing. This issue may become relevant going forward, and will be assessed and reported in accordance with applicable requirements.</text>
+        <page_number>62</page_number>
+      </evidence>
+      <evidence>
+        <text>The Climate Transition Plan is an integral part of Castellum’s strategy and financial planning. It describes the measures and activities Castellum plans to implement in order to achieve its goals in property management, new production and purchased goods and services.</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum’s capital allocation is always on the basis of what is felt will create the best long-term shareholder value at any given time. Investments must always promote the overall financial target of a return on equity exceeding 10 per cent over a business cycle. Each investment must be evaluated against other available investment opportunities – including the return of capital to shareholders through dividends or share buybacks.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>The company has identified a material impact on people and the environment as regards climate change, biodiversity, resource use, its own employees, workers in the value chain and tenants.</text>
+        <page_number>30</page_number>
+      </evidence>
+      <evidence>
+        <text>Actual negative impact: Biodiversity is impacted by land use, development, emissions and resource consumption.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Actual negative impact: Materials use in new construction and reconstruction has a negative impact on natural resources.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Actual negative impact: Working conditions for Castellum’s own workforce, pertaining to health and safety.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial targets and risk metric: ◼ At least 10 per cent return on equity over a business cycle. ◼ A loan-to-value ratio that does not permanently exceed 40 per cent. ◼ An interest coverage ratio of at least 3. ◼ Castellum aims to retain an investment-grade rating.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Policy Commitment Outcome Loan-to-value ratio Not to permanently exceed 40 per cent Not exceeding 65% 36.5% Interest coverage ratio &gt;3 &gt;1.5 3.2 The share of secured debt/total assets Not exceeding 45% 14%</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Funding risk – average debt maturity excluding unutilised credits, years At least 2 years 4.3 years – proportion maturing within 1 year No more than 30 per cent of loans outstanding and unutilised credit agreements 10% – liquidity reserve Liquidity reserve corresponding to 12 months’ impending loan maturities Achieved</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum’s exposure to individual tenants is extremely low, with a lease portfolio that has a large spread across many different tenants, customer sizes and industries. This spreads the risk for rent losses and vacancies. The Group has approximately 7,400 commercial leases and approximately 450 residential leases. The single largest lease accounts for 1.0 per cent of the Group’s total rental income, while the corresponding figure for the single largest customer is around 2.8 per cent, which means that Castellum’s exposure to credit risk from a single tenant is very low.</text>
+        <page_number>125</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2025, the number of work-related fatalities for own employees amounted to 0. In 2025, the number of workplace-related incidents, including work-related ill health amounted to 19. The injury rate for registered occupational injuries was 3.7 (TRIFR).</text>
+        <page_number>82</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum’s Sustainability Report covers the period from 1 January to 31 December 2025. The Sustainability Report includes all wholly owned Group companies and has the same scope as the financial Annual Report. It is published annually and comprises Castellum’s statutory Sustainability Report in accordance with the Swedish Annual Accounts Act, the European Sustainability Reporting Standards (ESRS) and the EU Taxonomy Regulation. The report also complies with the fourth edition of the Best Practices Recommendations on Sustainability Reporting (sBPR) from the European Public Real Estate Association (EPRA). Sustainability disclosures are submitted for all of the EPRA’s sBPR performance measures. The Sustainability Report has been subject to limited assurance by Deloitte and has not been reviewed by any other independent experts.</text>
+        <page_number>25</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum’s consolidated financial statements have been prepared in accordance with IFRS® Accounting Standards as adopted by the EU, as well as with statements from the International Financial Reporting Interpretations Committee (IFRIC) as approved by the EU. Furthermore, the consolidated financial statements have been prepared in accordance with Swedish law by application of the Swedish Corporate Reporting Board’s recommendation RFR 1 Supplementary Accounting Rules for Corporate Groups.</text>
+        <page_number>121</page_number>
+      </evidence>
+      <evidence>
+        <text>Beginning 1 January 2027, the Group will apply IFRS 18 Presentation and Disclosure in Financial Statements, which will replace IAS 1. It is deemed that this new standard will have a material impact on the design of the company’s annual report and interim reports, since it contains new requirements for the structure in the statement of profit or loss, including mandatory subtotals (operating income and earnings before financing and tax).</text>
+        <page_number>121</page_number>
+      </evidence>
+      <evidence>
+        <text>The Board of Directors is responsible for ensuring efficient internal controls pertaining to financial reporting and sustainability reporting. These efforts are intended to ensure that reporting is reliable, in compliance with relevant legislation, ordinances and standards, and provides a true and fair account of the company’s financial position and sustainability impact.</text>
+        <page_number>106</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum’s internal control consists of five components: control environment, risk assessment, control activities, information and communication, and monitoring.</text>
+        <page_number>106</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum’s accounting and Treasury function, as well as its sustainability team, operate centrally and have uniform routines and procedures, which creates conditions for an efficient approach and facilitates a structured review of controls. Clear documentation of controls, along with routine monitoring, safeguards consistent efforts and efficient procedures.</text>
+        <page_number>106</page_number>
+      </evidence>
+      <evidence>
+        <text>The review procedures with respect to the sustainability statement included but were not limited to the following: ◼ By inquiries obtain an understanding of the entity’s control environment, reporting processes, and information systems relevant to the preparation of its sustainability statement ◼ Evaluate whether information identified to be material by the entity´s the process for identifying sustainability information reported, is included in the sustainability statement ◼ Evaluate whether the structure and the presentation of the sustainability statement is in accordance with the requirements in ESRS ◼ Perform inquiries of relevant personnel and analytical procedures on selected disclosures in the sustainability statement ◼ Perform substantive assurance procedures on a sample basis on selected disclosures in the sustainability statement ◼ Perform inquiries and analytical procedures to evaluate whether the methods, data and significant assumptions used to make estimates in the sustainability statement are appropriate and applied consistently</text>
+        <page_number>161</page_number>
+      </evidence>
+      <evidence>
+        <text>The review procedures with respect to the EU Taxonomy included but were not limited to the following: ◼ Obtain an understanding of the process to identify taxonomy-eligible and taxonomy-aligned economic activities and the corresponding disclosures in the sustainability statement ◼ Evaluate whether the activities within the EU Taxonomy are consistent to the financial statements and related notes ◼ Evaluate processes, documentation and assessment of eligibility and alignment with the economic activities and technical screening criteria within the EU Taxonomy ◼ Evaluate whether the reporting is in accordance with the requirements in EU Taxonomy</text>
+        <page_number>161</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum also uses secondary data, which comprises estimates and assumptions in calculations – if primary data is not available or of sufficient quality – and also in estimating future financial effects, which means greater uncertainty in the data.</text>
+        <page_number>25</page_number>
+      </evidence>
+      <evidence>
+        <text>The table of Reporting practices, climate data on page 61 shows the activities, assumptions and emissions factors that form the basis for reporting Castellum’s energy consumption and GHG emissions during 2025.</text>
+        <page_number>57</page_number>
+      </evidence>
+      <evidence>
+        <text>Of Castellum’s Scope 3 data, 1 per cent is primary data from suppliers, while the remainder is activity-based, spend-based or calculated using templates or other average-data methods.</text>
+        <page_number>59</page_number>
+      </evidence>
+      <evidence>
+        <text>Data is obtained on 365 properties (423), corresponding to 69 per cent (77) of total area. This is actual data obtained from suppliers. Castellum does not own or report on waste data in cases where the tenant is the subscriber. Nor is all waste from construction reported, only from completed major projects. Among the reasons for this are that Castellum does not have access to complete measurement data for all properties, and waste contractors are unable to provide waste measurement data of sufficient quality.</text>
+        <page_number>69</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum is actively engaged in improving access to actual data. This creates conditions for proper, efficient technical management in the company’s properties. Where applicable, Castellum comments on specific delimitations and accounting policies. These comments can be found adjacent to the respective tables, with goals and results presented in the Sustainability Report.</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum’s overall financial goal is for return on equity to total at least 10 per cent per year over a business cycle. As of 31 December 2025, return on equity for the year amounted to 1.2 per cent (3.0).</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>At the same time, our financial targets remain firm. A maximum 40 per cent loan-to-value ratio, and retaining an investment-grade rating.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The Moody’s ratings agency upgraded Castellum’s credit rating to Baa2 with a stable outlook, and the BBB credit rating from Standard &amp; Poor’s was also maintained.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum’s strategy is to own, manage and develop commercial properties with a focus on profitability.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>The Climate Transition Plan is a core element of Castellum’s SBTi-validated climate target. The climate target was adopted by the Board of Directors and Executive Management. Overall responsibility for governance and strategy in the transition towards net-zero emissions lies with Executive Management and the CEO.</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2025, Castellum offered variable remuneration to both senior executives and its other employees. The intent is to promote long-term value creation and support the company’s sustainability practices, for example through energy optimisation in the properties.</text>
+        <page_number>30</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum commits to achieving net-zero greenhouse gas emissions across the value chain by 2040 at the latest. Since the company’s previous climate targets were established before 2020, they fall under a restatement clause, which means that in 2025 Castellum adopted new climate-related targets in accordance with the new SBTi standard for buildings. The other sustainability goals have also been updated to ensure their continued relevance and achievement. Progress is tracked quarterly and integrated into the business plan, which ensures that Castellum is shifting towards a property portfolio with net-zero emissions by 2040.</text>
+        <page_number>31</page_number>
+      </evidence>
+      <evidence>
+        <text>Castellum has a recurring objective linked to water that involves reducing water use by 1 per cent per year in the like-for-like portfolio.</text>
+        <page_number>93</page_number>
+      </evidence>
+      <evidence>
+        <text>By 2025, 70 per cent of Castellum’s properties will have an energy performance lower than 100 kWh/m² per year; over the long term, all properties will have an energy performance lower than 50 kWh/m² per year. ◼ 75 per cent of the property portfolio will have sustainability certification by 2030.</text>
+        <page_number>56</page_number>
+      </evidence>
+      <evidence>
+        <text>The proportion of the operation that is environmentally sustainable under the EU Taxonomy Regulation must be reported as three financial key metrics: turnover, capital expenditure (CapEx) and operating expenditure (OpEx). The operation must identify how large a share of these key metrics are Taxonomy-aligned through substantial contribution to one of the environmental objectives and confirm that they meet the minimum social safeguards of the Taxonomy Regulation while at the same time doing no significant harm to any of the other environmental objectives.</text>
+        <page_number>71</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>The double materiality assessment, which forms the basis of the disclosures in the Sustainability Report, took all of Castellum’s value chain into consideration, both upstream and downstream. For each material sustainability matter, Castellum describes impacts, risks and opportunities as well as actions and results.</evidence_text>
+        <page_number>25</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5122578740119934</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4474429488182068</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4474429488182068</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>In Castellum’s climate reporting, the value chain in the form of other indirect emissions (Scope 3) is included. All Scope 3 categories are calculated in accordance with the Greenhouse Gas Protocol, using different levels of methodology: primary data, secondary data and – in some cases – spend-based methods.</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3318726718425751</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3318726718425751</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3318726718425751</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>Castellum’s operations are conducted in the Nordic countries. The value chain includes suppliers and contractors, the company’s own operations, relationships with authorities and collaborations on industry initiatives, tenants and other users of the company’s properties. A large share of Castellum’s total GHG emissions comprise locked-in and embodied emissions in its properties.</evidence_text>
+        <page_number>53</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30161207914352417</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30161207914352417</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30161207914352417</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>Castellum performs climate risk assessments to identify, evaluate and manage climate-related physical risks and opportunities that may affect the company’s financial stability and operational capacity.</evidence_text>
+        <page_number>49</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.45478355884552</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.45338475704193115</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.45338475704193115</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>For Castellum, this involves identifying and managing both physical risks – such as flooding and extreme weather, and including torrential rain and storms – and transition risks linked to changing regulations, technological development and shifting market requirements. More chronic climate-related changes such as increased precipitation, rising average temperatures and heat waves are also considered in the climate risk assessment.</evidence_text>
+        <page_number>50</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.45209646224975586</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.45209646224975586</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.45209646224975586</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>Operational: Risks associated with routine property management such as fires, flooding, IT and information security, project implementation, skill supply and regulatory compliance. These risks could lead to financial losses, reduced profitability and legal penalties, and affect the company’s capacity for fulfilling regulatory requirements and customer expectations.</evidence_text>
+        <page_number>18</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4654068946838379</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4654068946838379</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4654068946838379</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>Castellum has also identified a number of transition risks that arise in pace with society moving towards a more sustainable economy. These risks are linked to changes in legislation, technology, market requirements and the expectations of investors and other stakeholders.</evidence_text>
+        <page_number>50</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4916640520095825</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4916640520095825</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4916640520095825</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>Financial opportunity: Successfully adapting Castellum’s properties to climate change could create financial opportunities by increasing the value and attractiveness of these properties for both customers and investors.</evidence_text>
+        <page_number>47</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4391113519668579</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4391113519668579</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4391113519668579</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>Financial opportunity: Investments in energy optimisation such as better insulation, more efficient ventilation, window replacement and solar PV systems reduce own consumption. The investments enable lower energy costs, facilitate the sale of any surplus electricity and enhance the company’s long-term value creation, which all together represent a financial opportunity for Castellum.</evidence_text>
+        <page_number>47</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32976773381233215</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32976773381233215</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32976773381233215</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>Financial materiality was assessed in terms of the magnitude of the financial effect and likelihood. Internal parameters for financial materiality were used to establish the basis for the assessment, including impact definitions, which were assessed on a scale of 1 to 5.</evidence_text>
+        <page_number>38</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5219576954841614</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42442259192466736</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.42442259192466736</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>By definition, interest rate risk refers to a potentially negative impact on the income statement and balance sheet caused by a change in market interest rates.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32190364599227905</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32190364599227905</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32190364599227905</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>Funding risk refers to the risk that financing is not available or is very unfavourable at a given time. It is by far the Group’s largest financial risk.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33297598361968994</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33297598361968994</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33297598361968994</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>The chosen capital structure is pivotal for the financial returns and risk exposure anticipated by owners. Among the factors influencing the choice are business risk and tax situation, as well as the risks and costs associated with increased borrowing. Back when Castellum was listed, it established that the company would have a low level of financial risk – expressed today in the formulation that the long-term loan-to-value ratio should not exceed 40 per cent and that the interest coverage ratio should be at least 3.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3764646053314209</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3764646053314209</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3764646053314209</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>Castellum uses climate scenarios to identify financial and operational risks and opportunities linked to climate change that impact the company over both the short and long term. The purpose is to ensure that both operations and the property portfolio have the conditions to manage the consequences of climate change. The analyses that were conducted to evaluate risks and opportunities are based on two different climate scenarios linked to how the world might look in 2050. The two climate scenarios used were developed by the UN Intergovernmental Panel on Climate Change (IPCC): ◼ “Fulfilling the Paris Agreement” (RCP 2.6) ◼ “On the beaten path” (RCP 8.5)</evidence_text>
+        <page_number>51</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4726799726486206</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4726799726486206</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4726799726486206</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>The climate risk assessment also included a long-term scenario assessment of costs up through the year 2100. In RCP 4.5, a scenario with a lesser temperature increase, there is a 10 per cent likelihood that climate-related risks in 2100 will cost a total of SEK 19.8 M per year. There is a 0.5 per cent likelihood that the costs for climate-related risks in 2100 will be SEK 1,574 M. In RCP 8.5, a scenario with a greater temperature increase, there is a 10 per cent likelihood that climate-related risks in 2100 will cost a total of SEK 23.2 M per year. There is a 0.5 per cent likelihood that the costs for climate-related risks in 2100 will be SEK 1,661 M. These scenarios illustrate how different climate trajectories can impact both the frequency and severity of damage and thereby Castellum’s future cost structure and need for adaptation investments.</evidence_text>
+        <page_number>50</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3979901671409607</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3979901671409607</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3979901671409607</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>According to the climate risk assessment, there is a 10 per cent likelihood that the climate-related costs in the short term will amount to just under SEK 17 M per year, corresponding to approximately SEK 3 per square metre. There is a 0.5 per cent likelihood that costs will total SEK 1,508 M per year, corresponding to approximately SEK 285 per square metre. The average outcome is estimated at SEK 38 M per year, or about SEK 7 per square metre, with flooding comprising the main risk factor.</evidence_text>
+        <page_number>50</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36465373635292053</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36465373635292053</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36465373635292053</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>Sensitivity analysis for climate-related catastrophes Castellum Cost (SEK M) 10-year event today 17 200-year event today 1,508</evidence_text>
+        <page_number>50</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3086097836494446</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3086097836494446</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3086097836494446</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>The sensitivity analyses illustrate the sensitivity in Castellum’s property valuations to changes in net operating income, economic occupancy rate and exit yield.</evidence_text>
+        <page_number>136</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3402433395385742</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3402433395385742</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3402433395385742</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>Castellum does not currently apply internal carbon pricing. This issue may become relevant going forward, and will be assessed and reported in accordance with applicable requirements.</evidence_text>
+        <page_number>62</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.322936087846756</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.322936087846756</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.322936087846756</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>The Climate Transition Plan is an integral part of Castellum’s strategy and financial planning. It describes the measures and activities Castellum plans to implement in order to achieve its goals in property management, new production and purchased goods and services.</evidence_text>
+        <page_number>48</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3555004596710205</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3555004596710205</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3555004596710205</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>Castellum’s capital allocation is always on the basis of what is felt will create the best long-term shareholder value at any given time. Investments must always promote the overall financial target of a return on equity exceeding 10 per cent over a business cycle. Each investment must be evaluated against other available investment opportunities – including the return of capital to shareholders through dividends or share buybacks.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31113576889038086</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31113576889038086</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31113576889038086</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>The company has identified a material impact on people and the environment as regards climate change, biodiversity, resource use, its own employees, workers in the value chain and tenants.</evidence_text>
+        <page_number>30</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5294641256332397</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5097643136978149</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5097643136978149</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>Actual negative impact: Biodiversity is impacted by land use, development, emissions and resource consumption.</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4232081174850464</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4232081174850464</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4232081174850464</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>Actual negative impact: Materials use in new construction and reconstruction has a negative impact on natural resources.</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4179080128669739</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34766244888305664</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34766244888305664</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>Actual negative impact: Working conditions for Castellum’s own workforce, pertaining to health and safety.</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30619436502456665</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30619436502456665</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30619436502456665</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Beginning 1 January 2027, the Group will apply IFRS 18 Presentation and Disclosure in Financial Statements, which will replace IAS 1. It is deemed that this new standard will have a material impact on the design of the company’s annual report and interim reports, since it contains new requirements for the structure in the statement of profit or loss, including mandatory subtotals (operating income and earnings before financing and tax).</evidence_text>
+        <page_number>121</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33494508266448975</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3241390585899353</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3241390585899353</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>The Board of Directors is responsible for ensuring efficient internal controls pertaining to financial reporting and sustainability reporting. These efforts are intended to ensure that reporting is reliable, in compliance with relevant legislation, ordinances and standards, and provides a true and fair account of the company’s financial position and sustainability impact.</evidence_text>
+        <page_number>106</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3262817859649658</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32157623767852783</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32157623767852783</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>Castellum’s internal control consists of five components: control environment, risk assessment, control activities, information and communication, and monitoring.</evidence_text>
+        <page_number>106</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3009110689163208</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>The review procedures with respect to the sustainability statement included but were not limited to the following: ◼ By inquiries obtain an understanding of the entity’s control environment, reporting processes, and information systems relevant to the preparation of its sustainability statement ◼ Evaluate whether information identified to be material by the entity´s the process for identifying sustainability information reported, is included in the sustainability statement ◼ Evaluate whether the structure and the presentation of the sustainability statement is in accordance with the requirements in ESRS ◼ Perform inquiries of relevant personnel and analytical procedures on selected disclosures in the sustainability statement ◼ Perform substantive assurance procedures on a sample basis on selected disclosures in the sustainability statement ◼ Perform inquiries and analytical procedures to evaluate whether the methods, data and significant assumptions used to make estimates in the sustainability statement are appropriate and applied consistently</evidence_text>
+        <page_number>161</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4651576280593872</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>The review procedures with respect to the EU Taxonomy included but were not limited to the following: ◼ Obtain an understanding of the process to identify taxonomy-eligible and taxonomy-aligned economic activities and the corresponding disclosures in the sustainability statement ◼ Evaluate whether the activities within the EU Taxonomy are consistent to the financial statements and related notes ◼ Evaluate processes, documentation and assessment of eligibility and alignment with the economic activities and technical screening criteria within the EU Taxonomy ◼ Evaluate whether the reporting is in accordance with the requirements in EU Taxonomy</evidence_text>
+        <page_number>161</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4540727138519287</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3151455819606781</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3151455819606781</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>46</evidence_index>
+        <evidence_text>The table of Reporting practices, climate data on page 61 shows the activities, assumptions and emissions factors that form the basis for reporting Castellum’s energy consumption and GHG emissions during 2025.</evidence_text>
+        <page_number>57</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34306156635284424</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31413137912750244</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31413137912750244</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>Castellum is actively engaged in improving access to actual data. This creates conditions for proper, efficient technical management in the company’s properties. Where applicable, Castellum comments on specific delimitations and accounting policies. These comments can be found adjacent to the respective tables, with goals and results presented in the Sustainability Report.</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30521950125694275</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30521950125694275</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30521950125694275</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>53</evidence_index>
+        <evidence_text>Castellum’s strategy is to own, manage and develop commercial properties with a focus on profitability.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31153008341789246</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31153008341789246</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31153008341789246</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>54</evidence_index>
+        <evidence_text>The Climate Transition Plan is a core element of Castellum’s SBTi-validated climate target. The climate target was adopted by the Board of Directors and Executive Management. Overall responsibility for governance and strategy in the transition towards net-zero emissions lies with Executive Management and the CEO.</evidence_text>
+        <page_number>48</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31673574447631836</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31673574447631836</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31673574447631836</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>59</evidence_index>
+        <evidence_text>The proportion of the operation that is environmentally sustainable under the EU Taxonomy Regulation must be reported as three financial key metrics: turnover, capital expenditure (CapEx) and operating expenditure (OpEx). The operation must identify how large a share of these key metrics are Taxonomy-aligned through substantial contribution to one of the environmental objectives and confirm that they meet the minimum social safeguards of the Taxonomy Regulation while at the same time doing no significant harm to any of the other environmental objectives.</evidence_text>
+        <page_number>71</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3781777620315552</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3660963773727417</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3660963773727417</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>60</total_evidences>
+      <evidences_with_matches>35</evidences_with_matches>
+      <total_matches_found>101</total_matches_found>
+      <coverage_rate>0.5833333333333334</coverage_rate>
+      <avg_matches_per_evidence>1.6833333333333333</avg_matches_per_evidence>
+      <processing_time>8.238934516906738</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

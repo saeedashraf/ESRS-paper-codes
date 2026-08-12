@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="HENNES  MAURITZ B" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>HM-Group-Annual-and-sustainability-report-2024.pdf</file_name>
+  <processing_time>18.34420919418335</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>15.884654998779297</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>15.807868480682373</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

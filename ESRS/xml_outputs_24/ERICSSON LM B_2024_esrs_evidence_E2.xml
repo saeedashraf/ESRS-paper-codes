@@ -1,0 +1,1185 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ERICSSON LM B" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>NASDAQ_ERIC_2024.pdf</file_name>
+  <processing_time>68.67032790184021</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>85</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Ericsson does not generate revenue from the exploration, mining, extraction, production, processing, storage, refining or distribution - including transportation and trade - of fossil fuels, or from chemicals production, controversial weapons or the cultivation and production of tobacco.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>The Sustainability Policy sets out the Company's foundational principles on environmental sustainability.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>The policy outlines Ericsson's aim to use life-cycle analysis methodology to determine the Company's significant environmental aspects as well as to assess the environmental impacts of information and communications technology, reduce the negative environmental impact of its own operations and take a precautionary approach to environmental challenges, applying design to ensure continuous environmental improvements with a life-cycle perspective on its portfolio.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>The policy also addresses considerations for adequate sustainability requirements in the supply chain and the Company's aim of increasing the knowledge and awareness of sustainability amongst its employees.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>By using refrigerants with lower global warming potential, or by using less refrigerants where possible, fugitive emissions are also planned to be reduced.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions are reported in CO₂e and include the following gases and chemicals: carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs) and perfluorochemicals (PFCs).</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>Material impacts related to pollution of air have been identified in Ericsson's downstream value chain, but not in the Company's own operations.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Material impacts and risks related to substances of concern and substances of very high concern have been identified both upstream and downstream in Ericsson's value chain, but not in its own operations.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy generation through combustion of fossil fuels is a significant source of air pollution worldwide.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>It is an indirect systematic environmental impact linked to the electricity consumption of network equipment sold by Ericsson, which is especially relevant in markets where fossil energy sources make up a significant share of the energy mix.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's work to increase the energy efficiency of its networks, further detailed in section E1, addresses this impact.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>No other policies, actions or action plans related to this impact are detailed in this report.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>In Ericsson's upstream value chain, all manufacturing of electronic equipment today requires small volumes of substances of concern and sometimes substances of very high concern.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Downstream in the value chain, potential negative impacts could occur if end-of-life products are not properly disposed of or recycled, leading to contamination of nature by hazardous substances.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's own manufacturing processes primarily involve assembling products and components manufactured by other actors upstream in the value chain.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Hence, no significant amounts of such substances are used or added in Ericsson's own operations.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Increasing regulation on the use of certain substances may drive increased compliance costs as well as increased costs to research and develop alternative solutions and substances, exemplified with the recent proposal on restricting the use of PFAS1) in the European Union.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, the availability of alternatives may be limited, meaning they could come at a higher price compared to the one for the substances currently used.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's Code of Conduct for Business Partners requires all suppliers, including those with operations that have a significant impact on the environment, such as those providing manufacturing services, shipping and logistics and network rollout, to adhere to additional environmental requirements.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Among other things, this includes a requirement for suppliers to comply with the requirements in the Ericsson List of Banned and Restricted Substances covering substances that are restricted to use in products or in the production processes.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>The requirements are applicable when designing, purchasing and manufacturing components and products, including batteries and packaging.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>The structure and grouping of substances are in accordance with the Material Declaration for Products of and for the Electrotechnical Industry standard, IEC 62 474, but also contain additional substances.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Banned and restricted substances shall not be intentionally added for use in the specified applications.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Substitution of substances under observation is recommended as a precautionary approach.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>To be able to assess the presence of substances included in purchased components and equipment, Ericsson collects material declarations from its suppliers.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Upon request, suppliers are expected to declare the full material content of products delivered to Ericsson.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>This includes substances on the Registration, Evaluation, Authorization and Restriction of Chemicals (REACH) candidate list, which is the regulation and system governing the manufacture and import of chemicals in the EU, and declarations of the use of certain critical raw materials (as defined in the EU Critical Raw Materials List).</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, there is a SCIP (Substances of Concern In articles as such or in complex objects (Products)) reporting process in place to fulfill requirements in the EU Waste Framework Directive.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson conducts dialogues with suppliers of hardware about proactive substitution of substances under observation, where that is deemed practically feasible.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>To meet its extended producer responsibilities for sold electrical and electronic equipment, Ericsson offers collection of end-of-life products to its customers through a Product Take-Back Program.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>This is one measure to reduce the risk of end-of-life products containing hazardous substances being disposed of in a way that could cause pollution.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>The Company's Environmental Management System is certified to the ISO 14001:2015 standard, covering management, research, product manage-ment, development and supply, sales and installation and maintenance of hardware, software, services and solutions for ICT.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>The Environmental Management System, as an integrated part of the Ericsson Group Management System, builds on Group-wide processes such as audits and assessments and management reviews.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental regulation is periodically monitored and evaluated on a country level to help Ericsson meet environmental compliance obligations.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, a specific Environmental Risk Management framework is in place, which is aligned to Ericsson's Enterprise Risk Management framework.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>The Company has an incident reporting system through which employees and suppliers are encouraged to report environmental incidents.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Incident reporting is part of the environmental requirements for suppliers included in the Ericsson Code of Conduct for Business Partners.</text>
+      <page_number>27</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson does not have any public targets related to pollution.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson discloses emissions of air pollutants derived from its own operations in Appendix I to the sustainability statements, as this information is frequently asked for by external stakeholders.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>These emissions are primarily caused by the combustion of fossil fuels in Ericsson's service vehicle fleet and local heating installations at Ericsson's facilities.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>None of Ericsson's own manufacturing sites are in scope of regulation related to air pollutants, such as the European Union's Emissions Trading Scheme (EU ETS), Industrial Emissions Directive (IED) or the European Pollutant Release and Transfer Register (E-PRTR).</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Since information about the volumes of substances of concern and substances of very high concern contained in Ericsson's products is dependent on information from other value chain actors, primarily suppliers of components and equipment, Ericsson is currently unable to disclose consolidated figures.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>The Company plans to assess how to best collect and consolidate this information in the coming years.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, Ericsson recorded no (0) major¹) environmental incidents.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Systemic negative material impacts related to water have been identified upstream in the value chain, primarily linked to the manufacturing of semi-conductors and extraction of natural resources such as minerals used in electronic hardware.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Semiconductor manufacturing typically requires ultrahigh water quality, which in turn leads to high water consumption, and produces wastewater that may contain pollutants if not adequately treated.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>This can impact the water availability and quality in adjacent communities if not man-aged properly.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Mining of minerals can impact water in several stages of the mining process, which may impact both the availability of freshwater as well as the quality of the water.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson has not identified any material water-related impacts in its own operations or downstream in the value chain.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson does not use water directly in its assembly processes, meaning water used in its own operations is primarily used for sanitary purposes.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Water is sourced from municipal water supplies and not directly drawn from groundwater or surface water sources.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's products and services do not consume water in their use phase.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's Code of Conduct for Business Partners requires suppliers to reduce the use of natural resources, including water, where feasible.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>For suppliers of hardware components or products, construction work, supply services, field maintenance and network rollout operations, as well as those with high environmental risks where their operations significantly impact the environment, Ericsson has additional environmental requirements.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Among others, these require the supplier to measure and control emissions to water and ensure proper treatment of all effluents of wastewater.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>These suppliers are also expected to control and measure their water usage.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>If water consumption is identified as a significant environmental aspect, the business partner is expected to develop a water management plan to minimize the overall water consumption, recycle used water or by any other means reduce its impact.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson conducts audits of first-tier suppliers to assess their adherence to the Code of Conduct for Business Partners.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Currently, the focus of the audits as relates to water is on assessing suppliers' water and wastewater management practices.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, no (0) major nonconformities related to water management were identified.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson does not have any public targets related to water resources.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Consequently, Ericsson addresses its biodiversity-related impacts through its efforts to mitigate climate change, work to reduce pollution and its plans to transition to a more circular business model.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental requirements on business partners: For suppliers of hardware components or products, construction work, supply services, field maintenance and network rollout operations, as well as those with high environmental risks or where their operations significantly impact the environment, Ericsson has additional environmental requirements.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Among other things, these require the supplier to implement a systematic approach to identify, manage, reduce and responsibly dispose of or recycle non-hazardous solid waste.</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste generated at production sites is managed according to local legislation by contracted waste management companies.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>One material waste stream for Ericsson is electronic waste from manufacturing and scrapped inventory in own operations.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Another material waste stream is end-of-life products, including batteries, collected from customers.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>While Ericsson meets most of the Do No Significant Harm (DNSH) criteria as regards pollution prevention and control, it cannot currently fully meet the general DNSH criteria, as all of its products today contain lead.</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>The overall audit criteria are adherence to the Code of Conduct, with specific criteria including, but not being limited to, employment conditions such as working hours, wages and management dialogue, OHS matters such as accident and incident prevention, chemical handling as well as communication of requirements to sub-suppliers and contractors.</text>
+      <page_number>43</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental management (under Nonconformities per category in Code of Conduct for Business Partners audits) with 3% in 2024.</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental management (under Nonconformities per category in Code of Conduct for Business Partners audits) with 4% in 2023.</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>It also offers the local communities a platform to check on water, soil and humidity conditions, and remotely monitor any intrusion on the sites.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions of air pollutants in own operations: Nitrous oxide (NO2) metric tons 26</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions of air pollutants in own operations: Nitrous oxide (NO2) metric tons 38</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions of air pollutants in own operations: Nitrous oxide (NO2) metric tons 49</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions of air pollutants in own operations: Sulphur oxide (SO2) metric tons 50</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions of air pollutants in own operations: Sulphur oxide (SO2) metric tons 62</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions of air pollutants in own operations: Sulphur oxide (SO2) metric tons 61</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions of air pollutants in own operations: Particle matters metric tons 8</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions of air pollutants in own operations: Particle matters metric tons 11</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions of air pollutants in own operations: Particle matters metric tons 12</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Water withdrawals in own operations m³ in millions 1.12</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Water withdrawals in own operations m³ in millions 0.90</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Water withdrawals in own operations m³ in millions 1.05</text>
+      <page_number>57</page_number>
+    </evidence>
+    <evidence>
+      <text>Major environmental incidents in own operations No. 0</text>
+      <page_number>57</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>The Sustainability Policy sets out the Company's foundational principles on environmental sustainability.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3172748386859894</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>The policy outlines Ericsson's aim to use life-cycle analysis methodology to determine the Company's significant environmental aspects as well as to assess the environmental impacts of information and communications technology, reduce the negative environmental impact of its own operations and take a precautionary approach to environmental challenges, applying design to ensure continuous environmental improvements with a life-cycle perspective on its portfolio.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3973601162433624</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>The policy also addresses considerations for adequate sustainability requirements in the supply chain and the Company's aim of increasing the knowledge and awareness of sustainability amongst its employees.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35269200801849365</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Emissions are reported in CO₂e and include the following gases and chemicals: carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs) and perfluorochemicals (PFCs).</evidence_text>
+      <page_number>25</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3186049461364746</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>Material impacts related to pollution of air have been identified in Ericsson's downstream value chain, but not in the Company's own operations.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47359174489974976</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>Material impacts and risks related to substances of concern and substances of very high concern have been identified both upstream and downstream in Ericsson's value chain, but not in its own operations.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4798794686794281</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>It is an indirect systematic environmental impact linked to the electricity consumption of network equipment sold by Ericsson, which is especially relevant in markets where fossil energy sources make up a significant share of the energy mix.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34474098682403564</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>No other policies, actions or action plans related to this impact are detailed in this report.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3599725067615509</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>In Ericsson's upstream value chain, all manufacturing of electronic equipment today requires small volumes of substances of concern and sometimes substances of very high concern.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3302419185638428</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>Downstream in the value chain, potential negative impacts could occur if end-of-life products are not properly disposed of or recycled, leading to contamination of nature by hazardous substances.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5089095830917358</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>Increasing regulation on the use of certain substances may drive increased compliance costs as well as increased costs to research and develop alternative solutions and substances, exemplified with the recent proposal on restricting the use of PFAS1) in the European Union.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.370773047208786</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Ericsson's Code of Conduct for Business Partners requires all suppliers, including those with operations that have a significant impact on the environment, such as those providing manufacturing services, shipping and logistics and network rollout, to adhere to additional environmental requirements.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3017981946468353</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Among other things, this includes a requirement for suppliers to comply with the requirements in the Ericsson List of Banned and Restricted Substances covering substances that are restricted to use in products or in the production processes.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3038926124572754</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>The requirements are applicable when designing, purchasing and manufacturing components and products, including batteries and packaging.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3199082016944885</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>24</evidence_index>
+      <evidence_text>To be able to assess the presence of substances included in purchased components and equipment, Ericsson collects material declarations from its suppliers.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3539870083332062</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>26</evidence_index>
+      <evidence_text>This includes substances on the Registration, Evaluation, Authorization and Restriction of Chemicals (REACH) candidate list, which is the regulation and system governing the manufacture and import of chemicals in the EU, and declarations of the use of certain critical raw materials (as defined in the EU Critical Raw Materials List).</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33829793334007263</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>In addition, there is a SCIP (Substances of Concern In articles as such or in complex objects (Products)) reporting process in place to fulfill requirements in the EU Waste Framework Directive.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38717663288116455</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>This is one measure to reduce the risk of end-of-life products containing hazardous substances being disposed of in a way that could cause pollution.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4233468174934387</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>The Environmental Management System, as an integrated part of the Ericsson Group Management System, builds on Group-wide processes such as audits and assessments and management reviews.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.319728821516037</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>Environmental regulation is periodically monitored and evaluated on a country level to help Ericsson meet environmental compliance obligations.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3256782293319702</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>In addition, a specific Environmental Risk Management framework is in place, which is aligned to Ericsson's Enterprise Risk Management framework.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36023396253585815</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>The Company has an incident reporting system through which employees and suppliers are encouraged to report environmental incidents.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42160069942474365</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>Incident reporting is part of the environmental requirements for suppliers included in the Ericsson Code of Conduct for Business Partners.</evidence_text>
+      <page_number>27</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3656911849975586</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Ericsson discloses emissions of air pollutants derived from its own operations in Appendix I to the sustainability statements, as this information is frequently asked for by external stakeholders.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3670874834060669</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>None of Ericsson's own manufacturing sites are in scope of regulation related to air pollutants, such as the European Union's Emissions Trading Scheme (EU ETS), Industrial Emissions Directive (IED) or the European Pollutant Release and Transfer Register (E-PRTR).</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3082355260848999</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>Since information about the volumes of substances of concern and substances of very high concern contained in Ericsson's products is dependent on information from other value chain actors, primarily suppliers of components and equipment, Ericsson is currently unable to disclose consolidated figures.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3271517753601074</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>In 2024, Ericsson recorded no (0) major¹) environmental incidents.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3380885124206543</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>Systemic negative material impacts related to water have been identified upstream in the value chain, primarily linked to the manufacturing of semi-conductors and extraction of natural resources such as minerals used in electronic hardware.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.568866491317749</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>This can impact the water availability and quality in adjacent communities if not man-aged properly.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35471490025520325</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>Mining of minerals can impact water in several stages of the mining process, which may impact both the availability of freshwater as well as the quality of the water.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3154951333999634</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>Ericsson has not identified any material water-related impacts in its own operations or downstream in the value chain.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3867496848106384</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>For suppliers of hardware components or products, construction work, supply services, field maintenance and network rollout operations, as well as those with high environmental risks where their operations significantly impact the environment, Ericsson has additional environmental requirements.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31826677918434143</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>Among others, these require the supplier to measure and control emissions to water and ensure proper treatment of all effluents of wastewater.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3418891429901123</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>If water consumption is identified as a significant environmental aspect, the business partner is expected to develop a water management plan to minimize the overall water consumption, recycle used water or by any other means reduce its impact.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38021957874298096</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>Currently, the focus of the audits as relates to water is on assessing suppliers' water and wastewater management practices.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32468321919441223</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>61</evidence_index>
+      <evidence_text>Consequently, Ericsson addresses its biodiversity-related impacts through its efforts to mitigate climate change, work to reduce pollution and its plans to transition to a more circular business model.</evidence_text>
+      <page_number>29</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3281008005142212</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>62</evidence_index>
+      <evidence_text>Environmental requirements on business partners: For suppliers of hardware components or products, construction work, supply services, field maintenance and network rollout operations, as well as those with high environmental risks or where their operations significantly impact the environment, Ericsson has additional environmental requirements.</evidence_text>
+      <page_number>29</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3254404067993164</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>63</evidence_index>
+      <evidence_text>Among other things, these require the supplier to implement a systematic approach to identify, manage, reduce and responsibly dispose of or recycle non-hazardous solid waste.</evidence_text>
+      <page_number>29</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3986670672893524</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>64</evidence_index>
+      <evidence_text>Waste generated at production sites is managed according to local legislation by contracted waste management companies.</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30375054478645325</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>65</evidence_index>
+      <evidence_text>One material waste stream for Ericsson is electronic waste from manufacturing and scrapped inventory in own operations.</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36553311347961426</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>66</evidence_index>
+      <evidence_text>Another material waste stream is end-of-life products, including batteries, collected from customers.</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3725675344467163</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>67</evidence_index>
+      <evidence_text>While Ericsson meets most of the Do No Significant Harm (DNSH) criteria as regards pollution prevention and control, it cannot currently fully meet the general DNSH criteria, as all of its products today contain lead.</evidence_text>
+      <page_number>31</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3619702458381653</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>68</evidence_index>
+      <evidence_text>The overall audit criteria are adherence to the Code of Conduct, with specific criteria including, but not being limited to, employment conditions such as working hours, wages and management dialogue, OHS matters such as accident and incident prevention, chemical handling as well as communication of requirements to sub-suppliers and contractors.</evidence_text>
+      <page_number>43</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3203369975090027</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>69</evidence_index>
+      <evidence_text>Environmental management (under Nonconformities per category in Code of Conduct for Business Partners audits) with 3% in 2024.</evidence_text>
+      <page_number>45</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4329584836959839</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>70</evidence_index>
+      <evidence_text>Environmental management (under Nonconformities per category in Code of Conduct for Business Partners audits) with 4% in 2023.</evidence_text>
+      <page_number>45</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4257581830024719</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>72</evidence_index>
+      <evidence_text>Emissions of air pollutants in own operations: Nitrous oxide (NO2) metric tons 26</evidence_text>
+      <page_number>57</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3368590474128723</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>73</evidence_index>
+      <evidence_text>Emissions of air pollutants in own operations: Nitrous oxide (NO2) metric tons 38</evidence_text>
+      <page_number>57</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.340210497379303</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>74</evidence_index>
+      <evidence_text>Emissions of air pollutants in own operations: Nitrous oxide (NO2) metric tons 49</evidence_text>
+      <page_number>57</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3342488706111908</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>75</evidence_index>
+      <evidence_text>Emissions of air pollutants in own operations: Sulphur oxide (SO2) metric tons 50</evidence_text>
+      <page_number>57</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3418208062648773</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>76</evidence_index>
+      <evidence_text>Emissions of air pollutants in own operations: Sulphur oxide (SO2) metric tons 62</evidence_text>
+      <page_number>57</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33085358142852783</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>77</evidence_index>
+      <evidence_text>Emissions of air pollutants in own operations: Sulphur oxide (SO2) metric tons 61</evidence_text>
+      <page_number>57</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3337368965148926</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>78</evidence_index>
+      <evidence_text>Emissions of air pollutants in own operations: Particle matters metric tons 8</evidence_text>
+      <page_number>57</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39457619190216064</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>79</evidence_index>
+      <evidence_text>Emissions of air pollutants in own operations: Particle matters metric tons 11</evidence_text>
+      <page_number>57</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4019883871078491</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>80</evidence_index>
+      <evidence_text>Emissions of air pollutants in own operations: Particle matters metric tons 12</evidence_text>
+      <page_number>57</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40217071771621704</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>84</evidence_index>
+      <evidence_text>Major environmental incidents in own operations No. 0</evidence_text>
+      <page_number>57</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5127975344657898</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>85</total_evidences>
+    <evidences_with_matches>55</evidences_with_matches>
+    <total_matches_found>55</total_matches_found>
+    <coverage_rate>0.6470588235294118</coverage_rate>
+    <avg_matches_per_evidence>0.6470588235294118</avg_matches_per_evidence>
+    <processing_time>14.413959264755249</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

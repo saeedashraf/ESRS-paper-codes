@@ -1,0 +1,1787 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="IMI" year="2025" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>sustainability-fast-facts-april-2025.pdf</file_name>
+  <processing_time>69.06700205802917</processing_time>
+  <impact_materiality>
+    <success>True</success>
+    <evidences>
+      <total>52</total>
+      <processing_time>52.84732794761658</processing_time>
+      <evidence>
+        <text>IMI's solutions support our customers' products and operations and often directly contribute to the delivery of their carbon reduction targets.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024 we were awarded 'Supply Chain Sustainability Champion of the Year' by our compliance partner, Assent Inc, for our commitment to Engineering for a Better World by directing our suppliers on Sustainability and Product Compliance topics.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Engagement with our suppliers to progress our Scope 3 reduction plans.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Supply chain due diligence online compliance training completed for procurement teams</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Supporting our dedication to product quality, 47 out of our 49 manufacturing locations (96%) are ISO9001 Quality Management certified, and we aim to increase this number further</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>We have both near-term (2030) and net-zero targets for Scopes 1, 2 and 3 emissions.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Reduce emissions to 50% of 2019 baseline by 2030; Net Zero by 2040</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Reduce total Scope 3 emissions by 25% of 2021 baseline by 2030; Net Zero by 2050</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Total CO₂ intensity reduction of 31% from 2.78 in 2019 to 1.93tCO₂e per 1,000 hours worked on a location basis</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>47 out of our 49 manufacturing locations (96%) are ISO9001 Quality Management certified</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>LED lighting conversion being actively installed across our manufacturing locations and photovoltaic cells installed at 17 locations</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Continue investment in renewable energy sources for our sites</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>We have approved science based targets which the SBTi validated in July 2024.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In our Climate Control sector, 31% of net sales are from products which have been assessed for and achieved an Environmental Product Declaration (EPD)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Our colleagues play a central role in our strategy, fostering a culture of engagement and empowerment.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Employee engagement 79% for 2024</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Over 3,495 employees volunteered a total of 9,553 hours</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>IMI responds to the CDP climate change and water security questionnaires, scoring B and B- respectively in 2024.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Delivering sustainable solutions to our customers is a crucial element of our growth strategy. By prioritising innovation in new products and continuously improving our existing portfolio, we are able to provide high-quality solutions that effectively address our customers' challenges.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Targets for 2025 and beyond</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>To maintain water intensity to 9.7m³ per 1,000 hours worked, or lower (10% reduction compared to 2020 baseline) by 2030</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Reduce total non-recycled hazardous waste by 50% from a 2022 base by 2030</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Empowering People</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Sustainable Solutions</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Climate Action</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Responsible Business</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Talent attraction</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Health and safety</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Inclusion and diversity</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Supply chain</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Innovation</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Operational excellence</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Product performance</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Water</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Waste</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Energy</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>New Code of Conduct was refreshed and introduced across the business in 2024, to reflect our new values and introduce our standards for using artificial intelligence and to ensure product quality, and compliance.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Total Recordable Incident Frequency Rate (TRIFR)</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Employee Assistance Programme embedded and being used by employees</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Zero incidents</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Optimising product quality &amp; performance to help reduce customer emissions</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Continue to improve reduce waste sustainability product assessment scores</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Ensuring our R&amp;D spend as a% of revenue remains at a minimum of 3% and focusing all of our people on solving acute customer problems</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Improve efficiency and reduce waste</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Absolute CO₂e emissions reduction of 36% from 57,500t (in 2019) to 39,993t</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Absolute Scope 3 emissions reduction of 10% from our 2021 baseline</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Total water usage reduction from 2020 baseline (in m³)</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Total non-recycled hazardous waste of 239t in 2024, down 38% from 392 tonnes in 2021</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>89% energy from renewable sources</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Develop products with enhanced focus on quality, environmental impact and reliability to solve customers' problems</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>When considering investments, we ensure that the impact on IMI's overall Sustainability positioning and performance is a prime consideration.</text>
+        <page_number>1</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>IMI's solutions support our customers' products and operations and often directly contribute to the delivery of their carbon reduction targets.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3442622423171997</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3176047205924988</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31653013825416565</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>In 2024 we were awarded 'Supply Chain Sustainability Champion of the Year' by our compliance partner, Assent Inc, for our commitment to Engineering for a Better World by directing our suppliers on Sustainability and Product Compliance topics.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3573497235774994</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>Engagement with our suppliers to progress our Scope 3 reduction plans.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.45999008417129517</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.44029301404953003</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4237608313560486</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>Supply chain due diligence online compliance training completed for procurement teams</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35963478684425354</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3476047217845917</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33917978405952454</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>We have both near-term (2030) and net-zero targets for Scopes 1, 2 and 3 emissions.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33438509702682495</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32991278171539307</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3117758631706238</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>Reduce emissions to 50% of 2019 baseline by 2030; Net Zero by 2040</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3329808712005615</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32534366846084595</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30714815855026245</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>Reduce total Scope 3 emissions by 25% of 2021 baseline by 2030; Net Zero by 2050</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37266403436660767</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34551718831062317</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34233856201171875</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>Total CO₂ intensity reduction of 31% from 2.78 in 2019 to 1.93tCO₂e per 1,000 hours worked on a location basis</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3254730701446533</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3060935139656067</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>Continue investment in renewable energy sources for our sites</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35337021946907043</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30313417315483093</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30238452553749084</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>We have approved science based targets which the SBTi validated in July 2024.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3118441104888916</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>In our Climate Control sector, 31% of net sales are from products which have been assessed for and achieved an Environmental Product Declaration (EPD)</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42646461725234985</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.374576210975647</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35368338227272034</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>IMI responds to the CDP climate change and water security questionnaires, scoring B and B- respectively in 2024.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43869665265083313</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.40953323245048523</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3688928484916687</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>Delivering sustainable solutions to our customers is a crucial element of our growth strategy. By prioritising innovation in new products and continuously improving our existing portfolio, we are able to provide high-quality solutions that effectively address our customers' challenges.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34451523423194885</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>Targets for 2025 and beyond</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3863302171230316</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30739498138427734</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3004183769226074</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>To maintain water intensity to 9.7m³ per 1,000 hours worked, or lower (10% reduction compared to 2020 baseline) by 2030</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40763574838638306</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33546799421310425</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3271368145942688</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>Reduce total non-recycled hazardous waste by 50% from a 2022 base by 2030</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3915369212627411</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3639828562736511</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35331064462661743</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>Sustainable Solutions</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4267145097255707</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39378559589385986</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35772883892059326</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>Climate Action</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.49925148487091064</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36005985736846924</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35048022866249084</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>Responsible Business</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.429234117269516</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37885579466819763</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3629145622253418</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>Health and safety</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3132777214050293</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3091810345649719</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3023117780685425</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>Inclusion and diversity</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32032543420791626</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31321197748184204</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3116301894187927</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>Supply chain</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30061566829681396</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>Emissions</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3260609805583954</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3078583776950836</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>Optimising product quality &amp; performance to help reduce customer emissions</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38801437616348267</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3808654546737671</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3784266710281372</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>Continue to improve reduce waste sustainability product assessment scores</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4948554039001465</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4513918161392212</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4322223663330078</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>Improve efficiency and reduce waste</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38280707597732544</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3385915160179138</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3227650821208954</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>45</evidence_index>
+        <evidence_text>Absolute CO₂e emissions reduction of 36% from 57,500t (in 2019) to 39,993t</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31888705492019653</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>46</evidence_index>
+        <evidence_text>Absolute Scope 3 emissions reduction of 10% from our 2021 baseline</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37743598222732544</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32285451889038086</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3157593309879303</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>Total water usage reduction from 2020 baseline (in m³)</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35111114382743835</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32620301842689514</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>Total non-recycled hazardous waste of 239t in 2024, down 38% from 392 tonnes in 2021</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34990137815475464</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33517229557037354</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>89% energy from renewable sources</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3126581907272339</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>50</evidence_index>
+        <evidence_text>Develop products with enhanced focus on quality, environmental impact and reliability to solve customers' problems</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3655398488044739</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.337515652179718</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3275601267814636</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>51</evidence_index>
+        <evidence_text>When considering investments, we ensure that the impact on IMI's overall Sustainability positioning and performance is a prime consideration.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4916940927505493</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4492916762828827</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.411531001329422</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>52</total_evidences>
+      <evidences_with_matches>33</evidences_with_matches>
+      <total_matches_found>83</total_matches_found>
+      <coverage_rate>0.6346153846153846</coverage_rate>
+      <avg_matches_per_evidence>1.5961538461538463</avg_matches_per_evidence>
+      <processing_time>7.665385723114014</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>43</total>
+      <processing_time>46.870789766311646</processing_time>
+      <evidence>
+        <text>IMI's solutions support our customers' products and operations and often directly contribute to the delivery of their carbon reduction targets.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024 we were awarded 'Supply Chain Sustainability Champion of the Year' by our compliance partner, Assent Inc, for our commitment to Engineering for a Better World by directing our suppliers on Sustainability and Product Compliance topics.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Engagement with our suppliers to progress our Scope 3 reduction plans.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Supply chain due diligence online compliance training completed for procurement teams</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Supporting our dedication to product quality, 47 out of our 49 manufacturing locations (96%) are ISO9001 Quality Management certified, and we aim to increase this number further</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Total CO₂ intensity reduction of 31% from 2.78 in 2019 to 1.93tCO₂e per 1,000 hours worked on a location basis</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>LED lighting conversion being actively installed across our manufacturing locations and photovoltaic cells installed at 17 locations</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In our Climate Control sector, 31% of net sales are from products which have been assessed for and achieved an Environmental Product Declaration (EPD)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Our colleagues play a central role in our strategy, fostering a culture of engagement and empowerment.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Over 3,495 employees volunteered a total of 9,553 hours</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>IMI responds to the CDP climate change and water security questionnaires, scoring B and B- respectively in 2024.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>New Code of Conduct was refreshed and introduced across the business in 2024, to reflect our new values and introduce our standards for using artificial intelligence and to ensure product quality, and compliance.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Employee Assistance Programme embedded and being used by employees</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Continue to improve reduce waste sustainability product assessment scores</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Improve efficiency and reduce waste</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Absolute CO₂e emissions reduction of 36% from 57,500t (in 2019) to 39,993t</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Absolute Scope 3 emissions reduction of 10% from our 2021 baseline</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Total water usage reduction from 2020 baseline (in m³)</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Total non-recycled hazardous waste of 239t in 2024, down 38% from 392 tonnes in 2021</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Develop products with enhanced focus on quality, environmental impact and reliability to solve customers' problems</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>When considering investments, we ensure that the impact on IMI's overall Sustainability positioning and performance is a prime consideration.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>IMI is currently rated AAA (leader) for MSCI.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>IMI has been a member of FTSE-4Good since June 2021, with an ESG score in the 71st percentile of our peer group.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>At the core of our people strategy is a commitment to unlocking the full potential of our invaluable asset our people.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Talent attraction 27 New graduates welcomed</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Talent attraction 40% Female in the Executive Committee</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Employee engagement 79% Employee engagement 79% for 2024</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Health and safety 0.38 Total Recordable Incident Frequency Rate (TRIFR)</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Targets for 2025 and beyond Employee engagement &gt;80%</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Targets for 2025 and beyond Inclusion and diversity 25% Women in management *currently at 24%</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Targets for 2025 and beyond Health and safety Zero incidents Accident-free workplace</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Delivering sustainable solutions to our customers is a crucial element of our growth strategy.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>By prioritising innovation in new products and continuously improving our existing portfolio, we are able to provide high-quality solutions that effectively address our customers' challenges.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Targets for 2025 and beyond Optimising product quality &amp; performance to help reduce customer emissions</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Ensuring our R&amp;D spend as a % of revenue remains at a minimum of 3% and focusing all of our people on solving acute customer problems in order to deliver IMI's purpose of Breakthrough engineering for a better world</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>We have approved science based targets which the SBTi validated in July 2024. We have both near-term (2030) and net-zero targets for Scopes 1, 2 and 3 emissions.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>We will play our part to address climate change by minimising the environmental impact across everything we do.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Energy 89% energy from renewable sources</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Targets for 2025 and beyond Scope 1 &amp; 2 Reduce emissions to 50% of 2019 baseline by 2030; Net Zero by 2040</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Targets for 2025 and beyond Scope 3 Reduce total Scope 3 emissions by 25% of 2021 baseline by 2030; Net Zero by 2050</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Targets for 2025 and beyond Water To maintain water intensity to 9.7m³ per 1,000 hours worked, or lower (10% reduction compared to 2020 baseline) by 2030</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Targets for 2025 and beyond Waste Reduce total non-recycled hazardous waste by 50% from a 2022 base by 2030</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Targets for 2025 and beyond Energy Continue investment in renewable energy sources for our sites</text>
+        <page_number>4</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>IMI's solutions support our customers' products and operations and often directly contribute to the delivery of their carbon reduction targets.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34774473309516907</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34774473309516907</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34774473309516907</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>Engagement with our suppliers to progress our Scope 3 reduction plans.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.44029301404953003</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36994510889053345</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36994510889053345</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>Supply chain due diligence online compliance training completed for procurement teams</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3596097528934479</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>In our Climate Control sector, 31% of net sales are from products which have been assessed for and achieved an Environmental Product Declaration (EPD)</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3280109167098999</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>Our colleagues play a central role in our strategy, fostering a culture of engagement and empowerment.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34705325961112976</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34705325961112976</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34705325961112976</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>IMI responds to the CDP climate change and water security questionnaires, scoring B and B- respectively in 2024.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35664862394332886</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.330297589302063</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.330297589302063</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>Continue to improve reduce waste sustainability product assessment scores</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4513918161392212</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34972381591796875</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34972381591796875</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>Improve efficiency and reduce waste</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3385915160179138</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>Develop products with enhanced focus on quality, environmental impact and reliability to solve customers' problems</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3655514717102051</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34421777725219727</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34421777725219727</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>When considering investments, we ensure that the impact on IMI's overall Sustainability positioning and performance is a prime consideration.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.470388263463974</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.470388263463974</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.470388263463974</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>At the core of our people strategy is a commitment to unlocking the full potential of our invaluable asset our people.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3029642105102539</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3029642105102539</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3029642105102539</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>Delivering sustainable solutions to our customers is a crucial element of our growth strategy.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35113126039505005</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35113126039505005</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35113126039505005</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>Targets for 2025 and beyond Optimising product quality &amp; performance to help reduce customer emissions</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3856709599494934</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37301763892173767</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37301763892173767</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>34</evidence_index>
+        <evidence_text>Ensuring our R&amp;D spend as a % of revenue remains at a minimum of 3% and focusing all of our people on solving acute customer problems in order to deliver IMI's purpose of Breakthrough engineering for a better world</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30889973044395447</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3087244927883148</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3087244927883148</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>We will play our part to address climate change by minimising the environmental impact across everything we do.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3488982319831848</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3304573595523834</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3304573595523834</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>Targets for 2025 and beyond Scope 1 &amp; 2 Reduce emissions to 50% of 2019 baseline by 2030; Net Zero by 2040</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30302730202674866</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Targets for 2025 and beyond Scope 3 Reduce total Scope 3 emissions by 25% of 2021 baseline by 2030; Net Zero by 2050</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31295639276504517</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>Targets for 2025 and beyond Waste Reduce total non-recycled hazardous waste by 50% from a 2022 base by 2030</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3227565288543701</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>43</total_evidences>
+      <evidences_with_matches>18</evidences_with_matches>
+      <total_matches_found>42</total_matches_found>
+      <coverage_rate>0.4186046511627907</coverage_rate>
+      <avg_matches_per_evidence>0.9767441860465116</avg_matches_per_evidence>
+      <processing_time>6.609693288803101</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

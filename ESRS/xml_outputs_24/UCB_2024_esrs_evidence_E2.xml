@@ -1,0 +1,1786 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="UCB" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>ucb_iar_2024_eng_final_0.pdf</file_name>
+  <processing_time>98.48841261863708</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>149</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>497,606 m3 water withdrawn</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>ISO 14001 certified</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>100% electricity from renewable sources</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>ISO 14001 certified (Saitama)</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>We aim to develop and deliver medicines in the most environmentally sustainable way possible. To live up to our goals, we have set bold targets to reach net-zero carbon emissions (including those of our suppliers) and reduce waste and water consumption through our operations.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>We also work with our suppliers to support their shift towards a low-carbon economy: we aim to reach 80% (by emissions) of our suppliers having science-based targets by 2028 and reduce by 90% all emissions by 2045.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>We partner across our operations and participate in industry programs to support value chain decarbonization and reduce our overall environmental footprint. This includes engagement with our partners in the Pharmaceutical Supply Chain Initiative (PSCI), the Activate program and the Energize program.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>We also collaborate with the American Chemical Society Green Chemistry Institute Pharmaceutical Roundtable (ACS GCI PR) and BioPhorum.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>We assess the impact of our laboratories with My Green Lab initiative and explore solutions for the end-of-life of our medicines with CiPPA.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, we participate in the Sustainable Healthcare Coalition joining forces with like-minded organizations to drive collective progress and create a more sustainable future for healthcare.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB’s net-zero target to reduce absolute Scope 1, 2 and 3 emissions by 90% by 2045 (from a 2019 base year) and neutralize remaining CO2e emissions was formally validated by the Science Based Targets initiative (SBTi) in November 2024.</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>This ambitious step forward accelerates our contribution to a low carbon economy through reducing carbon emissions and makes UCB one of only 32 biopharmaceutical/life sector companies to have SBTi-validated CO2e net-zero targets.</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>This will be achieved through our net-zero plan that starts at the creation of each of our medicines, investing in more renewable energy options across our sites and distribution chains, actively working with suppliers that uphold their own science-based targets for carbon emissions (and supporting others to set targets), and advocating for change and building partnerships.</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>Absolute reduction in Scope 1, 2 and 3 (except scope 3 category 1) CO₂e emissions: 33%</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>% of suppliers (by CO₂e emissions) committed to science based targets: 68%</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>Absolute reduction in water withdrawal: 19.8%</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>Our ability to achieve any stated environmental or social target is subject to numerous factors and conditions, many of which are outside our control. Increased regulatory scrutiny and attention from several stakeholder groups on climate change and social matters and the perception that we may fail to act in a socially responsible manner may result in adverse publicity and increased scrutiny from legislators and regulatory authorities.</text>
+      <page_number>55</page_number>
+    </evidence>
+    <evidence>
+      <text>Plan for transition to net-zero emissions.</text>
+      <page_number>55</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy management initiatives.</text>
+      <page_number>55</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB is committed to sustainable practices in all our business operations.</text>
+      <page_number>58</page_number>
+    </evidence>
+    <evidence>
+      <text>Metrics related to GHG emissions, energy consumption, water consumption and waste include estimations for UCB sites below 500 m2.</text>
+      <page_number>58</page_number>
+    </evidence>
+    <evidence>
+      <text>CO2 emissions, APIs and waste</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollution of air, water and soil</text>
+      <page_number>60</page_number>
+    </evidence>
+    <evidence>
+      <text>Water extraction, consumption and discharge</text>
+      <page_number>60</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of concern</text>
+      <page_number>61</page_number>
+    </evidence>
+    <evidence>
+      <text>Water withdrawal</text>
+      <page_number>61</page_number>
+    </evidence>
+    <evidence>
+      <text>Circular economy</text>
+      <page_number>61</page_number>
+    </evidence>
+    <evidence>
+      <text>Release of greenhouse gas (GHG) emissions (Scope 1 and 2) of UCB's own operations (fossil fuel for energy or company cars, electricity consumed).</text>
+      <page_number>63</page_number>
+    </evidence>
+    <evidence>
+      <text>Release of GHG emissions (Scope 3), from upstream and downstream activities.</text>
+      <page_number>63</page_number>
+    </evidence>
+    <evidence>
+      <text>Supply chain and manufacturing disruptions due to an increase in the frequency and/or severity of extreme temperatures, hurricanes, hailstorms, wildfires, focusing on water scarcity and flooding to UCB locations as well as suppliers.</text>
+      <page_number>63</page_number>
+    </evidence>
+    <evidence>
+      <text>Increased prices in carbon taxes from UCB’s own GHG emissions but also pass-through from our Contract Manufacturing Organizations (CMOs) and raw materials or energy providers who will also be increasingly affected by carbon taxes and other climate-driven regulations.</text>
+      <page_number>63</page_number>
+    </evidence>
+    <evidence>
+      <text>Market shift towards less carbon-intensive products and increased expectations from the healthcare industry for low-carbon products and operations.</text>
+      <page_number>63</page_number>
+    </evidence>
+    <evidence>
+      <text>Climate-related risks, including both physical and transition scenario risks, are embedded into UCB’s usual enterprise risk management framework and different teams systematically evaluate the environmental impact of their business risks to embed environmental considerations into both day-to-day operations and strategic decisions.</text>
+      <page_number>63</page_number>
+    </evidence>
+    <evidence>
+      <text>Through specialized tools including The World Resources Institute’s Aqueduct and World Wide Fund for Nature’s Water Risk Filter, two significant physical risks were identified: water scarcity and heavy precipitation/flooding. 25 sites within our direct operation and supply chain, considering key strategic suppliers, have a potential exposure to those risks.</text>
+      <page_number>63</page_number>
+    </evidence>
+    <evidence>
+      <text>Despite the high water risk exposure of some sites, the slow progression of extreme droughts and water scarcity, combined with existing strong mitigation strategies (e.g., implementation of water-saving measures such as recycling installations, environmentally sustainable building certifications like LEED and BREEAM to enhance climate resilience), makes it unlikely that our operations will be disrupted.</text>
+      <page_number>63</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB updated its climate targets and extended its commitment to net-zero emissions by 2045.</text>
+      <page_number>64</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 emissions, caused by energy combustion (gas, fuel) at UCB’s sites and by UCB’s car fleet worldwide, as well as fugitive emissions.</text>
+      <page_number>64</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 emissions, caused by electricity consumed as an energy source at UCB’s sites and purchased heat.</text>
+      <page_number>64</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 emissions, including fuel- and energy-related emissions, treatment of the waste generated on-site, business travel and employee commuting (for colleagues who do not have a company car), upstream transportation and distribution of our raw materials and finished goods, upstream leased assets, and end-of-life treatment of UCB products’ waste after their use.</text>
+      <page_number>64</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 emissions (Category 1) from purchased goods and services (linked to UCB suppliers) – a category that represents above 75% of our total GHG emissions – which has a dedicated engagement target by 2028.</text>
+      <page_number>64</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB’s energy decarbonization strategy focuses on reducing emissions across Scope 1, Scope 2 and upstream leased assets in Scope 3. This includes transitioning to 100% renewable energy by shifting to renewable electricity either through purchasing or production, reducing our needs for natural gas and shifting from natural gas to biogas.</text>
+      <page_number>64</page_number>
+    </evidence>
+    <evidence>
+      <text>Reuse of solvent, development of green chemistry, application of sustainable design.</text>
+      <page_number>65</page_number>
+    </evidence>
+    <evidence>
+      <text>Heat decarbonization ready to deploy in all UCB-owned sites (electrification, efficiency &amp; renewable sources).</text>
+      <page_number>65</page_number>
+    </evidence>
+    <evidence>
+      <text>Active progress towards UCB’s certification target (BREEAM, LEED, ISO, My Green Lab...).</text>
+      <page_number>65</page_number>
+    </evidence>
+    <evidence>
+      <text>Our environmental policy emphasizes our commitment to climate change mitigation and adaptation through a climate change transition plan. This plan focuses on reducing GHG emissions, enhancing energy efficiency and promoting sustainable practices across the value chain from raw material sourcing to product disposal.</text>
+      <page_number>65</page_number>
+    </evidence>
+    <evidence>
+      <text>This includes preparedness plans to mitigate the impact of operational incidents related to climate change.</text>
+      <page_number>65</page_number>
+    </evidence>
+    <evidence>
+      <text>All of our laboratories finalized their transition to renewable electricity in 2024.</text>
+      <page_number>66</page_number>
+    </evidence>
+    <evidence>
+      <text>progressively increasing biogas usage (to replace natural gas) in our headquarters, Braine-l’Alleud (Belgium) and Bulle (Switzerland) sites via the acquisition of biogas certificates produced only from waste.</text>
+      <page_number>66</page_number>
+    </evidence>
+    <evidence>
+      <text>Geothermal energy installations are also planned to be implemented in sites where the potential has been deemed sufficient.</text>
+      <page_number>66</page_number>
+    </evidence>
+    <evidence>
+      <text>At UCB-owned sites, we are investing in energy-efficient heating, ventilation and air conditioning (HVAC) systems and heat recovery projects.</text>
+      <page_number>66</page_number>
+    </evidence>
+    <evidence>
+      <text>At our Bulle manufacturing site, no more fuel oil is used on-site (except for emergency generators), thanks to a connection to the district heating (mainly from wood waste) and a fruitful collaboration with our energy supplier.</text>
+      <page_number>66</page_number>
+    </evidence>
+    <evidence>
+      <text>We have also begun to develop a laboratory gap assessment and improvement plan in order to gain My Green Lab certification.</text>
+      <page_number>66</page_number>
+    </evidence>
+    <evidence>
+      <text>Our expanded ‘Air to Ocean’ program aims to shift to more distribution by sea-freight transport and assess the feasibility of extending this to rail transportation.</text>
+      <page_number>66</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB works with suppliers, including CMOs, to support their shift towards low-carbon operations, with a particular focus on suppliers representing 80% of the purchased goods and services footprint.</text>
+      <page_number>66</page_number>
+    </evidence>
+    <evidence>
+      <text>Through stricter selection criteria, we prioritize companies that have science-based targets (&quot;A&quot; level), while integrating sustainability clauses into contracts.</text>
+      <page_number>66</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB reached a significant milestone in 2024, achieving our 2030 ambition of 100% renewable electricity usage by all our manufacturing sites, owned offices and laboratories.</text>
+      <page_number>67</page_number>
+    </evidence>
+    <evidence>
+      <text>increased our share of renewable sources (86.4% in 2024) through the increased acquisition of biomethane certificates (from waste only) to replace natural gas.</text>
+      <page_number>67</page_number>
+    </evidence>
+    <evidence>
+      <text>Bulle site has initiated the acquisition of purchased heat coming from 80% renewable sources.</text>
+      <page_number>67</page_number>
+    </evidence>
+    <evidence>
+      <text>We have made good progress in reducing our Scope 1 and Scope 2 GHG emissions in 2024 (compared to our 2019 base year) by -56%. This is mainly due to our energy usage reduction and the transition to renewable energy.</text>
+      <page_number>68</page_number>
+    </evidence>
+    <evidence>
+      <text>We can also observe a –21.5% reduction in our Scope 3 GHG emissions (excluding Category 3.1), impacted by a decrease in emissions from upstream leased assets (-59.8%) due to an additional renewable electricity switch in our leased offices which remain a priority and will be further extended with our Virtual PPA investment for UCB sites in Europe.</text>
+      <page_number>68</page_number>
+    </evidence>
+    <evidence>
+      <text>our employee commuting footprint (-29.7%) reduced due to the adoption of a hybrid work model, which reduced commuting frequency.</text>
+      <page_number>68</page_number>
+    </evidence>
+    <evidence>
+      <text>We observe an increase in emissions from Purchased Goods and Services, which can be linked to an increase in spend (with goods and services) and production.</text>
+      <page_number>68</page_number>
+    </evidence>
+    <evidence>
+      <text>achieved 67.8% of suppliers (by GHG emissions) with science-based targets in 2024.</text>
+      <page_number>68</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB collaborates with WeForest and CO2logic to ensure our carbon credits from conservation projects meet global standards.</text>
+      <page_number>69</page_number>
+    </evidence>
+    <evidence>
+      <text>Desa’a project (Gold Standard ID: 5618) initially used CDM reforestation methodology ACM0003. This methodology has recently been replaced by Verra with the new VM0047 methodology, and the project is expected to be validated using the new Verra methodology in 2026.</text>
+      <page_number>69</page_number>
+    </evidence>
+    <evidence>
+      <text>EcoMakala Reforestation Project (Gold Standard ID: 5391) estimates baseline carbon stocks by measuring tree and non-tree biomass in planting areas, using IPCC guidelines and pre-project data. Certified as a Gold Standard Energy Project, the initiative aligns with methodologies for sustainable energy use and emission reduction.</text>
+      <page_number>69</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB began exploring internal carbon pricing mechanisms as part of our ongoing commitment to environmental sustainability.</text>
+      <page_number>69</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct release of waste (solvents, chemicals, plastic, non-GHG emissions, etc.) from UCB manufacturing sites and outsourced products and services (CMOs) affecting the environment and society (water streams, fields, etc.).</text>
+      <page_number>70</page_number>
+    </evidence>
+    <evidence>
+      <text>Indirect release of non-GHG emissions and ground-level ozone through organic solvents reacting in the atmosphere and increasing air pollution.</text>
+      <page_number>70</page_number>
+    </evidence>
+    <evidence>
+      <text>Release of Active Pharmaceutical Ingredients (APIs) into the environment via patient excretion following use of a medicine.</text>
+      <page_number>70</page_number>
+    </evidence>
+    <evidence>
+      <text>Regulatory changes (bans) to substances of (high) concern and related risks, such as fines, delays in approval times of solutions and the rebound effect of having to swap to another substance of (high) concern. This also includes the topic of Extended Producer Responsibility at molecular level and the revision of REACH legislation.</text>
+      <page_number>70</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB strives to have all sites and products comply with environmental permits and regulations through robust policies and processes. For manufacturing sites where pollution is a material concern, we have implemented management systems to control and prevent environmental incidents, minimizing the impact of our operations. All our manufacturing sites are certified ISO14001.</text>
+      <page_number>70</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB’s environmental policy addresses air emissions, soil and wastewater management, the environmental risk assessment of pharmaceuticals and preparedness plans to address potential operational incidents. The policy emphasizes minimizing pollution as a key component of UCB's commitment to environmental sustainability. We focus on preventing harm to the environment by implementing measures to control and reduce pollution from our operations, ensuring compliance with environmental regulations and aiming to protect natural resources and ecosystems.</text>
+      <page_number>70</page_number>
+    </evidence>
+    <evidence>
+      <text>Air pollution: We are committed to proactively manage air emissions during manufacturing processes and ensure that air quality is maintained at safe levels.</text>
+      <page_number>70</page_number>
+    </evidence>
+    <evidence>
+      <text>Water pollution: UCB is dedicated to ensure effective wastewater treatment as part of its commitment to sustainable water resource management. This involves treating wastewater to meet environmental standards and minimize the impact on aquatic ecosystems, by preventing and mitigating water pollution throughout the lifecycle of UCB medicines.</text>
+      <page_number>70</page_number>
+    </evidence>
+    <evidence>
+      <text>Soil pollution: We minimize soil pollution by managing environmental risks associated with our operations. This includes assessing the environmental risk of pharmaceuticals, maintaining preparedness plans to mitigate the impact of any operational incidents and managing soil contamination if it occurs.</text>
+      <page_number>70</page_number>
+    </evidence>
+    <evidence>
+      <text>Our policy aims to avoid incidents and emergency situations, and to control and limit their impact on people and the environment if they occur. Each site must have an emergency response and preparedness process in place to ensure any environmental adverse event is properly managed.</text>
+      <page_number>70</page_number>
+    </evidence>
+    <evidence>
+      <text>As a minimum, this process will ensure the alarm is raised, an investigation is initiated as soon as possible, relevant parties are informed, relevant emergency response measures are taken and classification of the event according to its severity. Significant spills are reported through a declaration to authorities, as legally required, with mitigation actions in place and are also consolidated at a global level once a year and disclosed in our annual report according to the severity classification.</text>
+      <page_number>70</page_number>
+    </evidence>
+    <evidence>
+      <text>As a medicines' producer, most of our material water quality risk comes from the excretion of APIs by patients after use of our medicines.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>The environmental risk assessment of UCB medicines after their use follows recognized standards, such as the European Medicines Agency (EMA) guidelines.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>Outcomes of UCB medicines’ Environmental Risk Assessment have been publicly disclosed since 2023 and are available on the 'Metrics' sub-section. The results point to the fact that they are unlikely to pose risks to aquatic environments or sewage treatment plants and are not expected to bioaccumulate significantly in their use.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, we developed a corporate guideline to formalize our safe discharge program for APIs.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>We also monitor the water discharged from our manufacturing sites to ensure it meets regulatory standards. Metrics used are Chemical Oxygen Demand (COD), which helps us evaluate the organic content in wastewater, BOD (Biologic Oxygen Demand) and TSS (Total Suspended Solids), amongst other parameters.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>Our manufacturing sites are either equipped with their own wastewater treatment plants and then directed to an external sewerage system, or the wastewater is directly discharged to an external sewerage system. In this last case the treatment is managed by a third-party provider who adheres to local regulations.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>In the event of any type of breach, even if the incident is not significant, we systematically report it to the authorities. In 2024, the authorities did not register the occurrence of any breaches occurring at UCB manufacturing sites.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>A new 2024 pilot at UCB’s Braine-l’Alleud campus (Belgium) aims to continuously detect potential water micropollutants and complex pollutant combinations that traditional sensors might miss, using ToxMate biomonitoring to enhance water monitoring processes.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>Regarding air emissions related to manufacturing processes, systems are closed as much as possible. Emissions are limited in terms of frequency and quantity.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>Systematic filtration is also implemented before any release into the atmosphere and measurement campaigns are conducted regularly.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>For boiler emissions, installations and emissions are controlled according to regulations. Installations containing refrigerants are subject to periodic inspections and regular maintenance. This ensures that the systems operate optimally and that potential emissions are minimized.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>At our manufacturing sites, we control various parameters to ensure compliance with regulations and environmental permits.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>To do so, we implement regular audits to ensure that operations are conducted safely and sustainably.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>Each year, our manufacturing sites prepare local VOC (Volatile Organic Compounds) reports and submit them to the relevant authorities. These reports include information on measures, purchases, inventories and discharges (air, wastewater, waste), allowing the verification of VOC management.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>In the event of any discrepancies, an investigation is initiated.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>We assess pollution and other environmental risks of suppliers and potential suppliers through multiple approaches, including monitoring pollution-related accidents that involve key suppliers.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>These insights are integrated into supplier business reviews, ad-hoc sustainability discussions and annual supplier risk profile assessments, to ensure targeted action and continuous improvement across our supplier network.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>We have started to survey our API suppliers to ensure regulatory compliance and minimize APIs concentration in discharged water, below the Predicted No-Effect Concentration.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>The topic of substances of concern and substances of very high concern is currently managed under the Global Product Safety Stewardship (GPSS) program and will be addressed more explicitly in the Restricted Substances Policy which is currently under development and will be published in 2025.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>The GPSS program ensures that UCB’s operations are compliant with global regulations on chemical restrictions, while continually assessing the evolving legislative landscape on UCB's chemical and product portfolio.</text>
+      <page_number>71</page_number>
+    </evidence>
+    <evidence>
+      <text>Chemical portfolio management is a crucial pillar of our product stewardship, through close monitoring of chemicals used, purchased and produced by UCB to ensure they are responsibly managed throughout their lifecycle and value chain.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB aims to minimize the use of substances of concern and phase out substances of very high concern wherever technically feasible, particularly at the early stages of product development.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>We aim to design products that are safer by design, in line with UCB’s Standard Operating Procedures (SOPs) and standards.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB identifies the critical regulatory requirements for its chemical and product inventory. We also aim for all purchased chemicals to comply with REACH and other relevant regulations.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>Clear communication of chemical hazards is ensured through proper labeling, Safety Data Sheets (SDS) and employee training. UCB maintains records of chemical inventories, risk assessments, training sessions and incident reports to ensure transparency and accountability.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>Emergency response plans are developed and regularly updated for potential chemical spills, leaks and other incidents to control and limit their impact on both people and the environment if/or they occur.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, we have a robust system for incident reporting, where accidents, near-misses and hazardous situations are reported.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>The Chemical Safety System (CHESS) monitors chemicals purchased, distributed and manufactured by UCB.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>We have started developing an inventory of on-site chemicals, including their quantities and storage locations and aim to create a global, centralized chemical inventory to comply with regulations, control the use of restricted substances and minimize risks associated with chemical handling.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>Thorough risk assessments are conducted to identify potential hazards associated with each chemical. We then implement exposure controls, using a hierarchy of measures that includes elimination, substitution, engineering controls, administrative controls and personal protective equipment (PPE) or occupational exposure bands (OEB).</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>Our global health, safety and wellbeing team conducts regular safety audits focused on high-severity activities, including periodic inspections of major sites to ensure compliance with safety standards and regulations, including emergency management.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB sites monitor and strive to comply with local environmental permits (e.g., on water discharge or wastewater breaches) and regulations, including dedicated management systems for manufacturing sites where pollution is a material topic.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>Our safe discharge program, currently being implemented across UCB’s active ingredient manufacturing sites, is expected to provide quantitative reporting within the next two years.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of concern and substances of very high concern are currently managed locally according to different countries’ regulations. However, our intention is to define a global ambition regarding the use of such substances (and all other restricted substances), and to set up centralized management and oversight in the future, through a progressive, risk-based approach.</text>
+      <page_number>72</page_number>
+    </evidence>
+    <evidence>
+      <text>A growing number of UCB medicines are peptides or proteins, which, as naturally occurring substances, are unlikely to pose environmental risks. According to EMA guidelines, these substances degrade rapidly in the human body and in nature, minimizing their environmental impact.</text>
+      <page_number>73</page_number>
+    </evidence>
+    <evidence>
+      <text>The environmental risk is assessed with the Predicted Environmental Concentration (PEC) and Predicted No-Effect Concentration (PNEC) based on OECD protocols.</text>
+      <page_number>73</page_number>
+    </evidence>
+    <evidence>
+      <text>For Pharmaceuticals in the Environment due to patient excretions, the ratio between the PEC and the PNEC defines the environmental risk level, aligned with scientific recommendations.</text>
+      <page_number>73</page_number>
+    </evidence>
+    <evidence>
+      <text>No significant spills occurred in 2024. This achievement demonstrates UCB’s commitment to maintaining high environmental and safety standards in our operations, ensuring the protection of human health, land, vegetation, water bodies, and groundwater.</text>
+      <page_number>74</page_number>
+    </evidence>
+    <evidence>
+      <text>A spill is any accidental release of a hazardous substance that can affect human health, land, vegetation, waterbodies, and groundwater. Significant spills are reported through declaration to authorities, as legally required, supported by reports which include mitigation actions and results of the actions.</text>
+      <page_number>74</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB uses a standard operational procedure to calculate the significance of a spill. The Spill Index calculation is based on three criteria: the nature, volume and fate of a spill (Spill Index = N x V x F).</text>
+      <page_number>74</page_number>
+    </evidence>
+    <evidence>
+      <text>In order to better report on amounts of substances of concern, we will keep developing the global inventory of SoC and SVHC for our manufacturing operations (which constitute the largest volumes and therefore pose the most significant risks), over the course of 2025.</text>
+      <page_number>74</page_number>
+    </evidence>
+    <evidence>
+      <text>Our environmental policy includes general principles on water management, outlining our commitment to conserving water, ensuring effective wastewater treatment and practicing sustainable water resource management to minimize impacts on aquatic ecosystems. It also addresses mitigating water scarcity risks through reduced water withdrawal, improved water efficiency and recycling within manufacturing processes.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>The policy highlights the goal of increasing efficiency and recycling of water resources, with a focus on areas experiencing high water stress, reflecting our commitment to reducing water withdrawal where it is most needed.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>For all our biologic molecules, we calculate the water process mass intensity (water PMI) using the metric developed by biopharmaceutical industry members of the American Chemical Society Green Chemistry Institute Pharmaceutical Roundtable.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>Each new UCB biologic has a launch target of a water PMI at least 20% lower than the current average, integrated into our Green Product Scorecard.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>Key manufacturing sites have long-term action plans to decrease water withdrawal and reduce risk in water stress areas through monitoring, reducing and recycling water, including actions such as optimizing water sampling, automating cooling tower fans and improving the efficiency of HVAC systems.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>changing the nozzles in the cooling tower at our site in Saitama (Japan) achieved a saving of 600m³ in 2024.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>Our water conservation actions relate primarily to the at the Braine-l'Alleud campus (Belgium), as this site is our only major manufacturing location situated in a high or extremely high water stress area as defined by the WRI Aqueduct mapping tool.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, we continued with the detailed design of water saving projects in Braine-l'Alleud campus and ran a water recycling pilot at Bulle (Switzerland) manufacturing site with water from manufacturing processes to reduce the amount of water withdrawn.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB’s total water withdrawn reduced by almost 20% compared to our 2019 base year.</text>
+      <page_number>76</page_number>
+    </evidence>
+    <evidence>
+      <text>This reduction is mainly due to projects deployed in the Braine-l’Alleud campus, specifically on the cooling towers installations, and in the Bulle manufacturing site by optimizing cleaning cycles in production, together with a global continuous improvement approach at our different sites.</text>
+      <page_number>76</page_number>
+    </evidence>
+    <evidence>
+      <text>Furthermore, the Ekopak recycling project in Braine-l’Alleud should allow us to actively work toward further reduction, as it is located in an extremely high water-risk area and contributes to more than 40% of UCB’s total water withdrawal.</text>
+      <page_number>76</page_number>
+    </evidence>
+    <evidence>
+      <text>Our environmental policy addresses practices that seek to ensure the sustainable sourcing of resources, optimize resource efficiency and emphasize the increased use of secondary (recycled) resources. The policy includes measures to manage waste responsibly and ensure that waste is disposed of in the best available manner.</text>
+      <page_number>77</page_number>
+    </evidence>
+    <evidence>
+      <text>We promote circular economy by implementing comprehensive solvent recycling, enhancing packaging recyclability, increasing the use of renewable materials and utilizing the Green Product Scorecard (described in the 'Actions' sub-section) to continuously optimize resource efficiency.</text>
+      <page_number>77</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB’s Green Product Scorecard scores our products’ environmental performance in design, development and production, based on a cradle-to-grave lifecycle analysis (LCA).</text>
+      <page_number>77</page_number>
+    </evidence>
+    <evidence>
+      <text>Solvents are the most significant resource used to manufacture small molecules used as Active Pharmaceutical Ingredients (APIs).</text>
+      <page_number>77</page_number>
+    </evidence>
+    <evidence>
+      <text>Through UCB’s Green Product Scorecard, each medicine must be covered by a targeted action plan based on replacing solvents for greener inflow, reducing, reusing and recycling in this order of priority.</text>
+      <page_number>77</page_number>
+    </evidence>
+    <evidence>
+      <text>API 1: The theoretical target was defined to reduce by at least 32% the GWP of the manufacturing process compared to the 2022 baseline. In this context, one of the projects delivered in 2024 reduced by 64% the quantity of raw materials used in one manufacturing step at laboratory scale.</text>
+      <page_number>77</page_number>
+    </evidence>
+    <evidence>
+      <text>API 2: A -45% GWP target was set in 2020. Since then, improvements have been demonstrated by reducing fresh raw material use and reusing or recycling waste flows.</text>
+      <page_number>77</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB uses its Formulation Environmental Decision Tool (FEDT) to compare various drug product compositions and manufacturing processes, systematically guiding the drug process development team toward the most sustainable options.</text>
+      <page_number>77</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB has set a voluntary absolute reduction target for waste generation on site, committing to reduce our waste production by 18% by 2030 compared to 2019.</text>
+      <page_number>78</page_number>
+    </evidence>
+    <evidence>
+      <text>Total amount of hazardous waste: 2,932</text>
+      <page_number>78</page_number>
+    </evidence>
+    <evidence>
+      <text>Total amount of non-hazardous waste: 3,371</text>
+      <page_number>78</page_number>
+    </evidence>
+    <evidence>
+      <text>Total amount of radioactive waste generated: 0.008</text>
+      <page_number>78</page_number>
+    </evidence>
+    <evidence>
+      <text>Total amount of waste generated: 6,303</text>
+      <page_number>78</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, 61% of UCB’s waste was recycled. One of UCB’s main hazardous wastes is solvent used in our manufacturing sites, and we have several ongoing projects to increase the percentage reused and recycled of this material.</text>
+      <page_number>78</page_number>
+    </evidence>
+    <evidence>
+      <text>UCB is actively working to reduce its on-site waste generation while increasing the proportion of our waste diverted from disposal, seeking the best available treatment options.</text>
+      <page_number>79</page_number>
+    </evidence>
+    <evidence>
+      <text>Examples to reduce waste generation in 2024 included a project implemented at the Bulle manufacturing site (Switzerland) which allowed barrels to be reused in a production line.</text>
+      <page_number>79</page_number>
+    </evidence>
+    <evidence>
+      <text>Ongoing projects, such as electronic batch records and process improvements also reduce the quantity of printed paper.</text>
+      <page_number>79</page_number>
+    </evidence>
+    <evidence>
+      <text>economic activity &quot;1.2 Manufacture of medicinal products&quot; related to the Pollution Prevention and Control (PPC) environmental objective</text>
+      <page_number>80</page_number>
+    </evidence>
+    <evidence>
+      <text>Manufacture of medicinal products PPC 1.2</text>
+      <page_number>82</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>ISO 14001 certified</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3184720277786255</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>We aim to develop and deliver medicines in the most environmentally sustainable way possible. To live up to our goals, we have set bold targets to reach net-zero carbon emissions (including those of our suppliers) and reduce waste and water consumption through our operations.</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3304508328437805</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>We partner across our operations and participate in industry programs to support value chain decarbonization and reduce our overall environmental footprint. This includes engagement with our partners in the Pharmaceutical Supply Chain Initiative (PSCI), the Activate program and the Energize program.</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30371615290641785</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>We assess the impact of our laboratories with My Green Lab initiative and explore solutions for the end-of-life of our medicines with CiPPA.</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3307614028453827</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>Absolute reduction in Scope 1, 2 and 3 (except scope 3 category 1) CO₂e emissions: 33%</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3127267360687256</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>Our ability to achieve any stated environmental or social target is subject to numerous factors and conditions, many of which are outside our control. Increased regulatory scrutiny and attention from several stakeholder groups on climate change and social matters and the perception that we may fail to act in a socially responsible manner may result in adverse publicity and increased scrutiny from legislators and regulatory authorities.</evidence_text>
+      <page_number>55</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4073568284511566</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>Plan for transition to net-zero emissions.</evidence_text>
+      <page_number>55</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3345451354980469</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Energy management initiatives.</evidence_text>
+      <page_number>55</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32112735509872437</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>Metrics related to GHG emissions, energy consumption, water consumption and waste include estimations for UCB sites below 500 m2.</evidence_text>
+      <page_number>58</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3679143786430359</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>CO2 emissions, APIs and waste</evidence_text>
+      <page_number>59</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3707326650619507</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>Pollution of air, water and soil</evidence_text>
+      <page_number>60</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4366695284843445</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>24</evidence_index>
+      <evidence_text>Substances of concern</evidence_text>
+      <page_number>61</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4262661933898926</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>Release of greenhouse gas (GHG) emissions (Scope 1 and 2) of UCB's own operations (fossil fuel for energy or company cars, electricity consumed).</evidence_text>
+      <page_number>63</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3601536452770233</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>Release of GHG emissions (Scope 3), from upstream and downstream activities.</evidence_text>
+      <page_number>63</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41635793447494507</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>Supply chain and manufacturing disruptions due to an increase in the frequency and/or severity of extreme temperatures, hurricanes, hailstorms, wildfires, focusing on water scarcity and flooding to UCB locations as well as suppliers.</evidence_text>
+      <page_number>63</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33439385890960693</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>Market shift towards less carbon-intensive products and increased expectations from the healthcare industry for low-carbon products and operations.</evidence_text>
+      <page_number>63</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3561602234840393</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>Climate-related risks, including both physical and transition scenario risks, are embedded into UCB’s usual enterprise risk management framework and different teams systematically evaluate the environmental impact of their business risks to embed environmental considerations into both day-to-day operations and strategic decisions.</evidence_text>
+      <page_number>63</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40530532598495483</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>Through specialized tools including The World Resources Institute’s Aqueduct and World Wide Fund for Nature’s Water Risk Filter, two significant physical risks were identified: water scarcity and heavy precipitation/flooding. 25 sites within our direct operation and supply chain, considering key strategic suppliers, have a potential exposure to those risks.</evidence_text>
+      <page_number>63</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38470458984375</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>Despite the high water risk exposure of some sites, the slow progression of extreme droughts and water scarcity, combined with existing strong mitigation strategies (e.g., implementation of water-saving measures such as recycling installations, environmentally sustainable building certifications like LEED and BREEAM to enhance climate resilience), makes it unlikely that our operations will be disrupted.</evidence_text>
+      <page_number>63</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3590685725212097</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>Scope 1 emissions, caused by energy combustion (gas, fuel) at UCB’s sites and by UCB’s car fleet worldwide, as well as fugitive emissions.</evidence_text>
+      <page_number>64</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35495316982269287</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>Scope 2 emissions, caused by electricity consumed as an energy source at UCB’s sites and purchased heat.</evidence_text>
+      <page_number>64</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30725032091140747</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Scope 3 emissions, including fuel- and energy-related emissions, treatment of the waste generated on-site, business travel and employee commuting (for colleagues who do not have a company car), upstream transportation and distribution of our raw materials and finished goods, upstream leased assets, and end-of-life treatment of UCB products’ waste after their use.</evidence_text>
+      <page_number>64</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.411042720079422</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>Scope 3 emissions (Category 1) from purchased goods and services (linked to UCB suppliers) – a category that represents above 75% of our total GHG emissions – which has a dedicated engagement target by 2028.</evidence_text>
+      <page_number>64</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35036349296569824</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>Reuse of solvent, development of green chemistry, application of sustainable design.</evidence_text>
+      <page_number>65</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33945927023887634</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>Active progress towards UCB’s certification target (BREEAM, LEED, ISO, My Green Lab...).</evidence_text>
+      <page_number>65</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3179551362991333</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>Our environmental policy emphasizes our commitment to climate change mitigation and adaptation through a climate change transition plan. This plan focuses on reducing GHG emissions, enhancing energy efficiency and promoting sustainable practices across the value chain from raw material sourcing to product disposal.</evidence_text>
+      <page_number>65</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4017377495765686</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>This includes preparedness plans to mitigate the impact of operational incidents related to climate change.</evidence_text>
+      <page_number>65</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4250047206878662</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>Through stricter selection criteria, we prioritize companies that have science-based targets (&quot;A&quot; level), while integrating sustainability clauses into contracts.</evidence_text>
+      <page_number>66</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3102063536643982</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>59</evidence_index>
+      <evidence_text>We can also observe a –21.5% reduction in our Scope 3 GHG emissions (excluding Category 3.1), impacted by a decrease in emissions from upstream leased assets (-59.8%) due to an additional renewable electricity switch in our leased offices which remain a priority and will be further extended with our Virtual PPA investment for UCB sites in Europe.</evidence_text>
+      <page_number>68</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32426339387893677</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>61</evidence_index>
+      <evidence_text>We observe an increase in emissions from Purchased Goods and Services, which can be linked to an increase in spend (with goods and services) and production.</evidence_text>
+      <page_number>68</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3257100284099579</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>66</evidence_index>
+      <evidence_text>UCB began exploring internal carbon pricing mechanisms as part of our ongoing commitment to environmental sustainability.</evidence_text>
+      <page_number>69</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3115631639957428</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>67</evidence_index>
+      <evidence_text>Direct release of waste (solvents, chemicals, plastic, non-GHG emissions, etc.) from UCB manufacturing sites and outsourced products and services (CMOs) affecting the environment and society (water streams, fields, etc.).</evidence_text>
+      <page_number>70</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4516974687576294</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>68</evidence_index>
+      <evidence_text>Indirect release of non-GHG emissions and ground-level ozone through organic solvents reacting in the atmosphere and increasing air pollution.</evidence_text>
+      <page_number>70</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34027963876724243</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>69</evidence_index>
+      <evidence_text>Release of Active Pharmaceutical Ingredients (APIs) into the environment via patient excretion following use of a medicine.</evidence_text>
+      <page_number>70</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32988473773002625</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>70</evidence_index>
+      <evidence_text>Regulatory changes (bans) to substances of (high) concern and related risks, such as fines, delays in approval times of solutions and the rebound effect of having to swap to another substance of (high) concern. This also includes the topic of Extended Producer Responsibility at molecular level and the revision of REACH legislation.</evidence_text>
+      <page_number>70</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44193795323371887</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>71</evidence_index>
+      <evidence_text>UCB strives to have all sites and products comply with environmental permits and regulations through robust policies and processes. For manufacturing sites where pollution is a material concern, we have implemented management systems to control and prevent environmental incidents, minimizing the impact of our operations. All our manufacturing sites are certified ISO14001.</evidence_text>
+      <page_number>70</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33029109239578247</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>72</evidence_index>
+      <evidence_text>UCB’s environmental policy addresses air emissions, soil and wastewater management, the environmental risk assessment of pharmaceuticals and preparedness plans to address potential operational incidents. The policy emphasizes minimizing pollution as a key component of UCB's commitment to environmental sustainability. We focus on preventing harm to the environment by implementing measures to control and reduce pollution from our operations, ensuring compliance with environmental regulations and aiming to protect natural resources and ecosystems.</evidence_text>
+      <page_number>70</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3800742030143738</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>73</evidence_index>
+      <evidence_text>Air pollution: We are committed to proactively manage air emissions during manufacturing processes and ensure that air quality is maintained at safe levels.</evidence_text>
+      <page_number>70</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35458409786224365</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>74</evidence_index>
+      <evidence_text>Water pollution: UCB is dedicated to ensure effective wastewater treatment as part of its commitment to sustainable water resource management. This involves treating wastewater to meet environmental standards and minimize the impact on aquatic ecosystems, by preventing and mitigating water pollution throughout the lifecycle of UCB medicines.</evidence_text>
+      <page_number>70</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3217242956161499</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>75</evidence_index>
+      <evidence_text>Soil pollution: We minimize soil pollution by managing environmental risks associated with our operations. This includes assessing the environmental risk of pharmaceuticals, maintaining preparedness plans to mitigate the impact of any operational incidents and managing soil contamination if it occurs.</evidence_text>
+      <page_number>70</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.421124130487442</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>76</evidence_index>
+      <evidence_text>Our policy aims to avoid incidents and emergency situations, and to control and limit their impact on people and the environment if they occur. Each site must have an emergency response and preparedness process in place to ensure any environmental adverse event is properly managed.</evidence_text>
+      <page_number>70</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41750821471214294</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>77</evidence_index>
+      <evidence_text>As a minimum, this process will ensure the alarm is raised, an investigation is initiated as soon as possible, relevant parties are informed, relevant emergency response measures are taken and classification of the event according to its severity. Significant spills are reported through a declaration to authorities, as legally required, with mitigation actions in place and are also consolidated at a global level once a year and disclosed in our annual report according to the severity classification.</evidence_text>
+      <page_number>70</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4491308927536011</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>78</evidence_index>
+      <evidence_text>As a medicines' producer, most of our material water quality risk comes from the excretion of APIs by patients after use of our medicines.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32324308156967163</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>79</evidence_index>
+      <evidence_text>The environmental risk assessment of UCB medicines after their use follows recognized standards, such as the European Medicines Agency (EMA) guidelines.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32390016317367554</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>80</evidence_index>
+      <evidence_text>Outcomes of UCB medicines’ Environmental Risk Assessment have been publicly disclosed since 2023 and are available on the 'Metrics' sub-section. The results point to the fact that they are unlikely to pose risks to aquatic environments or sewage treatment plants and are not expected to bioaccumulate significantly in their use.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4091344475746155</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>81</evidence_index>
+      <evidence_text>In 2024, we developed a corporate guideline to formalize our safe discharge program for APIs.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30439263582229614</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>82</evidence_index>
+      <evidence_text>We also monitor the water discharged from our manufacturing sites to ensure it meets regulatory standards. Metrics used are Chemical Oxygen Demand (COD), which helps us evaluate the organic content in wastewater, BOD (Biologic Oxygen Demand) and TSS (Total Suspended Solids), amongst other parameters.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33885061740875244</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>84</evidence_index>
+      <evidence_text>In the event of any type of breach, even if the incident is not significant, we systematically report it to the authorities. In 2024, the authorities did not register the occurrence of any breaches occurring at UCB manufacturing sites.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30167996883392334</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>86</evidence_index>
+      <evidence_text>Regarding air emissions related to manufacturing processes, systems are closed as much as possible. Emissions are limited in terms of frequency and quantity.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3272869288921356</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>88</evidence_index>
+      <evidence_text>For boiler emissions, installations and emissions are controlled according to regulations. Installations containing refrigerants are subject to periodic inspections and regular maintenance. This ensures that the systems operate optimally and that potential emissions are minimized.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3104614317417145</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>91</evidence_index>
+      <evidence_text>Each year, our manufacturing sites prepare local VOC (Volatile Organic Compounds) reports and submit them to the relevant authorities. These reports include information on measures, purchases, inventories and discharges (air, wastewater, waste), allowing the verification of VOC management.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35491007566452026</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>93</evidence_index>
+      <evidence_text>We assess pollution and other environmental risks of suppliers and potential suppliers through multiple approaches, including monitoring pollution-related accidents that involve key suppliers.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47153186798095703</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>94</evidence_index>
+      <evidence_text>These insights are integrated into supplier business reviews, ad-hoc sustainability discussions and annual supplier risk profile assessments, to ensure targeted action and continuous improvement across our supplier network.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37827855348587036</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>95</evidence_index>
+      <evidence_text>We have started to survey our API suppliers to ensure regulatory compliance and minimize APIs concentration in discharged water, below the Predicted No-Effect Concentration.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.322473406791687</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>96</evidence_index>
+      <evidence_text>The topic of substances of concern and substances of very high concern is currently managed under the Global Product Safety Stewardship (GPSS) program and will be addressed more explicitly in the Restricted Substances Policy which is currently under development and will be published in 2025.</evidence_text>
+      <page_number>71</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3613587021827698</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>98</evidence_index>
+      <evidence_text>Chemical portfolio management is a crucial pillar of our product stewardship, through close monitoring of chemicals used, purchased and produced by UCB to ensure they are responsibly managed throughout their lifecycle and value chain.</evidence_text>
+      <page_number>72</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30730560421943665</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>99</evidence_index>
+      <evidence_text>UCB aims to minimize the use of substances of concern and phase out substances of very high concern wherever technically feasible, particularly at the early stages of product development.</evidence_text>
+      <page_number>72</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3260852098464966</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>102</evidence_index>
+      <evidence_text>Clear communication of chemical hazards is ensured through proper labeling, Safety Data Sheets (SDS) and employee training. UCB maintains records of chemical inventories, risk assessments, training sessions and incident reports to ensure transparency and accountability.</evidence_text>
+      <page_number>72</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3123188614845276</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>103</evidence_index>
+      <evidence_text>Emergency response plans are developed and regularly updated for potential chemical spills, leaks and other incidents to control and limit their impact on both people and the environment if/or they occur.</evidence_text>
+      <page_number>72</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.378681480884552</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>104</evidence_index>
+      <evidence_text>In addition, we have a robust system for incident reporting, where accidents, near-misses and hazardous situations are reported.</evidence_text>
+      <page_number>72</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3108038902282715</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>106</evidence_index>
+      <evidence_text>We have started developing an inventory of on-site chemicals, including their quantities and storage locations and aim to create a global, centralized chemical inventory to comply with regulations, control the use of restricted substances and minimize risks associated with chemical handling.</evidence_text>
+      <page_number>72</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3238014876842499</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>107</evidence_index>
+      <evidence_text>Thorough risk assessments are conducted to identify potential hazards associated with each chemical. We then implement exposure controls, using a hierarchy of measures that includes elimination, substitution, engineering controls, administrative controls and personal protective equipment (PPE) or occupational exposure bands (OEB).</evidence_text>
+      <page_number>72</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3229631185531616</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>109</evidence_index>
+      <evidence_text>UCB sites monitor and strive to comply with local environmental permits (e.g., on water discharge or wastewater breaches) and regulations, including dedicated management systems for manufacturing sites where pollution is a material topic.</evidence_text>
+      <page_number>72</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36800503730773926</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>111</evidence_index>
+      <evidence_text>Substances of concern and substances of very high concern are currently managed locally according to different countries’ regulations. However, our intention is to define a global ambition regarding the use of such substances (and all other restricted substances), and to set up centralized management and oversight in the future, through a progressive, risk-based approach.</evidence_text>
+      <page_number>72</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36058855056762695</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>113</evidence_index>
+      <evidence_text>The environmental risk is assessed with the Predicted Environmental Concentration (PEC) and Predicted No-Effect Concentration (PNEC) based on OECD protocols.</evidence_text>
+      <page_number>73</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3942691683769226</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>114</evidence_index>
+      <evidence_text>For Pharmaceuticals in the Environment due to patient excretions, the ratio between the PEC and the PNEC defines the environmental risk level, aligned with scientific recommendations.</evidence_text>
+      <page_number>73</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3573751449584961</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>115</evidence_index>
+      <evidence_text>No significant spills occurred in 2024. This achievement demonstrates UCB’s commitment to maintaining high environmental and safety standards in our operations, ensuring the protection of human health, land, vegetation, water bodies, and groundwater.</evidence_text>
+      <page_number>74</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3360356092453003</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>116</evidence_index>
+      <evidence_text>A spill is any accidental release of a hazardous substance that can affect human health, land, vegetation, waterbodies, and groundwater. Significant spills are reported through declaration to authorities, as legally required, supported by reports which include mitigation actions and results of the actions.</evidence_text>
+      <page_number>74</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4327460527420044</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>117</evidence_index>
+      <evidence_text>UCB uses a standard operational procedure to calculate the significance of a spill. The Spill Index calculation is based on three criteria: the nature, volume and fate of a spill (Spill Index = N x V x F).</evidence_text>
+      <page_number>74</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33182573318481445</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>118</evidence_index>
+      <evidence_text>In order to better report on amounts of substances of concern, we will keep developing the global inventory of SoC and SVHC for our manufacturing operations (which constitute the largest volumes and therefore pose the most significant risks), over the course of 2025.</evidence_text>
+      <page_number>74</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3762863874435425</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>119</evidence_index>
+      <evidence_text>Our environmental policy includes general principles on water management, outlining our commitment to conserving water, ensuring effective wastewater treatment and practicing sustainable water resource management to minimize impacts on aquatic ecosystems. It also addresses mitigating water scarcity risks through reduced water withdrawal, improved water efficiency and recycling within manufacturing processes.</evidence_text>
+      <page_number>75</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38411515951156616</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>130</evidence_index>
+      <evidence_text>Our environmental policy addresses practices that seek to ensure the sustainable sourcing of resources, optimize resource efficiency and emphasize the increased use of secondary (recycled) resources. The policy includes measures to manage waste responsibly and ensure that waste is disposed of in the best available manner.</evidence_text>
+      <page_number>77</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4087086021900177</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>131</evidence_index>
+      <evidence_text>We promote circular economy by implementing comprehensive solvent recycling, enhancing packaging recyclability, increasing the use of renewable materials and utilizing the Green Product Scorecard (described in the 'Actions' sub-section) to continuously optimize resource efficiency.</evidence_text>
+      <page_number>77</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34088510274887085</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>134</evidence_index>
+      <evidence_text>Through UCB’s Green Product Scorecard, each medicine must be covered by a targeted action plan based on replacing solvents for greener inflow, reducing, reusing and recycling in this order of priority.</evidence_text>
+      <page_number>77</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3124622404575348</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>136</evidence_index>
+      <evidence_text>API 2: A -45% GWP target was set in 2020. Since then, improvements have been demonstrated by reducing fresh raw material use and reusing or recycling waste flows.</evidence_text>
+      <page_number>77</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30220407247543335</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>139</evidence_index>
+      <evidence_text>Total amount of hazardous waste: 2,932</evidence_text>
+      <page_number>78</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31179553270339966</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>140</evidence_index>
+      <evidence_text>Total amount of non-hazardous waste: 3,371</evidence_text>
+      <page_number>78</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.311483234167099</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>147</evidence_index>
+      <evidence_text>economic activity &quot;1.2 Manufacture of medicinal products&quot; related to the Pollution Prevention and Control (PPC) environmental objective</evidence_text>
+      <page_number>80</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4048587679862976</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>149</total_evidences>
+    <evidences_with_matches>78</evidences_with_matches>
+    <total_matches_found>78</total_matches_found>
+    <coverage_rate>0.5234899328859061</coverage_rate>
+    <avg_matches_per_evidence>0.5234899328859061</avg_matches_per_evidence>
+    <processing_time>25.698240756988525</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

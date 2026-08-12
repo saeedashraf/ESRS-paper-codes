@@ -1,0 +1,135 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="AMADEUS IT HLDG" year="2023" endpoint="esrs_evidence" standard_code="E4">
+  <success>True</success>
+  <file_name>amadeus-global-report-2023.pdf</file_name>
+  <processing_time>84.78463411331177</processing_time>
+  <standard_code>E4</standard_code>
+  <total_preliminary_evidences>10</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Regarding overtourism, popular destinations face a threat to affordability of housing. Consequently, we’re now seeing city councils take significant action, for example introducing regulations to reduce the accessibility and attractiveness of short-term holiday renting. Amadeus offers solutions to forecast air traffic and predict the inflow of tourists to help manage overtourism. In addition, thanks to our Amadeus Discover platform,37 travel sellers can offer the option of booking experiences in advance and can spread visitors over quieter periods. And travelers can be offered alternative activities when activities are fully booked or find “hidden gems,” thus managing the negative effects of overtourism while offering more local and authentic experiences.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>And many Amadeus colleagues in Nice got involved in different green awareness initiatives as well as joined forces with local NGOs like Treely. Through the walking challenge organized with this local NGO, they enabled tree planting in Madagascar while promoting employee well-being and supporting local communities.</text>
+      <page_number>116</page_number>
+    </evidence>
+    <evidence>
+      <text>Many Amadeus sites participated in environmental activities ranging from tree planting to cleanups of local areas.</text>
+      <page_number>116</page_number>
+    </evidence>
+    <evidence>
+      <text>4. Water use: The use of water at Amadeus is divided into three categories: general use at office buildings, irrigation of green spaces and cooling of IT equipment.</text>
+      <page_number>124</page_number>
+    </evidence>
+    <evidence>
+      <text>• Using drip irrigation systems and plants with low water consumption.</text>
+      <page_number>128</page_number>
+    </evidence>
+    <evidence>
+      <text>From the &quot;Amadeus’ double materiality matrix&quot; on page 178, &quot;Biodiversity&quot; is listed under &quot;Non-material&quot; with &quot;Low&quot; impact materiality and &quot;Low&quot; financial materiality, indicating it is not considered a material topic for Amadeus.</text>
+      <page_number>178</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for biodiversity impact assessments and mapping of high-value conservation areas.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for policies to avoid operations in protected or Ramsar sites.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for monitoring of indicator species and invasive species management.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for valuation of ecosystem services (e.g., pollination, carbon sequestration) beyond general carbon emission discussions.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>From the &quot;Amadeus’ double materiality matrix&quot; on page 178, &quot;Biodiversity&quot; is listed under &quot;Non-material&quot; with &quot;Low&quot; impact materiality and &quot;Low&quot; financial materiality, indicating it is not considered a material topic for Amadeus.</evidence_text>
+      <page_number>178</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5216116309165955</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>No relevant evidence found in the document for biodiversity impact assessments and mapping of high-value conservation areas.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5017024278640747</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>No relevant evidence found in the document for policies to avoid operations in protected or Ramsar sites.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3793330788612366</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>No relevant evidence found in the document for monitoring of indicator species and invasive species management.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38153496384620667</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>No relevant evidence found in the document for valuation of ecosystem services (e.g., pollination, carbon sequestration) beyond general carbon emission discussions.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4076341688632965</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>10</total_evidences>
+    <evidences_with_matches>5</evidences_with_matches>
+    <total_matches_found>5</total_matches_found>
+    <coverage_rate>0.5</coverage_rate>
+    <avg_matches_per_evidence>0.5</avg_matches_per_evidence>
+    <processing_time>1.2948145866394043</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

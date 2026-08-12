@@ -1,0 +1,63 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ADP" year="2023" endpoint="esrs_evidence" standard_code="E4">
+  <success>True</success>
+  <file_name>ADP-2023.pdf</file_name>
+  <processing_time>29.587040662765503</processing_time>
+  <standard_code>E4</standard_code>
+  <total_preliminary_evidences>7</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>As a proud Australian-owned business, ADP acknowledges the Traditional Custodians as the first engineers and designers of the lands on which we live, gather and work.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>We express our gratitude for their enduring connection to culture and community and pay our respect to Elders past and present for their courage and resilience.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>In particular, we offer that respect to the First Peoples of the lands on which our offices operate – the Wurundjeri People of the Kulin Nation in Naarm, the Gadigal People of the Eora Nation in Warrang, the Turrbal &amp; Yuggera Peoples in Meeanjin, the Kaurna People of the Adelaide Plains in Tarndanya and the Yugambeh People of the Bundjalung Nation in Krurungal.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>We extend that respect and recognition to the First Peoples of every Nation and Country within our circle of influence.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Australian Engineers Declare Climate and Biodiversity Emergency</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>ADP Consulting partnered with Yemurraki Consulting and Indigenous Energy Australia as emerging entrepreneurs and first-generation Aboriginal businesses to build meaningful relationships with community and embark on the co-design of our action plan.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Australian Engineers Declare Climate and Biodiversity Emergency</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34946268796920776</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>7</total_evidences>
+    <evidences_with_matches>1</evidences_with_matches>
+    <total_matches_found>1</total_matches_found>
+    <coverage_rate>0.14285714285714285</coverage_rate>
+    <avg_matches_per_evidence>0.14285714285714285</avg_matches_per_evidence>
+    <processing_time>1.1064753532409668</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

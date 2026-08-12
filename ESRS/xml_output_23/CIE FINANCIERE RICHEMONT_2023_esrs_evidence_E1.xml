@@ -1,0 +1,424 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="CIE FINANCIERE RICHEMONT" year="2023" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>CIE_FINANCIERE_RICHEMONT_sustainability_2023.pdf</file_name>
+  <processing_time>39.99211645126343</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>12</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Delivering against its science-based targets (SBT) commitments, Richemont was acknowledged by CDP for its actions in water management, improving to a B score in 2022 for the Group's second year of reporting.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Partnering for environmental impact, Richemont has also joined the CDP Supply Chain Programme, facilitating supplier engagement on climate action, as part of the Group's SBT action plan.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Advancing the Group's commitment to 100% renewable electricity across all its sites by 2025, Richemont is operating with 97% renewable electricity worldwide, an improvement of 33 percentage points since 2019.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Richemont is operating with 97% renewable electricity worldwide, an improvement of 33 percentage points since 2019.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>This year's ESG Report is compiled in accordance with GRI Standards with a notable 40 quantitative indicators independently assured as well as incorporating topics of interest to Sustainalytics and CDP assessment methodologies.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>No explicit Scope 1, 2, or 3 GHG emissions measurement or reporting figures found in the document.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No explicit disclosure of climate risk assessments found in the document.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No explicit disclosure of climate scenario analyses (e.g., 1.5 °C pathways) found in the document.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No explicit implementation of adaptation measures such as flood defenses or heat-resistant infrastructure found in the document.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No explicit carbon pricing strategies found in the document.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No explicit internal carbon budgets found in the document.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No explicit offsetting strategies found in the document.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Delivering against its science-based targets (SBT) commitments, Richemont was acknowledged by CDP for its actions in water management, improving to a B score in 2022 for the Group's second year of reporting.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40654516220092773</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.40450066328048706</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3992915749549866</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Partnering for environmental impact, Richemont has also joined the CDP Supply Chain Programme, facilitating supplier engagement on climate action, as part of the Group's SBT action plan.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4487624168395996</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4484752416610718</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.41789618134498596</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Advancing the Group's commitment to 100% renewable electricity across all its sites by 2025, Richemont is operating with 97% renewable electricity worldwide, an improvement of 33 percentage points since 2019.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4180629849433899</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.40541285276412964</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.38038933277130127</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>Richemont is operating with 97% renewable electricity worldwide, an improvement of 33 percentage points since 2019.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.46075087785720825</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4490419328212738</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4084972143173218</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>This year's ESG Report is compiled in accordance with GRI Standards with a notable 40 quantitative indicators independently assured as well as incorporating topics of interest to Sustainalytics and CDP assessment methodologies.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3806961476802826</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3805900514125824</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3657621741294861</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>No explicit Scope 1, 2, or 3 GHG emissions measurement or reporting figures found in the document.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6170412302017212</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5972951650619507</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5737372040748596</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>No explicit disclosure of climate risk assessments found in the document.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5852816104888916</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5651625394821167</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5603308081626892</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>No explicit disclosure of climate scenario analyses (e.g., 1.5 °C pathways) found in the document.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5772352814674377</similarity_score>
+          <label>E1-42</label>
+          <name>Explanation of how climate scenarios used are compatible with critical climate-related assumptions made in financial statements</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5529718399047852</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.535266637802124</similarity_score>
+          <label>E1-33</label>
+          <name>Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>No explicit implementation of adaptation measures such as flood defenses or heat-resistant infrastructure found in the document.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4976184368133545</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4570116102695465</similarity_score>
+          <label>E1-26</label>
+          <name>Description of ability to adjust or adapt strategy and business model to climate change</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.43319737911224365</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>No explicit carbon pricing strategies found in the document.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47438549995422363</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4205017685890198</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4026033878326416</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>No explicit internal carbon budgets found in the document.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4422723054885864</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.41539889574050903</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.413263738155365</similarity_score>
+          <label>E1-42</label>
+          <name>Explanation of how climate scenarios used are compatible with critical climate-related assumptions made in financial statements</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>No explicit offsetting strategies found in the document.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3356914520263672</similarity_score>
+          <label>E1-15</label>
+          <name>Undertaking is excluded from EU Paris-aligned Benchmarks</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>12</total_evidences>
+    <evidences_with_matches>12</evidences_with_matches>
+    <total_matches_found>34</total_matches_found>
+    <coverage_rate>1.0</coverage_rate>
+    <avg_matches_per_evidence>2.8333333333333335</avg_matches_per_evidence>
+    <processing_time>1.9854466915130615</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

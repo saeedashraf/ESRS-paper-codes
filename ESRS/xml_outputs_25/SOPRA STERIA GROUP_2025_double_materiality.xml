@@ -1,0 +1,1233 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="SOPRA STERIA GROUP" year="2025" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>sustainabilityreport_sopra_steria_2025_en_opti.pdf</file_name>
+  <processing_time>210.94516444206238</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>201.79557633399963</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>51</total>
+      <processing_time>146.95546507835388</processing_time>
+      <evidence>
+        <text>Sopra Steria Group has lived up to its commitments as regards sustainability performance. The Company is focused on long–term development, takes into account positive and negative externalities arising from its activities and fully embraces its social responsibility.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Tying Sopra Steria’s corporate project to sustainability and resilience imperatives drives value creation.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Our carbon reduction efforts have been translated into structured action plans across all entities.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Group is harnessing AI in all its facets: functional, operational and commercial. We are investing in upskilling our engineers and measuring the environmental impact of our language models, refusing to succumb to blind techno-optimism.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Respecting the transparency envisioned by European regulations, with the clarity that guides our decisions, we know we can count on our employees to be drivers of change and sustainable transformation.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Pursue climate change mitigation and adaptation across all the Group’s activities. Mitigate greenhouse gas emissions from these activities. Reduce the physical risks related to climate change, as well as the other risks identified (compliance defect given the increasing regulation, market and reputational risks arising from a loss of competitiveness).</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Optimise resource use, manage the life cycle of resources and responsibly manage waste. Curb the risks of a digital resource shortage for the Group and reduce its contribution to the environmental and social impacts related to its purchases.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Sustainable transport: Launch of the Group’s Sustainable Transport Plan and addition of a specific criterion to the Group Performance Index and to managers’ variable compensation</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Climate change adaptation: Analysis and identification of major physical risks</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Reduction in Scope 1 and 2 GHG emissions in 2030 relative to 2019 -54%</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Reduction in Scope 3 GHG emissions in 2030 relative to 2019 -37.5%</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Disclaimer: This sheet is a tool that collates and summarises the information from Sopra Steria’s 2025 Sustainability Report (Chapter 4 of the 2025 Universal Registration Document). For a comprehensive presentation of these matters, including the impacts, risks and opportunities, policies, objectives, action plans and metrics mentioned above, the 2025 Sustainability Report serves as the definitive source, with the information it contains having been subject to independent assurance in connection with the report’s preparation and publication.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Limit risks of tense labour relations and breakdown in trust.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Ensure equitable access to career development opportunities for all, particularly promotions. Underpin the efficiency of the Group’s teams and comply with regulations, amid a gender gap that is particularly acute in the digital sector.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Proportion of women in the 3% most senior positions (CSRD requirement S1-9) 22.4%</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Average training time per employee (CSRD requirement S1-13) 25.1 h</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Percentage of employees covered by collective bargaining agreements (pursuant to the CSRD criteria, requirement S1-8) 75.2%</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Overall satisfaction rate for Great Place To Work® 71%</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Mitigating risks arising from the actual or perceived failure of digital services in connection with a vital, urgent or sensitive service for the client or end-users.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Prevent reputational and/or financial loss arising from failure to comply with anti-corruption laws.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Be recognised for compliance and ethics programmes that support economic development for the Group and its clients</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Target expenditure covered by a positive EcoVadis assessment (&gt;45/100) ≥80%</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Mandatory e-learning course completion rate 90%</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Sopra Steria’s EcoVadis Ethics Score 88/100</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Confirmed corruption incidents 0 (CSRD requirement G1-4)</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Prevent the risks of sensitive data being disclosed through cyberattacks as a result of a direct or indirect failure of the Group.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Maintain a Security Score Card score above the information services sector average and a CyberVadis score of at least 795 in 2025</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>CyberVadis score in 2024 985</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Number of employees made aware of issue or trained in sustainable design 10,296</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Sopra Steria thus stands out for its ability to combine digital excellence, a deep understanding of sector-specific client priorities, and sustainability performance.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Sopra Steria has become convinced that its sustainability performance forms a central marker of its positioning and its value proposition.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Monitor the relationship between strategy and sustainability performance to support and accelerate projects deemed high priority for sustainability performance and/or financial performance.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Sopra Steria’s value chain is an operational expression of the Company’s strategy, positioning and business model. Sopra Steria’s digital services value chain is based on the following key components: ■ Upstream: a relatively limited volume of physical goods, mainly IT hardware and sourced services, with manufacturing and maintenance in turn relying on primary resources; ■ Own operations: the development of trust-based relationships with stakeholders, starting with employees, and adequate alignment of employees’ skills and expertise with the Group’s strategy; ■ Downstream: the development of trust-based relationships with clients.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>To consistently generate value for its stakeholders, Sopra Steria has organised itself to support the resilience of its value chain and business model.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Ultimately, Sopra Steria’s activities directly add value: ■ for its employees, by contributing to their employability and career development; ■ for clients, by making their business models more efficient and resilient; ■ for investors and financial partners through the revenue generated.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Sopra Steria’s close relationships with its stakeholders are a key component of its positioning as a trusted European digital services company. Sopra Steria regularly engages with its value chain stakeholders, or with their representatives, in order to properly take their perspectives into account and guide strategic decisions.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>Forge relationships with shareholders and investors based on trust, be a reliable source of relevant information that facilitates decision-making.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>Pursuant to the CSRD and Articles L. 2312-17 and L. 2312-25 of the French Labour Code, consultation with the Works Council on the 2024 Sustainability Report was conducted in April 2025, as part of the statutory annual consultation on the Group’s business performance and financial position. For the 2025 Sustainability Report, this consultation will be carried out in the same way in April 2026.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>In addition to these specific mechanisms for dialogue, Sopra Steria has created a Group-wide Advisory Board, the Independent Expert Group (IEG). Its purpose is to provide the Sustainability &amp; Corporate Social Responsibility Department with external insight into the Group’s sustainability performance.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>The double materiality assessment carried out for the first time in 2024 served to establish a shared vision and definition of sustainability performance for Sopra Steria. This approach paved the way for corporate social and environmental responsibility to be fully integrated into the company’s strategy and operations. Sopra Steria is progressively tightening and formalising the links between its sustainability performance, its financial performance and its established leadership in a world undergoing rapid and far-reaching transformation. The matrix is gradually becoming a key decision tool helping Executive Management steer the Group’s strategic direction.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>The double materiality matrix determines Sopra Steria’s priorities from: ■ a financial point of view (x-axis): effects of sustainability matters on the company’s business; ■ an impact point of view (y-axis): effects of the company’s business on people or the environment.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>The double materiality assessment is based on “gross” impacts. This means it does not account for prevention and mitigation actions taken by the Company to address the matters identified.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>To date, the method applied to assess the Company’s material sustainability matters has not brought to light any current financial effects. As appropriate to changes in EU legislation and efforts by the financial centre in the field of sustainability accounting, a more in-depth assessment of financial materiality may be undertaken in the future.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>This approach reflects Sopra Steria’s determination to manage its financial and sustainability performance in a mirrored, more coordinated manner. The business is convinced that this is a vital stage in affirming its positioning as a trusted alternative. This long-term positioning is aimed at increasing its ability to resist major changes, both now and in the future.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Supporting clients in meeting their sustainability obligations as well as in managing their own impacts, risks and opportunities, particularly through responsible digital technology.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Leveraging the potential of technology in services and solutions while taking into consideration clients’ impacts, risks and opportunities.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Raising awareness of digital technology’s impact on the Group’s environmental trajectory as well as issues of sovereignty and cybersecurity for the Company and its stakeholders.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Updating the operating model to integrate the associated impacts on employees and their representatives, the environment and geographical regions.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Standardising integration of sustainable design and digital accessibility into the Group’s activities.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Considering impacts, risks and opportunities relative to business conduct and compliance and responsible digital technology requirements during acquisitions.</text>
+        <page_number>16</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2025, Sopra Steria carried out a first assessment and prioritisation exercise, which will need to be adjusted on the basis of experience acquired. In particular, this prioritisation exercise takes into account Sopra Steria’s current and target performance, the effectiveness of policies and action plans, and changes in the internal and external environment.</text>
+        <page_number>16</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>Sopra Steria Group has lived up to its commitments as regards sustainability performance. The Company is focused on long–term development, takes into account positive and negative externalities arising from its activities and fully embraces its social responsibility.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31262701749801636</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31262701749801636</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31262701749801636</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>Tying Sopra Steria’s corporate project to sustainability and resilience imperatives drives value creation.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4157019257545471</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4157019257545471</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4157019257545471</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>Our carbon reduction efforts have been translated into structured action plans across all entities.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3416174650192261</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3416174650192261</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3416174650192261</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>Group is harnessing AI in all its facets: functional, operational and commercial. We are investing in upskilling our engineers and measuring the environmental impact of our language models, refusing to succumb to blind techno-optimism.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31650853157043457</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31650853157043457</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31650853157043457</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>Respecting the transparency envisioned by European regulations, with the clarity that guides our decisions, we know we can count on our employees to be drivers of change and sustainable transformation.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35651326179504395</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35651326179504395</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35651326179504395</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>Pursue climate change mitigation and adaptation across all the Group’s activities. Mitigate greenhouse gas emissions from these activities. Reduce the physical risks related to climate change, as well as the other risks identified (compliance defect given the increasing regulation, market and reputational risks arising from a loss of competitiveness).</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.452561616897583</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.452561616897583</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.452561616897583</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>Optimise resource use, manage the life cycle of resources and responsibly manage waste. Curb the risks of a digital resource shortage for the Group and reduce its contribution to the environmental and social impacts related to its purchases.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.49409136176109314</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.43143099546432495</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.43143099546432495</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>Climate change adaptation: Analysis and identification of major physical risks</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.483907014131546</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4793129861354828</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4793129861354828</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>Disclaimer: This sheet is a tool that collates and summarises the information from Sopra Steria’s 2025 Sustainability Report (Chapter 4 of the 2025 Universal Registration Document). For a comprehensive presentation of these matters, including the impacts, risks and opportunities, policies, objectives, action plans and metrics mentioned above, the 2025 Sustainability Report serves as the definitive source, with the information it contains having been subject to independent assurance in connection with the report’s preparation and publication.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4237169325351715</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3863668441772461</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3863668441772461</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>Mitigating risks arising from the actual or perceived failure of digital services in connection with a vital, urgent or sensitive service for the client or end-users.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34529024362564087</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33626750111579895</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33626750111579895</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>Be recognised for compliance and ethics programmes that support economic development for the Group and its clients</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34012341499328613</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>Target expenditure covered by a positive EcoVadis assessment (&gt;45/100) ≥80%</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40099018812179565</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30943262577056885</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30943262577056885</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>Number of employees made aware of issue or trained in sustainable design 10,296</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3769107162952423</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>Sopra Steria has become convinced that its sustainability performance forms a central marker of its positioning and its value proposition.</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3698675036430359</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3698675036430359</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3698675036430359</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>Monitor the relationship between strategy and sustainability performance to support and accelerate projects deemed high priority for sustainability performance and/or financial performance.</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4629403352737427</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4629403352737427</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4629403352737427</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>Sopra Steria’s value chain is an operational expression of the Company’s strategy, positioning and business model. Sopra Steria’s digital services value chain is based on the following key components: ■ Upstream: a relatively limited volume of physical goods, mainly IT hardware and sourced services, with manufacturing and maintenance in turn relying on primary resources; ■ Own operations: the development of trust-based relationships with stakeholders, starting with employees, and adequate alignment of employees’ skills and expertise with the Group’s strategy; ■ Downstream: the development of trust-based relationships with clients.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3258962035179138</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3258962035179138</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3258962035179138</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>To consistently generate value for its stakeholders, Sopra Steria has organised itself to support the resilience of its value chain and business model.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39774954319000244</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39774954319000244</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39774954319000244</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>34</evidence_index>
+        <evidence_text>Ultimately, Sopra Steria’s activities directly add value: ■ for its employees, by contributing to their employability and career development; ■ for clients, by making their business models more efficient and resilient; ■ for investors and financial partners through the revenue generated.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3136588931083679</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3136588931083679</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3136588931083679</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>Sopra Steria’s close relationships with its stakeholders are a key component of its positioning as a trusted European digital services company. Sopra Steria regularly engages with its value chain stakeholders, or with their representatives, in order to properly take their perspectives into account and guide strategic decisions.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32149064540863037</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32149064540863037</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32149064540863037</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>Forge relationships with shareholders and investors based on trust, be a reliable source of relevant information that facilitates decision-making.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3065637946128845</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3065637946128845</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3065637946128845</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>In addition to these specific mechanisms for dialogue, Sopra Steria has created a Group-wide Advisory Board, the Independent Expert Group (IEG). Its purpose is to provide the Sustainability &amp; Corporate Social Responsibility Department with external insight into the Group’s sustainability performance.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3198845684528351</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3198845684528351</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3198845684528351</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>The double materiality assessment carried out for the first time in 2024 served to establish a shared vision and definition of sustainability performance for Sopra Steria. This approach paved the way for corporate social and environmental responsibility to be fully integrated into the company’s strategy and operations. Sopra Steria is progressively tightening and formalising the links between its sustainability performance, its financial performance and its established leadership in a world undergoing rapid and far-reaching transformation. The matrix is gradually becoming a key decision tool helping Executive Management steer the Group’s strategic direction.</evidence_text>
+        <page_number>14</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4246686100959778</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.41058048605918884</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.41058048605918884</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>The double materiality matrix determines Sopra Steria’s priorities from: ■ a financial point of view (x-axis): effects of sustainability matters on the company’s business; ■ an impact point of view (y-axis): effects of the company’s business on people or the environment.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.47866252064704895</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.47866252064704895</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.47866252064704895</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>The double materiality assessment is based on “gross” impacts. This means it does not account for prevention and mitigation actions taken by the Company to address the matters identified.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5833060145378113</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4722439646720886</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4722439646720886</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>To date, the method applied to assess the Company’s material sustainability matters has not brought to light any current financial effects. As appropriate to changes in EU legislation and efforts by the financial centre in the field of sustainability accounting, a more in-depth assessment of financial materiality may be undertaken in the future.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5313166379928589</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4520217776298523</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4520217776298523</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>This approach reflects Sopra Steria’s determination to manage its financial and sustainability performance in a mirrored, more coordinated manner. The business is convinced that this is a vital stage in affirming its positioning as a trusted alternative. This long-term positioning is aimed at increasing its ability to resist major changes, both now and in the future.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39773643016815186</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39773643016815186</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39773643016815186</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>Supporting clients in meeting their sustainability obligations as well as in managing their own impacts, risks and opportunities, particularly through responsible digital technology.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.47924888134002686</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.47924888134002686</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.47924888134002686</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>45</evidence_index>
+        <evidence_text>Leveraging the potential of technology in services and solutions while taking into consideration clients’ impacts, risks and opportunities.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5414605140686035</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5414605140686035</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5414605140686035</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>46</evidence_index>
+        <evidence_text>Raising awareness of digital technology’s impact on the Group’s environmental trajectory as well as issues of sovereignty and cybersecurity for the Company and its stakeholders.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4250054359436035</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4179558753967285</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4179558753967285</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>Updating the operating model to integrate the associated impacts on employees and their representatives, the environment and geographical regions.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.546990156173706</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.546990156173706</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.546990156173706</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>Standardising integration of sustainable design and digital accessibility into the Group’s activities.</evidence_text>
+        <page_number>15</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42129313945770264</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3456134796142578</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3456134796142578</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>Considering impacts, risks and opportunities relative to business conduct and compliance and responsible digital technology requirements during acquisitions.</evidence_text>
+        <page_number>16</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5683668851852417</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.562879204750061</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.562879204750061</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>50</evidence_index>
+        <evidence_text>In 2025, Sopra Steria carried out a first assessment and prioritisation exercise, which will need to be adjusted on the basis of experience acquired. In particular, this prioritisation exercise takes into account Sopra Steria’s current and target performance, the effectiveness of policies and action plans, and changes in the internal and external environment.</evidence_text>
+        <page_number>16</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33444663882255554</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3221335709095001</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3221335709095001</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>51</total_evidences>
+      <evidences_with_matches>33</evidences_with_matches>
+      <total_matches_found>95</total_matches_found>
+      <coverage_rate>0.6470588235294118</coverage_rate>
+      <avg_matches_per_evidence>1.8627450980392157</avg_matches_per_evidence>
+      <processing_time>7.210376262664795</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

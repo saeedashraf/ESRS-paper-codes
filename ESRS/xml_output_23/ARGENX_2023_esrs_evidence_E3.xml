@@ -1,0 +1,138 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ARGENX" year="2023" endpoint="esrs_evidence" standard_code="E3">
+  <success>True</success>
+  <file_name>ESG_Report_2023_argenx.pdf</file_name>
+  <processing_time>20.736971616744995</processing_time>
+  <standard_code>E3</standard_code>
+  <total_preliminary_evidences>7</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Zwijnaarde office waste water: 630 kg</text>
+      <page_number>59</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found regarding total water withdrawal by source (surface, groundwater, municipal) for E3.</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found regarding water consumption intensity (m³ per unit of production) for E3.</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found regarding assessment of operations in water-stressed or water-scarce areas for E3.</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found regarding effluent quality and compliance with discharge standards for E3.</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found regarding measures to protect freshwater and marine biodiversity (e.g., buffer zones) for E3.</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found regarding engagement with local communities on water stewardship initiatives for E3.</text>
+      <page_number>51</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>No relevant evidence found regarding total water withdrawal by source (surface, groundwater, municipal) for E3.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36718299984931946</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>No relevant evidence found regarding water consumption intensity (m³ per unit of production) for E3.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36133742332458496</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>No relevant evidence found regarding assessment of operations in water-stressed or water-scarce areas for E3.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.469743549823761</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>No relevant evidence found regarding effluent quality and compliance with discharge standards for E3.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.314227819442749</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>No relevant evidence found regarding measures to protect freshwater and marine biodiversity (e.g., buffer zones) for E3.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4291284680366516</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>No relevant evidence found regarding engagement with local communities on water stewardship initiatives for E3.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40960586071014404</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>7</total_evidences>
+    <evidences_with_matches>6</evidences_with_matches>
+    <total_matches_found>6</total_matches_found>
+    <coverage_rate>0.8571428571428571</coverage_rate>
+    <avg_matches_per_evidence>0.8571428571428571</avg_matches_per_evidence>
+    <processing_time>1.0239379405975342</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

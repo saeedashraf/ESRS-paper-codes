@@ -1,0 +1,177 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="FERROVIAL" year="2023" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>ferrovial-integrated-annual-report-2023-sustainability-management-1.pdf</file_name>
+  <processing_time>49.34348797798157</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>13</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Ferrovial understands sustainability and corporate responsibility (CR) as a voluntary but essential commitment to participate in the economic, social and environmental development of the communities where it operates.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>CR and sustainability policies are based on the principles of the Global Compact and related internationally accepted agreements and resolutions, inspired by the Sustainable Development Goals to consolidate the company's position as a player that contributes to a more sustainable, innovative, inclusive and low-carbon economy.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The content of this Integrated Annual Report is in itself a Sustainability Policy report, which provides its stakeholders with detailed information on the policy's support instruments to ensure its effective compliance.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The Sustainability Committee has promoted the Sustainability Strategy 2030 Plan, prepared taking into account the main global macro-trends, the regulatory and normative environment (United Nations Agenda 2030, Climate Change and the European Green Deal), the main economic-financial frameworks (Task Force on Climate-Related Disclosures (TCFD), Taxonomy and the European Next Generation Plan), social challenges (new urban agenda, new mobility habits, etc.), technological factors (energy transition and digitalization), environmental factors (climate change, water scarcity, loss of biodiversity and public health), ESG investor requirements, the main reporting frameworks (Global Reporting Initiative, SASB and the TCFD), as well as CSR trend reports from various prestigious institutions.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>It has specific areas of action and objectives for each year and for the environmental, social and governance (ESG) areas. It is also aligned with the Horizon 24 business strategy and covers Ferrovial's value chain, from customers to suppliers. Its objectives and monitoring are detailed in the strategy chapter, page 31.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The Sustainability Committee is chaired by the Sustainability Director and is composed of representatives from the business areas (Toll Roads, Airports, Energy and Construction) and the corporate areas (Human Resources, General Secretariat, Health, Safety and Wellbeing, Information Systems and Innovation, Communications and Corporate Social Responsibility, Strategy, Investor Relations, Compliance and Risks, and Construction Procurement).</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The Sustainability Committee is the link between the business areas and the corporation and Senior Management, reporting on progress and results, and proposing actions to the Management Committee, as well as transmitting the approval of proposals and results to the rest of the company.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The main objective of this committee is to define the Strategic Sustainability Plan and ensure its follow-up. Its functions are summarized in the strategy section on page 28.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The Strategic Plan is the indispensable tool to ensure that sustainability is effective in fulfilling its mission and contributes to the development of the business, the generation of trust among its stakeholders and the fulfillment of its medium and long-term objectives.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, Ferrovial has been recognized by AENOR as the first company to certify its Sustainability Strategy with the United Nations Sustainable Development Goals.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The sustainability strategy, formulated in the Sustainability Strategic Plan 2030, and specific sustainability and CR practices are mentioned in their corresponding sections.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The Board of Directors is responsible for ensuring compliance with these principles, which the company has voluntarily assumed. Both policies are available at www.ferrovial.com.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>On an annual basis, the committee chairman reports to the Board of Directors.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>CR and sustainability policies are based on the principles of the Global Compact and related internationally accepted agreements and resolutions, inspired by the Sustainable Development Goals to consolidate the company's position as a player that contributes to a more sustainable, innovative, inclusive and low-carbon economy.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31460946798324585</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>The content of this Integrated Annual Report is in itself a Sustainability Policy report, which provides its stakeholders with detailed information on the policy's support instruments to ensure its effective compliance.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3982492685317993</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>The Sustainability Committee has promoted the Sustainability Strategy 2030 Plan, prepared taking into account the main global macro-trends, the regulatory and normative environment (United Nations Agenda 2030, Climate Change and the European Green Deal), the main economic-financial frameworks (Task Force on Climate-Related Disclosures (TCFD), Taxonomy and the European Next Generation Plan), social challenges (new urban agenda, new mobility habits, etc.), technological factors (energy transition and digitalization), environmental factors (climate change, water scarcity, loss of biodiversity and public health), ESG investor requirements, the main reporting frameworks (Global Reporting Initiative, SASB and the TCFD), as well as CSR trend reports from various prestigious institutions.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3912203907966614</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>It has specific areas of action and objectives for each year and for the environmental, social and governance (ESG) areas. It is also aligned with the Horizon 24 business strategy and covers Ferrovial's value chain, from customers to suppliers. Its objectives and monitoring are detailed in the strategy chapter, page 31.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3089834153652191</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>The Sustainability Committee is the link between the business areas and the corporation and Senior Management, reporting on progress and results, and proposing actions to the Management Committee, as well as transmitting the approval of proposals and results to the rest of the company.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3023357391357422</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>The main objective of this committee is to define the Strategic Sustainability Plan and ensure its follow-up. Its functions are summarized in the strategy section on page 28.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30990445613861084</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>The sustainability strategy, formulated in the Sustainability Strategic Plan 2030, and specific sustainability and CR practices are mentioned in their corresponding sections.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3601987361907959</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>13</total_evidences>
+    <evidences_with_matches>7</evidences_with_matches>
+    <total_matches_found>7</total_matches_found>
+    <coverage_rate>0.5384615384615384</coverage_rate>
+    <avg_matches_per_evidence>0.5384615384615384</avg_matches_per_evidence>
+    <processing_time>1.9816443920135498</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

@@ -1,0 +1,681 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="IMI" year="2025" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>sustainability-fast-facts-april-2025.pdf</file_name>
+  <processing_time>31.0821533203125</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>20</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>IMI's solutions support our customers' products and operations and often directly contribute to the delivery of their carbon reduction targets.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>IMI responds to the CDP climate change and water security questionnaires, scoring B and B- respectively in 2024.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Develop products with enhanced focus on quality, environmental impact and reliability to solve customers' problems</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>In our Climate Control sector, 31% of net sales are from products which have been assessed for and achieved an Environmental Product Declaration (EPD)</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Optimising product quality &amp; performance to help reduce customer emissions</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Engagement with our suppliers to progress our Scope 3 reduction plans.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>We have approved science based targets which the SBTi validated in July 2024.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>We have both near-term (2030) and net-zero targets for Scopes 1, 2 and 3 emissions.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>We will play our part to address climate change by minimising the environmental impact across everything we do.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Total CO₂ intensity reduction of 31% from 2.78 in 2019 to 1.93tCO₂e per 1,000 hours worked on a location basis</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Absolute CO₂e emissions reduction of 36% from 57,500t (in 2019) to 39,993t</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Absolute Scope 3 emissions reduction of 10% from our 2021 baseline</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>89% energy from renewable sources</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>LED lighting conversion being actively installed across our manufacturing locations and photovoltaic cells installed at 17 locations</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 &amp; 2: Reduce emissions to 50% of 2019 baseline by 2030; Net Zero by 2040</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3: Reduce total Scope 3 emissions by 25% of 2021 baseline by 2030; Net Zero by 2050</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy: Continue investment in renewable energy sources for our sites</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for implementation of adaptation measures such as flood defenses or heat-resistant infrastructure.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for carbon pricing, internal carbon budgets and offsetting strategies.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>IMI's solutions support our customers' products and operations and often directly contribute to the delivery of their carbon reduction targets.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39448970556259155</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3906547427177429</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.373857319355011</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>IMI responds to the CDP climate change and water security questionnaires, scoring B and B- respectively in 2024.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4764899015426636</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4412859082221985</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4400951564311981</similarity_score>
+          <label>E1-33</label>
+          <name>Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Develop products with enhanced focus on quality, environmental impact and reliability to solve customers' problems</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30941343307495117</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3063238859176636</similarity_score>
+          <label>E1-21</label>
+          <name>Description of scope of resilience analysis</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>In our Climate Control sector, 31% of net sales are from products which have been assessed for and achieved an Environmental Product Declaration (EPD)</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5132032632827759</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.47722989320755005</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4689923822879791</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Optimising product quality &amp; performance to help reduce customer emissions</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4507082402706146</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4382309019565582</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.432375431060791</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Engagement with our suppliers to progress our Scope 3 reduction plans.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.46890872716903687</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.46425485610961914</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.45385754108428955</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>We have approved science based targets which the SBTi validated in July 2024.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4136026203632355</similarity_score>
+          <label>E1-5</label>
+          <name>Explanation of how targets are compatible with limiting of global warming to one and half degrees Celsius in line with Paris Agreement</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3904537558555603</similarity_score>
+          <label>E1-49</label>
+          <name>Disclosure of past progress made in meeting target before current base year</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.36842769384384155</similarity_score>
+          <label>E1-19</label>
+          <name>Date of adoption of transition plan for undertakings not having adopted transition plan yet</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>gYear</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>We have both near-term (2030) and net-zero targets for Scopes 1, 2 and 3 emissions.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5422917008399963</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5216206312179565</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5051403641700745</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>We will play our part to address climate change by minimising the environmental impact across everything we do.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4936511218547821</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.491463840007782</similarity_score>
+          <label>E1-27</label>
+          <name>Description of process in relation to impacts on climate change</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4630170464515686</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>Total CO₂ intensity reduction of 31% from 2.78 in 2019 to 1.93tCO₂e per 1,000 hours worked on a location basis</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5126700401306152</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5011230707168579</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4443689286708832</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>Absolute CO₂e emissions reduction of 36% from 57,500t (in 2019) to 39,993t</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5702369809150696</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.49906763434410095</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4879412353038788</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>Absolute Scope 3 emissions reduction of 10% from our 2021 baseline</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.58327716588974</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5592791438102722</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5518478751182556</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>89% energy from renewable sources</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43433690071105957</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4194524884223938</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.38950151205062866</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>LED lighting conversion being actively installed across our manufacturing locations and photovoltaic cells installed at 17 locations</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32485589385032654</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.32325389981269836</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.31731608510017395</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>Scope 1 &amp; 2: Reduce emissions to 50% of 2019 baseline by 2030; Net Zero by 2040</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5778404474258423</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5760561227798462</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5542269945144653</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>Scope 3: Reduce total Scope 3 emissions by 25% of 2021 baseline by 2030; Net Zero by 2050</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5645793676376343</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5394399166107178</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5343666076660156</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>Energy: Continue investment in renewable energy sources for our sites</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4324766993522644</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4120677709579468</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3978869318962097</similarity_score>
+          <label>E1-12</label>
+          <name>Significant CapEx for coal-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>No relevant evidence found in the document for implementation of adaptation measures such as flood defenses or heat-resistant infrastructure.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.46841734647750854</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4374758303165436</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.40515270829200745</similarity_score>
+          <label>E1-33</label>
+          <name>Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>No relevant evidence found in the document for carbon pricing, internal carbon budgets and offsetting strategies.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4702643156051636</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4406890273094177</similarity_score>
+          <label>E1-57</label>
+          <name>Total amount of carbon credits outside value chain planned to be cancelled in future</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>ghgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4227614998817444</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>20</total_evidences>
+    <evidences_with_matches>19</evidences_with_matches>
+    <total_matches_found>56</total_matches_found>
+    <coverage_rate>0.95</coverage_rate>
+    <avg_matches_per_evidence>2.8</avg_matches_per_evidence>
+    <processing_time>3.720090389251709</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

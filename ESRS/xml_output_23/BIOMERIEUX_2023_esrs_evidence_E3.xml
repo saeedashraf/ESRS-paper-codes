@@ -1,0 +1,663 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="BIOMERIEUX" year="2023" endpoint="esrs_evidence" standard_code="E3">
+  <success>True</success>
+  <file_name>AG2023_RSE_RapportOTI_2022.pdf</file_name>
+  <processing_time>41.34286975860596</processing_time>
+  <standard_code>E3</standard_code>
+  <total_preliminary_evidences>82</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>bioMérieux assesses its impact on the environment (soil, water, air, noise, energy, waste, etc.). Its initiatives are part of an approach based on non-wasteful and responsible use of natural resources and primary raw materials.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>2025 objectives: Reduce water consumption by 45% compared with 2015 (ratio of water consumption to revenue)</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>2022 Results: Water: -41%* (638,219 m³) vs 2015 compared with -40% (602,745 m³) in 2021</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Optimize production (-50%) and recycling of waste (&gt;85%), raw material use and consumption of energy (-50%) and water (-45%) compared with 2019</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>The Health, Safety and Environment (HSE) department reports to the Manufacturing &amp; Supply Chain director, a member of the Company's Executive Committee. The orientations, policy, objectives and monitoring of results are supervised by the quarterly HSE Steering Committee, which is attended by the Chairman and CEO and several members of the Executive Committee (representing global quality functions for manufacturing &amp; supply chain, R&amp;D, human resources &amp; CSR, finance, purchasing, information systems, and clinical operations).</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>preliminary environmental impact analysis for new capital expenditure projects (expansion, new location, increase in production capacity, etc.). For new constructions, detailed guidelines are provided in the document entitled &quot;HSE requirements for new constructions and major renovations.&quot;</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Ecodesign involves incorporating environmental criteria from the product (or service) design stage. The aim is to reduce its impacts on the planet and increase its environmental performance throughout its life-cycle.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>These first LCAs enabled the Company to classify its actions in order of priority, in order to make its ecodesign approach as effective as possible. The following aspects now guide all the decisions relative to the environmental performance of products: [...] raw material use and consumption of energy (-50%) and water (-45%) compared with 2019</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Water is used by the Company in formulating its products. It is also used in refrigerating facilities, such as cold storage rooms, in controlled atmosphere areas and as a coolant in the manufacturing process. In this case, the Company prioritizes closed-circuit systems.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>For the water needs of its manufacturing sites, bioMérieux uses the local water supply. The Company does not directly extract water from the natural environment, except for the cooling requirements of its logistics platform located in Saint-Vulbas (France).</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>At this site, a heat exchanger makes it possible to use the temperature difference with the local groundwater. Water extracted from the groundwater is discharged after heat exchange, and has no direct contact with the cooling circuit water. Official authorization is required to use the groundwater in this way.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>The Company is not subject to any specific local restrictions on water supply on a permanent basis. As regards possible seasonal restrictions, bioMérieux strives to comply with occasional water-use restrictions issued by local authorities in the event of drought, for example, regarding watering green spaces.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>bioMérieux's initiatives to reduce water consumption at its industrial sites involve the optimization of its manufacturing processes (reviewing water requirements and replacing old equipment with more efficient equipment or less wasteful technologies).</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2022, the consumption of public water and groundwater and the amount of wastewater discharged by the Company are detailed below, according to the organizational scope covered (see Section 3.9):</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (all sources) Estimates in thousands of m³</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>638</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>603</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>664</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>658</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>666</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>586</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>593</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>640</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (all sources) in relation to revenue m³ per million euros</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>179</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>180</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>213</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>246</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>275</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>280</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>279</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>302</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Wastewater discharged Estimates in thousands of m³</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>488</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>474</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>501</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>543</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>557</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>539</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>453</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Wastewater discharged in relation to revenue m³ per million euros</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>137</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>141</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>188</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>203</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>230</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>236</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>238</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>231</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Use of groundwater* Estimates in thousands of m³</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>340</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>304</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>305</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>306</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>331</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>268</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>260</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>307</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>* 97% of this water is reinjected into the groundwater.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Use of groundwater in relation to revenue m³ per million euros</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>96</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>91</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>98</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>111</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>124</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>120</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>131</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>156</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>bioMérieux's facilities are located in industrial and urban areas and are not in natural areas where fauna and flora are protected.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>The Company has placed special emphasis on the appearance of its facilities and on the landscaping and attractive architecture of its sites for a long time. It is therefore completely natural that several sites have worked since 2015 with their subcontractors in charge of managing green spaces to improve this management for purposes of preserving the environment through, for example, avoiding the use of pesticides and fertilizers, development of no-mow areas, mulching of trees and beds, careful choice of tree species, installation of beehives and insect hotels, etc.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Moreover, bioMérieux has installed bird or bat nests, as well as insect shelters and has built low walls to accommodate small fauna and ponds to house aquatic plants and a variety of fauna. The Company also fosters the development of endemic flora.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>As part of sponsorship actions for fostering biodiversity preservation, in 2021, bioMérieux signed a three-year partnership with the French League for the Protection of Birds (Ligue de Protection des Oiseaux, LPO) for France, Birdlife for Spain and the Lega Italiana Protezione Uccelli (LIPU) for Italy.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>These associations conducted a diagnostic analysis of bioMérieux's sites to assess the biodiversity potential of the land and its specific natural features. They also provided advice on making green space management more environmentally sound and performed annual monitoring of biodiversity within bioMérieux.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>In France, the Craponne and Marcy l'Étoile sites obtained &quot;LPO refuge sites&quot; status thanks to all their achievements fostering biodiversity, as part of an action plan carried out in conjunction with the LPO. Other sites are in the process of acquiring this status.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Simultaneously bioMérieux, as part of its philanthropic actions, supports several projects led by associations specialized in the preservation of endangered species, animal welfare, and understanding and protecting biodiversity.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Protecting fauna and flora</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>Water-related indicators: total water consumption (thousand m³) The quantities of water taken from the natural environment (e.g., groundwater) and re-introduced into this environment under conditions that do not damage this environment are not included in the total water consumption</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>the performance indicator monitored is the total water consumption of the Company's entities in cubic meters in relation to the Company's sales (in m³ per € million)</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>discharge of industrial effluents (thousand m³).</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Heated water consumption collected via environmental reporting</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Total water consumption.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>Results of the environmental policy with respect to managing energy, waste and water.</text>
+      <page_number>52</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>bioMérieux assesses its impact on the environment (soil, water, air, noise, energy, waste, etc.). Its initiatives are part of an approach based on non-wasteful and responsible use of natural resources and primary raw materials.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34955158829689026</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>2025 objectives: Reduce water consumption by 45% compared with 2015 (ratio of water consumption to revenue)</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.403961181640625</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>2022 Results: Water: -41%* (638,219 m³) vs 2015 compared with -40% (602,745 m³) in 2021</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3068894147872925</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>Optimize production (-50%) and recycling of waste (&gt;85%), raw material use and consumption of energy (-50%) and water (-45%) compared with 2019</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3828313946723938</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>preliminary environmental impact analysis for new capital expenditure projects (expansion, new location, increase in production capacity, etc.). For new constructions, detailed guidelines are provided in the document entitled &quot;HSE requirements for new constructions and major renovations.&quot;</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.384813517332077</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>These first LCAs enabled the Company to classify its actions in order of priority, in order to make its ecodesign approach as effective as possible. The following aspects now guide all the decisions relative to the environmental performance of products: [...] raw material use and consumption of energy (-50%) and water (-45%) compared with 2019</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39266619086265564</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>bioMérieux's initiatives to reduce water consumption at its industrial sites involve the optimization of its manufacturing processes (reviewing water requirements and replacing old equipment with more efficient equipment or less wasteful technologies).</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3007807731628418</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>In 2022, the consumption of public water and groundwater and the amount of wastewater discharged by the Company are detailed below, according to the organizational scope covered (see Section 3.9):</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45668354630470276</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>Water consumption (all sources) Estimates in thousands of m³</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4164997935295105</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>Water consumption (all sources) in relation to revenue m³ per million euros</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40984052419662476</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>Wastewater discharged Estimates in thousands of m³</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4298015832901001</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>Wastewater discharged in relation to revenue m³ per million euros</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.394970178604126</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>Use of groundwater* Estimates in thousands of m³</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4413268566131592</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>59</evidence_index>
+      <evidence_text>Use of groundwater in relation to revenue m³ per million euros</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40761488676071167</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>72</evidence_index>
+      <evidence_text>These associations conducted a diagnostic analysis of bioMérieux's sites to assess the biodiversity potential of the land and its specific natural features. They also provided advice on making green space management more environmentally sound and performed annual monitoring of biodiversity within bioMérieux.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3001287281513214</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>76</evidence_index>
+      <evidence_text>Water-related indicators: total water consumption (thousand m³) The quantities of water taken from the natural environment (e.g., groundwater) and re-introduced into this environment under conditions that do not damage this environment are not included in the total water consumption</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3734167516231537</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>77</evidence_index>
+      <evidence_text>the performance indicator monitored is the total water consumption of the Company's entities in cubic meters in relation to the Company's sales (in m³ per € million)</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37621527910232544</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>78</evidence_index>
+      <evidence_text>discharge of industrial effluents (thousand m³).</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3031553030014038</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>79</evidence_index>
+      <evidence_text>Heated water consumption collected via environmental reporting</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4092777371406555</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>80</evidence_index>
+      <evidence_text>Total water consumption.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34166255593299866</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>81</evidence_index>
+      <evidence_text>Results of the environmental policy with respect to managing energy, waste and water.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4264298677444458</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>82</total_evidences>
+    <evidences_with_matches>21</evidences_with_matches>
+    <total_matches_found>21</total_matches_found>
+    <coverage_rate>0.25609756097560976</coverage_rate>
+    <avg_matches_per_evidence>0.25609756097560976</avg_matches_per_evidence>
+    <processing_time>11.445443391799927</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

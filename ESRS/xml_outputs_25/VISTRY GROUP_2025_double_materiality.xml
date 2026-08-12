@@ -1,0 +1,930 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="VISTRY GROUP" year="2025" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>company-policies-sustainability-2025-01-25.pdf</file_name>
+  <processing_time>52.13565444946289</processing_time>
+  <impact_materiality>
+    <success>True</success>
+    <evidences>
+      <total>16</total>
+      <processing_time>35.358985900878906</processing_time>
+      <evidence>
+        <text>We recognise that our operations and supply chain may have a negative impact on the environment, and we will minimise this.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We have systems in place that prevent pollution, enhance biodiversity, reduce waste, and promote efficient use of energy, water, and resources.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We have set emissions reduction targets covering Scopes 1, 2 and 3 that have been approved by the Science Based Targets Initiative.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>To achieve these targets we will implement a Carbon Action Plan and Net Zero Pathway.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We also recognise that the construction sector is one of the leading contributors to waste in the UK and we have a responsibility to use natural resources and materials as efficiently as possible.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We have set targets for waste reduction and diversion from landfill targets.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We will place people and communities at the heart of our decision-making process and build sustainable communities that last and flourish.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>To ensure that everyone's needs remain central, we follow the Vistry &quot;Building Communities&quot; approach, from master-planning and design, through to building and aftercare, working closely with communities and stakeholders throughout the development journey.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>To achieve this, we will carry out placemaking focused engagement with local communities and local councils and develop an approach to post occupancy evaluation to ensure a cycle of continual learning</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>To safeguard nature, we will work towards ensuring biodiversity action plans are in place on all projects and maintain relationships with Conservation organisations.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Our biggest source of greenhouse gas emissions is from the energy used in the homes we build.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We have developed our road map to deliver net zero carbon homes, benefitting from our experience of constructing homes with net zero carbon regulated emissions.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We will also increase the use of off-site timber frame construction to reduce embodied carbon emissions.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We annually review our material issues to ensure our strategy is focussed on sustainability issues most important to our customers, stakeholders and wider business..</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>This guides our ongoing strategy and communication and we will update on our progress annually.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We monitor our environmental performance through data collection and benchmark participation.</text>
+        <page_number>2</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>We recognise that our operations and supply chain may have a negative impact on the environment, and we will minimise this.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4167918562889099</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38533008098602295</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3837406635284424</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>We have systems in place that prevent pollution, enhance biodiversity, reduce waste, and promote efficient use of energy, water, and resources.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4250194728374481</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4157639741897583</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3992269039154053</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>We have set emissions reduction targets covering Scopes 1, 2 and 3 that have been approved by the Science Based Targets Initiative.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34905511140823364</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3448209762573242</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3271501660346985</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>To achieve these targets we will implement a Carbon Action Plan and Net Zero Pathway.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35599347949028015</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3430028557777405</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33463025093078613</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>We also recognise that the construction sector is one of the leading contributors to waste in the UK and we have a responsibility to use natural resources and materials as efficiently as possible.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42889779806137085</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3406659662723541</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33951106667518616</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>We have set targets for waste reduction and diversion from landfill targets.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.365788072347641</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33369502425193787</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3264428377151489</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>We will place people and communities at the heart of our decision-making process and build sustainable communities that last and flourish.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32244250178337097</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32188504934310913</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31293362379074097</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>To achieve this, we will carry out placemaking focused engagement with local communities and local councils and develop an approach to post occupancy evaluation to ensure a cycle of continual learning</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4181331992149353</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4025895297527313</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3995163142681122</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>To safeguard nature, we will work towards ensuring biodiversity action plans are in place on all projects and maintain relationships with Conservation organisations.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4964464008808136</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3848513662815094</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36552563309669495</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>We annually review our material issues to ensure our strategy is focussed on sustainability issues most important to our customers, stakeholders and wider business..</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.506542444229126</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5035165548324585</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5027865767478943</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>This guides our ongoing strategy and communication and we will update on our progress annually.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3768446445465088</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3327237367630005</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3074530363082886</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>We monitor our environmental performance through data collection and benchmark participation.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4116220474243164</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4018453359603882</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3990238308906555</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>16</total_evidences>
+      <evidences_with_matches>12</evidences_with_matches>
+      <total_matches_found>36</total_matches_found>
+      <coverage_rate>0.75</coverage_rate>
+      <avg_matches_per_evidence>2.25</avg_matches_per_evidence>
+      <processing_time>2.371396064758301</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>34</total>
+      <processing_time>41.72626233100891</processing_time>
+      <evidence>
+        <text>We recognise that our operations and supply chain may have a negative impact on the environment, and we will minimise this.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We have systems in place that prevent pollution, enhance biodiversity, reduce waste, and promote efficient use of energy, water, and resources.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We have set emissions reduction targets covering Scopes 1, 2 and 3 that have been approved by the Science Based Targets Initiative.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>To achieve these targets we will implement a Carbon Action Plan and Net Zero Pathway.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We also recognise that the construction sector is one of the leading contributors to waste in the UK and we have a responsibility to use natural resources and materials as efficiently as possible.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We have set targets for waste reduction and diversion from landfill targets.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We will place people and communities at the heart of our decision-making process and build sustainable communities that last and flourish.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>To ensure that everyone's needs remain central, we follow the Vistry &quot;Building Communities&quot; approach, from master-planning and design, through to building and aftercare, working closely with communities and stakeholders throughout the development journey.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>To safeguard nature, we will work towards ensuring biodiversity action plans are in place on all projects and maintain relationships with Conservation organisations.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Our biggest source of greenhouse gas emissions is from the energy used in the homes we build.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We have developed our road map to deliver net zero carbon homes, benefitting from our experience of constructing homes with net zero carbon regulated emissions.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We will also increase the use of off-site timber frame construction to reduce embodied carbon emissions.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We annually review our material issues to ensure our strategy is focussed on sustainability issues most important to our customers, stakeholders and wider business..</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>This guides our ongoing strategy and communication and we will update on our progress annually.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We monitor our environmental performance through data collection and benchmark participation.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>GREG FITZGERALD Chief Executive Officer (CEO) Vistry Group PLC</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>integrity Caring Quality</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Speak up helpline 0800 069 8071 vistrygroup.ethicspoint.com</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>VISTRY GROUP PLC SUSTAINABILITY POLICY Updated January 2025</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>It is important that you read this policy in full to understand the rules and practices</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Vistry Group</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>COMPANY POLICY STATEMENT SUSTAINABILITY 2025</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>CLIMATE AND RESOURCES</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>REPORTING AND COMMUNICATION</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>BUILDING COMMUNITIES</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>DS12733/01.2025</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Sieg</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>up speak</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>0800 069 8071</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>vistrygroup.ethicspoint.com</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Chief Executive Officer (CEO)</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Vistry Group PLC</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Speak up helpline</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>GREG FITZGERALD</text>
+        <page_number>2</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>We recognise that our operations and supply chain may have a negative impact on the environment, and we will minimise this.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3717782199382782</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36389094591140747</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36389094591140747</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>We have systems in place that prevent pollution, enhance biodiversity, reduce waste, and promote efficient use of energy, water, and resources.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31958889961242676</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>We also recognise that the construction sector is one of the leading contributors to waste in the UK and we have a responsibility to use natural resources and materials as efficiently as possible.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33951106667518616</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>We will place people and communities at the heart of our decision-making process and build sustainable communities that last and flourish.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3214726448059082</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3214726448059082</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3214726448059082</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>To safeguard nature, we will work towards ensuring biodiversity action plans are in place on all projects and maintain relationships with Conservation organisations.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33194828033447266</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>We annually review our material issues to ensure our strategy is focussed on sustainability issues most important to our customers, stakeholders and wider business..</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5035278797149658</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.49490606784820557</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.49490606784820557</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>This guides our ongoing strategy and communication and we will update on our progress annually.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35636311769485474</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35636311769485474</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35636311769485474</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>We monitor our environmental performance through data collection and benchmark participation.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3684156835079193</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30114203691482544</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30114203691482544</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>VISTRY GROUP PLC SUSTAINABILITY POLICY Updated January 2025</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3201241195201874</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3130137324333191</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3130137324333191</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>COMPANY POLICY STATEMENT SUSTAINABILITY 2025</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3435207009315491</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3401179015636444</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3401179015636444</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>CLIMATE AND RESOURCES</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34952104091644287</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34952104091644287</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34952104091644287</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>REPORTING AND COMMUNICATION</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32777732610702515</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>34</total_evidences>
+      <evidences_with_matches>12</evidences_with_matches>
+      <total_matches_found>28</total_matches_found>
+      <coverage_rate>0.35294117647058826</coverage_rate>
+      <avg_matches_per_evidence>0.8235294117647058</avg_matches_per_evidence>
+      <processing_time>5.1739702224731445</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

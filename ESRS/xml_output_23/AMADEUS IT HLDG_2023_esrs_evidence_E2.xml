@@ -1,0 +1,987 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="AMADEUS IT HLDG" year="2023" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>amadeus-global-report-2023.pdf</file_name>
+  <processing_time>89.05230808258057</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>118</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>As we continue to make travel work better with our customers and partners worldwide, we also remain strongly committed to our environment, social and governance (ESG) goals and are embedding these in everything we do. In 2023 we revised our ambition and aim to be carbon neutral as an organization by 2025, bringing the target forward by five years from 2030.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>We also invested in CAPHENIA, a future producer of synthesis gas, the feedstock of sustainable aviation fuel (SAF), which is considered one of the key drivers of sustainable aviation. We are supporting our customers and partners in their sustainability journeys by providing them with solutions and data that enable them to measure and reduce their environmental impact.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>CO2 emissions (figures in t of CO2)</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1+2 emissions Carbon neutrality by 2025 (includes offsetting)</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1+2+3 emissions Near-term and net-zero targets validated by the Science Based Targets initiative (SBTi)</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Renewable energy 80% renewable energy over total electricity consumption by 2025</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Figures for 2022 have been restated in connection with the SBTi exercise. This included the completion of a full inventory of Scope 3 emissions, assessing all relevant Scope 3 categories.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Aviation is under special scrutiny given its current and expected growth. Air traffic accounts for approximately 2% of all human-induced CO2 emissions.11</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>Influenced by this trend, we expect an increasingly demanding legal framework to accelerate aviation emission reduction, particularly in Europe.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>In this context, the industry is determined to grow sustainably, committing to achieving net-zero carbon emissions by 205012, 13 and to working together to achieve these targets in line with the International Aviation Climate Ambition Coalition declaration.14</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>In October 2023 the EU signed the ReFuelEU Aviation initiative,15 aiming for SAF to represent 2% of aviation fuel by 2025, increasing to 6% by 2030 and 70% by 2050.16</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>Airlines are engaging in SAF-purchasing deals17, 18, 19, 20 and establishing partnerships with companies like Shell or Airbus to explore and develop the supply of SAF.21, 22 In 2022 SAF production tripled compared to 2021 and is expected to continue increasing.23</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>IATA considers that 16% of the net-zero objective will need to be achieved through new technologies and alternative fuels. Some airlines are planning to fly hydrogen-powered aircraft while others plan to introduce hydrogen as an auxiliary source of fuel by 2025 and to use it as a primary energy source for their narrow-body fleet by the mid-2030s24, 25, 26, 27, 28 or to look instead to electricity to power their planes by 2030.29, 30, 31</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>The implementation of the carbon offsetting option is becoming increasingly common. Some airlines are offering to compensate for travelers’ carbon footprint directly during the booking process while others are selling only “green fares”—which include a price component to offset carbon emissions.32</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>Intermediaries like Booking.com have integrated carbon emission data calculators for accommodation bookings in Europe,33 and CWT, Navan and Concur34 have launched sustainability dashboards for corporate travelers.</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>Beyond aviation, multimodal travel (i.e. combining different means of transportation in one single trip) has the potential to optimize transport and reduce air pollution and congestion.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>By raising awareness among the millions of travelers processed through our platforms about the emissions released as a consequence of their trips and offering solutions like carbon offsetting for those emissions that cannot be avoided.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>By developing IT solutions that improve the operational and environmental efficiency of our customers.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Amadeus has always been focused on the energy efficiency of all our operations. We continuously investigate operational efficiencies and innovative approaches to further reduce power consumed in the delivery our services. Our global Green IT program not only focuses on the continued monitoring and energy efficiency improvements of the Amadeus Data Center but also on initiatives toward more sustainable software engineering.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>For the Data Center, we received Energy-Efficient Enterprise certification from TÜV SÜD for the first time in 2010 (the certification was renewed in 2012, 2015, 2018 and 2021 and is valid until December 2024) for its power supply, IT equipment, and cooling and climate control processes, as well as its procurement, installation and de-installation procedures.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>We also extended our Amadeus Data Center certification to EN 50600, the EU standard for data centers that’s even broader in scope and more difficult to achieve.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2019 we achieved carbon neutrality at the Data Center thanks to the use of Renewable Energy Guarantees of Origin (REGOs), which we continued in 2023. This initiative has had a large positive impact on overall company emissions.</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Our ongoing investments in the Data Center have also resulted in the continued reduction of the annual Power Usage Effectiveness (PUE)4 ratio.</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023 we launched our Green IT campaign to collectively identify improvements that could further reduce the consumption of our system.</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Beyond the improvement of operational efficiency or improved revenue generation, these applications of machine learning help Amadeus and our customers become more energy-efficient and environmentally friendly.</text>
+      <page_number>94</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023 we revisited, renewed and intensified our environmental, social and governance (ESG) ambition. The new ambition is structured around four distinct sustainability commitments: • Fostering environmental sustainability</text>
+      <page_number>103</page_number>
+    </evidence>
+    <evidence>
+      <text>We rolled out Climate Fresk sessions to raise awareness on climate change for more than 3,500 employees.</text>
+      <page_number>107</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023 all our colleagues were encouraged to submit ideas to this program to solve the social and environmental challenges of our industry. This year, 11 ESG-related proposals were submitted.</text>
+      <page_number>107</page_number>
+    </evidence>
+    <evidence>
+      <text>Our colleagues in Germany raised funds for their long-term NGO partners while cleaning up the environment.</text>
+      <page_number>116</page_number>
+    </evidence>
+    <evidence>
+      <text>Many Amadeus sites participated in environmental activities ranging from tree planting to cleanups of local areas.</text>
+      <page_number>116</page_number>
+    </evidence>
+    <evidence>
+      <text>And many Amadeus colleagues in Nice got involved in different green awareness initiatives as well as joined forces with local NGOs like Treely. Through the walking challenge organized with this local NGO, they enabled tree planting in Madagascar while promoting employee well-being and supporting local communities.</text>
+      <page_number>116</page_number>
+    </evidence>
+    <evidence>
+      <text>Amadeus Lift is our corporate bottom-up innovation program that gives our people the opportunity to develop new ideas. In 2023 we implemented a new stream on environmental, social and governance (ESG) ideas, and two social impact proposals around accessible and conscious travel were selected for pre-incubation.</text>
+      <page_number>118</page_number>
+    </evidence>
+    <evidence>
+      <text>The Sustainability Platform was one of the ideas selected. This solution will empower travel sellers to transform travel into positive sustainable actions for their customers. It’ll offer information on sustainability metrics associated with a destination as well as the ability to act locally through donations to social projects promoted by NGOs.</text>
+      <page_number>118</page_number>
+    </evidence>
+    <evidence>
+      <text>in 2023 we acquired a minority stake in CAPHENIA, a future producer of synthesis gas—the feedstock of sustainable aviation fuel (SAF).</text>
+      <page_number>119</page_number>
+    </evidence>
+    <evidence>
+      <text>Travel4Impact participants from the two previous editions who became permanent members of the network benefited from sessions on topics such as thriving in an ever-changing world; the democratization of artificial intelligence and machine learning; kinetic thinking, and the roadmap to net zero.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>At Amadeus, we're involved in the travel experience of millions of passengers daily. We’re an important technology provider in the travel and tourism industry and we acknowledge our responsibility to contribute to its sustainability. Our environmental strategy is based on three pillars: 1. Responsibility: addressing the environmental efficiency of our operations 2. Commitment: supporting our customers with our sustainability value proposition 3. Collaboration: with industry stakeholders in joint sustainability initiatives</text>
+      <page_number>123</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2022 we committed to developing near-term and net-zero science-based targets1 to reduce greenhouse gas emissions in line with the objectives of the Paris Agreement. We expect to obtain validation of our SBTi targets during 2024. In the meantime, we anticipated the objective of reaching carbon neutrality2 by 2025 instead of our original target of 2030.</text>
+      <page_number>123</page_number>
+    </evidence>
+    <evidence>
+      <text>We’ve been monitoring the environmental impact of Amadeus’ operations since 2009 through our Environmental Management System (EMS). The main sources of impact from our operations are our data processing activity and the use of our office buildings across the world.</text>
+      <page_number>123</page_number>
+    </evidence>
+    <evidence>
+      <text>Amadeus’ Environmental Management System (EMS) is the tool we use to measure, report and continuously improve the environmental performance of our operations, as well as identify best practices. Its scope and accuracy has been regularly enhanced to be in line with the evolution of the company and with external reporting guidelines.</text>
+      <page_number>124</page_number>
+    </evidence>
+    <evidence>
+      <text>1. Energy use: The most important component of our energy use is electricity. We measure electricity consumption at our Data Center and at our office buildings separately.</text>
+      <page_number>124</page_number>
+    </evidence>
+    <evidence>
+      <text>2. CO2 emissions: We follow the Greenhouse Gas Protocol (GHGP)3 standards to report CO2 emissions. In 2022 we committed to setting near- and net zero science-based targets to reduce greenhouse gas emissions. As part of this exercise, we expanded the reporting of our Scope 3 emissions to fully cover all relevant categories listed in the GHGP. We sent our SBTi near-term and net-zero targets in January 2024 for validation.</text>
+      <page_number>124</page_number>
+    </evidence>
+    <evidence>
+      <text>4. Water use: The use of water at Amadeus is divided into three categories: general use at office buildings, irrigation of green spaces and cooling of IT equipment.</text>
+      <page_number>124</page_number>
+    </evidence>
+    <evidence>
+      <text>5. Waste generation: We generate waste at our premises from kitchens and general office use. The recycling and waste management companies providing services to Amadeus are the main sources of information for reporting waste.</text>
+      <page_number>124</page_number>
+    </evidence>
+    <evidence>
+      <text>Geographical scope of the EMS: Amadeus has more than 100 offices across the world. Some of these workplaces are small, and it becomes inefficient to measure and report the impact of all of them in a direct manner. We’ve thus adopted a pragmatic approach whereby we report direct measurements in 14 of our largest sites (which represent more than 68% of the total Amadeus workforce worldwide) and then make an estimation of the impact of the remaining sites, based on the average consumption factors of the 14 sites. This methodology was implemented in 2018, broadening the scope of our reporting to 100% of our impact, and has been externally validated.</text>
+      <page_number>124</page_number>
+    </evidence>
+    <evidence>
+      <text>The energy use at our Data Center is the single most important element of Amadeus’ environmental impact, representing more than half of Amadeus’ total energy use worldwide. Our strategy to minimize the environmental impact of our data processing and software development includes the following principal elements: • Energy efficiency. We use industry-specific certifications like EN 50600,4 which was renewed in 2023 and is valid until 2026, and metrics like the Power Usage Effectiveness (PUE).5 Over the last six years the PUE of our Data Center has declined from 1.34 in 2018 to 1.30 in 2023.</text>
+      <page_number>125</page_number>
+    </evidence>
+    <evidence>
+      <text>Since 2010, the Amadeus Data Center has maintained its Energy-Efficient certification from TÜV SÜD for its power supply, cooling and climate control processes, and IT equipment, as well as its procurement, installation and de-installation procedures, following a thorough analysis of our infrastructure. The certification has been subsequently renewed every three years and the current one is valid until the end of 2024.</text>
+      <page_number>125</page_number>
+    </evidence>
+    <evidence>
+      <text>Migration to the cloud, which is expected to improve the environmental performance of Amadeus’ operations in various ways, including improved efficiency using advanced data center infrastructure designs, the more efficient management of peak loads and the reduction of wasted computing resources through an improved alignment of demand and server capacity. Overall, the environmental impact per transaction processed is reduced.</text>
+      <page_number>125</page_number>
+    </evidence>
+    <evidence>
+      <text>Sustainable software engineering initiatives, which includes continuous improvement in the use of energy and hardware through a systematic process of engaging with our developers, measuring performance, identifying areas for improvement and driving change.</text>
+      <page_number>125</page_number>
+    </evidence>
+    <evidence>
+      <text>Use of market-based mechanisms to reduce greenhouse gas emissions that we couldn’t eliminate with the initiatives above. This includes the use of carbon offsetting and Guarantees of Origin7 of renewable energy. These mechanisms have helped us comply with our company-wide carbon-neutral growth policy set in 2016. Moreover, thanks to the use of Guarantees of Origin, the Amadeus Data Center has been a carbon-neutral facility since 2019.</text>
+      <page_number>125</page_number>
+    </evidence>
+    <evidence>
+      <text>The five material aspects of the EMS (energy, CO2 emissions, paper, water and waste) are evaluated in absolute and relative terms, taking into account (1) number of employees, (2) number of travel transactions processed (to measure Data Center energy efficiency) and (3) revenue generated. These indicators have been monitored since 2009, allowing us to use historical data records to analyze trends and define targets.</text>
+      <page_number>126</page_number>
+    </evidence>
+    <evidence>
+      <text>Since the Amadeus EMS was created in 2009, we've maintained a continuous improvement policy for the five elements of the EMS that's proven successful. For example, the electricity use per employee has evolved from 4,786 kWh/FTE in 2009 to 2,121 kWh/FTE in 2023.</text>
+      <page_number>126</page_number>
+    </evidence>
+    <evidence>
+      <text>In early January 2024, we sent our near-term and net-zero plans to SBTi. In parallel, we've been keeping up with our 2025 carbon neutrality target (Scope 1 and 2 emissions), which we plan to achieve through the continuous improvement of the efficiency of our operations, and—for those emissions we cannot avoid—with the use of Certified Emissions Reduction (CER) credits from UN Clean Development Mechanism projects, or with credits from the new and equivalent mechanism developed as per Article 6.4 of the Paris Agreement.</text>
+      <page_number>126</page_number>
+    </evidence>
+    <evidence>
+      <text>In connection with our SBTi commitment, in 2023 we completed our full inventory of emissions including all relevant Scope 3 categories.</text>
+      <page_number>126</page_number>
+    </evidence>
+    <evidence>
+      <text>CO2 emissions (t) Gross Offset Gross Offset Gross Net Scope 1. Direct emissions from fossil fuels 1,493 374 1,427 764 &lt;1,493 &lt;663</text>
+      <page_number>126</page_number>
+    </evidence>
+    <evidence>
+      <text>CO2 emissions (t) Gross Offset Gross Offset Gross Net Scope 2 (market based). Indirect emissions from purchased electricity.** 11,378 2,697 13,339 7,138 &lt;11,378 &lt;6,201</text>
+      <page_number>126</page_number>
+    </evidence>
+    <evidence>
+      <text>CO2 emissions (t) Gross Offset Gross Offset Gross Net Scopes 1&amp;2 per employee (kg) 759 181 793 424 &lt;759</text>
+      <page_number>126</page_number>
+    </evidence>
+    <evidence>
+      <text>CO2 emissions (t) Gross Offset Gross Offset Gross Net Scope 3. Indirect emissions from other sources 228,829 8,389 235,447 9,589</text>
+      <page_number>126</page_number>
+    </evidence>
+    <evidence>
+      <text>During 2023 our gross Scope 1 emissions decreased by 4% and Scope 2 increased by 17% due partly to the higher presence of our workforce at our premises. This overall increase in the gross Scope 1 and 2 emissions has been mitigated by the purchase of: • 7,902 Certified Emissions Reductions (CERs) from UN Clean Development Mechanism8 (CDM) projects to meet our progressive path to reach carbon neutrality (Scopes 1 and 2) by 2025.</text>
+      <page_number>127</page_number>
+    </evidence>
+    <evidence>
+      <text>Guarantees of Origin of renewable energy to avoid the release of 22,800 tons of CO2 emissions at our Data Center.</text>
+      <page_number>127</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, regarding Scope 3, we purchased 9,589 CERs to offset our business travel emissions.</text>
+      <page_number>127</page_number>
+    </evidence>
+    <evidence>
+      <text>Amadeus’ environmental performance in 2023 was marked by three principal elements. First, as last year, the progressive migration to the cloud is—and will be even more in the future—a fundamental component in making our operations more energy efficient in the coming years.</text>
+      <page_number>127</page_number>
+    </evidence>
+    <evidence>
+      <text>Second, some principal metrics of our business grew significantly (revenue by 21%, workforce by 10% or billed transactions by 23%). Despite this significant growth, we’ve been able to reduce the overall electricity consumption by 2% to 103.4 GWh. This was due to the efficiency of our data processing activities and the continuous and intensified implementation of efficiency measures in the use of energy and resources.</text>
+      <page_number>127</page_number>
+    </evidence>
+    <evidence>
+      <text>Third, we’re scaling up our overall environmental, social and governance (ESG) ambitions, and many of our premises are intensifying eco-efficiency measures related to a variety of subjects, including commuting, teleworking, waste management and water use. Importantly, our Green IT initiative and the engaging response from our community of engineers has been very encouraging.</text>
+      <page_number>127</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy use in office buildings (MWh) 41,623 39,527 &lt;41,623 -5.0%</text>
+      <page_number>127</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy use in our Data Center (MWh) 63,977 63,895 &lt;63,977 -0.1%</text>
+      <page_number>127</page_number>
+    </evidence>
+    <evidence>
+      <text>Total energy use per revenue (MWh/€ million revenue) 23.5 19.0 - -19.2%</text>
+      <page_number>127</page_number>
+    </evidence>
+    <evidence>
+      <text>Measures implemented at our Erding site to reduce gas consumption include the upgrade of the solar system for water heating, and the renewal of the gas burners and control system for heating, resulting in savings of 20% in gas use compared to 2021.</text>
+      <page_number>128</page_number>
+    </evidence>
+    <evidence>
+      <text>Using Guarantees of Origin of renewable energy in our Data Center in Germany, saving 22,800 tons of CO2 in 2023.</text>
+      <page_number>128</page_number>
+    </evidence>
+    <evidence>
+      <text>Using shared transport facilities at our largest sites like Bengaluru, with an estimated reduction of 600+ tons of CO2 annually. Our offices in Nice provide a shuttle service between the main sites to reduce our CO2 footprint and traffic congestion.</text>
+      <page_number>128</page_number>
+    </evidence>
+    <evidence>
+      <text>Improving thermal insulation, renovating energy recovery air handling units and installing heat pumps on the roof in Nice. Estimated reduction of 530+ MWh per year.</text>
+      <page_number>128</page_number>
+    </evidence>
+    <evidence>
+      <text>Facilitating commuting in non-fossil fuel transport modes in London, implementing bike storage for staff and installing electric bike charging points.</text>
+      <page_number>128</page_number>
+    </evidence>
+    <evidence>
+      <text>Launching initiatives to reduce the impact of business travel, including offsetting 100% of emissions from flights using Certified Emission Reductions (CERs) from the Clean Development Mechanism (CDM); purchasing of limited amounts of sustainable aviation fuel (SAF) in partnership with airline programs; and encouraging frugality, e.g. by sharing transfers among employees.</text>
+      <page_number>128</page_number>
+    </evidence>
+    <evidence>
+      <text>Water use: • Implementing motion sensor taps, water flow regulators and aerators in bathrooms to optimize consumption. • Using drip irrigation systems and plants with low water consumption. • Using water-efficient dishwashers in kitchens. • Implementing leak detection units to reduce water loss. • Using advanced condenser systems to avoid water waste in the cooling system due to condensation. • Harvesting rainwater from the rooftop for various uses in our buildings in sites like Sydney. • Installing waterless urinals in our London offices, with an estimated annual water saving of over 2,100 m3. • Renovating water pumps, improving energy efficiency with estimated savings of 1,000 m3 of water and 70 MWh at our Nice site.</text>
+      <page_number>128</page_number>
+    </evidence>
+    <evidence>
+      <text>The continuous improvement policy that we set more than 10 years ago has led over the years to remarkable results. For example, we’ve reduced by more than 50% the energy used per employee and by more than 80% the total annual paper used.</text>
+      <page_number>130</page_number>
+    </evidence>
+    <evidence>
+      <text>Regarding climate change, in 2016 we implemented a carbon-neutral growth policy that we’ve maintained since then, thanks to a large extent to the implementation of energy efficiency measures at our Data Center and to the use of Guarantees of Origin of renewable energy.</text>
+      <page_number>130</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2022 we committed to anticipating the date for reaching carbon neutrality from the original target of 2030 to 2025. This objective includes Scope 1 and 2 emissions, and the plans to achieve this objective are principally based on the use of renewable energy, the progressive migration to the cloud and the use of carbon offsetting as the last alternative, in case the objective can’t be met with the other initiatives.</text>
+      <page_number>130</page_number>
+    </evidence>
+    <evidence>
+      <text>At the beginning of 2024 we submitted our full inventory of emissions and near-term and net-zero targets to the SBTi for validation. We expect to obtain validation during the year, and this will be the new basis for our emission reduction ambitions.</text>
+      <page_number>130</page_number>
+    </evidence>
+    <evidence>
+      <text>Amadeus’ climate targets Carbon-neutral operations by 2025* Committed to setting science-based near-term and net-zero targets</text>
+      <page_number>130</page_number>
+    </evidence>
+    <evidence>
+      <text>Our largest site in the world, located in Nice (France) embarked, on a long-term project to reduce its overall energy consumption and increase the use of renewable energy.</text>
+      <page_number>131</page_number>
+    </evidence>
+    <evidence>
+      <text>After the thorough assessment carried out, during 2023 many of the initiatives identified have started, including: HVAC equipment replacement for increased efficiency in one of the major buildings, double-glazing window installation, roof insulation improvement in buildings where significant heat lost was identified through thermal imaging, repainting roofs with reflective paint to reduce air conditioning needs or drilling for geostorage after the thermal response test carried out.</text>
+      <page_number>131</page_number>
+    </evidence>
+    <evidence>
+      <text>The Green IT initiative, launched in 2022, has grown significantly in 2023. This program aims at making green software principles a cornerstone of our engineering practices in order to optimize the energy and carbon efficiency or our software and IT operations.</text>
+      <page_number>132</page_number>
+    </evidence>
+    <evidence>
+      <text>Proof of concept of the Amadeus Software Carbon Footprint Engine. Once deployed across our systems, this engine based on the Software Carbon Intensity specification from the Green Software Foundation2 will enable us to capture the carbon efficiency of our software applications based on real-time telemetry and datasets about the energy consumption and carbon intensity of the electricity grid. Coupled with code analysis solutions, which we're currently exploring, it allows the production of optimization action plans and targets.</text>
+      <page_number>132</page_number>
+    </evidence>
+    <evidence>
+      <text>Optimization of datarooms at our premises in Nice: fine-tuning of technical parameters on Physical Servers Host leading, to an average decrease of their power consumption by 15% and optimization of the physical space, resulting in an estimated reduction of 100 MWh per year.</text>
+      <page_number>132</page_number>
+    </evidence>
+    <evidence>
+      <text>Developing technology solutions that help our customers become more sustainable is both a fundamental part of our sustainability strategy and a motivation to make our contribution to a more sustainable travel industry.</text>
+      <page_number>133</page_number>
+    </evidence>
+    <evidence>
+      <text>In June we announced a venture investment in Caphenia, a future producer of synthesis gas, the feedstock of sustainable aviation fuel (SAF). The German-based company has developed an innovative approach to produce SAF in a more affordable and scalable way. The decision is part of a wider Amadeus commitment to support the industry on its journey toward sustainable travel. The investment will give us enhanced visibility into the challenges of the SAF sector, allowing the company to further explore the role it can play in this key element of the industry’s journey to net zero by 2050.</text>
+      <page_number>133</page_number>
+    </evidence>
+    <evidence>
+      <text>1. Inspiration: Using advanced algorithms that estimate demand and analyze the risk of disruptions, Amadeus Sky Suite helps airlines make fundamental decisions related to airline networks, flight frequencies and equipment, reducing the use of resources (fuel, aircraft, airport infrastructure, etc.) per passenger flown. In addition, information on estimated CO₂ emissions per passenger flight is included in some of Amadeus’ distribution platforms. The source of information for the estimations of emissions is the International Civil Aviation Organization (ICAO)’s carbon calculator, and we’re looking to expand to cover other sources like Travalyst and means of transportation.</text>
+      <page_number>133</page_number>
+    </evidence>
+    <evidence>
+      <text>3. Pre-trip: Amadeus Airport Sequence Manager permits improved planning of aircraft movements at airports’ runways and provides a sophisticated aircraft slot assignment, helping airports and airlines reduce their environmental impact by minimizing the amount of time aircraft spend taxiing on the runway. If such solutions were to be implemented at the major airports of the European Civil Aviation Conference, the European Union estimates savings of over €120 million in fuel costs and a reduction of more than 250,000 tons of CO₂ emissions.</text>
+      <page_number>133</page_number>
+    </evidence>
+    <evidence>
+      <text>4. On-trip: Amadeus Altéa Departure Control – Flight Management helps airlines accurately estimate the fuel needed for a specific flight, using sophisticated algorithms and historic data. The precise estimation of the aircraft’s weight before the fuel is loaded (zero-fuel weight) permits significant savings in fuel burn, emissions and economic costs. In this respect, a study carried out by Amadeus in conjunction with its customer Finnair analyzed more than 40,000 flights and concluded that a mid-sized carrier can save a minimum of 100 tons of fuel and more than 315 tons of CO₂ emissions per year.</text>
+      <page_number>134</page_number>
+    </evidence>
+    <evidence>
+      <text>5. Post-trip: There’s increased demand from corporations for solutions that help measure travel-related emissions. Some of Amadeus’ solutions, like our corporate booking tool Cytric, make it possible to obtain post-trip CO2 emissions reports aggregated by various criteria like geography, department or time.</text>
+      <page_number>134</page_number>
+    </evidence>
+    <evidence>
+      <text>At its core, the solution from Volantio enables airlines to carry more passengers without flying more aircraft. A higher load factor means each aircraft is better utilized so the airline maximizes the number of passengers transported for the fuel it burns.</text>
+      <page_number>135</page_number>
+    </evidence>
+    <evidence>
+      <text>By smoothing demand across an airline’s flights, Volantio reduces empty seats, optimizing the average net carbon emission for each passenger flown.</text>
+      <page_number>135</page_number>
+    </evidence>
+    <evidence>
+      <text>In order to raise awareness of aviation carbon emissions, and to support the use of a common methodology to estimate carbon emissions per passenger and encourage mitigation actions, Amadeus and ICAO have a long-term agreement in place whereby Amadeus uses ICAO’s carbon calculator on our distribution platforms, providing travelers with information about greenhouse gas emissions released during their trips.</text>
+      <page_number>136</page_number>
+    </evidence>
+    <evidence>
+      <text>Our agreement with ICAO has also encouraged the development of local initiatives to support the use of their carbon calculator and the offsetting of travel-related emissions. This includes the development of mid- and back-office solutions that include post-trip carbon reporting as well as facilitate access to carbon offsetting schemes.</text>
+      <page_number>136</page_number>
+    </evidence>
+    <evidence>
+      <text>In October 2022 Amadeus joined the Travalyst Coalition. A not-for-profit made up of some of the biggest travel and technology companies globally, Travalystʼs mission is to change travel, for good. Together, we're delivering uniform, industry-wide sustainability frameworks across multiple platforms that are consistent, credible and easy to understand for both travel providers and consumers, ultimately enabling everyone to make more sustainable choices.</text>
+      <page_number>136</page_number>
+    </evidence>
+    <evidence>
+      <text>Amadeus obtained a score of B in CDP Climate Change in 2023. CDP (formerly the Carbon Disclosure Project) scores companies and cities based on their journey through disclosure and toward environmental leadership.</text>
+      <page_number>138</page_number>
+    </evidence>
+    <evidence>
+      <text>The Financial Times, in its issue of April 20, 2023, included Amadeus in its list of Europeʼs Climate Leaders 2023.</text>
+      <page_number>138</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Policy</text>
+      <page_number>153</page_number>
+    </evidence>
+    <evidence>
+      <text>As a result, Amadeus has defined a roadmap that adequately addresses the identified improvement aspects and, in this way, will align our due diligence system on human rights and the environment with the requirements of the aforementioned proposal for a Directive and with some of the current best practices in this area. This project is a demonstration of our commitment to ensuring that the identified potential impacts on human rights and the environment are adequately prioritized, addressed and managed.</text>
+      <page_number>153</page_number>
+    </evidence>
+    <evidence>
+      <text>Climate change has become one of the most pressing global risks. Climate-related risk and its mitigation is on our radar, and it will require intensified action in our three pillar strategy.</text>
+      <page_number>155</page_number>
+    </evidence>
+    <evidence>
+      <text>To mitigate them, Amadeus solutions help raise environmental awareness and reduce emissions, by including the display of CO2 emissions in our booking platforms or by helping airlines improve their environmental performance.</text>
+      <page_number>155</page_number>
+    </evidence>
+    <evidence>
+      <text>Our approach to industry engagement</text>
+      <page_number>170</page_number>
+    </evidence>
+    <evidence>
+      <text>This policy has the potential to ensure effective access to relevant data and can include different modes of transport (aviation, railway and others) to promote competition, choice and greener travel options.</text>
+      <page_number>170</page_number>
+    </evidence>
+    <evidence>
+      <text>Additionally, EUTT worked on the EU Digital Agenda and key regulations like the implementation of the Digital Markets Act and the Digital Services Act, as well as the forthcoming Data Act and Green Claims Directive, to ensure that the specific characteristics of the travel industry are considered when designing new regulations.</text>
+      <page_number>173</page_number>
+    </evidence>
+    <evidence>
+      <text>Amadeus’ double materiality matrix</text>
+      <page_number>178</page_number>
+    </evidence>
+    <evidence>
+      <text>Additionally, current regulation and key sustainability ratings require that we report specific issues even if they’re non-material. Therefore, this report includes indicators on use of water and materials (paper consumption), waste generation, circular economy, social and environmental assessment of suppliers, human rights and occupational health, safety and well-being.</text>
+      <page_number>179</page_number>
+    </evidence>
+    <evidence>
+      <text>The travel industry has a significant environmental impact, such as contributing to carbon emissions or overcrowded destinations. We need to address these impacts by helping travel providers and travelers make more sustainable and conscious choices when traveling, thus contributing to SDGs 7, 11 and 13.</text>
+      <page_number>179</page_number>
+    </evidence>
+    <evidence>
+      <text>We favor vendors that are committed to environmental and social responsibility practices, such as having an environmental policy in place, demonstrating compliance with environmental regulations and prioritizing goods aligned with circular economy principles.</text>
+      <page_number>183</page_number>
+    </evidence>
+    <evidence>
+      <text>In relation to climate change, we ask our vendors to provide their sustainability strategy or to comply with the requirements of Amadeus’ Environmental Policy. We believe that the systematic implementation of this approach helps to increasingly raise awareness in the industry about the importance of reducing greenhouse gas emissions overall, and it also helps us identify potential risks and areas for improvement.</text>
+      <page_number>183</page_number>
+    </evidence>
+    <evidence>
+      <text>As part of Amadeus’ new vendor-creation process, a mandatory questionnaire is to be completed by all the new vendors (with a yearly spend over €10,000). The questionnaire includes issues related to human rights, non-discrimination and environmental policies. They must also either confirm adherence to our CEBC or Environmental Policy or confirm that they have similar policies. If the vendor response is inadequate, they may not move forward in the process and Amadeus declines to work with them.</text>
+      <page_number>184</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023 Amadeus didn’t identify any significant environmental or social impact in the supply chain.</text>
+      <page_number>184</page_number>
+    </evidence>
+    <evidence>
+      <text>The GHG Protocol Corporate Accounting and Reporting Standard, being the most widely used international accounting tool, establishes guidance and requirements for the development of a greenhouse gas emissions inventory in organizations. This standard, applied by Amadeus, considers direct greenhouse gas emissions (Scope 1) as emissions from sources owned or controlled by the company. On the other hand, indirect greenhouse gas emissions (Scope 2 and 3) are those emissions resulting from the company's activities, but which occur at sources owned or controlled by a third party. Scope 2 refers to the use of electricity and Scope 3 to the emissions released by a company’s providers in the activities related to the delivery of their services.</text>
+      <page_number>189</page_number>
+    </evidence>
+    <evidence>
+      <text>Electricity consumption Amadeus sites (GJ)* 158,377 149,844 142,297</text>
+      <page_number>192</page_number>
+    </evidence>
+    <evidence>
+      <text>Electricity consumption Amadeus Data Center (GJ) 221,446 230,317 230,020</text>
+      <page_number>192</page_number>
+    </evidence>
+    <evidence>
+      <text>Natural gas (GJ)*** 33,760 24,993 23,749</text>
+      <page_number>192</page_number>
+    </evidence>
+    <evidence>
+      <text>Diesel oil (GJ)*** 2,769 2,745 4,047</text>
+      <page_number>192</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption (m3) 130,707 149,269 158,953 149,269</text>
+      <page_number>193</page_number>
+    </evidence>
+    <evidence>
+      <text>Natural gas (m3) 878,897 650,644 618,264 650,644</text>
+      <page_number>193</page_number>
+    </evidence>
+    <evidence>
+      <text>Diesel oil (L) 71,707 71,102 104,826 71,102</text>
+      <page_number>193</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>We also invested in CAPHENIA, a future producer of synthesis gas, the feedstock of sustainable aviation fuel (SAF), which is considered one of the key drivers of sustainable aviation. We are supporting our customers and partners in their sustainability journeys by providing them with solutions and data that enable them to measure and reduce their environmental impact.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3020661473274231</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>Scope 1+2 emissions Carbon neutrality by 2025 (includes offsetting)</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35431182384490967</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Scope 1+2+3 emissions Near-term and net-zero targets validated by the Science Based Targets initiative (SBTi)</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36933544278144836</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>Figures for 2022 have been restated in connection with the SBTi exercise. This included the completion of a full inventory of Scope 3 emissions, assessing all relevant Scope 3 categories.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37560877203941345</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>In this context, the industry is determined to grow sustainably, committing to achieving net-zero carbon emissions by 205012, 13 and to working together to achieve these targets in line with the International Aviation Climate Ambition Coalition declaration.14</evidence_text>
+      <page_number>20</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3006554841995239</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>In 2023 we revisited, renewed and intensified our environmental, social and governance (ESG) ambition. The new ambition is structured around four distinct sustainability commitments: • Fostering environmental sustainability</evidence_text>
+      <page_number>103</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3510315716266632</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>In 2023 all our colleagues were encouraged to submit ideas to this program to solve the social and environmental challenges of our industry. This year, 11 ESG-related proposals were submitted.</evidence_text>
+      <page_number>107</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3010641038417816</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>We’ve been monitoring the environmental impact of Amadeus’ operations since 2009 through our Environmental Management System (EMS). The main sources of impact from our operations are our data processing activity and the use of our office buildings across the world.</evidence_text>
+      <page_number>123</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3620433211326599</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Amadeus’ Environmental Management System (EMS) is the tool we use to measure, report and continuously improve the environmental performance of our operations, as well as identify best practices. Its scope and accuracy has been regularly enhanced to be in line with the evolution of the company and with external reporting guidelines.</evidence_text>
+      <page_number>124</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3185068964958191</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>2. CO2 emissions: We follow the Greenhouse Gas Protocol (GHGP)3 standards to report CO2 emissions. In 2022 we committed to setting near- and net zero science-based targets to reduce greenhouse gas emissions. As part of this exercise, we expanded the reporting of our Scope 3 emissions to fully cover all relevant categories listed in the GHGP. We sent our SBTi near-term and net-zero targets in January 2024 for validation.</evidence_text>
+      <page_number>124</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30171719193458557</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>The five material aspects of the EMS (energy, CO2 emissions, paper, water and waste) are evaluated in absolute and relative terms, taking into account (1) number of employees, (2) number of travel transactions processed (to measure Data Center energy efficiency) and (3) revenue generated. These indicators have been monitored since 2009, allowing us to use historical data records to analyze trends and define targets.</evidence_text>
+      <page_number>126</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4454381465911865</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>In early January 2024, we sent our near-term and net-zero plans to SBTi. In parallel, we've been keeping up with our 2025 carbon neutrality target (Scope 1 and 2 emissions), which we plan to achieve through the continuous improvement of the efficiency of our operations, and—for those emissions we cannot avoid—with the use of Certified Emissions Reduction (CER) credits from UN Clean Development Mechanism projects, or with credits from the new and equivalent mechanism developed as per Article 6.4 of the Paris Agreement.</evidence_text>
+      <page_number>126</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33194565773010254</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>In connection with our SBTi commitment, in 2023 we completed our full inventory of emissions including all relevant Scope 3 categories.</evidence_text>
+      <page_number>126</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.336711585521698</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>CO2 emissions (t) Gross Offset Gross Offset Gross Net Scope 1. Direct emissions from fossil fuels 1,493 374 1,427 764 &lt;1,493 &lt;663</evidence_text>
+      <page_number>126</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33397790789604187</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>CO2 emissions (t) Gross Offset Gross Offset Gross Net Scope 2 (market based). Indirect emissions from purchased electricity.** 11,378 2,697 13,339 7,138 &lt;11,378 &lt;6,201</evidence_text>
+      <page_number>126</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31157568097114563</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>55</evidence_index>
+      <evidence_text>CO2 emissions (t) Gross Offset Gross Offset Gross Net Scopes 1&amp;2 per employee (kg) 759 181 793 424 &lt;759</evidence_text>
+      <page_number>126</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30268338322639465</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>CO2 emissions (t) Gross Offset Gross Offset Gross Net Scope 3. Indirect emissions from other sources 228,829 8,389 235,447 9,589</evidence_text>
+      <page_number>126</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3375476896762848</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>During 2023 our gross Scope 1 emissions decreased by 4% and Scope 2 increased by 17% due partly to the higher presence of our workforce at our premises. This overall increase in the gross Scope 1 and 2 emissions has been mitigated by the purchase of: • 7,902 Certified Emissions Reductions (CERs) from UN Clean Development Mechanism8 (CDM) projects to meet our progressive path to reach carbon neutrality (Scopes 1 and 2) by 2025.</evidence_text>
+      <page_number>127</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.319783091545105</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>62</evidence_index>
+      <evidence_text>Third, we’re scaling up our overall environmental, social and governance (ESG) ambitions, and many of our premises are intensifying eco-efficiency measures related to a variety of subjects, including commuting, teleworking, waste management and water use. Importantly, our Green IT initiative and the engaging response from our community of engineers has been very encouraging.</evidence_text>
+      <page_number>127</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35005325078964233</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>71</evidence_index>
+      <evidence_text>Launching initiatives to reduce the impact of business travel, including offsetting 100% of emissions from flights using Certified Emission Reductions (CERs) from the Clean Development Mechanism (CDM); purchasing of limited amounts of sustainable aviation fuel (SAF) in partnership with airline programs; and encouraging frugality, e.g. by sharing transfers among employees.</evidence_text>
+      <page_number>128</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3230481743812561</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>76</evidence_index>
+      <evidence_text>At the beginning of 2024 we submitted our full inventory of emissions and near-term and net-zero targets to the SBTi for validation. We expect to obtain validation during the year, and this will be the new basis for our emission reduction ambitions.</evidence_text>
+      <page_number>130</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3052796423435211</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>81</evidence_index>
+      <evidence_text>Proof of concept of the Amadeus Software Carbon Footprint Engine. Once deployed across our systems, this engine based on the Software Carbon Intensity specification from the Green Software Foundation2 will enable us to capture the carbon efficiency of our software applications based on real-time telemetry and datasets about the energy consumption and carbon intensity of the electricity grid. Coupled with code analysis solutions, which we're currently exploring, it allows the production of optimization action plans and targets.</evidence_text>
+      <page_number>132</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31344074010849</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>96</evidence_index>
+      <evidence_text>Environmental Policy</evidence_text>
+      <page_number>153</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.414880633354187</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>97</evidence_index>
+      <evidence_text>As a result, Amadeus has defined a roadmap that adequately addresses the identified improvement aspects and, in this way, will align our due diligence system on human rights and the environment with the requirements of the aforementioned proposal for a Directive and with some of the current best practices in this area. This project is a demonstration of our commitment to ensuring that the identified potential impacts on human rights and the environment are adequately prioritized, addressed and managed.</evidence_text>
+      <page_number>153</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3591635227203369</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>98</evidence_index>
+      <evidence_text>Climate change has become one of the most pressing global risks. Climate-related risk and its mitigation is on our radar, and it will require intensified action in our three pillar strategy.</evidence_text>
+      <page_number>155</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3535462021827698</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>99</evidence_index>
+      <evidence_text>To mitigate them, Amadeus solutions help raise environmental awareness and reduce emissions, by including the display of CO2 emissions in our booking platforms or by helping airlines improve their environmental performance.</evidence_text>
+      <page_number>155</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.333423376083374</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>103</evidence_index>
+      <evidence_text>Amadeus’ double materiality matrix</evidence_text>
+      <page_number>178</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3626924157142639</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>104</evidence_index>
+      <evidence_text>Additionally, current regulation and key sustainability ratings require that we report specific issues even if they’re non-material. Therefore, this report includes indicators on use of water and materials (paper consumption), waste generation, circular economy, social and environmental assessment of suppliers, human rights and occupational health, safety and well-being.</evidence_text>
+      <page_number>179</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5151511430740356</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>105</evidence_index>
+      <evidence_text>The travel industry has a significant environmental impact, such as contributing to carbon emissions or overcrowded destinations. We need to address these impacts by helping travel providers and travelers make more sustainable and conscious choices when traveling, thus contributing to SDGs 7, 11 and 13.</evidence_text>
+      <page_number>179</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3142004609107971</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>106</evidence_index>
+      <evidence_text>We favor vendors that are committed to environmental and social responsibility practices, such as having an environmental policy in place, demonstrating compliance with environmental regulations and prioritizing goods aligned with circular economy principles.</evidence_text>
+      <page_number>183</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3190588653087616</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>107</evidence_index>
+      <evidence_text>In relation to climate change, we ask our vendors to provide their sustainability strategy or to comply with the requirements of Amadeus’ Environmental Policy. We believe that the systematic implementation of this approach helps to increasingly raise awareness in the industry about the importance of reducing greenhouse gas emissions overall, and it also helps us identify potential risks and areas for improvement.</evidence_text>
+      <page_number>183</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3178825378417969</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>109</evidence_index>
+      <evidence_text>In 2023 Amadeus didn’t identify any significant environmental or social impact in the supply chain.</evidence_text>
+      <page_number>184</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35326844453811646</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>110</evidence_index>
+      <evidence_text>The GHG Protocol Corporate Accounting and Reporting Standard, being the most widely used international accounting tool, establishes guidance and requirements for the development of a greenhouse gas emissions inventory in organizations. This standard, applied by Amadeus, considers direct greenhouse gas emissions (Scope 1) as emissions from sources owned or controlled by the company. On the other hand, indirect greenhouse gas emissions (Scope 2 and 3) are those emissions resulting from the company's activities, but which occur at sources owned or controlled by a third party. Scope 2 refers to the use of electricity and Scope 3 to the emissions released by a company’s providers in the activities related to the delivery of their services.</evidence_text>
+      <page_number>189</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3342236876487732</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>118</total_evidences>
+    <evidences_with_matches>33</evidences_with_matches>
+    <total_matches_found>33</total_matches_found>
+    <coverage_rate>0.2796610169491525</coverage_rate>
+    <avg_matches_per_evidence>0.2796610169491525</avg_matches_per_evidence>
+    <processing_time>15.339105606079102</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

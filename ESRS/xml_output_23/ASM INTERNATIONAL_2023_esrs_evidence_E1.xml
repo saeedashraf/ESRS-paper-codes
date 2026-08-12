@@ -1,0 +1,1937 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ASM INTERNATIONAL" year="2023" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>2023-esg-supplement-1.pdf</file_name>
+  <processing_time>60.21020793914795</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>55</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Our 2023 Annual Report aligns with the TCFD recommendations, reflecting our commitment to transparent reporting on climate-related financial information.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>This supplement of the Annual Report provides a more detailed account to the TCFD guidelines, underscoring our dedication to high standards of environmental governance and transparency.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 and 2 concern the absolute Scope 1 and 2 GHG emissions in tonnes CO₂e.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Market-based GHG Scope 1 and 2 emissions are calculated by accounting for the global qualified EAC purchases against purchased electricity.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Location-based GHG Scope 1 and 2 emissions are calculated by converting the input data (utility and consumption) to tonnes CO₂e using local grid-emission factors.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 and 2 (market-based) GHG emissions per revenue (emissions intensity) Scope 1 and 2 (market-based) GHG emissions in tonnes CO₂e per million EUR revenue.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 and 2 (market-based) GHG emissions per R&amp;D spend (emissions intensity) Scope 1 and 2 (market-based) GHG emissions in tonnes CO₂e per million € gross R&amp;D spend.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Relevant GHG protocol Scope 3 categories that indicate indirect emissions from peripheral activities. GHG Scope 3 emissions are calculated by converting the relevant activity data (for example spend, distance) to tonnes CO₂e using emission factors.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text># Scope 3 Category Calculation method 1 Purchased goods and services Spend-based and Average methods 2 Capital goods Spend-based 3 Fuel &amp; energy related Fuel-based 4 Upstream Transportation &amp; Distribution Fuel-based and Distance-based methods 5 Waste Waste type specific method 6 Business travel Fuel-based method and Distance-based method 7 Commuting / WFH Distance-based method 8 Leased facilities (upstream leased assets) N/A 9 Downstream Transportation &amp; Distribution Fuel-based and Distance-based methods 10 Processing of sold products N/A 11 Use of sold products Process-based method 12 End-of-life treatment of sold products Waste type specific method 13 Downstream leased assets N/A 14 Franchises N/A 15 Investments Investment-specific method</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3.11 use of sold products emissions are determined through the process-based method, which uses quantity-based data to evaluate the emissions associated with the use of our machines, such as the MWh of energy use over the machine's lifetime.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>All the parameters used in our Scope 3.11 calculations are re-validated annually, to reflect the latest insights. The Scope 3 emissions data are always based on best currently available. As we plan to strengthen our model further with additional independently validated data, the figures presented in the Annual Report may be restated in the future.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>The 2021 and 2022 figures of the following KPIs were restated: 1) Energy 2) Scope 1+2 GHG emissions 3) Water 4) Waste. The scope of these KPIs changed from previously five manufacturing and R&amp;D hubs to encompass all operations, including (sales) offices, as well as acquisitions (including their historic data).</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Through 'Impact Materiality', ASM's impact on people and the environment was considered, while 'Financial Materiality' explored how ASM's business is financially affected by ESG issues.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Impacts, risks, and opportunities were identified for each topic, and validated and scored during workshops with internal experts as part of the prioritization process. Both the impact materiality and financial materiality lens were applied in this validation process, as well as an analysis of the related time-horizons.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Under impact materiality, the environmental and/or social effect of ASM's contribution to the topics was evaluated, considering the scale, scope, irremediability and likelihood of the impacts. Under financial materiality, the financial effect of risks and opportunities related to the topics was evaluated, considering magnitude and likelihood of the risks and opportunities.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>ASM's value chain was considered in the analysis of the impacts, risks and opportunities.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>To ensure alignment with the Enterprise Risk Management approach, ASM's head of risk management participated in the materiality assessment. Examples of this alignment are the overlap between most material topics and the Top 20 risks, as well as the application of the Enterprise Risk Management scales in determining financial materiality. For more information, including a more detailed analysis of climate risk and our ability to attract talent, see section '13.2 Risk management' in the main body of the Annual Report.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Topic: Climate change adaptation (disclosed in section 11.1) Definition: The process of adjustment to actual and expected climate change and its impacts. Risks and opportunities: Extreme weather events (for example floods, storms, heatwaves) could impact ASM's operations through physical damage to utilities and ASM's facilities.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Topic: Climate change (mitigation) (disclosed in section 11.1) Definition: Measures to reduce the contribution to climate change. Climate change relates to changing weather patterns that become more extreme or volatile, driven by increased GHG emissions and rising global average temperatures. Impacts: ASM could contribute to climate change (resulting in harm to the environment and the living environment of people) by emitting greenhouse gas emissions through its operations and its value chain. Risks and opportunities: ASM could fail to meet its net zero targets in time if ASM continues to use non-renewable energy. This in turn could potentially lead to 1) ASM becoming a lagger in the climate transition. 2) ASM technology and IP becoming less preferred as alternatives with lower impact are available. 3) Noncompliance to future environmental laws and regulations that mandate decarbonization</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Metric: Scope 1,2 and 3 GHG emissions.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Targets: Net zero-emissions across all scopes by 2035</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 and 2 GHG emissions: -50.4% by 2032, and -90% by 2035</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 GHG emissions: -58.2% per EUR of value added (gross profit) by 2032, -97% by 2035**1</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>ASM could negatively contribute to climate change through GHG emissions in its own operations, which is referred to as Scope 1 and 2 emissions. Emissions in its value chain could also occur, which is referred to as Scope 3 emissions. The latter category occurs, for example, at suppliers that provide inputs for ASM's products as well as at customers, who emit GHG emissions by using our products.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>The United States Environmental Protection Agency (EPA) has developed a metric to calculate the societal cost of carbon (SC-CO2). The SC-CO2 metric is the yearly monetary value of the net harm to society that occurs through the emission of tonnes of CO2 emissions into the atmosphere. The SC-CO2 considers the value of both negative and positive future climate change impacts. This comprises changes in net agricultural productivity, human health effects, property damage from increased flood risk, changes in the frequency and severity of natural disasters, disruption of energy systems, risk of conflict, environmental migration, and the value of ecosystem services. For 2023, the SC-CO2 was set at $204 per tonne CO2 (EPA, November 2023).</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Allowing for emissions neutralization of remaining emissions above the long-term targets to achieve net zero through high-confidence carbon-removal mechanisms.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>ASM emits CO₂e emissions as part of its own operations. CO₂e emissions refers to CO2 equivalent emissions which considers the global warming potential of other relevant greenhouse gases as well. To calculate the externalities of these CO₂e emissions, ASM applied the SC-CO2 metric to its total scope 1 and 2 market based CO₂e emissions, leading to a societal cost of € 1,611,000 EUR² in 2023.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>This is our third disclosure aligning with the Task Force on Climate-related Financial Disclosures (TCFD), reflecting progress made across the company in 2023. This summary includes how ASM improved its risk and opportunity assessment related to climate change in 2023. It is structured across the four TCFD recommendations: governance, strategy, risk management, metrics, and targets.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>The Management Board (MB) has final responsibility and approval of our sustainability/ESG and environmental strategy, including climate-related matters and disclosures. The Chief Financial Officer (CFO) is the current Management Board (MB) member responsible for climate-related issues.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Board-level committees with climate-related responsibilities include the Audit Committee, which is responsible for overseeing public sustainability disclosures. The Audit Committee charter oversees the company's sustainability reporting and manages how ESG commitments impact the company's financial statements.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>The MB and SB utilize governance mechanisms to consider climate-related issues within strategic business decisions on an ongoing basis. This includes a review of the annual financial budget and approval of spending aligned with our 2035 net-zero goal. They also oversee the setting of corporate targets, as well as monitoring progress against goals and targets.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, ASM performed an update to its initial assessment of climate-related risks and opportunities in alignment with TCFD recommendations from 2022. ASM worked with a dedicated climate consultancy to update its extensive list of climate-related risks and opportunities with additional topics that could impact our business, operations, and value chain.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>This included a review of physical risks in new geographies that had not been previously considered, including strategic operations and critical supplier locations, and a review of existing physical risks due to the availability of new climate data. Furthermore, ASM reviewed new transition risks and opportunities relating to ASM's Net Zero by 2035 target.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Among the list of additional risks and opportunities reviewed, a shortlist was selected for qualitative climate scenario analysis based on their potential impact on the business and high-level expert review of the potential change in climate indicators, as well as the availability of relevant climate data.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>ASM used the following key concepts for the scenario analysis in alignment with the TCFD. Physical risks are linked to the impact of acute risks (for example, the increased severity of hurricanes/ droughts) and chronic risks (longer-term shifts in climate patterns, for example a sustained increase in temperatures). Transition risks and opportunities linked to the impact of a transition to a low-carbon economy (for example, carbon-pricing schemes and future policy requirements on the energy efficiency of buildings). An analysis of transition risks (policy and legal, technology, market, and reputation) and opportunities (resource efficiency, energy source, products/services, and resilience) as defined by the TCFD was performed for this report.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Two climate scenarios were considered in this analysis: one for physical risks aligned to 4°C or higher warming reflecting the 'high-impact scenario', and one for transition risks and opportunities aligned to below 2°C warming, reflecting the 'rapid-transition' scenario. Three different time-horizons were evaluated for climate-related risks and opportunities: short-term (1-5 years up to 2025), medium-term (5-15 years up to 2030), and long-term (15-30 years up to 2050).</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>The first analysis in 2022 of physical risks considered ASM's operations and value chain focused on the following geographies, covering ASM's largest operational sites: United States (Phoenix, Arizona), the Netherlands, Belgium, Finland, Singapore, Korea, Japan, and Taiwan.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, the updated qualitative climate-scenario analysis of physical risks assessed the following new geographies from ASM's operations and value chain, including major supplier locations for the following climate hazards: Italy: Heat waves, extreme temperatures, heavy precipitation, flooding, and water scarcity/drought; Malaysia: Heat waves, extreme temperatures, heavy precipitation, and flooding; United States (Central region): Water scarcity/drought; United States (Great Lakes region): Water scarcity/drought; and United States (Northeast region): Heat waves, extreme temperatures, water scarcity/drought, and windstorms/tropical cyclones.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, the following existing geographies were reassessed due to the availability of updated climate hazard data for windstorms/tropical cyclones: Japan, Republic of Korea, and Taiwan.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Early planning and actions by ASM to mitigate the above climate risks include the following: Heat waves/extreme temperatures: Focusing on building our green building program, incorporating designs that minimize heat island effects, maximize shading, maximize energy efficiency especially on high-performing HVAC equipment, and promote electrical system resiliency.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Heavy precipitation/flooding: Sites planned with appropriate water-management measures incorporated, for example, structures placement, water retention/detention, rain gardens and bioswales, and hydrologic modeling to ensure management and accommodation of higher-volume storm events</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Water scarcity/drought: Site use of recycle/reclaim waters generated either onsite or offsite, reducing the need for freshwater withdrawals. Building water efficiency into site designs as part of green building program, facilities management, and energy efficiency measures.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Windstorms/tropical cyclones: Robust site design for structures and equipment as part of green buildings program. Business continuity/contingency planning in coordination with local emergency planning groups and value chain partners.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>The scenario analysis for transition risks assessed the potential impact of increased stakeholder scrutiny of progress in meeting decarbonization goals. In addition to transition opportunities related to the potential of renewable-energy sourcing and the potential for increased revenue from low-carbon products and services.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>The findings of the in-depth assessment in different scenarios, both for physical and transition risks and opportunities, are being integrated into the business strategy via our Climate Transition Plan, allowing for mitigation and/or adaptation actions that increase business resilience.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2022, ASM defined a formal annual process to identify, assess, prioritize, and integrate climate-related risks and opportunities (R&amp;Os) into ASM's enterprise risk management processes called the Climate Adaptation and Risk Opportunity Assessment (CAROA) process.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>The CAROA process consists of four main steps: 1. Identification and monitoring: The purpose is to review previously identified climate-related R&amp;Os in the Climate Risk and Opportunity long list based on internal and external triggers. This includes identifying whether new climate-related R&amp;Os need to be added to the long list and assessed further, and/ or determining whether existing climate-related R&amp;O topics need to be assessed further.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>2. Assessment: This step involves conducting climate scenario analyses to understand which climate-related risks and opportunities could be material to the business; prioritize climate-related risks and opportunities for further in-depth climate scenario analysis and business-impact assessment to quantify their potential impact for ASM's business strategy and financial planning.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>3. Prioritization: Based on the previous step, the climate-related risks and opportunities identified as having the highest potential impact - in terms of substantive financial or strategic impact on ASM business based on materiality threshold – will be added to ASM's risk universe as part of the annual risk-management process led by the corporate risk-management team.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>4. Action planning and execution: This step is planning and taking appropriate actions to mitigate/manage material risks and opportunities. In addition, to reviewing business processes and controls to ensure that activities are performed and acknowledged.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, ASM's emissions-reduction targets were validated by the Science-Based Targets Initiative (SBTi) in alignment with the Paris Agreement, which includes our near- and long-term net-zero science-based emissions reduction targets. These targets are outlined in section 11.1 of the Annual Report.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, ASM developed its first climate-transition plan, which outlines its progress against decarbonization targets to date, and its key strategies for transforming its business to meet our Net Zero by 2035 target and build resilience to climate-related risks and opportunities.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>Sustainability-related issues including climate change are integrated into our remuneration targets through our Short-Term Incentive (STI) Plan. This STI program provides variable target bonuses based on employee-grade level and level of responsibility. Annual KPIs are set for our six corporate priorities, including 'Accelerate sustainability'. As part of the STI plan, the Management Board has sustainability related KPIs that are updated annually. Notably, for 2023, we have specifically incorporated a science-based target pathway (in line with our 2035 SBTi validated net-zero goal) as one of the performance targets within the STI program.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>ASM's progress toward our targets - calculated through annual GHG footprint, and measures year-over-year emissions changes against our SBTi-approved emission-reduction pathways - is covered in section 11.1 of the Annual Report.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>We aim to continue to assess and identify any climate risks and opportunities in the future and continuously update our climate-related disclosures in line with the evolution of both our business and climate science. Our aim is to incorporate the findings from our scenario analyses, if or as applicable, into our long-term strategy, enterprise risk-management processes, and risk- mitigation planning. We strive to improve and refine our CAROA process as we did in 2023, seeking to gain a complete picture of all climate-related risks in our operations and value chain, and integrating those findings into our climate transition plan and overall company risk management process and strategy.</text>
+      <page_number>17</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Our 2023 Annual Report aligns with the TCFD recommendations, reflecting our commitment to transparent reporting on climate-related financial information.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4886552691459656</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.48844048380851746</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4755357801914215</similarity_score>
+          <label>E1-42</label>
+          <name>Explanation of how climate scenarios used are compatible with critical climate-related assumptions made in financial statements</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>This supplement of the Annual Report provides a more detailed account to the TCFD guidelines, underscoring our dedication to high standards of environmental governance and transparency.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4455203413963318</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.44546645879745483</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.444024920463562</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Scope 1 and 2 concern the absolute Scope 1 and 2 GHG emissions in tonnes CO₂e.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6881110668182373</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6799228191375732</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6750953197479248</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>Market-based GHG Scope 1 and 2 emissions are calculated by accounting for the global qualified EAC purchases against purchased electricity.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.698143720626831</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6964311599731445</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6035339832305908</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Location-based GHG Scope 1 and 2 emissions are calculated by converting the input data (utility and consumption) to tonnes CO₂e using local grid-emission factors.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7020186185836792</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6057486534118652</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5902771353721619</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Scope 1 and 2 (market-based) GHG emissions per revenue (emissions intensity) Scope 1 and 2 (market-based) GHG emissions in tonnes CO₂e per million EUR revenue.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7201520204544067</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6298531293869019</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6232556104660034</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>Scope 1 and 2 (market-based) GHG emissions per R&amp;D spend (emissions intensity) Scope 1 and 2 (market-based) GHG emissions in tonnes CO₂e per million € gross R&amp;D spend.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6410008668899536</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5856969952583313</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5799417495727539</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>Relevant GHG protocol Scope 3 categories that indicate indirect emissions from peripheral activities. GHG Scope 3 emissions are calculated by converting the relevant activity data (for example spend, distance) to tonnes CO₂e using emission factors.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6356689929962158</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.595924973487854</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5936815738677979</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text># Scope 3 Category Calculation method 1 Purchased goods and services Spend-based and Average methods 2 Capital goods Spend-based 3 Fuel &amp; energy related Fuel-based 4 Upstream Transportation &amp; Distribution Fuel-based and Distance-based methods 5 Waste Waste type specific method 6 Business travel Fuel-based method and Distance-based method 7 Commuting / WFH Distance-based method 8 Leased facilities (upstream leased assets) N/A 9 Downstream Transportation &amp; Distribution Fuel-based and Distance-based methods 10 Processing of sold products N/A 11 Use of sold products Process-based method 12 End-of-life treatment of sold products Waste type specific method 13 Downstream leased assets N/A 14 Franchises N/A 15 Investments Investment-specific method</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5004366040229797</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4860946536064148</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.47962188720703125</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>Scope 3.11 use of sold products emissions are determined through the process-based method, which uses quantity-based data to evaluate the emissions associated with the use of our machines, such as the MWh of energy use over the machine's lifetime.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5729594230651855</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5454675555229187</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5151415467262268</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>All the parameters used in our Scope 3.11 calculations are re-validated annually, to reflect the latest insights. The Scope 3 emissions data are always based on best currently available. As we plan to strengthen our model further with additional independently validated data, the figures presented in the Annual Report may be restated in the future.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5394312143325806</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5100287199020386</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.46760067343711853</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>The 2021 and 2022 figures of the following KPIs were restated: 1) Energy 2) Scope 1+2 GHG emissions 3) Water 4) Waste. The scope of these KPIs changed from previously five manufacturing and R&amp;D hubs to encompass all operations, including (sales) offices, as well as acquisitions (including their historic data).</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5176291465759277</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.49164876341819763</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4823393225669861</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>Through 'Impact Materiality', ASM's impact on people and the environment was considered, while 'Financial Materiality' explored how ASM's business is financially affected by ESG issues.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4705170691013336</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.44152557849884033</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.42277607321739197</similarity_score>
+          <label>E1-38</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified transition events has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>Impacts, risks, and opportunities were identified for each topic, and validated and scored during workshops with internal experts as part of the prioritization process. Both the impact materiality and financial materiality lens were applied in this validation process, as well as an analysis of the related time-horizons.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5041122436523438</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5000092387199402</similarity_score>
+          <label>E1-38</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified transition events has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4822746515274048</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>Under impact materiality, the environmental and/or social effect of ASM's contribution to the topics was evaluated, considering the scale, scope, irremediability and likelihood of the impacts. Under financial materiality, the financial effect of risks and opportunities related to the topics was evaluated, considering magnitude and likelihood of the risks and opportunities.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5382198691368103</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.500661313533783</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4844556450843811</similarity_score>
+          <label>E1-38</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified transition events has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>ASM's value chain was considered in the analysis of the impacts, risks and opportunities.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47043535113334656</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4477706849575043</similarity_score>
+          <label>E1-38</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified transition events has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.44766199588775635</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>To ensure alignment with the Enterprise Risk Management approach, ASM's head of risk management participated in the materiality assessment. Examples of this alignment are the overlap between most material topics and the Top 20 risks, as well as the application of the Enterprise Risk Management scales in determining financial materiality. For more information, including a more detailed analysis of climate risk and our ability to attract talent, see section '13.2 Risk management' in the main body of the Annual Report.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5625221133232117</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5193613767623901</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5049881935119629</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>Topic: Climate change adaptation (disclosed in section 11.1) Definition: The process of adjustment to actual and expected climate change and its impacts. Risks and opportunities: Extreme weather events (for example floods, storms, heatwaves) could impact ASM's operations through physical damage to utilities and ASM's facilities.</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6031144857406616</similarity_score>
+          <label>E1-26</label>
+          <name>Description of ability to adjust or adapt strategy and business model to climate change</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5819833278656006</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5793976783752441</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Topic: Climate change (mitigation) (disclosed in section 11.1) Definition: Measures to reduce the contribution to climate change. Climate change relates to changing weather patterns that become more extreme or volatile, driven by increased GHG emissions and rising global average temperatures. Impacts: ASM could contribute to climate change (resulting in harm to the environment and the living environment of people) by emitting greenhouse gas emissions through its operations and its value chain. Risks and opportunities: ASM could fail to meet its net zero targets in time if ASM continues to use non-renewable energy. This in turn could potentially lead to 1) ASM becoming a lagger in the climate transition. 2) ASM technology and IP becoming less preferred as alternatives with lower impact are available. 3) Noncompliance to future environmental laws and regulations that mandate decarbonization</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5843316316604614</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5585305690765381</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5455728769302368</similarity_score>
+          <label>E1-27</label>
+          <name>Description of process in relation to impacts on climate change</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Metric: Scope 1,2 and 3 GHG emissions.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6830681562423706</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6645158529281616</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6641815900802612</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>Targets: Net zero-emissions across all scopes by 2035</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5252480506896973</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5134103894233704</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5035524368286133</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>Scope 1 and 2 GHG emissions: -50.4% by 2032, and -90% by 2035</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.632296621799469</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6276729106903076</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6239443421363831</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>Scope 3 GHG emissions: -58.2% per EUR of value added (gross profit) by 2032, -97% by 2035**1</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6328029632568359</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5927074551582336</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5831584334373474</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>ASM could negatively contribute to climate change through GHG emissions in its own operations, which is referred to as Scope 1 and 2 emissions. Emissions in its value chain could also occur, which is referred to as Scope 3 emissions. The latter category occurs, for example, at suppliers that provide inputs for ASM's products as well as at customers, who emit GHG emissions by using our products.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5257319211959839</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5182916522026062</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5105597972869873</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>24</evidence_index>
+      <evidence_text>The United States Environmental Protection Agency (EPA) has developed a metric to calculate the societal cost of carbon (SC-CO2). The SC-CO2 metric is the yearly monetary value of the net harm to society that occurs through the emission of tonnes of CO2 emissions into the atmosphere. The SC-CO2 considers the value of both negative and positive future climate change impacts. This comprises changes in net agricultural productivity, human health effects, property damage from increased flood risk, changes in the frequency and severity of natural disasters, disruption of energy systems, risk of conflict, environmental migration, and the value of ecosystem services. For 2023, the SC-CO2 was set at $204 per tonne CO2 (EPA, November 2023).</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.46528834104537964</similarity_score>
+          <label>E1-57</label>
+          <name>Total amount of carbon credits outside value chain planned to be cancelled in future</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>ghgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4563692808151245</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.44527608156204224</similarity_score>
+          <label>E1-33</label>
+          <name>Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>Allowing for emissions neutralization of remaining emissions above the long-term targets to achieve net zero through high-confidence carbon-removal mechanisms.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5190949440002441</similarity_score>
+          <label>E1-5</label>
+          <name>Explanation of how targets are compatible with limiting of global warming to one and half degrees Celsius in line with Paris Agreement</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.501407265663147</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4970541000366211</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>26</evidence_index>
+      <evidence_text>ASM emits CO₂e emissions as part of its own operations. CO₂e emissions refers to CO2 equivalent emissions which considers the global warming potential of other relevant greenhouse gases as well. To calculate the externalities of these CO₂e emissions, ASM applied the SC-CO2 metric to its total scope 1 and 2 market based CO₂e emissions, leading to a societal cost of € 1,611,000 EUR² in 2023.</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5157323479652405</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4632610082626343</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.45353055000305176</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>This is our third disclosure aligning with the Task Force on Climate-related Financial Disclosures (TCFD), reflecting progress made across the company in 2023. This summary includes how ASM improved its risk and opportunity assessment related to climate change in 2023. It is structured across the four TCFD recommendations: governance, strategy, risk management, metrics, and targets.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5297189950942993</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5101602077484131</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.507590115070343</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>The Management Board (MB) has final responsibility and approval of our sustainability/ESG and environmental strategy, including climate-related matters and disclosures. The Chief Financial Officer (CFO) is the current Management Board (MB) member responsible for climate-related issues.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.518653392791748</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5153403282165527</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.49116379022598267</similarity_score>
+          <label>E1-3</label>
+          <name>Explanation of climate-related considerations that are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>Board-level committees with climate-related responsibilities include the Audit Committee, which is responsible for overseeing public sustainability disclosures. The Audit Committee charter oversees the company's sustainability reporting and manages how ESG commitments impact the company's financial statements.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5541829466819763</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5134124755859375</similarity_score>
+          <label>E1-3</label>
+          <name>Explanation of climate-related considerations that are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4893600344657898</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>The MB and SB utilize governance mechanisms to consider climate-related issues within strategic business decisions on an ongoing basis. This includes a review of the annual financial budget and approval of spending aligned with our 2035 net-zero goal. They also oversee the setting of corporate targets, as well as monitoring progress against goals and targets.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5509734153747559</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5110659599304199</similarity_score>
+          <label>E1-26</label>
+          <name>Description of ability to adjust or adapt strategy and business model to climate change</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5106174945831299</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>In 2023, ASM performed an update to its initial assessment of climate-related risks and opportunities in alignment with TCFD recommendations from 2022. ASM worked with a dedicated climate consultancy to update its extensive list of climate-related risks and opportunities with additional topics that could impact our business, operations, and value chain.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5611640214920044</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5483012199401855</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5479519367218018</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>This included a review of physical risks in new geographies that had not been previously considered, including strategic operations and critical supplier locations, and a review of existing physical risks due to the availability of new climate data. Furthermore, ASM reviewed new transition risks and opportunities relating to ASM's Net Zero by 2035 target.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5852252244949341</similarity_score>
+          <label>E1-28</label>
+          <name>Description of process in relation to climate-related physical risks in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5575346946716309</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5566740036010742</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>Among the list of additional risks and opportunities reviewed, a shortlist was selected for qualitative climate scenario analysis based on their potential impact on the business and high-level expert review of the potential change in climate indicators, as well as the availability of relevant climate data.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6825019121170044</similarity_score>
+          <label>E1-41</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of transition risks and opportunities over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6551209688186646</similarity_score>
+          <label>E1-34</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of physical risks over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6524046659469604</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>ASM used the following key concepts for the scenario analysis in alignment with the TCFD. Physical risks are linked to the impact of acute risks (for example, the increased severity of hurricanes/ droughts) and chronic risks (longer-term shifts in climate patterns, for example a sustained increase in temperatures). Transition risks and opportunities linked to the impact of a transition to a low-carbon economy (for example, carbon-pricing schemes and future policy requirements on the energy efficiency of buildings). An analysis of transition risks (policy and legal, technology, market, and reputation) and opportunities (resource efficiency, energy source, products/services, and resilience) as defined by the TCFD was performed for this report.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7035672664642334</similarity_score>
+          <label>E1-41</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of transition risks and opportunities over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6333682537078857</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6294600367546082</similarity_score>
+          <label>E1-39</label>
+          <name>Identification of transition events and assessment of exposure has been informed by climate-related scenario analysis</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>Two climate scenarios were considered in this analysis: one for physical risks aligned to 4°C or higher warming reflecting the 'high-impact scenario', and one for transition risks and opportunities aligned to below 2°C warming, reflecting the 'rapid-transition' scenario. Three different time-horizons were evaluated for climate-related risks and opportunities: short-term (1-5 years up to 2025), medium-term (5-15 years up to 2030), and long-term (15-30 years up to 2050).</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7729027271270752</similarity_score>
+          <label>E1-41</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of transition risks and opportunities over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.74662184715271</similarity_score>
+          <label>E1-34</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of physical risks over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6623067855834961</similarity_score>
+          <label>E1-29</label>
+          <name>Climate-related hazards have been identified over short-, medium- and long-term time horizons</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>The first analysis in 2022 of physical risks considered ASM's operations and value chain focused on the following geographies, covering ASM's largest operational sites: United States (Phoenix, Arizona), the Netherlands, Belgium, Finland, Singapore, Korea, Japan, and Taiwan.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41513383388519287</similarity_score>
+          <label>E1-28</label>
+          <name>Description of process in relation to climate-related physical risks in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3863545358181</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.382843941450119</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>In 2023, the updated qualitative climate-scenario analysis of physical risks assessed the following new geographies from ASM's operations and value chain, including major supplier locations for the following climate hazards: Italy: Heat waves, extreme temperatures, heavy precipitation, flooding, and water scarcity/drought; Malaysia: Heat waves, extreme temperatures, heavy precipitation, and flooding; United States (Central region): Water scarcity/drought; United States (Great Lakes region): Water scarcity/drought; and United States (Northeast region): Heat waves, extreme temperatures, water scarcity/drought, and windstorms/tropical cyclones.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5790248513221741</similarity_score>
+          <label>E1-33</label>
+          <name>Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5759004354476929</similarity_score>
+          <label>E1-34</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of physical risks over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5736969709396362</similarity_score>
+          <label>E1-20</label>
+          <name>Type of climate-related risk</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>In addition, the following existing geographies were reassessed due to the availability of updated climate hazard data for windstorms/tropical cyclones: Japan, Republic of Korea, and Taiwan.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4400120675563812</similarity_score>
+          <label>E1-33</label>
+          <name>Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.43879371881484985</similarity_score>
+          <label>E1-29</label>
+          <name>Climate-related hazards have been identified over short-, medium- and long-term time horizons</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4387701749801636</similarity_score>
+          <label>E1-20</label>
+          <name>Type of climate-related risk</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>Early planning and actions by ASM to mitigate the above climate risks include the following: Heat waves/extreme temperatures: Focusing on building our green building program, incorporating designs that minimize heat island effects, maximize shading, maximize energy efficiency especially on high-performing HVAC equipment, and promote electrical system resiliency.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5198345184326172</similarity_score>
+          <label>E1-33</label>
+          <name>Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5114126205444336</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.48511359095573425</similarity_score>
+          <label>E1-34</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of physical risks over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>Heavy precipitation/flooding: Sites planned with appropriate water-management measures incorporated, for example, structures placement, water retention/detention, rain gardens and bioswales, and hydrologic modeling to ensure management and accommodation of higher-volume storm events</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44764748215675354</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.39064085483551025</similarity_score>
+          <label>E1-33</label>
+          <name>Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3862396478652954</similarity_score>
+          <label>E1-29</label>
+          <name>Climate-related hazards have been identified over short-, medium- and long-term time horizons</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>Water scarcity/drought: Site use of recycle/reclaim waters generated either onsite or offsite, reducing the need for freshwater withdrawals. Building water efficiency into site designs as part of green building program, facilities management, and energy efficiency measures.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3566493093967438</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.34369996190071106</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>Windstorms/tropical cyclones: Robust site design for structures and equipment as part of green buildings program. Business continuity/contingency planning in coordination with local emergency planning groups and value chain partners.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44043993949890137</similarity_score>
+          <label>E1-26</label>
+          <name>Description of ability to adjust or adapt strategy and business model to climate change</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4304201900959015</similarity_score>
+          <label>E1-20</label>
+          <name>Type of climate-related risk</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4239506125450134</similarity_score>
+          <label>E1-28</label>
+          <name>Description of process in relation to climate-related physical risks in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>The scenario analysis for transition risks assessed the potential impact of increased stakeholder scrutiny of progress in meeting decarbonization goals. In addition to transition opportunities related to the potential of renewable-energy sourcing and the potential for increased revenue from low-carbon products and services.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7242864370346069</similarity_score>
+          <label>E1-41</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of transition risks and opportunities over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6431924700737</similarity_score>
+          <label>E1-39</label>
+          <name>Identification of transition events and assessment of exposure has been informed by climate-related scenario analysis</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6134785413742065</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>The findings of the in-depth assessment in different scenarios, both for physical and transition risks and opportunities, are being integrated into the business strategy via our Climate Transition Plan, allowing for mitigation and/or adaptation actions that increase business resilience.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.684640109539032</similarity_score>
+          <label>E1-41</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of transition risks and opportunities over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6695666313171387</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6309230327606201</similarity_score>
+          <label>E1-39</label>
+          <name>Identification of transition events and assessment of exposure has been informed by climate-related scenario analysis</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>In 2022, ASM defined a formal annual process to identify, assess, prioritize, and integrate climate-related risks and opportunities (R&amp;Os) into ASM's enterprise risk management processes called the Climate Adaptation and Risk Opportunity Assessment (CAROA) process.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5550703406333923</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5363591909408569</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.534105658531189</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>The CAROA process consists of four main steps: 1. Identification and monitoring: The purpose is to review previously identified climate-related R&amp;Os in the Climate Risk and Opportunity long list based on internal and external triggers. This includes identifying whether new climate-related R&amp;Os need to be added to the long list and assessed further, and/ or determining whether existing climate-related R&amp;O topics need to be assessed further.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5602965354919434</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5336918234825134</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5053153038024902</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>2. Assessment: This step involves conducting climate scenario analyses to understand which climate-related risks and opportunities could be material to the business; prioritize climate-related risks and opportunities for further in-depth climate scenario analysis and business-impact assessment to quantify their potential impact for ASM's business strategy and financial planning.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.669547438621521</similarity_score>
+          <label>E1-41</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of transition risks and opportunities over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6439871788024902</similarity_score>
+          <label>E1-34</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of physical risks over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.628800630569458</similarity_score>
+          <label>E1-39</label>
+          <name>Identification of transition events and assessment of exposure has been informed by climate-related scenario analysis</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>3. Prioritization: Based on the previous step, the climate-related risks and opportunities identified as having the highest potential impact - in terms of substantive financial or strategic impact on ASM business based on materiality threshold – will be added to ASM's risk universe as part of the annual risk-management process led by the corporate risk-management team.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5707221031188965</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5614928007125854</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.561313271522522</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>4. Action planning and execution: This step is planning and taking appropriate actions to mitigate/manage material risks and opportunities. In addition, to reviewing business processes and controls to ensure that activities are performed and acknowledged.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.498235821723938</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4772101938724518</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4713207483291626</similarity_score>
+          <label>E1-16</label>
+          <name>Explanation of how transition plan is embedded in and aligned with overall business strategy and financial planning</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>50</evidence_index>
+      <evidence_text>In 2023, ASM's emissions-reduction targets were validated by the Science-Based Targets Initiative (SBTi) in alignment with the Paris Agreement, which includes our near- and long-term net-zero science-based emissions reduction targets. These targets are outlined in section 11.1 of the Annual Report.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4571384787559509</similarity_score>
+          <label>E1-5</label>
+          <name>Explanation of how targets are compatible with limiting of global warming to one and half degrees Celsius in line with Paris Agreement</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.43734654784202576</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4196907877922058</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>In addition, ASM developed its first climate-transition plan, which outlines its progress against decarbonization targets to date, and its key strategies for transforming its business to meet our Net Zero by 2035 target and build resilience to climate-related risks and opportunities.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5718513131141663</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5016751289367676</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4997628331184387</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>Sustainability-related issues including climate change are integrated into our remuneration targets through our Short-Term Incentive (STI) Plan. This STI program provides variable target bonuses based on employee-grade level and level of responsibility. Annual KPIs are set for our six corporate priorities, including 'Accelerate sustainability'. As part of the STI plan, the Management Board has sustainability related KPIs that are updated annually. Notably, for 2023, we have specifically incorporated a science-based target pathway (in line with our 2035 SBTi validated net-zero goal) as one of the performance targets within the STI program.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4910447895526886</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.43552321195602417</similarity_score>
+          <label>E1-3</label>
+          <name>Explanation of climate-related considerations that are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.43517401814460754</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>ASM's progress toward our targets - calculated through annual GHG footprint, and measures year-over-year emissions changes against our SBTi-approved emission-reduction pathways - is covered in section 11.1 of the Annual Report.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.49976539611816406</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4723184406757355</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.45765310525894165</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>We aim to continue to assess and identify any climate risks and opportunities in the future and continuously update our climate-related disclosures in line with the evolution of both our business and climate science. Our aim is to incorporate the findings from our scenario analyses, if or as applicable, into our long-term strategy, enterprise risk-management processes, and risk- mitigation planning. We strive to improve and refine our CAROA process as we did in 2023, seeking to gain a complete picture of all climate-related risks in our operations and value chain, and integrating those findings into our climate transition plan and overall company risk management process and strategy.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6377947330474854</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6105456352233887</similarity_score>
+          <label>E1-41</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of transition risks and opportunities over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5740890502929688</similarity_score>
+          <label>E1-28</label>
+          <name>Description of process in relation to climate-related physical risks in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>55</total_evidences>
+    <evidences_with_matches>55</evidences_with_matches>
+    <total_matches_found>164</total_matches_found>
+    <coverage_rate>1.0</coverage_rate>
+    <avg_matches_per_evidence>2.981818181818182</avg_matches_per_evidence>
+    <processing_time>9.079272747039795</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

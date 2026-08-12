@@ -1,0 +1,1766 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="SMITH  NEPHEW" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>6956.sar.en.2024.pdf</file_name>
+  <processing_time>107.33126187324524</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>39.60558271408081</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>89</total>
+      <processing_time>93.1067042350769</processing_time>
+      <evidence>
+        <text>This report is supplemented by our website, which provides more detail on ESG policies and progress:</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We demonstrate Care by respecting our global resources and striving to protect the safety and wellbeing of our employees.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>We demonstrate Courage by supporting employee volunteering, reducing waste and greenhouse gas (GHG) emissions, and by operating responsibly and sustainably.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>We demonstrate Collaboration by working together with our partners who share our commitment to protecting the planet and contributing to our communities.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Integrated New Product Development sustainability review into new product design processes, addressing eight areas of ESG, including product energy use and carbon footprint, water use, waste, and patient-friendly design supporting social benefits</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>In our inaugural year of portfolio-wide packaging sustainability measurement, 78% of in-scope packaging systems incorporated at least one recyclable component, helping address packaging sustainability challenges in healthcare</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>A-level rating from Morgan Stanley Capital International (MSCI) in managing financially relevant ESG risks and opportunities²</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>As a manufacturing organisation, we seek to drive efficiency in all we do, which also drives environmental benefits. Waste minimisation and energy efficiency efforts this year have improved our waste diversion away from landfill, and we have further reduced our greenhouse gas emissions in support of our net zero carbon journey – all while driving business growth.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Our ESG Steering Committee expanded in 2024 to include representatives from product safety and quality and commercial functions, further embedding ESG governance across the organisation. The Executive Committee continues to drive our ESG strategy with quarterly reviews and oversight from our Board and its Committees.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Through our Strategy for Growth we are transforming to a sustainably higher growth company with innovation at our core, underpinned by improving productivity and commercial execution.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Global Operations: Building resilient manufacturing and supply chains to ensure quality and competitiveness and to support new product development.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>We work in partnership with customers, suppliers and stakeholders to meet challenges that range from packaging, logistics and net zero GHG emissions to end-of-life disposal.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>As a member of the CDP Supply Chain Programme and the Sustainable Healthcare Coalition, we engage across the value chain on topics such as climate change and water use that are key to transitioning global health systems to sustainability.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>The Board seeks to engage and understand investors' perspectives on performance, value, risk and governance. Our teams implement our ESG strategy in ways that drive our Strategy for Growth and generate value for investors.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Our ESG governance framework: The way in which we evaluate, manage and embed sustainability within our business and culture is directly linked to our Strategy for Growth through a focus on People, Planet and Products.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Oversight of our ESG strategy is one of the Matters Reserved to the Board. The Board reviews the ESG strategy, key risks and opportunities and progress on a regular basis. Three Board Committees - the Audit Committee, Compliance &amp; Culture Committee, and Remuneration Committee - are closely involved in reviewing the elements of sustainability which impact the key areas of our business they have oversight of.</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Audit Committee: Receives regular updates on sustainability and climate-related financial risks and opportunities. Assesses whether climate change has a material impact on our financial statements. Ensures the Company reports in line with the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD) framework and other applicable reporting obligations.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Compliance &amp; Culture Committee: Oversight of implementation of ESG policy and tracking of performance against objectives, KPIs and metrics. Receives regular updates on sustainability and climate-related risks and opportunities, people and culture objectives including inclusion and belonging, ethics, compliance, quality and regulatory matters.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Remuneration Committee: Review and approval of ESG metrics within Remuneration Policy and compensation plans for Executive Directors and Executive Officers. Approval of ESG percentage and measures within short-term and long-term incentive plans. In 2024, 5% of the Annual Bonus Plan and 10% of the Performance Share Plan for Executive Directors and Executive Officers was dependent on the achievement of ESG objectives.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Executive Committee: Ensures that ESG risks and opportunities are included in decision making as part of each project, initiative and the 12-Point Plan.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>ESG Steering Committee: Responsibility for setting, implementing and achieving operational objectives, KPIs and targets.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>Our ESG strategy is built on our purpose, 'Life Unlimited', and our culture of Care, Courage and Collaboration. ... Our three pillars are built on a foundation of good governance that drives long-term value and is aligned with our corporate governance structure and processes.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Achieve net zero Scope 1 and Scope 2 GHG emissions by 2040 and Scope 3 GHG emissions by 2045, beginning by achieving a 70% reduction in Scope 1 and Scope 2 GHG emissions by 2025.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>Achieve zero waste to landfill² at our manufacturing facilities in Memphis and Malaysia by 2025 and at all our manufacturing facilities by 2030.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>Support health, safety and wellbeing by maintaining an annual Total Incident Rate (TIR) of less than 0.5 and Lost Time Injury Frequency Rate (LTIFR) of less than 0.1.</text>
+        <page_number>14</page_number>
+      </evidence>
+      <evidence>
+        <text>Our philanthropic giving, product donation, and employee engagement programmes help us live our culture pillars of Care, Courage and Collaboration. We work to foster a culture of inclusion and belonging, and to be an 'employer of choice' by empowering our employees to operate safely, supporting health and wellness, and making a difference in our communities.</text>
+        <page_number>16</page_number>
+      </evidence>
+      <evidence>
+        <text>Environmental stewardship: We encourage participation in programmes that protect and provide wider access to local natural resources, promote ecosystem health and biodiversity, and support other local environmental stewardship objectives.</text>
+        <page_number>16</page_number>
+      </evidence>
+      <evidence>
+        <text>We ensure that all activities are conducted safely, and apply comprehensive risk mitigation practices to protect the health of employees, contractors, visitors, customers, and the public. Please see our Health, Safety and Environment (HSE) Policy for more details.</text>
+        <page_number>22</page_number>
+      </evidence>
+      <evidence>
+        <text>We have certification for our health and safety management systems in place (ISO 45001) at our manufacturing facilities in Costa Rica and Malaysia, and at our commercial location in Italy. More sites are working to achieve this accreditation.</text>
+        <page_number>22</page_number>
+      </evidence>
+      <evidence>
+        <text>Many of our largest manufacturing sites, including those in Costa Rica, Hull (UK), Suzhou (China), Penang (Malaysia) and Memphis (US), all successfully achieved certification, recertification or passed surveillance audits in line with the ISO 14001 environmental standard. Our commercial sites in Barcelona (Spain) and Milan (Italy) also maintain certification to ISO 14001.</text>
+        <page_number>23</page_number>
+      </evidence>
+      <evidence>
+        <text>We carry out a wide-ranging HSE internal audit programme across both manufacturing and commercial areas. These audits aim to improve safety awareness and instil a strong safety culture at each location. Safety learnings from audits or incidents are shared across Smith+Nephew.</text>
+        <page_number>23</page_number>
+      </evidence>
+      <evidence>
+        <text>We recognise the need to protect our planet. We strive to manage energy, waste and water efficiently, reduce our greenhouse gas emissions where possible, and are mindful of the impact our decisions have on the environment. Our ESG strategy extends upstream to our suppliers and downstream to our customers. We are working to deliver products and services that have less impact on the environment, and also are taking steps to better understand the extended footprints of our products.</text>
+        <page_number>24</page_number>
+      </evidence>
+      <evidence>
+        <text>ISO 50001:2018 is an international standard providing a framework for organisations to manage and reduce their energy use and costs. Benefits include better resilience to fluctuations in the cost and availability of energy, and compliance with legislation. The certified energy management system also helps improve the site's energy efficiency, reduce its environmental footprint, and set priorities for efficiency projects.</text>
+        <page_number>25</page_number>
+      </evidence>
+      <evidence>
+        <text>Our climate change strategy and objectives align with the Paris Agreement 1.5°C pathway and scientific guidelines published in the Science Based Targets Initiative (SBTi) Corporate Net Zero Standard v. 1.2 (March 2024). We review our approach as required based on stakeholder needs, changes in climate science, and evolutions in industry practice.</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Task Force on Climate-related Financial Disclosures (TCFD) reporting and Sustainability Accounting Standards Board (SASB) framework reporting for our sector of Medical Equipment and Supplies are in our 2024 Annual Report on pages 69-73 and 281-282 respectively. We provided updates to the Compliance &amp; Culture Committee and the Audit Committee on TCFD and SASB reporting in 2024.</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>Our enterprise risk management process includes a sustainability risk register and a business resilience process review across our Principal Risks. Climate change is an element of our Global Supply Chain Principal Risk. We will continue to monitor and refine our climate-related risks and use the results of our risk assessment to inform our next steps for mitigating climate change.</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3: All other emissions in the value chain, including both upstream (for example, emissions relating to raw materials) and downstream (for example, transport and distribution of products).</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, the total market-based Scope 1 and Scope 2 GHG emissions footprint was 24,662 tonnes of CO2e. This represents a reduction of 63% against our 2019 baseline, marking significant progress towards our objective of a 70% reduction by the end of 2025. This reduction was primarily a result of energy efficiency projects and increases in the sourcing, and on-site generation of renewable energy. We are on track to meet this objective, with initiatives underway for completion during 2025.</text>
+        <page_number>26</page_number>
+      </evidence>
+      <evidence>
+        <text>Since 2021, we have reduced our annual reported value chain GHG emissions through business efficiency efforts and higher-quality emissions data that better capture carbon reduction activities across the value chain. During 2024, we continued to work with our global energy partner to measure and report our 2024 Scope 3 GHG emissions using a recognised protocol.</text>
+        <page_number>28</page_number>
+      </evidence>
+      <evidence>
+        <text>Our strategy to achieve net zero Scope 3 carbon emissions by 2045 includes: Supplier engagement; Optimising upstream and downstream transportation; Reducing greenhouse gas emissions from waste; Sustainable employee and business travel practices; Lower-carbon product design.</text>
+        <page_number>28</page_number>
+      </evidence>
+      <evidence>
+        <text>Optimising our global transportation footprint: We have undertaken transport, freight and warehousing initiatives focused on ensuring improvements in service and supply. In doing so, they have simplified and optimised our global supply chain network, considerably reducing our Scope 3 carbon emissions.</text>
+        <page_number>29</page_number>
+      </evidence>
+      <evidence>
+        <text>Reducing the number of shipments. Since 2022, our efforts to improve the fill rates of parcels or vehicles by bundling orders into larger shipments, and by scheduling shipments, have enabled us to deliver 30-90% more products per delivery. The resulting ability to ship the same total volume with fewer deliveries, vehicles and packages reduces our total carbon emissions.</text>
+        <page_number>29</page_number>
+      </evidence>
+      <evidence>
+        <text>Reducing transport miles. By organising shipments from global hubs direct to customers, bypassing local warehouses and avoiding unnecessary movement of products, we have reduced total average distance travelled per delivery and associated carbon emissions.</text>
+        <page_number>29</page_number>
+      </evidence>
+      <evidence>
+        <text>Choosing lower-carbon transportation modes. Supply Chain teams reorganised processes to shift usage towards lower-polluting and more fuel-efficient modes of transport, such as rail and ocean shipping. As a result, since 2022 we have reduced our use of air freight for global shipments by over 30%, redirecting it to ocean freight. We have also reduced reliance on high-carbon expedited courier delivery by 70% in some markets, in favour of a standard parcel service that incorporates more lower-carbon transport modes such as road, sea and rail.</text>
+        <page_number>29</page_number>
+      </evidence>
+      <evidence>
+        <text>Minimising waste across our operations improves resource efficiency and reduces costs for both Smith+Nephew and our customers.</text>
+        <page_number>30</page_number>
+      </evidence>
+      <evidence>
+        <text>Our objective is to achieve zero waste to landfill at our manufacturing sites in Memphis and Malaysia by 2025, and achieve zero waste to landfill at all our manufacturing sites by 2030. We define 'zero waste to landfill' as a site landfill diversion rate of 90% or more.</text>
+        <page_number>30</page_number>
+      </evidence>
+      <evidence>
+        <text>A recent life cycle analysis of organic waste handling practices found that landfilling is the most GHG-intensive option, emitting nearly 400 kg CO₂e per tonne of organic waste, while composting raw organics resulted in the lowest GHG emissions, at -41 kg CO₂e per tonne of waste.</text>
+        <page_number>31</page_number>
+      </evidence>
+      <evidence>
+        <text>We also have risk assessments and mitigation plans for flood risks. In the UK, we have constructed a significant flood defence and mitigation project to manage regional flooding risks, including those that may be exacerbated by climate change.</text>
+        <page_number>32</page_number>
+      </evidence>
+      <evidence>
+        <text>Our people, processes, technology and supplier engagement are structured to support progress towards the objective of innovating sustainably.</text>
+        <page_number>33</page_number>
+      </evidence>
+      <evidence>
+        <text>Smith+Nephew New Product Development teams consider sustainability for our product portfolio from 'cradle to grave', using a standardised sustainability review as part of the development process.</text>
+        <page_number>34</page_number>
+      </evidence>
+      <evidence>
+        <text>Our global Quality and Regulatory Affairs function supports the full product life cycle management of Smith+Nephew's global product portfolio, from design and development through manufacturing and post-market surveillance. It establishes appropriate processes and procedures to facilitate compliance with applicable global laws and regulations, and implements supporting technologies to increase visibility of areas requiring improvement while also driving efficiency across the business.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Smith+Nephew manufacturing sites maintain appropriate establishment registrations with the FDA and maintain ISO 13485 certifications for medical device manufacturing and ISO 9001 certifications for worldwide distribution facilities, as well as CE Mark and 510(K) certifications, which are supported by in-house and precautionary product testing. As part of maintaining these certifications, we ensure that personnel are aware of the importance of their activities and the impact of their roles on quality. All employees with roles that can impact product quality are trained on current Good Manufacturing Processes when they are hired, and annually.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>We have now completed a Group-wide programme to meet the requirements of the EU Medical Device Regulation (MDR). Thanks to a significant effort across our organisation, we successfully completed all compliance activities required for the date of application (May 2021).</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>We closely monitor other changes in the regulatory landscape. This includes changes in UK Medical Device Legislation and UKCA marking. These changes allow CE-marked devices to be placed on the market in Great Britain until June 2030. Additionally, we are closely monitoring international regulatory trends that include an increased focus on cybersecurity in medical technology.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>We work with third-party vendors, distributors and agents to uphold our vision of Life Unlimited. We expect vendors who share our vision to be integral partners in our new products, current requirements and ongoing services. Our Third Party Guide to Working with Smith+Nephew explains what we expect from partners. It is aligned with the UN Universal Declaration of Human Rights, the eight fundamental International Labour Organization (ILO) Conventions (nos. 29, 87, 98, 100, 105, 111, 138 and 182), other relevant ILO Conventions, the Organisation for Economic Co-operation and Development (OECD) Guidelines for Multinational Enterprises, and the Ethical Trade Initiative (ETI) Base Code.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>We conduct risk-based due diligence and provide support to ensure vendors are aware of and comply with the standards we expect of them. We continue to review our Global Third-Party Seller Management processes in order to identify operational efficiencies and to simplify and expedite the third-party onboarding process, whilst maintaining a high level of oversight. Additionally, we have a Supplier Relationship Management team that manages supplier alignment with corporate social responsibility (CSR) and environmental standards, as well as other key risk areas. We have continued to undertake our CSR due diligence assessments for relevant suppliers using the SAP Ariba platform.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>Supplier CSR assessments: We have completed internal due diligence screening of all Tier 1 suppliers and additional desktop assessments that were required in 2024 according to our risk-based procedure.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>We have continued and expanded our on-site social audit programme for suppliers identified through risk-based analysis. The standard process is summarised in the diagram below.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>We believe that trust is the most important driver for long-term business success. When healthcare professionals' clinical decision making is improperly influenced, it impacts healthcare budgets and patient access to quality healthcare. Our industry remains an area of focus for investigation and enforcement action.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>Our compliance programme is led by our Chief Compliance Officer and supported by a global Office of Ethics and Compliance. Our Board maintains oversight of our compliance programme through our Compliance &amp; Culture Committee, and the Executive Committee maintains oversight through our Group Executive Compliance Committee. The latter comprises our Chief Executive Officer and business and corporate function heads. Accountability is also crucial, and our top leaders certify to our Chief Executive Officer every year that required policies have been implemented in their businesses.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Code of Conduct and Business Principles provides the legal and ethical framework to guide what we do every day and our Corporate Policies provide the respective principles and rules. Our Anti-Bribery Policy was updated in August 2024 and relaunched as the Anti-Bribery, Corruption and Fraud Policy. The Policy was updated to include a new section on fraud prevention and detection. Our Third Party Guide to Working with Smith+Nephew has also been updated in line with recent Code and Policy changes. Policies are supported by 'Guidance and FAQ' documents that provide more detailed instruction on specific activity types. In 2024 we issued enhanced guidance documents relating to royalties and tenders.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>Smith+Nephew has a comprehensive compliance programme that governs all interactions with HCPs. Through our Global Policy on Commercial Practices, applicable to all employees, we promote fair competition globally and seek to earn customers and gain share through developing and improving our own products and services and distinguishing these from our competitors. As part of our compliance programme, Smith+Nephew is committed to respecting all applicable laws and industry codes, including the AdvaMed Code of Ethics, and the MedTech Europe Code of Business Practice.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>We conduct a range of reviews to monitor compliance with our Code, policies and procedures, and to identify opportunities for improvement. Reviews are supported by data analytics to ensure our efforts are appropriately targeted. These reviews include Compliance Validation Assignments (CVAs) of our markets, business units, functions and higher-risk third parties, along with centralised and local monitoring, and data analytics.</text>
+        <page_number>43</page_number>
+      </evidence>
+      <evidence>
+        <text>On an annual basis we conduct a self-assessment of our compliance programme against the US Department of Justice 'Evaluation of Corporate Compliance Programs' guidance.</text>
+        <page_number>43</page_number>
+      </evidence>
+      <evidence>
+        <text>Analytical insights are embedded into the compliance programme with data used to drive a periodic risk assessment, address our highest risks, provide evidence of programme effectiveness and generate visualisations. We are continually advancing our analytical tools to systematically analyse large data sets, identifying patterns and anomalies to detect non-compliance early and ensure prompt proactive interventions.</text>
+        <page_number>43</page_number>
+      </evidence>
+      <evidence>
+        <text>We continue to develop and enhance our data privacy programme in light of evolving legislation, and track our programme improvements. Where possible, we strive to adopt a harmonised approach, adjusting where necessary to meet local privacy requirements. Our global Data Privacy team is responsible for developing and maintaining a robust operating and governance model, raising awareness of data privacy across the organisation, providing bespoke training where necessary, advising on the need for controls to protect personal information and assessing their effectiveness. In addition, the team is responsible for monitoring for new or changing data privacy laws globally and adjusting the privacy plan accordingly.</text>
+        <page_number>43</page_number>
+      </evidence>
+      <evidence>
+        <text>The implementation of a Data Privacy Programme Management solution enabling enhanced data mapping and risk identification and subsequent mitigation. The new system is already driving efficiency and effectiveness in our privacy programme and with our internal stakeholders, as well as improving our ability to demonstrate compliance with the growing privacy regulatory framework.</text>
+        <page_number>43</page_number>
+      </evidence>
+      <evidence>
+        <text>Formalising the privacy team's responsibility for products that collect personal data in the new product design process, ensuring that privacy-by-design principles are embedded at the 'ideation' phase of the product design life cycle.</text>
+        <page_number>43</page_number>
+      </evidence>
+      <evidence>
+        <text>We report our GHG emissions in three scopes. CO₂e reporting methodology, materiality and scope. Scope 1: Direct sources of emissions which mainly comprise the fuels we use on-site, such as gas, heating oil, LPG and diesel, and fugitive emissions arising mainly from the losses of refrigerant gases. We have included UK vehicle emissions from leased cars since 2020. In 2024, we continued to report owned/leased vehicle data from a total of 14 European countries with fuel data from the lease provider. We estimated that 75% of the fuel consumption reported is for business purposes, with the remainder discounted for private use; this is based on a driver survey.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3: Indirect value chain emissions that arise as a result of activities from assets or processes not owned or controlled by Smith+Nephew. These can be divided into upstream and downstream emissions and fall into 15 defined categories. In 2024, we report data from 14 available categories.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>We report our Scope 1 and Scope 2 GHG emissions from business operations under our control for the year ended 31 December 2024. We focus on the areas of largest environmental impact, including manufacturing sites, warehouses and offices. Smaller locations, representing less than 2% of our overall emissions, are excluded. In line with our established policy for the integration of acquired assets, only acquisitions completed before 2024 are included. Our GHG emissions reporting represents core business operations and facilities within our consolidated financial statements. Primary data from energy suppliers has been used wherever possible.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>Location-based emissions are calculated in line with the World Resources Institute (WRI)/World Business Council for Sustainable Development (WBCSD) GHG Protocol Corporate Accounting and Reporting Standard and have been calculated using conversion factors published by the UK Department for Energy Security &amp; Net Zero and the Department for Environment, Food &amp; Rural Affairs (Defra) for 2024. We have applied the emission factors most relevant to the source data, including Defra 2024 (for UK locations), International Energy Agency (IEA) 2022 (for overseas locations) and for the US we have used the most recent US Environmental Protection Agency (US EPA) 'Emissions and Generation Resource Integrated Database' (eGRID) for the subregions in which we operate. All other emission factors for gas, oil, steam, petrol, diesel, LPG and fugitive emissions are taken from Defra 2024.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>We apply relevant market-based emission factors, in accordance with the 'GHG Protocol Scope 2 Guidance, an amendment to the Corporate Standard'. Where market-based factors were not available, we used 'Residual Mix' data for the EU locations from RE-DISS Phase 2 (Reliable Disclosures System for Europe) and IEA data for all other countries, except for US locations where eGRID factors (including subregional) were applied.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>During 2024, we worked with our global energy partner to measure our Scope 3 GHG emissions, and in order to improve data source transparency, we applied emission factors from public databases: GHG Protocol, IEA, Defra, IPCC, ADEME, ecoinvent and US EPA EEIO (for some categories). We sunset the non-public Comprehensive Environmental Data Archive (CEDA) list of GHG emission factors used for some of our Scope 3 GHG inventory for 2021 to 2023. These methodological improvements have led to differences in our reported Scope 3 GHG emissions, sometimes significant. For the 2024 Scope 3 GHG emissions assessment, input data used were derived from financial-based sources as well as actual data. For financial-based sources, the specific and private emission factor data set provided by the US EPA EEIO, expressed in financial units (USD), has been used.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>Waste reporting: Waste from our operations is reported from all locations based on waste collection data. If data are not available, an internal assessment may be used based on the size and frequency of collections. For shared offices, waste generation is sometimes estimated from the percentage of building occupancy by our staff. The waste streams are split by waste category with a focus on the final destination of the waste: landfill, hazardous waste for incineration, waste recycled for energy recovery and recycling.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>Water reporting: We report water usage from our facilities where data are available or apply estimates for some smaller, multi-tenanted office locations based on our occupancy.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>ERM Certification and Verification Services Limited ('ERM CVS') was engaged by Smith &amp; Nephew plc ('Smith+Nephew') to provide limited assurance in relation to the selected information set out below and presented in the Smith+Nephew's Sustainability Report 2024 (the 'Report').</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>We performed a limited assurance engagement, in accordance with the International Standard on Assurance Engagements ISAE 3000 (Revised) 'Assurance Engagements other than Audits or Reviews of Historical Financial Information' issued by the International Auditing and Assurance Standards Board.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Smith+Nephew is responsible for preparing the Report and for the collection and presentation of the information within it, and for the designing, implementing and maintaining of internal controls relevant to the preparation and presentation of the Selected Information.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Our conclusion: Based on our activities, as described below, nothing has come to our attention to indicate that the Selected Information for 2024 is not fairly presented in the Report, in all material respects, in accordance with the reporting criteria.</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>Our assurance activities: Considering the level of assurance and our assessment of the risk of material misstatement of the selected information a multi-disciplinary team of sustainability and assurance specialists performed a range of procedures that included, but was not restricted to, the following: Evaluating the appropriateness of the reporting criteria for the Selected Information; Performing an analysis of the external environment, including a media search, to identify sustainability risks and issues in the reporting period that may be relevant to the assurance scope; Interviewing management representatives responsible for managing the Selected Information; Interviewing relevant staff to understand and evaluate the management systems and processes (including internal review and control processes) used for collecting and reporting the Selected Information; Reviewing of a sample of qualitative and quantitative evidence supporting the Selected Information at a corporate level; Performing an analytical review of the year-end data submitted by all locations included in the consolidated 2024 Group data for the Selected Information which included testing the completeness and mathematical accuracy of calculations, and consolidation in line with the stated reporting boundary; Conducting in-person visits to two facilities: Suzhou (China) and Mansfield (US) to review source data and local reporting systems and controls; Evaluating the conversion and emission factors and assumptions used; and Reviewing the presentation of information relevant to the assurance scope in the Report to ensure consistency with our findings.</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>The reliability of the Selected Information is subject to inherent uncertainties, given the available methods for determining, calculating or estimating the underlying information. It is important to understand our assurance conclusions in this context.</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>Our independence, integrity and quality control: ERM CVS is an independent certification and verification body accredited by UKAS to ISO 17021:2015. Accordingly, we maintain a comprehensive system of quality control, including documented policies and procedures regarding compliance with ethical requirements, professional standards, and applicable legal and regulatory requirements. Our quality management system is at least as demanding as the relevant sections of ISQM-1 and ISQM-2 (2022).</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>Forward-looking statements: This document may contain forward-looking statements that may or may not prove accurate. These statements concern or may affect future matters, including but not limited to the Group's future financial performance; the Group's ESG objectives and/or commitments; statements of plans, objectives or goals of the Group or its management and other statements that are not historical fact; expectations about the impact of ESG measures; and statements of assumptions underlying such statements. Phrases such as 'aim', 'plan', 'intend', 'anticipate', 'well-placed', 'believe', 'estimate', 'expect&quot;, 'target', 'consider' and similar expressions are generally intended to identify forward-looking statements. Forward-looking statements involve known and unknown risks, uncertainties and other important factors that could cause actual results to differ materially from what is expressed or implied by the statements. There are inherent risks and uncertainties associated with achieving future emissions targets and implementing net zero transition strategies and plans in a complex, interdependent and continually evolving global landscape. Smith+Nephew therefore reserves the right to adjust, amend or adapt its metrics and targets in response to unforeseen circumstances or changes in external factors and dependencies which impact the feasibility of achieving the stated targets.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>For Smith+Nephew, these factors include: global supply chain; risks related to the conflicts in Ukraine and the Middle East; economic and financial conditions in the markets we serve, especially those affecting healthcare providers, payers and customers; price levels for established and innovative medical devices; developments in medical technology; regulatory approvals, reimbursement decisions or other government actions; product defects or recalls or other problems with quality management systems and loss of reputation or failure to comply with related regulations; litigation relating to patent or other claims; legal and financial compliance risks and related investigative, remedial or enforcement actions; disruption to our supply chain or operations or those of our suppliers; competition for qualified personnel; talent management; strategic actions, including acquisitions and dispositions, our success in performing due diligence, valuing and integrating acquired businesses; disruption that may result from transactions or other changes we make in our business plans or organisation to adapt to market developments; disruptions due to natural disasters, weather and climate change related events; changes in customer and other stakeholder sustainability expectations; changes in taxation regulations; effects of foreign exchange volatility; and numerous other matters that affect us or our markets, including those of a political, economic, business, competitive or reputational nature; relationships with healthcare professionals; reliance on information technology; cybersecurity and artificial intelligence technologies. Please refer to the documents that Smith+Nephew has filed with the U.S. Securities and Exchange Commission under the U.S. Securities Exchange Act of 1934, as amended, including Smith+Nephew's most recent annual report on Form 20-F, which is available on the SEC's website at www.sec.gov, for a discussion of certain of these factors.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>Any forward-looking statement is based on information available to Smith+Nephew as of the date of the statement. All written or oral forward-looking statements attributable to Smith+Nephew are qualified by this caution. Smith+Nephew does not undertake any obligation to update or revise any forward-looking statement to reflect any change in circumstances or in Smith+Nephew's expectations. The terms 'Group' and 'Smith+Nephew' are used for convenience to refer to Smith &amp; Nephew plc and its consolidated subsidiaries, unless the context requires otherwise.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>Data disclosure in this report: ERM Certification and Verification Services Limited was engaged to provide limited assurance in relation to selected data included in the Planet section of the report. The full assurance report can be found on pages 46-47 of this report.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>We worked with our energy partner, Schneider Electric, to calculate our Scope 3 GHG emissions data for 2024.</text>
+        <page_number>49</page_number>
+      </evidence>
+      <evidence>
+        <text>Other data included in the report have not been audited by a third party; however, the report does include the best information available through our existing data management systems. Although our data have been internally vetted, historical performance data may be revised due to reasons such as new data availability; industry-driven changes to methodologies; improvement in data collection and measuring systems; or activities such as joint ventures, mergers and acquisitions or divestitures.</text>
+        <page_number>49</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>This report is supplemented by our website, which provides more detail on ESG policies and progress:</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33864885568618774</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30430954694747925</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30430954694747925</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>We demonstrate Care by respecting our global resources and striving to protect the safety and wellbeing of our employees.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31102436780929565</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>We demonstrate Courage by supporting employee volunteering, reducing waste and greenhouse gas (GHG) emissions, and by operating responsibly and sustainably.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3026432991027832</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>We demonstrate Collaboration by working together with our partners who share our commitment to protecting the planet and contributing to our communities.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30771616101264954</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30771616101264954</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30771616101264954</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>Integrated New Product Development sustainability review into new product design processes, addressing eight areas of ESG, including product energy use and carbon footprint, water use, waste, and patient-friendly design supporting social benefits</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.44886600971221924</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4037400186061859</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4037400186061859</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>A-level rating from Morgan Stanley Capital International (MSCI) in managing financially relevant ESG risks and opportunities²</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4357439875602722</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39664381742477417</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39664381742477417</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>As a manufacturing organisation, we seek to drive efficiency in all we do, which also drives environmental benefits. Waste minimisation and energy efficiency efforts this year have improved our waste diversion away from landfill, and we have further reduced our greenhouse gas emissions in support of our net zero carbon journey – all while driving business growth.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3337375521659851</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32677125930786133</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32677125930786133</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>Through our Strategy for Growth we are transforming to a sustainably higher growth company with innovation at our core, underpinned by improving productivity and commercial execution.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.355488657951355</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.355488657951355</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.355488657951355</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>Global Operations: Building resilient manufacturing and supply chains to ensure quality and competitiveness and to support new product development.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41931283473968506</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.41931283473968506</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.41931283473968506</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>We work in partnership with customers, suppliers and stakeholders to meet challenges that range from packaging, logistics and net zero GHG emissions to end-of-life disposal.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3887712359428406</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3887712359428406</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3887712359428406</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>As a member of the CDP Supply Chain Programme and the Sustainable Healthcare Coalition, we engage across the value chain on topics such as climate change and water use that are key to transitioning global health systems to sustainability.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3091682195663452</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3091682195663452</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3091682195663452</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>The Board seeks to engage and understand investors' perspectives on performance, value, risk and governance. Our teams implement our ESG strategy in ways that drive our Strategy for Growth and generate value for investors.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42439746856689453</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42439746856689453</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.42439746856689453</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>Our ESG governance framework: The way in which we evaluate, manage and embed sustainability within our business and culture is directly linked to our Strategy for Growth through a focus on People, Planet and Products.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4223916828632355</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4223916828632355</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4223916828632355</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>Oversight of our ESG strategy is one of the Matters Reserved to the Board. The Board reviews the ESG strategy, key risks and opportunities and progress on a regular basis. Three Board Committees - the Audit Committee, Compliance &amp; Culture Committee, and Remuneration Committee - are closely involved in reviewing the elements of sustainability which impact the key areas of our business they have oversight of.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4039590656757355</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4039590656757355</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4039590656757355</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>Audit Committee: Receives regular updates on sustainability and climate-related financial risks and opportunities. Assesses whether climate change has a material impact on our financial statements. Ensures the Company reports in line with the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD) framework and other applicable reporting obligations.</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.44077807664871216</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3913743495941162</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3913743495941162</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>Compliance &amp; Culture Committee: Oversight of implementation of ESG policy and tracking of performance against objectives, KPIs and metrics. Receives regular updates on sustainability and climate-related risks and opportunities, people and culture objectives including inclusion and belonging, ethics, compliance, quality and regulatory matters.</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3719486594200134</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34755653142929077</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34755653142929077</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>Executive Committee: Ensures that ESG risks and opportunities are included in decision making as part of each project, initiative and the 12-Point Plan.</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43211477994918823</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4072936177253723</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4072936177253723</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>ESG Steering Committee: Responsibility for setting, implementing and achieving operational objectives, KPIs and targets.</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3009651303291321</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3009651303291321</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3009651303291321</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>Our ESG strategy is built on our purpose, 'Life Unlimited', and our culture of Care, Courage and Collaboration. ... Our three pillars are built on a foundation of good governance that drives long-term value and is aligned with our corporate governance structure and processes.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3396620452404022</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3396620452404022</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3396620452404022</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>Achieve net zero Scope 1 and Scope 2 GHG emissions by 2040 and Scope 3 GHG emissions by 2045, beginning by achieving a 70% reduction in Scope 1 and Scope 2 GHG emissions by 2025.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30124038457870483</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>Environmental stewardship: We encourage participation in programmes that protect and provide wider access to local natural resources, promote ecosystem health and biodiversity, and support other local environmental stewardship objectives.</evidence_text>
+        <page_number>16</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33921676874160767</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>We ensure that all activities are conducted safely, and apply comprehensive risk mitigation practices to protect the health of employees, contractors, visitors, customers, and the public. Please see our Health, Safety and Environment (HSE) Policy for more details.</evidence_text>
+        <page_number>22</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3679119348526001</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>We recognise the need to protect our planet. We strive to manage energy, waste and water efficiently, reduce our greenhouse gas emissions where possible, and are mindful of the impact our decisions have on the environment. Our ESG strategy extends upstream to our suppliers and downstream to our customers. We are working to deliver products and services that have less impact on the environment, and also are taking steps to better understand the extended footprints of our products.</evidence_text>
+        <page_number>24</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4207835793495178</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4207835793495178</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4207835793495178</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>ISO 50001:2018 is an international standard providing a framework for organisations to manage and reduce their energy use and costs. Benefits include better resilience to fluctuations in the cost and availability of energy, and compliance with legislation. The certified energy management system also helps improve the site's energy efficiency, reduce its environmental footprint, and set priorities for efficiency projects.</evidence_text>
+        <page_number>25</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30217787623405457</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>Our climate change strategy and objectives align with the Paris Agreement 1.5°C pathway and scientific guidelines published in the Science Based Targets Initiative (SBTi) Corporate Net Zero Standard v. 1.2 (March 2024). We review our approach as required based on stakeholder needs, changes in climate science, and evolutions in industry practice.</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33494672179222107</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33494672179222107</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33494672179222107</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>34</evidence_index>
+        <evidence_text>Our Task Force on Climate-related Financial Disclosures (TCFD) reporting and Sustainability Accounting Standards Board (SASB) framework reporting for our sector of Medical Equipment and Supplies are in our 2024 Annual Report on pages 69-73 and 281-282 respectively. We provided updates to the Compliance &amp; Culture Committee and the Audit Committee on TCFD and SASB reporting in 2024.</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33176329731941223</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>Our enterprise risk management process includes a sustainability risk register and a business resilience process review across our Principal Risks. Climate change is an element of our Global Supply Chain Principal Risk. We will continue to monitor and refine our climate-related risks and use the results of our risk assessment to inform our next steps for mitigating climate change.</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.48394641280174255</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.48394641280174255</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.48394641280174255</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>Scope 3: All other emissions in the value chain, including both upstream (for example, emissions relating to raw materials) and downstream (for example, transport and distribution of products).</evidence_text>
+        <page_number>26</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3605916202068329</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3571067452430725</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3571067452430725</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>Since 2021, we have reduced our annual reported value chain GHG emissions through business efficiency efforts and higher-quality emissions data that better capture carbon reduction activities across the value chain. During 2024, we continued to work with our global energy partner to measure and report our 2024 Scope 3 GHG emissions using a recognised protocol.</evidence_text>
+        <page_number>28</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30438971519470215</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30157288908958435</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30157288908958435</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Our strategy to achieve net zero Scope 3 carbon emissions by 2045 includes: Supplier engagement; Optimising upstream and downstream transportation; Reducing greenhouse gas emissions from waste; Sustainable employee and business travel practices; Lower-carbon product design.</evidence_text>
+        <page_number>28</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3557625710964203</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3557625710964203</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3557625710964203</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>Optimising our global transportation footprint: We have undertaken transport, freight and warehousing initiatives focused on ensuring improvements in service and supply. In doing so, they have simplified and optimised our global supply chain network, considerably reducing our Scope 3 carbon emissions.</evidence_text>
+        <page_number>29</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34149664640426636</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34149664640426636</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34149664640426636</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>We also have risk assessments and mitigation plans for flood risks. In the UK, we have constructed a significant flood defence and mitigation project to manage regional flooding risks, including those that may be exacerbated by climate change.</evidence_text>
+        <page_number>32</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3786698579788208</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34365445375442505</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34365445375442505</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>Our people, processes, technology and supplier engagement are structured to support progress towards the objective of innovating sustainably.</evidence_text>
+        <page_number>33</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4009894132614136</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39535650610923767</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39535650610923767</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>Smith+Nephew New Product Development teams consider sustainability for our product portfolio from 'cradle to grave', using a standardised sustainability review as part of the development process.</evidence_text>
+        <page_number>34</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37546855211257935</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3221149444580078</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3221149444580078</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>55</evidence_index>
+        <evidence_text>We conduct risk-based due diligence and provide support to ensure vendors are aware of and comply with the standards we expect of them. We continue to review our Global Third-Party Seller Management processes in order to identify operational efficiencies and to simplify and expedite the third-party onboarding process, whilst maintaining a high level of oversight. Additionally, we have a Supplier Relationship Management team that manages supplier alignment with corporate social responsibility (CSR) and environmental standards, as well as other key risk areas. We have continued to undertake our CSR due diligence assessments for relevant suppliers using the SAP Ariba platform.</evidence_text>
+        <page_number>39</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3901543915271759</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33365482091903687</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33365482091903687</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>56</evidence_index>
+        <evidence_text>Supplier CSR assessments: We have completed internal due diligence screening of all Tier 1 suppliers and additional desktop assessments that were required in 2024 according to our risk-based procedure.</evidence_text>
+        <page_number>39</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4047660231590271</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3167821764945984</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3167821764945984</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>57</evidence_index>
+        <evidence_text>We have continued and expanded our on-site social audit programme for suppliers identified through risk-based analysis. The standard process is summarised in the diagram below.</evidence_text>
+        <page_number>39</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.47805649042129517</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3323281705379486</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3323281705379486</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>62</evidence_index>
+        <evidence_text>We conduct a range of reviews to monitor compliance with our Code, policies and procedures, and to identify opportunities for improvement. Reviews are supported by data analytics to ensure our efforts are appropriately targeted. These reviews include Compliance Validation Assignments (CVAs) of our markets, business units, functions and higher-risk third parties, along with centralised and local monitoring, and data analytics.</evidence_text>
+        <page_number>43</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3566502034664154</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>63</evidence_index>
+        <evidence_text>On an annual basis we conduct a self-assessment of our compliance programme against the US Department of Justice 'Evaluation of Corporate Compliance Programs' guidance.</evidence_text>
+        <page_number>43</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32087117433547974</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>64</evidence_index>
+        <evidence_text>Analytical insights are embedded into the compliance programme with data used to drive a periodic risk assessment, address our highest risks, provide evidence of programme effectiveness and generate visualisations. We are continually advancing our analytical tools to systematically analyse large data sets, identifying patterns and anomalies to detect non-compliance early and ensure prompt proactive interventions.</evidence_text>
+        <page_number>43</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40377604961395264</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3610420227050781</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3610420227050781</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>66</evidence_index>
+        <evidence_text>The implementation of a Data Privacy Programme Management solution enabling enhanced data mapping and risk identification and subsequent mitigation. The new system is already driving efficiency and effectiveness in our privacy programme and with our internal stakeholders, as well as improving our ability to demonstrate compliance with the growing privacy regulatory framework.</evidence_text>
+        <page_number>43</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3738221824169159</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>67</evidence_index>
+        <evidence_text>Formalising the privacy team's responsibility for products that collect personal data in the new product design process, ensuring that privacy-by-design principles are embedded at the 'ideation' phase of the product design life cycle.</evidence_text>
+        <page_number>43</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35083311796188354</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>69</evidence_index>
+        <evidence_text>Scope 3: Indirect value chain emissions that arise as a result of activities from assets or processes not owned or controlled by Smith+Nephew. These can be divided into upstream and downstream emissions and fall into 15 defined categories. In 2024, we report data from 14 available categories.</evidence_text>
+        <page_number>46</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36646562814712524</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36646562814712524</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36646562814712524</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>70</evidence_index>
+        <evidence_text>We report our Scope 1 and Scope 2 GHG emissions from business operations under our control for the year ended 31 December 2024. We focus on the areas of largest environmental impact, including manufacturing sites, warehouses and offices. Smaller locations, representing less than 2% of our overall emissions, are excluded. In line with our established policy for the integration of acquired assets, only acquisitions completed before 2024 are included. Our GHG emissions reporting represents core business operations and facilities within our consolidated financial statements. Primary data from energy suppliers has been used wherever possible.</evidence_text>
+        <page_number>46</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33921709656715393</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33921709656715393</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33921709656715393</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>72</evidence_index>
+        <evidence_text>We apply relevant market-based emission factors, in accordance with the 'GHG Protocol Scope 2 Guidance, an amendment to the Corporate Standard'. Where market-based factors were not available, we used 'Residual Mix' data for the EU locations from RE-DISS Phase 2 (Reliable Disclosures System for Europe) and IEA data for all other countries, except for US locations where eGRID factors (including subregional) were applied.</evidence_text>
+        <page_number>46</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3267920911312103</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>73</evidence_index>
+        <evidence_text>During 2024, we worked with our global energy partner to measure our Scope 3 GHG emissions, and in order to improve data source transparency, we applied emission factors from public databases: GHG Protocol, IEA, Defra, IPCC, ADEME, ecoinvent and US EPA EEIO (for some categories). We sunset the non-public Comprehensive Environmental Data Archive (CEDA) list of GHG emission factors used for some of our Scope 3 GHG inventory for 2021 to 2023. These methodological improvements have led to differences in our reported Scope 3 GHG emissions, sometimes significant. For the 2024 Scope 3 GHG emissions assessment, input data used were derived from financial-based sources as well as actual data. For financial-based sources, the specific and private emission factor data set provided by the US EPA EEIO, expressed in financial units (USD), has been used.</evidence_text>
+        <page_number>46</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.353717178106308</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.312114417552948</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.312114417552948</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>74</evidence_index>
+        <evidence_text>Waste reporting: Waste from our operations is reported from all locations based on waste collection data. If data are not available, an internal assessment may be used based on the size and frequency of collections. For shared offices, waste generation is sometimes estimated from the percentage of building occupancy by our staff. The waste streams are split by waste category with a focus on the final destination of the waste: landfill, hazardous waste for incineration, waste recycled for energy recovery and recycling.</evidence_text>
+        <page_number>46</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3437672257423401</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>79</evidence_index>
+        <evidence_text>Our conclusion: Based on our activities, as described below, nothing has come to our attention to indicate that the Selected Information for 2024 is not fairly presented in the Report, in all material respects, in accordance with the reporting criteria.</evidence_text>
+        <page_number>48</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31703001260757446</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>80</evidence_index>
+        <evidence_text>Our assurance activities: Considering the level of assurance and our assessment of the risk of material misstatement of the selected information a multi-disciplinary team of sustainability and assurance specialists performed a range of procedures that included, but was not restricted to, the following: Evaluating the appropriateness of the reporting criteria for the Selected Information; Performing an analysis of the external environment, including a media search, to identify sustainability risks and issues in the reporting period that may be relevant to the assurance scope; Interviewing management representatives responsible for managing the Selected Information; Interviewing relevant staff to understand and evaluate the management systems and processes (including internal review and control processes) used for collecting and reporting the Selected Information; Reviewing of a sample of qualitative and quantitative evidence supporting the Selected Information at a corporate level; Performing an analytical review of the year-end data submitted by all locations included in the consolidated 2024 Group data for the Selected Information which included testing the completeness and mathematical accuracy of calculations, and consolidation in line with the stated reporting boundary; Conducting in-person visits to two facilities: Suzhou (China) and Mansfield (US) to review source data and local reporting systems and controls; Evaluating the conversion and emission factors and assumptions used; and Reviewing the presentation of information relevant to the assurance scope in the Report to ensure consistency with our findings.</evidence_text>
+        <page_number>48</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4484694004058838</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32810384035110474</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32810384035110474</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>83</evidence_index>
+        <evidence_text>Forward-looking statements: This document may contain forward-looking statements that may or may not prove accurate. These statements concern or may affect future matters, including but not limited to the Group's future financial performance; the Group's ESG objectives and/or commitments; statements of plans, objectives or goals of the Group or its management and other statements that are not historical fact; expectations about the impact of ESG measures; and statements of assumptions underlying such statements. Phrases such as 'aim', 'plan', 'intend', 'anticipate', 'well-placed', 'believe', 'estimate', 'expect&quot;, 'target', 'consider' and similar expressions are generally intended to identify forward-looking statements. Forward-looking statements involve known and unknown risks, uncertainties and other important factors that could cause actual results to differ materially from what is expressed or implied by the statements. There are inherent risks and uncertainties associated with achieving future emissions targets and implementing net zero transition strategies and plans in a complex, interdependent and continually evolving global landscape. Smith+Nephew therefore reserves the right to adjust, amend or adapt its metrics and targets in response to unforeseen circumstances or changes in external factors and dependencies which impact the feasibility of achieving the stated targets.</evidence_text>
+        <page_number>49</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42780327796936035</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42780327796936035</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.42780327796936035</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>84</evidence_index>
+        <evidence_text>For Smith+Nephew, these factors include: global supply chain; risks related to the conflicts in Ukraine and the Middle East; economic and financial conditions in the markets we serve, especially those affecting healthcare providers, payers and customers; price levels for established and innovative medical devices; developments in medical technology; regulatory approvals, reimbursement decisions or other government actions; product defects or recalls or other problems with quality management systems and loss of reputation or failure to comply with related regulations; litigation relating to patent or other claims; legal and financial compliance risks and related investigative, remedial or enforcement actions; disruption to our supply chain or operations or those of our suppliers; competition for qualified personnel; talent management; strategic actions, including acquisitions and dispositions, our success in performing due diligence, valuing and integrating acquired businesses; disruption that may result from transactions or other changes we make in our business plans or organisation to adapt to market developments; disruptions due to natural disasters, weather and climate change related events; changes in customer and other stakeholder sustainability expectations; changes in taxation regulations; effects of foreign exchange volatility; and numerous other matters that affect us or our markets, including those of a political, economic, business, competitive or reputational nature; relationships with healthcare professionals; reliance on information technology; cybersecurity and artificial intelligence technologies. Please refer to the documents that Smith+Nephew has filed with the U.S. Securities and Exchange Commission under the U.S. Securities Exchange Act of 1934, as amended, including Smith+Nephew's most recent annual report on Form 20-F, which is available on the SEC's website at www.sec.gov, for a discussion of certain of these factors.</evidence_text>
+        <page_number>49</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38252729177474976</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38252729177474976</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38252729177474976</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>86</evidence_index>
+        <evidence_text>Data disclosure in this report: ERM Certification and Verification Services Limited was engaged to provide limited assurance in relation to selected data included in the Planet section of the report. The full assurance report can be found on pages 46-47 of this report.</evidence_text>
+        <page_number>49</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35750091075897217</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>89</total_evidences>
+      <evidences_with_matches>52</evidences_with_matches>
+      <total_matches_found>126</total_matches_found>
+      <coverage_rate>0.5842696629213483</coverage_rate>
+      <avg_matches_per_evidence>1.4157303370786516</avg_matches_per_evidence>
+      <processing_time>12.014212846755981</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

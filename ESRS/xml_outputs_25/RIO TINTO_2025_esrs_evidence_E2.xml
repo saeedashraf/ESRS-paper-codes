@@ -1,0 +1,942 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="RIO TINTO" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>2025-sustainability-glossary.pdf</file_name>
+  <processing_time>53.78231859207153</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>58</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Mineral waste that can cause environmental or health risks, such as generating acid rock drainage (ARD) or spontaneously combusting when exposed to air and water.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Water discharge is the volume of water removed from the site or operational facility to the environment and/or a third-party receiver.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Positive contributions of ecosystems to biodiversity and human wellbeing, such as clean water, carbon storage and soil fertility.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Emission (air) incident refers to an environmental incident in which materials, or energy, or both are released in an uncontrolled way into the atmosphere, or to emissions that are not compliant with applicable agreements, laws or licences, including dust, noise, vibration and blasting incidents.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Environment refers to the surroundings an asset operates in, including air, water, land, natural resources, flora, fauna, humans, and how they interrelate.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>freshwater withdrawn for use as cooling water that is chemically, physically or biologically modified at the final point of discharge and/or returned to the environment with a temperature change of more than 5°C.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>GHG emissions are the 7 groups of gases we report against as included in the Kyoto Protocol: carbon dioxide (CO2), hydrofluorocarbons (HFCs), methane (CH4), nitrous oxide (N2O), perfluorinated carbon compounds (PFCs) and sulphur hexafluoride (SF6).</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Nitrogen trifluoride (NF3) emissions are not present/applicable in Rio Tinto's inventory.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Details about our reporting thresholds and basis can be found in the Sustainability Fact Book &quot;GHE emissions methodology&quot; tab.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>The Greenhouse Gas (GHG) Protocol establishes comprehensive global standardised frameworks to measure and manage GHG emissions from private and public sector operations, value chains and mitigation actions.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>The GHG Protocol Corporate Accounting and Reporting Standard provides requirements and guidance for companies and other organisations preparing a corporate-level GHG emissions inventory.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>The standard covers the accounting and reporting of 7 greenhouse gases - carbon dioxide, methane, nitrous oxide, hydrofluorocarbons, perfluorocarbons, sulphur hexafluoride and nitrogen trifluoride.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>An incident is a single event or continuous/repetitive series of events that results in, or could have resulted in, one or more of the following: ... damage to physical assets (plants and equipment), the environment, process, product or reputation ... exposure to legal liability.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Potential to cause catastrophic event(s) such as a tailings and/or water storage facility failure, extreme weather event, fires and explosions, critical equipment failure, geotechnical event or loss of containment resulting in one or several of the following impacts: fatalities, major impact to environment/community, or extended cessation of operations, and/or significant financial loss.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>The characteristics of a major hazard may include: the storage and/or use of significant amounts of energy and/or hazardous materials.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>The characteristics of a major hazard may include: special implications with regard to risk assessing, arranging emergency controls, managing hazards, or dealing with abnormal situations.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Mineral waste is typically produced in very large volumes, and its handling and storage can directly impact the land.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Mineral waste is usually permanently stored onsite, where it is used as in-pit backfill or held in engineered repositories.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Most mineral waste is inert, but some is chemically reactive and must be appropriately handled to protect people, wildlife and water quality.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>For environmental-related cases, this includes concerns regarding potential harm to the environment or a situation that may potentially cause actual or perceived loss or damage to the environment (and also to people, and plant and equipment).</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-mineral waste is primarily composed of the auxiliary materials that support our mining and mineral processing operations.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>It includes familiar materials such as used scrap metal, wood, hydrocarbons, tyres, used batteries, plastics, and office waste, as well as more specialised waste such as spent pot liners from aluminium smelters.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-mineral waste is produced in much smaller volumes than mineral waste, and is most commonly managed through recycling, offsite treatment and disposal, or placement in on or offsite engineered landfills.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Operational emissions intensity (t CO₂e/t Cu eq) (equity) measures greenhouse gas emissions from Rio Tinto's operating activities, expressed as tonnes of carbon dioxide equivalent (t CO₂e) per tonne of copper equivalent (t Cu eq) production, calculated on an equity share basis.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Other managed water is water that is actively managed by a site or operational facility but not used for any operational purposes.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Other managed waters are reported as either withdrawals or discharges, depending upon circumstances.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Permitted surface water allocation is the water volume a regulatory authority has licensed, permitted or approved for the operation to extract and use.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Process means the activities associated with the process of mining or refining, which include mining, milling, slurrying, washing ore, suppressing dust, treating wastewater/sewerage, generating power, operating ancillary services (such as camp, canteen, offices), irrigating rehabilitated land and washing down.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>A process safety hazard is a material with hazardous properties or energy (such as pressure or temperature or velocity) that can result in any of the following scenarios with an immediate consequence: ... c. loss of containment of toxic, asphyxiant, corrosive, reactive, hot materials (including molten materials), or contaminants in bulk.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>A process safety hazard is a material with hazardous properties or energy (such as pressure or temperature or velocity) that can result in any of the following scenarios with an immediate consequence: ... f. third-party risks of the same nature (as listed above), that could have a High or Very High health, safety, environment, or community consequence (the inherent consequence) on Rio Tinto managed operations, projects, and legacy sites.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>The Rio Tinto Management System supports standardisation of corporate and business health, safety, environment and communities management processes.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>The system is designed on the principles of leadership and planning, management of risk through operational control, and continuous improvement through performance review, as is the intent of common international standards such as ISO 14001:2004, ISO 9001:2001.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>The Safeguard Mechanism is the Australian Government's policy for reducing emissions at Australia's largest industrial facilities.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>It sets legislated limits - known as baselines - on the greenhouse gas emissions of these facilities.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>These emissions limits will decline, predictably and gradually, and are aimed at helping achieve Australia's emission reduction targets.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>The business with operational control of the facility must ensure its net emissions do not exceed the baseline determined by the Clean Energy Regulator.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 emissions are direct GHG emissions from facilities fully or partially owned or controlled by Rio Tinto. They include fuel use, onsite electricity generation, anode and reductant use, process emissions, land management and livestock.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 emissions are GHG emissions from the electricity, heat or steam brought in from third parties (indirect emissions).</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 emissions are reported on a: location basis, reflecting the average emission intensity of the supply.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 emissions are reported on a: market basis, reflecting any commercial arrangement we have with our suppliers or the surrender of renewable energy certificates, or in the absence of such claims, using the most reasonable estimate of the residual emission intensity of the supply.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 emissions are indirect GHG emissions generated because of activities undertaken either upstream or downstream of our operations.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>More information on Scope 1, 2 and 3 emissions are provided in the Sustainability Fact Book and the Scope 1, 2 and 3 Emissions Calculation and Climate Methodology and addendum.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>A significant environmental incident is an incident with an actual consequence rating of High or Very high.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>We measure and rate incidents according to their actual environmental and compliance impacts using 5 severity categories: Very low, Low, Moderate, High or Very high.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>High or Very high environmental incidents are reported to the relevant product group head and Rio Tinto Chief Executive as soon as possible.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>A Site Improvement Plan is a short term (~5 year) environment improvement initiative being delivered as part of the Nature Strategy target program.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>SIPs are designed to enhance performance for a material risk for air, land, water or biodiversity at a specific asset.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Total greenhouse gas (GHG) emissions are Scope 1 GHG emissions plus Scope 2 GHG emissions minus net carbon credits retired from recognised sources in case of 100% managed basis; and Scope 1 emissions plus Scope 2 emissions in case of equity basis.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>Our operations have an inherent impact on the environment and nature, both directly and indirectly. This occurs through land and habitat disturbance, emissions to land, water and air, and through cumulative impacts.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>It is imperative that these impacts are understood, kept as low as reasonably practicable and are progressively restored wherever possible.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>We prepare our business for the impacts of climate change by improving the physical resilience of our assets, measuring and mitigating carbon emissions from our operations, and partnering with our customers to reduce these emissions through our value chains.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>This incorporates remediation and any long-term management obligations, such as water treatment, including of legacy assets.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>We work to prevent and minimise impacts - such as from air, light and noise emissions - from our operations on the surrounding environments and communities, including management controls and programs to help manage inherent risks.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>Our operations produce mineral waste, including tailings residues created as part of mining, refining, smelting and water treatment processes that need to be permanently and safely stored.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>They include water storage facilities at some of our assets.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Our processing plants, refineries, smelters and mines use water to process ore, manage dust and promote rehabilitation.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Responsible water management aims to ensure that our operational water needs are balanced with those of the local communities and natural environments, and that impacts due to our operations are managed appropriately.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>We also ensure we have risk management capabilities and technologies that prevent or mitigate the potential impact of critical incidents, data breaches, or environmental, health and safety events.</text>
+      <page_number>13</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Mineral waste that can cause environmental or health risks, such as generating acid rock drainage (ARD) or spontaneously combusting when exposed to air and water.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4266342520713806</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Water discharge is the volume of water removed from the site or operational facility to the environment and/or a third-party receiver.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3236386775970459</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>Emission (air) incident refers to an environmental incident in which materials, or energy, or both are released in an uncontrolled way into the atmosphere, or to emissions that are not compliant with applicable agreements, laws or licences, including dust, noise, vibration and blasting incidents.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4948197603225708</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Environment refers to the surroundings an asset operates in, including air, water, land, natural resources, flora, fauna, humans, and how they interrelate.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34163281321525574</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>Details about our reporting thresholds and basis can be found in the Sustainability Fact Book &quot;GHE emissions methodology&quot; tab.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33942604064941406</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>The GHG Protocol Corporate Accounting and Reporting Standard provides requirements and guidance for companies and other organisations preparing a corporate-level GHG emissions inventory.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30637481808662415</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>The standard covers the accounting and reporting of 7 greenhouse gases - carbon dioxide, methane, nitrous oxide, hydrofluorocarbons, perfluorocarbons, sulphur hexafluoride and nitrogen trifluoride.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33118829131126404</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>An incident is a single event or continuous/repetitive series of events that results in, or could have resulted in, one or more of the following: ... damage to physical assets (plants and equipment), the environment, process, product or reputation ... exposure to legal liability.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4676533043384552</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>Potential to cause catastrophic event(s) such as a tailings and/or water storage facility failure, extreme weather event, fires and explosions, critical equipment failure, geotechnical event or loss of containment resulting in one or several of the following impacts: fatalities, major impact to environment/community, or extended cessation of operations, and/or significant financial loss.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5171176195144653</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>The characteristics of a major hazard may include: the storage and/or use of significant amounts of energy and/or hazardous materials.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3948771357536316</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>The characteristics of a major hazard may include: special implications with regard to risk assessing, arranging emergency controls, managing hazards, or dealing with abnormal situations.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38259023427963257</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>Mineral waste is typically produced in very large volumes, and its handling and storage can directly impact the land.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3736504912376404</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>Mineral waste is usually permanently stored onsite, where it is used as in-pit backfill or held in engineered repositories.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3354456424713135</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Most mineral waste is inert, but some is chemically reactive and must be appropriately handled to protect people, wildlife and water quality.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40194591879844666</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>For environmental-related cases, this includes concerns regarding potential harm to the environment or a situation that may potentially cause actual or perceived loss or damage to the environment (and also to people, and plant and equipment).</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5533910393714905</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>Non-mineral waste is primarily composed of the auxiliary materials that support our mining and mineral processing operations.</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31993260979652405</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>It includes familiar materials such as used scrap metal, wood, hydrocarbons, tyres, used batteries, plastics, and office waste, as well as more specialised waste such as spent pot liners from aluminium smelters.</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40542519092559814</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>Non-mineral waste is produced in much smaller volumes than mineral waste, and is most commonly managed through recycling, offsite treatment and disposal, or placement in on or offsite engineered landfills.</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30427777767181396</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>Operational emissions intensity (t CO₂e/t Cu eq) (equity) measures greenhouse gas emissions from Rio Tinto's operating activities, expressed as tonnes of carbon dioxide equivalent (t CO₂e) per tonne of copper equivalent (t Cu eq) production, calculated on an equity share basis.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30557477474212646</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>Other managed waters are reported as either withdrawals or discharges, depending upon circumstances.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3214036822319031</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>Process means the activities associated with the process of mining or refining, which include mining, milling, slurrying, washing ore, suppressing dust, treating wastewater/sewerage, generating power, operating ancillary services (such as camp, canteen, offices), irrigating rehabilitated land and washing down.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3527575135231018</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>A process safety hazard is a material with hazardous properties or energy (such as pressure or temperature or velocity) that can result in any of the following scenarios with an immediate consequence: ... c. loss of containment of toxic, asphyxiant, corrosive, reactive, hot materials (including molten materials), or contaminants in bulk.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40936577320098877</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>A process safety hazard is a material with hazardous properties or energy (such as pressure or temperature or velocity) that can result in any of the following scenarios with an immediate consequence: ... f. third-party risks of the same nature (as listed above), that could have a High or Very High health, safety, environment, or community consequence (the inherent consequence) on Rio Tinto managed operations, projects, and legacy sites.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4618303179740906</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>The Rio Tinto Management System supports standardisation of corporate and business health, safety, environment and communities management processes.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3295801281929016</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>The system is designed on the principles of leadership and planning, management of risk through operational control, and continuous improvement through performance review, as is the intent of common international standards such as ISO 14001:2004, ISO 9001:2001.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30909669399261475</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>It sets legislated limits - known as baselines - on the greenhouse gas emissions of these facilities.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31354010105133057</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>The business with operational control of the facility must ensure its net emissions do not exceed the baseline determined by the Clean Energy Regulator.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34297841787338257</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>Scope 1 emissions are direct GHG emissions from facilities fully or partially owned or controlled by Rio Tinto. They include fuel use, onsite electricity generation, anode and reductant use, process emissions, land management and livestock.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3461665213108063</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Scope 2 emissions are reported on a: location basis, reflecting the average emission intensity of the supply.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30928879976272583</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>Scope 2 emissions are reported on a: market basis, reflecting any commercial arrangement we have with our suppliers or the surrender of renewable energy certificates, or in the absence of such claims, using the most reasonable estimate of the residual emission intensity of the supply.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3525414764881134</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>Scope 3 emissions are indirect GHG emissions generated because of activities undertaken either upstream or downstream of our operations.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3800860047340393</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>More information on Scope 1, 2 and 3 emissions are provided in the Sustainability Fact Book and the Scope 1, 2 and 3 Emissions Calculation and Climate Methodology and addendum.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3702249526977539</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>A significant environmental incident is an incident with an actual consequence rating of High or Very high.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.48390015959739685</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>We measure and rate incidents according to their actual environmental and compliance impacts using 5 severity categories: Very low, Low, Moderate, High or Very high.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4841398000717163</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>High or Very high environmental incidents are reported to the relevant product group head and Rio Tinto Chief Executive as soon as possible.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4585420489311218</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>A Site Improvement Plan is a short term (~5 year) environment improvement initiative being delivered as part of the Nature Strategy target program.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3108193874359131</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>SIPs are designed to enhance performance for a material risk for air, land, water or biodiversity at a specific asset.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4608498215675354</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>Our operations have an inherent impact on the environment and nature, both directly and indirectly. This occurs through land and habitat disturbance, emissions to land, water and air, and through cumulative impacts.</evidence_text>
+      <page_number>12</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45752519369125366</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>It is imperative that these impacts are understood, kept as low as reasonably practicable and are progressively restored wherever possible.</evidence_text>
+      <page_number>12</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4351651668548584</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>50</evidence_index>
+      <evidence_text>We prepare our business for the impacts of climate change by improving the physical resilience of our assets, measuring and mitigating carbon emissions from our operations, and partnering with our customers to reduce these emissions through our value chains.</evidence_text>
+      <page_number>12</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35719624161720276</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>This incorporates remediation and any long-term management obligations, such as water treatment, including of legacy assets.</evidence_text>
+      <page_number>12</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.470603346824646</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>We work to prevent and minimise impacts - such as from air, light and noise emissions - from our operations on the surrounding environments and communities, including management controls and programs to help manage inherent risks.</evidence_text>
+      <page_number>12</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42750269174575806</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>Our operations produce mineral waste, including tailings residues created as part of mining, refining, smelting and water treatment processes that need to be permanently and safely stored.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3884626626968384</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>55</evidence_index>
+      <evidence_text>Our processing plants, refineries, smelters and mines use water to process ore, manage dust and promote rehabilitation.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30305302143096924</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>Responsible water management aims to ensure that our operational water needs are balanced with those of the local communities and natural environments, and that impacts due to our operations are managed appropriately.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3425118327140808</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>We also ensure we have risk management capabilities and technologies that prevent or mitigate the potential impact of critical incidents, data breaches, or environmental, health and safety events.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.381374329328537</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>58</total_evidences>
+    <evidences_with_matches>46</evidences_with_matches>
+    <total_matches_found>46</total_matches_found>
+    <coverage_rate>0.7931034482758621</coverage_rate>
+    <avg_matches_per_evidence>0.7931034482758621</avg_matches_per_evidence>
+    <processing_time>7.869048833847046</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

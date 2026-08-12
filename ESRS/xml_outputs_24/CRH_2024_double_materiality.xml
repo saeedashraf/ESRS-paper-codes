@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="CRH" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>crh-2024-sustainability-performance-report_final_interactive-1.pdf</file_name>
+  <processing_time>207.12738513946533</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>204.85121297836304</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>196.87824654579163</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

@@ -1,0 +1,2580 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="AENA" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>Aena.en.2024.pdf</file_name>
+  <processing_time>241.6956102848053</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>224.1510739326477</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>98</total>
+      <processing_time>166.88222908973694</processing_time>
+      <evidence>
+        <text>The 2024 Sustainability Report covers the environmental, social and good governance aspects of the company’s own operations and the value chain, including subsidiaries that consolidate their annual accounts in the Financial Statements of Aena S.M.E., S.A., which are those where Aena’s shareholding exceeds 50% (subsidiaries), hereinafter referred to as the Aena Group (or &quot;the Company&quot; or &quot;the Group&quot;).</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>With regard to sustainability information, and in accordance with new reporting regulations applicable to the Sustainability Report, this document develops material sustainability issues in relation to the environment, social aspects and good governance in its own operations and throughout the value chain, with a focus on identifying key actors, operational sustainability and creating shared value.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>In the preparation of this Sustainability Report, the Aena Group has included information throughout the different phases of its value chain.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group has implemented procedures to identify, prevent, mitigate and remedy potential adverse effects on human rights and the environment, both within its operations and throughout its value chain.</text>
+        <page_number>28</page_number>
+      </evidence>
+      <evidence>
+        <text>The impacts, risks and opportunities resulting from the double materiality and listed at the beginning of each chapter are addressed by the management, direction and supervisory bodies, or their relevant committees.</text>
+        <page_number>27</page_number>
+      </evidence>
+      <evidence>
+        <text>IDENTIFICATION OF RISKS Strategic | Operational | Financial | Technological | Legal and compliance | Information | Social, environmental and good governance</text>
+        <page_number>31</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, the Risk Map was updated on both internal sources (update of the Strategic Plan), as well as external sources (benchmarks from competitors, World Economic Forum and The Global Risks Report). Thus, after the timely review, the Risk Map has maintained the number of risks at a total of 15 categorized as: strategic, operational, financial, legal and compliance, information, technological and social, environmental and good governance risks.</text>
+        <page_number>33</page_number>
+      </evidence>
+      <evidence>
+        <text>Emerging challenges and risks, control mechanisms and mitigating activities With regard to the procedures followed by the Company to ensure an effective response to newly arising challenges (emerging risks), the Risk Control and Management Policy establishes that the Corporate Risk Map will be reviewed at least once a year, with risk assessments conducted primarily through the monitoring system, where designated individuals must report on according to the management carried out in the fiscal year.</text>
+        <page_number>34</page_number>
+      </evidence>
+      <evidence>
+        <text>STRATEGIC Risks that can arise from the chosen business strategy, as well as from external and internal factors that could have a significant direct or indirect impact on the Aena Group achieving its long-term vision and objectives. This category includes risks associated with changes in the operating environment in which the Aena Group operates (political, economic and social), in the competitive environment (aeronautical and non-aeronautical market), and changes that affect charges and operations, among others.</text>
+        <page_number>35</page_number>
+      </evidence>
+      <evidence>
+        <text>OPERATIONAL These risks refer to potential losses or reduced activity resulting from weaknesses or failures in internal systems, controls or processes. Operational risks include those, among others, resulting from failures in the execution of investments, coordination of operations and air control, and those related to employment and human resources.</text>
+        <page_number>35</page_number>
+      </evidence>
+      <evidence>
+        <text>FINANCIAL This category encompasses financing risks, changes in interest rates and exchange rates, liquidity risk and credit risk, as well as those related to contingent liabilities and other off-balance sheet risks.</text>
+        <page_number>36</page_number>
+      </evidence>
+      <evidence>
+        <text>LEGAL AND COMPLIANCE These are risks stem from the mandatory compliance with legal provisions established by national and international bodies and institutions in relation to compliance with general legislation (environmental, commercial, criminal, tax, labour, etc.), and sector and internal regulations, as well as risks that may affect the reputation of the Aena Group, especially risks related to corruption.</text>
+        <page_number>36</page_number>
+      </evidence>
+      <evidence>
+        <text>INFORMATION These are risks related to the reliability of the preparation, obtainment and communication of financial and non-financial information, both internal and external, that are significant for the Aena Group.</text>
+        <page_number>36</page_number>
+      </evidence>
+      <evidence>
+        <text>TECHNOLOGICAL These are risks related to the security of infrastructures and systems in the technological field.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>SOCIAL, ENVIRONMENTAL AND GOOD GOVERNANCE These are risks associated with employee social rights and other people connected to the activity of the Aena Group; those related to potential environmental impacts (including those related to climate change) and to the possibility of noncompliance with an adequate direction and management of Corporate Governance and transparency standards.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>In the field of climate change, extreme weather phenomena, such as rising temperatures and unpredictable events, will become more frequent. This could increase operating costs and affect airport infrastructure, requiring adaptation measures to ensure the continuity of its operations.</text>
+        <page_number>54</page_number>
+      </evidence>
+      <evidence>
+        <text>However, climate change can also present opportunities, including the implementation of photovoltaic energy projects, the progressive electrification of operations, and the distribution of sustainable fuels (SAFs).</text>
+        <page_number>54</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, the Aena Group carried out a double materiality exercise with the objective of identifying, evaluating, prioritising and determining the materiality of the potential and actual, positive and negative impacts, risks and opportunities related to people and the environment that may have a financial effect on the company. These have been identified in the short, medium, and long term.</text>
+        <page_number>56</page_number>
+      </evidence>
+      <evidence>
+        <text>2 Identification. The objective of this phase has been to identify, on the one hand, actual and potential impacts of the Aena Group on the environment and society derived from its own operations and throughout its value chain and, on the other hand, the environmental, social and corporate governance risks and opportunities that could have a material financial effect for the Company.</text>
+        <page_number>56</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial materiality: To this end, the potential financial effect and the probability of occurrence of the risks and opportunities identified in the previous stage have been internally evaluated, based on the conclusions of the company’s risk map and the results of the climate risk analysis.</text>
+        <page_number>57</page_number>
+      </evidence>
+      <evidence>
+        <text>For financial purposes, the thresholds defined by the Aena Group’s general risk system were taken as the basis. That is to say, if the combination of the financial effect and the probability in the risk or opportunity rating is significant in accordance with the Company’s corporate risks, it is considered material.</text>
+        <page_number>57</page_number>
+      </evidence>
+      <evidence>
+        <text>Time horizons. Both impacts and risks and opportunities have been evaluated in the short term (1 year), medium term (1-5 years) and long term (5+ years). In the case of climate risks, the evaluation assumptions and methodologies are detailed in chapter E1.</text>
+        <page_number>57</page_number>
+      </evidence>
+      <evidence>
+        <text>Operational disruption due to extreme weather events with impact on own activities and those of the value chain and end users. Entire value chain Negative Potential Medium term</text>
+        <page_number>58</page_number>
+      </evidence>
+      <evidence>
+        <text>Direct and indirect Scope 1, 2 and 3 GHG emissions generated by the Aena Group and its value chain. Entire value chain Negative Actual Short term / Medium term / Long term</text>
+        <page_number>58</page_number>
+      </evidence>
+      <evidence>
+        <text>Adapting infrastructures for physical risks of climate change (e.g. wind patterns, temperature, storms, sea level rise, etc.). Entire value chain Risk Long term</text>
+        <page_number>60</page_number>
+      </evidence>
+      <evidence>
+        <text>Economic recession due to the energy crisis. Upstream value chain Risk Short term / Medium term</text>
+        <page_number>60</page_number>
+      </evidence>
+      <evidence>
+        <text>Increased costs, reputational damage and loss of revenue due to noise impact. Upstream value chain Risk Short term / Medium term /Long term</text>
+        <page_number>219</page_number>
+      </evidence>
+      <evidence>
+        <text>The risks and opportunities related to climate change for the Aena Group have been of such a nature that its impact on the financial situation and the performance of the Company in this fiscal year is considered minimal. This suggests that no significant changes in the values of assets and liabilities have been perceived in the financial statements.</text>
+        <page_number>97</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group is committed to securing ongoing access to finance at an affordable cost of capital, with the ability to redeploy or upgrade existing assets, as well as shifting its products and services portfolio.</text>
+        <page_number>97</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group has conducted an initial climate resilience analysis, using different time horizons for physical and transition risks, aligned with climate and business scenarios. These time horizons enable to identify and prioritise material risks, while setting targets for the reduction of GHG emissions in line with disclosure requirement E1-4.</text>
+        <page_number>97</page_number>
+      </evidence>
+      <evidence>
+        <text>The energy crisis in Europe affected the economy, the environment and society during 2023 due to geopolitical conditions. Given the current geopolitical instability, a similar energy crisis may recur. Economic recession due to the energy crisis Transition</text>
+        <page_number>97</page_number>
+      </evidence>
+      <evidence>
+        <text>Due to climate change, extreme weather events are becoming more frequent. Adapting infrastructures for physical risks of climate change (e.g. wind patterns, temperature, storms, sea level rise, etc.) Physical</text>
+        <page_number>97</page_number>
+      </evidence>
+      <evidence>
+        <text>Due to climate change, extreme weather events are becoming more frequent, which can make some destinations less attractive for visitors that may decide to search for other destinations. The Group Aena’s destinations become less attractive due to climate change Physical</text>
+        <page_number>97</page_number>
+      </evidence>
+      <evidence>
+        <text>The response to climate change risks also allows the Company to access new opportunities for improving its current operations (consumption efficiency improvements) and even to consider the development of new businesses (production of renewable energy or clean propulsion technologies).</text>
+        <page_number>97</page_number>
+      </evidence>
+      <evidence>
+        <text>The result of the Aena Group’s climate risk analysis (physical risks, transition risks and opportunities) is of a more detailed level, since it has a specific assessment methodology (including criteria, scales and thresholds of relevance, prioritisation or materiality), which results in very detailed risks and opportunities.</text>
+        <page_number>98</page_number>
+      </evidence>
+      <evidence>
+        <text>Climate risk analysis assesses physical and transition risks and climate opportunities following the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD), covering different time horizons and including both current operations and future projects.</text>
+        <page_number>99</page_number>
+      </evidence>
+      <evidence>
+        <text>Regarding those used scenarios, these climate risk analyses consider both high-emission scenarios and those aligned with the Paris Agreement, providing a solid foundation for strategic decision-making and investment planning. By considering a variety of climate scenarios, the Aena Group can proactively adapt to different potential futures, ensuring that its strategies and operations are resilient against climate change and allowing its projects to align with established climate commitments.</text>
+        <page_number>99</page_number>
+      </evidence>
+      <evidence>
+        <text>Physical risks derived directly from climate change have been identified, and may be driven by events (acute) or long-term changes (chronic) in climate patterns, which may affect Aena Spain’s infrastructure, its operations in its network of 46 airports and 2 heliports and its value chain.</text>
+        <page_number>100</page_number>
+      </evidence>
+      <evidence>
+        <text>This analysis covers short-term (2023-24), medium-term (2033) and long-term (2053) time horizons, taking into account the vulnerability of assets and activities based on their geographic location and their useful life. It also ensures that the process is aligned with the Company’s strategic and investment plans.</text>
+        <page_number>100</page_number>
+      </evidence>
+      <evidence>
+        <text>RCP 8.5 Scenario (Business as Usual scenario): corresponds to a pathway in which emissions continue to rise at the same rate as they do today, assuming a global warming that is not likely to exceed 4°C.</text>
+        <page_number>100</page_number>
+      </evidence>
+      <evidence>
+        <text>RCP 4.5 SCENARIO (Strong Mitigation scenario): corresponds to a pathway in which emissions would have been halved by 2080 and it is very likely that global warming would not exceed 2ºC.</text>
+        <page_number>100</page_number>
+      </evidence>
+      <evidence>
+        <text>SSP1-2.6 SCENARIO: SSP scenarios consider both the level of emissions and the Shared Socioeconomic Pathway. “1” refers to the socioeconomic trend, in this case sustainable development and 2.6 to the approximate level of radiative forcing by 2100. This scenario has similarities with RCP 2.6 in terms of climate projections, although it covers a wider range of future greenhouse gases and atmospheric pollutants. These types of scenarios are considered in the IPCC’s Sixth Assessment Report.</text>
+        <page_number>100</page_number>
+      </evidence>
+      <evidence>
+        <text>In the transition to a low-carbon economy, Aena Spain faces a variety of changes associated with the implementation of new regulatory and legal requirements, technological advances, emerging policies and market dynamics. According to the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD), these changes are classified as transition risks, which can impact Aena Spain in financial, operational and reputational terms.</text>
+        <page_number>100</page_number>
+      </evidence>
+      <evidence>
+        <text>London-Luton Airport has updated its Climate Change Adaptation Report (CCAR) in 2024, which provides a comprehensive review of current and emerging climate risks for the airport, assessing airport vulnerabilities against physical and transition risks, and presenting the direct, indirect and cascading impacts of extreme weather events such as rising temperatures, floods, storms and snowfall.</text>
+        <page_number>101</page_number>
+      </evidence>
+      <evidence>
+        <text>The assessment performed considers three time horizons: Base year: the United Kingdom climate projections for the period 1981-2000 are used to represent the conditions of reference. Short term: the 2021-2040 period (2030 decade) is used to understand short-term risks in the physical risk assessment. Long-term: the 2061-2080 period (2070 decade) is used to assess long-term risks in the physical risk assessment, which covers the expected lifespan of airport assets.</text>
+        <page_number>101</page_number>
+      </evidence>
+      <evidence>
+        <text>Risk: There are risks for London-Luton Airport that are related to extreme weather events that can cause negative impacts on airport operations.</text>
+        <page_number>101</page_number>
+      </evidence>
+      <evidence>
+        <text>Vulnerability: Vulnerability is the tendency for airport operations, economic and social aspects and goods and services to be affected by the burdens of climate change, depending on the sensitivity and the adaptive capacity of the systems in operation.</text>
+        <page_number>101</page_number>
+      </evidence>
+      <evidence>
+        <text>Exposure: Exposure refers to the presence of people, ecosystems, cultural goods and assets and services in places that are vulnerable or could be affected by climate change, such as heat waves, floods, storms, etc.</text>
+        <page_number>101</page_number>
+      </evidence>
+      <evidence>
+        <text>Response: The response can reduce or increase risk and opportunities by impacting each of the other factors.</text>
+        <page_number>101</page_number>
+      </evidence>
+      <evidence>
+        <text>When conducting this analysis, time horizons have been established to better understand the development of physical and transition risks and opportunities, with these being the following: Base Year: Brazil’s 2023 climate projections are used to represent baseline conditions. Short Term: 2024-2030 period is used to understand short- and medium-term risks in the physical risk assessment. Medium–Long term: 2031-2050 period is used to assess medium- and long-term risks in the physical risk assessment, covering the expected lifespan of assets in Brazil.</text>
+        <page_number>102</page_number>
+      </evidence>
+      <evidence>
+        <text>The physical risks analysed result from events (acute) or long-term changes (chronic) in climate patterns. They can cause direct damage to assets and indirect impacts due to the disruption in the supply chain.</text>
+        <page_number>102</page_number>
+      </evidence>
+      <evidence>
+        <text>The physical risk assessment analysis is performed through the Adapta Brasil MCTI platform, which integrates and disseminates information on climate change risks in Brazil. Specifically, the future scenarios used on the platform are RCP 4.5 and RCP 8.5.</text>
+        <page_number>102</page_number>
+      </evidence>
+      <evidence>
+        <text>The transition to a low-carbon economy can involve political, legal, technological, market and reputational adjustments in order to address climate change mitigation and adaptation requirements.</text>
+        <page_number>102</page_number>
+      </evidence>
+      <evidence>
+        <text>The assessment is performed using a standardised framework that considers limits for the impact, the likelihood of events and the severity of impacts. This framework is expanded to include a transition risk assessment, following current best practices and guidance from the Task Force on Climate-related Financial Disclosures (TCFD).</text>
+        <page_number>102</page_number>
+      </evidence>
+      <evidence>
+        <text>Main results from the Aena Group climate risk analyses It should be noted that the results of the Aena Group climate risk analyses (physical risks, transition risks and opportunities) in the different regions are at a very detailed level, since it has a specific assessment methodology as detailed above.</text>
+        <page_number>102</page_number>
+      </evidence>
+      <evidence>
+        <text>In the case of physical risks with a potential impact on airport infrastructures or the management of transportation services, primarily the following can be highlighted: 1. Extreme temperatures. 2. Heat waves. 3. Extreme rainfall.</text>
+        <page_number>102</page_number>
+      </evidence>
+      <evidence>
+        <text>In Spain, Aena has a Regulatory Compliance System (or ‘RCS’) in place designed to identify, manage, prevent and mitigate the risk of non-compliance with applicable laws and regulations. This RCS also ensures compliance with commitments and obligations acquired through internal policies and procedures, while fostering ethical business conduct and guaranteeings that due preventive control is exercised over employees, managers and Boards of Directors. This approach not only protects the Company against third parties, but also supports its position before judicial and administrative bodies.</text>
+        <page_number>262</page_number>
+      </evidence>
+      <evidence>
+        <text>This RCS includes the subsidiary companies wholly owned by Aena and domiciled in Spain, which are currently Aena Desarrollo Internacional, S.M.E, S.A (ADI) and Aena Sociedad Concesionaria del Aeropuerto Internacional de la Región de Murcia S.M.E, S.A (AIRM).</text>
+        <page_number>262</page_number>
+      </evidence>
+      <evidence>
+        <text>In Spain, the main regulatory framework in this area is defined by the Penal Code, specifically article 31 bis, section two, which establishes the specific requirements that the management and prevention models of companies must fulfil in order to guarantee their effectiveness. Internationally, the Group also adheres to relevant regulations such as the Foreign Corrupt Practices Act (FCPA) in the United States and the Bribery Act in the United Kingdom, which establish key standards for the prevention of corrupt practices.</text>
+        <page_number>262</page_number>
+      </evidence>
+      <evidence>
+        <text>Regulatory Compliance Policy: the purpose of the Policy is to strengthen the Aena Group’s commitment to the values and principles set out in its Code of Conduct, and to the diligent exercise of due control over the boards of directors, managers and employees (bound parties) of all its companies, in order to minimise the risk of malpractice or regulatory non-compliance in the course of their activities.</text>
+        <page_number>263</page_number>
+      </evidence>
+      <evidence>
+        <text>Anti-corruption and anti-fraud policy: The objective of this Policy is to strengthen the Aena Group’s commitment to the values and principles set out in the Regulatory Compliance Policy and the Code of Conduct, which send a firm message of rejection and ‘zero tolerance’ to its employees, managers and governing bodies regarding any conduct that involves an illegal act or contravenes the policies, rules, values and principles of action of the Aena Group.</text>
+        <page_number>264</page_number>
+      </evidence>
+      <evidence>
+        <text>Finally, Clause 22 establishes penalties applicable in the case of contractual non-compliance, including late payments. These penalties are proportional to the severity of the non-compliance and can reach up to 50% of the contract budget in cases of serious non-compliance related to execution. This ensures that all contractors and subcontractors, including SMEs, comply with the agreed obligations.</text>
+        <page_number>274</page_number>
+      </evidence>
+      <evidence>
+        <text>There are currently no ongoing legal proceedings in Spain, the United Kingdom and Brazil for late payments.</text>
+        <page_number>275</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group has not identified any material risks or opportunities related to pollution, and therefore it has no financial effects related to this topic. The Company will take into account the anticipated financial effects in the event it identifies any future risks or opportunities.</text>
+        <page_number>138</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group has not identified any material risks or opportunities related to water and marine resources, and therefore it has no financial effects related to these aspects. The Company will take into account the anticipated financial effects in the event it identifies any future risks or opportunities.</text>
+        <page_number>150</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group has not identified any material risks or opportunities related to biodiversity, and therefore it has no financial effects related to this aspect. The Company will take into account the anticipated financial effects in the event it identifies any future risks or opportunities.</text>
+        <page_number>159</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group has not identified any material risks or opportunities related to pollution, and therefore it has no financial effects related to this aspect. The Company will take into account the anticipated financial effects in the event it identifies any future risks or opportunities.</text>
+        <page_number>169</page_number>
+      </evidence>
+      <evidence>
+        <text>The present 2024 Sustainability Report of the Aena Group has been prepared in compliance with the requirements established in Act 11/2018, of December 28, for the disclosure of non-financial information and diversity. Additionally, and as the main novelty this year, the European Sustainability Reporting Standards (ESRS) defined in the Corporate Sustainability Reporting Directive (CSRD), have been taken into account, ensuring that our progress is measurable and verifiable in order to generate a real and positive impact.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Through this report, the Aena Group demonstrates how it creates short-, medium- and long-term value, and presents information in a truthful, relevant and accurate manner, in accordance with new regulatory reporting requirements. The economic and financial information is supplemented with and integrated in the Sustainability Report, the Corporate Governance Report and the Annual Report on Remuneration, corresponding to the fiscal year 2024.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>This change has been made in order to align with the new European Union regulations which require a broader scope and greater detail in sustainability information. The CSRD provides stakeholders with standard and accurate sustainability information, in accordance with material impacts, risks and opportunities and their respective policies, actions, objectives and goals, improving transparency and facilitating comparability with other European market actors.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>Act 11/2018, of 28 December: regulates non-financial information and diversity and adapts Directive 2014/95/EU to the Spanish legal framework.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>Regulation (EU) 2020/852 of the European Parliament and of the Council of 18 June 2020: establishes a framework to facilitate sustainable investments, requiring the disclosure of how and to what extent the company’s activities are linked to economic activities considered environmentally sustainable.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>The Task Force on Climate-Related Financial Disclosures (TCFD) recommendations.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>The Board of Directors is responsible for preparing, publishing and keeping updated the Climate Action Plan, along with the annual updated Reports that track progress toward the objectives established in the plan. These reports are prepared in alignment with the recommendations of the Working Group on the Disclosure of Climate-Related Financial Information (TCFD) and submitted to a consultative vote by the Annual General Meeting (AGM).</text>
+        <page_number>25</page_number>
+      </evidence>
+      <evidence>
+        <text>However, these controls are not currently formalised under a specific Internal Control System for Sustainability Information (SCIIS) as indicated by the new Corporate Sustainability Reporting Directive EU/2022/2464 (CSRD). For this reason, during fiscal year 2024, the Aena Group has continued to work on the progressive implementation of the SCIIS as a measure to reinforce the reliability of the information and comply with the requirements established in the CSRD, whose implementation completion is planned for fiscal year 2026.</text>
+        <page_number>38</page_number>
+      </evidence>
+      <evidence>
+        <text>During fiscal year 2024, the Aena Group has proceeded with the following actions related to the implementation of the SCIIS, in order to define a SCIIS model that guarantees the characteristics of the sustainability information required by the applicable regulations (applicability, faithful representation, comparability, verifiability and understanding):</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group’s SCIIS is being configured around the Committee of Sponsoring Organizations of the Treadway Committee (COSO) model and the Institute of Internal Auditors’ three-line model, by providing an integrated view of how different parts of the organisation interact effectively and in a coordinated manner. As a consequence, the processes of management and internal control of the relevant risks in the process of preparing and reporting the sustainability information of the Aena Group are more effective.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>Thus, regarding climate change, the recommendations of the Financial Sustainability Board, through its Task Force on Climate related Financial Disclosures (TFCD), were taken into account for the preparation of the information corresponding to the government, strategy, risk and opportunity management, objectives, metrics and evolution included in the CAP.</text>
+        <page_number>44</page_number>
+      </evidence>
+      <evidence>
+        <text>Our materiality evaluation follows a systematic approach, in accordance with the requirements of ESRS 1, ESRS 2, SBM-2 and SBM-3 and the EFRAG Implementation Guidance Materiality Assessment, taking into account the activities carried out by the Company, the implications of its upwards and downwards value chain, the geographical area in which it operates (Brazil, Spain and the United Kingdom—Luton), as well as commitments, goals and ESG performance. The analysis includes the companies within the scope of this Sustainability Report.</text>
+        <page_number>56</page_number>
+      </evidence>
+      <evidence>
+        <text>Article 8, paragraph 1, of Regulation (EU) 2020/852 requires companies subject to Articles 19 bis or 29 bis of Directive 2013/34/EU of the European Parliament and of the Council to disclose the manner and the extent to which the company’s activities are associated with environmentally sustainable economic activities.</text>
+        <page_number>67</page_number>
+      </evidence>
+      <evidence>
+        <text>On the basis of the foregoing, the Aena Group discloses in the following sections the information related to the key performance indicators, accounting policy, assessment of compliance with Regulation (EU) 2020/852 and the contextual information that is applicable to facilitate the understanding of this information.</text>
+        <page_number>67</page_number>
+      </evidence>
+      <evidence>
+        <text>In order to determine whether the economic activities carried out by the Aena Group are eligible according to the EU taxonomy, an analysis has been carried out on the descriptions of the activities present in the following documents: Annexes I and II of the Delegated Regulation 2021/2139, for climate objectives. Annex I, II, III and IV of the Delegated Regulation 2023/2486, for the four environmental objectives.</text>
+        <page_number>70</page_number>
+      </evidence>
+      <evidence>
+        <text>In this fiscal year 2024, for the first time, the alignment of the activities included in Delegated Regulation 2023/2486 and in the Delegated Regulation 2021/2139 amendment is reported.</text>
+        <page_number>72</page_number>
+      </evidence>
+      <evidence>
+        <text>According to the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD), these changes are classified as transition risks, which can impact Aena Spain in financial, operational and reputational terms.</text>
+        <page_number>100</page_number>
+      </evidence>
+      <evidence>
+        <text>London-Luton Airport’s climate change and adaptation analysis has been prepared based on the Adaptation Report of the Department for Environment, Food and Rural Affairs’ (hereinafter “DEFRA”), which presents the UK Government’s fourth Climate Change Risk Assessment (CCRA4).</text>
+        <page_number>101</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group welcomes the moratorium set out in Appendix C of ESRS 1 of the CSRD.</text>
+        <page_number>128</page_number>
+      </evidence>
+      <evidence>
+        <text>For these calculations, the &quot;EMEP/EEA air pollutant emission inventory guidebook&quot; and the &quot;Aviation Emissions and Air Quality Handbook&quot; of the U.S. Department of Transportation - Federal Aviation Administration (US FAA) have been used as a methodology.</text>
+        <page_number>137</page_number>
+      </evidence>
+      <evidence>
+        <text>The process to determine the material impacts, risks and opportunities related to biodiversity and ecosystems was carried out using the methodology described in the double materiality assessment (ESRS 2. IRO-1), in which the analysis of its assets and activities of, both within its own operations and its value chain is outlined in detail.</text>
+        <page_number>152</page_number>
+      </evidence>
+      <evidence>
+        <text>The process for identifying the material impacts, risks and opportunities related to the Circular Economy and the use of resources was carried out using the methodology described in the double materiality assessment (ESRS 2. IRO-1), which provides a detailed analysis of its assets and activities, covering both its own operations and its value chain.</text>
+        <page_number>161</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group has prepared the 2024 Sustainability Report in compliance with the non-financial reporting requirements established by Law 11/2018, of 28 December. This report has been developed using the European Sustainability Reporting Standards (ESRS) as a reference framework, as defined by the Corporate Sustainability Reporting Directive (CSRD).</text>
+        <page_number>292</page_number>
+      </evidence>
+      <evidence>
+        <text>All data related to Aena's tax contribution has been included in the Annual Accounts and, therefore, verified by an external auditor.</text>
+        <page_number>291</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group currently has internal controls in the process of disclosing sustainability information, designed to ensure the accuracy and reliability of the reported data.</text>
+        <page_number>38</page_number>
+      </evidence>
+      <evidence>
+        <text>Internal Audit (Third line), responsible for securing the model in a completely independent manner from the other two lines of defence.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>The Health and Safety Management System is audited externally every 3 years by the British Standards Institution, and audited internally twice a year. This demonstrates proper system maintenance and commitment to continuous improvement.</text>
+        <page_number>206</page_number>
+      </evidence>
+      <evidence>
+        <text>The Aena Group has taken a comprehensive approach to cybersecurity, combining threat prevention, detection, and reaction. In 2024, the Information Security Management System (ISMS), certified to UNE-ISO/IEC 27001 and audited by AENOR, continues to be consolidated. This system is fully integrated into Aena’s business management system, taking a risk management-based approach that enables supervised operation and continuous improvement.</text>
+        <page_number>257</page_number>
+      </evidence>
+      <evidence>
+        <text>The certifications of the various facilities have been carried out by AESA, which accredits compliance with EU regulations in airfields for public use. In addition, certification is a guarantee for air operators, who are certain that the highest standards of operational safety are observed at Aena airports.</text>
+        <page_number>253</page_number>
+      </evidence>
+      <evidence>
+        <text>The independent Compliance Monitoring unit is responsible for monitoring the compliance processes of operational safety management at the cross-divisional level in the airport network.</text>
+        <page_number>253</page_number>
+      </evidence>
+      <evidence>
+        <text>Books and accounting records The Aena Group keeps books and accounting records that comply with all legal requirements and accurately reflect transactions and the use of assets. Rigorous internal controls have been implemented to ensure that the financial information is complete, reliable and transparent.</text>
+        <page_number>269</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>The 2024 Sustainability Report covers the environmental, social and good governance aspects of the company’s own operations and the value chain, including subsidiaries that consolidate their annual accounts in the Financial Statements of Aena S.M.E., S.A., which are those where Aena’s shareholding exceeds 50% (subsidiaries), hereinafter referred to as the Aena Group (or &quot;the Company&quot; or &quot;the Group&quot;).</evidence_text>
+        <page_number>10</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3011553883552551</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>With regard to sustainability information, and in accordance with new reporting regulations applicable to the Sustainability Report, this document develops material sustainability issues in relation to the environment, social aspects and good governance in its own operations and throughout the value chain, with a focus on identifying key actors, operational sustainability and creating shared value.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4632769227027893</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4308471083641052</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4308471083641052</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>In the preparation of this Sustainability Report, the Aena Group has included information throughout the different phases of its value chain.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35890552401542664</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3104232847690582</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3104232847690582</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>The Aena Group has implemented procedures to identify, prevent, mitigate and remedy potential adverse effects on human rights and the environment, both within its operations and throughout its value chain.</evidence_text>
+        <page_number>28</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43898165225982666</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34375953674316406</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34375953674316406</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>The impacts, risks and opportunities resulting from the double materiality and listed at the beginning of each chapter are addressed by the management, direction and supervisory bodies, or their relevant committees.</evidence_text>
+        <page_number>27</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.6203955411911011</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5993140935897827</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5993140935897827</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>IDENTIFICATION OF RISKS Strategic | Operational | Financial | Technological | Legal and compliance | Information | Social, environmental and good governance</evidence_text>
+        <page_number>31</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5834202766418457</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5834202766418457</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5834202766418457</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>In 2024, the Risk Map was updated on both internal sources (update of the Strategic Plan), as well as external sources (benchmarks from competitors, World Economic Forum and The Global Risks Report). Thus, after the timely review, the Risk Map has maintained the number of risks at a total of 15 categorized as: strategic, operational, financial, legal and compliance, information, technological and social, environmental and good governance risks.</evidence_text>
+        <page_number>33</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5010682344436646</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5010682344436646</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5010682344436646</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>Emerging challenges and risks, control mechanisms and mitigating activities With regard to the procedures followed by the Company to ensure an effective response to newly arising challenges (emerging risks), the Risk Control and Management Policy establishes that the Corporate Risk Map will be reviewed at least once a year, with risk assessments conducted primarily through the monitoring system, where designated individuals must report on according to the management carried out in the fiscal year.</evidence_text>
+        <page_number>34</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4696418344974518</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4525267481803894</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4525267481803894</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>STRATEGIC Risks that can arise from the chosen business strategy, as well as from external and internal factors that could have a significant direct or indirect impact on the Aena Group achieving its long-term vision and objectives. This category includes risks associated with changes in the operating environment in which the Aena Group operates (political, economic and social), in the competitive environment (aeronautical and non-aeronautical market), and changes that affect charges and operations, among others.</evidence_text>
+        <page_number>35</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5078789591789246</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5078789591789246</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5078789591789246</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>OPERATIONAL These risks refer to potential losses or reduced activity resulting from weaknesses or failures in internal systems, controls or processes. Operational risks include those, among others, resulting from failures in the execution of investments, coordination of operations and air control, and those related to employment and human resources.</evidence_text>
+        <page_number>35</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.440824031829834</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.440824031829834</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.440824031829834</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>FINANCIAL This category encompasses financing risks, changes in interest rates and exchange rates, liquidity risk and credit risk, as well as those related to contingent liabilities and other off-balance sheet risks.</evidence_text>
+        <page_number>36</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4254915714263916</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4254915714263916</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4254915714263916</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>LEGAL AND COMPLIANCE These are risks stem from the mandatory compliance with legal provisions established by national and international bodies and institutions in relation to compliance with general legislation (environmental, commercial, criminal, tax, labour, etc.), and sector and internal regulations, as well as risks that may affect the reputation of the Aena Group, especially risks related to corruption.</evidence_text>
+        <page_number>36</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3311585783958435</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3311585783958435</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3311585783958435</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>INFORMATION These are risks related to the reliability of the preparation, obtainment and communication of financial and non-financial information, both internal and external, that are significant for the Aena Group.</evidence_text>
+        <page_number>36</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3988496661186218</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3958287835121155</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3958287835121155</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>TECHNOLOGICAL These are risks related to the security of infrastructures and systems in the technological field.</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33879518508911133</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33879518508911133</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33879518508911133</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>SOCIAL, ENVIRONMENTAL AND GOOD GOVERNANCE These are risks associated with employee social rights and other people connected to the activity of the Aena Group; those related to potential environmental impacts (including those related to climate change) and to the possibility of noncompliance with an adequate direction and management of Corporate Governance and transparency standards.</evidence_text>
+        <page_number>37</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4255884289741516</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4255884289741516</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4255884289741516</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>In the field of climate change, extreme weather phenomena, such as rising temperatures and unpredictable events, will become more frequent. This could increase operating costs and affect airport infrastructure, requiring adaptation measures to ensure the continuity of its operations.</evidence_text>
+        <page_number>54</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.334211140871048</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.334211140871048</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.334211140871048</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>However, climate change can also present opportunities, including the implementation of photovoltaic energy projects, the progressive electrification of operations, and the distribution of sustainable fuels (SAFs).</evidence_text>
+        <page_number>54</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35642901062965393</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35642901062965393</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35642901062965393</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>In 2024, the Aena Group carried out a double materiality exercise with the objective of identifying, evaluating, prioritising and determining the materiality of the potential and actual, positive and negative impacts, risks and opportunities related to people and the environment that may have a financial effect on the company. These have been identified in the short, medium, and long term.</evidence_text>
+        <page_number>56</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5823754072189331</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.49080830812454224</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.49080830812454224</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>2 Identification. The objective of this phase has been to identify, on the one hand, actual and potential impacts of the Aena Group on the environment and society derived from its own operations and throughout its value chain and, on the other hand, the environmental, social and corporate governance risks and opportunities that could have a material financial effect for the Company.</evidence_text>
+        <page_number>56</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5457411408424377</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4471375048160553</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4471375048160553</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>Financial materiality: To this end, the potential financial effect and the probability of occurrence of the risks and opportunities identified in the previous stage have been internally evaluated, based on the conclusions of the company’s risk map and the results of the climate risk analysis.</evidence_text>
+        <page_number>57</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5935238003730774</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5458443760871887</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5458443760871887</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>For financial purposes, the thresholds defined by the Aena Group’s general risk system were taken as the basis. That is to say, if the combination of the financial effect and the probability in the risk or opportunity rating is significant in accordance with the Company’s corporate risks, it is considered material.</evidence_text>
+        <page_number>57</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41436266899108887</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.369952917098999</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.369952917098999</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>Time horizons. Both impacts and risks and opportunities have been evaluated in the short term (1 year), medium term (1-5 years) and long term (5+ years). In the case of climate risks, the evaluation assumptions and methodologies are detailed in chapter E1.</evidence_text>
+        <page_number>57</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5305577516555786</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5299253463745117</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5299253463745117</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>Operational disruption due to extreme weather events with impact on own activities and those of the value chain and end users. Entire value chain Negative Potential Medium term</evidence_text>
+        <page_number>58</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4634396433830261</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4634396433830261</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4634396433830261</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>Direct and indirect Scope 1, 2 and 3 GHG emissions generated by the Aena Group and its value chain. Entire value chain Negative Actual Short term / Medium term / Long term</evidence_text>
+        <page_number>58</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35419583320617676</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35419583320617676</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35419583320617676</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>Adapting infrastructures for physical risks of climate change (e.g. wind patterns, temperature, storms, sea level rise, etc.). Entire value chain Risk Long term</evidence_text>
+        <page_number>60</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5047689080238342</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5047689080238342</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5047689080238342</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>Economic recession due to the energy crisis. Upstream value chain Risk Short term / Medium term</evidence_text>
+        <page_number>60</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38440537452697754</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38440537452697754</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38440537452697754</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>Increased costs, reputational damage and loss of revenue due to noise impact. Upstream value chain Risk Short term / Medium term /Long term</evidence_text>
+        <page_number>219</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.50120609998703</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.50120609998703</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.50120609998703</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>The risks and opportunities related to climate change for the Aena Group have been of such a nature that its impact on the financial situation and the performance of the Company in this fiscal year is considered minimal. This suggests that no significant changes in the values of assets and liabilities have been perceived in the financial statements.</evidence_text>
+        <page_number>97</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42560988664627075</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42560988664627075</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.42560988664627075</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>The Aena Group has conducted an initial climate resilience analysis, using different time horizons for physical and transition risks, aligned with climate and business scenarios. These time horizons enable to identify and prioritise material risks, while setting targets for the reduction of GHG emissions in line with disclosure requirement E1-4.</evidence_text>
+        <page_number>97</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4935462474822998</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.46228840947151184</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.46228840947151184</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>The energy crisis in Europe affected the economy, the environment and society during 2023 due to geopolitical conditions. Given the current geopolitical instability, a similar energy crisis may recur. Economic recession due to the energy crisis Transition</evidence_text>
+        <page_number>97</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.309029757976532</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.309029757976532</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.309029757976532</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>Due to climate change, extreme weather events are becoming more frequent. Adapting infrastructures for physical risks of climate change (e.g. wind patterns, temperature, storms, sea level rise, etc.) Physical</evidence_text>
+        <page_number>97</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38876134157180786</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38876134157180786</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38876134157180786</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>The response to climate change risks also allows the Company to access new opportunities for improving its current operations (consumption efficiency improvements) and even to consider the development of new businesses (production of renewable energy or clean propulsion technologies).</evidence_text>
+        <page_number>97</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.49780482053756714</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.49780482053756714</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.49780482053756714</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>34</evidence_index>
+        <evidence_text>The result of the Aena Group’s climate risk analysis (physical risks, transition risks and opportunities) is of a more detailed level, since it has a specific assessment methodology (including criteria, scales and thresholds of relevance, prioritisation or materiality), which results in very detailed risks and opportunities.</evidence_text>
+        <page_number>98</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.528671383857727</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.48836931586265564</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.48836931586265564</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>Climate risk analysis assesses physical and transition risks and climate opportunities following the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD), covering different time horizons and including both current operations and future projects.</evidence_text>
+        <page_number>99</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.49112582206726074</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4742758870124817</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4742758870124817</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>Regarding those used scenarios, these climate risk analyses consider both high-emission scenarios and those aligned with the Paris Agreement, providing a solid foundation for strategic decision-making and investment planning. By considering a variety of climate scenarios, the Aena Group can proactively adapt to different potential futures, ensuring that its strategies and operations are resilient against climate change and allowing its projects to align with established climate commitments.</evidence_text>
+        <page_number>99</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43111494183540344</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.43111494183540344</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.43111494183540344</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>Physical risks derived directly from climate change have been identified, and may be driven by events (acute) or long-term changes (chronic) in climate patterns, which may affect Aena Spain’s infrastructure, its operations in its network of 46 airports and 2 heliports and its value chain.</evidence_text>
+        <page_number>100</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40223726630210876</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.40223726630210876</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.40223726630210876</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>This analysis covers short-term (2023-24), medium-term (2033) and long-term (2053) time horizons, taking into account the vulnerability of assets and activities based on their geographic location and their useful life. It also ensures that the process is aligned with the Company’s strategic and investment plans.</evidence_text>
+        <page_number>100</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.46269023418426514</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4545893967151642</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4545893967151642</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>In the transition to a low-carbon economy, Aena Spain faces a variety of changes associated with the implementation of new regulatory and legal requirements, technological advances, emerging policies and market dynamics. According to the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD), these changes are classified as transition risks, which can impact Aena Spain in financial, operational and reputational terms.</evidence_text>
+        <page_number>100</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36824867129325867</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36824867129325867</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36824867129325867</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>London-Luton Airport has updated its Climate Change Adaptation Report (CCAR) in 2024, which provides a comprehensive review of current and emerging climate risks for the airport, assessing airport vulnerabilities against physical and transition risks, and presenting the direct, indirect and cascading impacts of extreme weather events such as rising temperatures, floods, storms and snowfall.</evidence_text>
+        <page_number>101</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33831924200057983</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.335935115814209</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.335935115814209</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>The assessment performed considers three time horizons: Base year: the United Kingdom climate projections for the period 1981-2000 are used to represent the conditions of reference. Short term: the 2021-2040 period (2030 decade) is used to understand short-term risks in the physical risk assessment. Long-term: the 2061-2080 period (2070 decade) is used to assess long-term risks in the physical risk assessment, which covers the expected lifespan of airport assets.</evidence_text>
+        <page_number>101</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3924473524093628</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3395196795463562</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3395196795463562</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>45</evidence_index>
+        <evidence_text>Risk: There are risks for London-Luton Airport that are related to extreme weather events that can cause negative impacts on airport operations.</evidence_text>
+        <page_number>101</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.364327609539032</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.364327609539032</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.364327609539032</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>46</evidence_index>
+        <evidence_text>Vulnerability: Vulnerability is the tendency for airport operations, economic and social aspects and goods and services to be affected by the burdens of climate change, depending on the sensitivity and the adaptive capacity of the systems in operation.</evidence_text>
+        <page_number>101</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41082102060317993</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.41082102060317993</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.41082102060317993</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>Exposure: Exposure refers to the presence of people, ecosystems, cultural goods and assets and services in places that are vulnerable or could be affected by climate change, such as heat waves, floods, storms, etc.</evidence_text>
+        <page_number>101</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38225817680358887</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36925703287124634</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36925703287124634</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>Response: The response can reduce or increase risk and opportunities by impacting each of the other factors.</evidence_text>
+        <page_number>101</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4723663032054901</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4723663032054901</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4723663032054901</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>When conducting this analysis, time horizons have been established to better understand the development of physical and transition risks and opportunities, with these being the following: Base Year: Brazil’s 2023 climate projections are used to represent baseline conditions. Short Term: 2024-2030 period is used to understand short- and medium-term risks in the physical risk assessment. Medium–Long term: 2031-2050 period is used to assess medium- and long-term risks in the physical risk assessment, covering the expected lifespan of assets in Brazil.</evidence_text>
+        <page_number>102</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41895031929016113</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39515215158462524</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39515215158462524</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>50</evidence_index>
+        <evidence_text>The physical risks analysed result from events (acute) or long-term changes (chronic) in climate patterns. They can cause direct damage to assets and indirect impacts due to the disruption in the supply chain.</evidence_text>
+        <page_number>102</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.489032506942749</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.489032506942749</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.489032506942749</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>51</evidence_index>
+        <evidence_text>The physical risk assessment analysis is performed through the Adapta Brasil MCTI platform, which integrates and disseminates information on climate change risks in Brazil. Specifically, the future scenarios used on the platform are RCP 4.5 and RCP 8.5.</evidence_text>
+        <page_number>102</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.46658796072006226</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.41475626826286316</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.41475626826286316</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>52</evidence_index>
+        <evidence_text>The transition to a low-carbon economy can involve political, legal, technological, market and reputational adjustments in order to address climate change mitigation and adaptation requirements.</evidence_text>
+        <page_number>102</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42170464992523193</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42170464992523193</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.42170464992523193</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>53</evidence_index>
+        <evidence_text>The assessment is performed using a standardised framework that considers limits for the impact, the likelihood of events and the severity of impacts. This framework is expanded to include a transition risk assessment, following current best practices and guidance from the Task Force on Climate-related Financial Disclosures (TCFD).</evidence_text>
+        <page_number>102</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5812891125679016</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.48713037371635437</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.48713037371635437</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>54</evidence_index>
+        <evidence_text>Main results from the Aena Group climate risk analyses It should be noted that the results of the Aena Group climate risk analyses (physical risks, transition risks and opportunities) in the different regions are at a very detailed level, since it has a specific assessment methodology as detailed above.</evidence_text>
+        <page_number>102</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4432821273803711</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4336978495121002</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4336978495121002</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>55</evidence_index>
+        <evidence_text>In the case of physical risks with a potential impact on airport infrastructures or the management of transportation services, primarily the following can be highlighted: 1. Extreme temperatures. 2. Heat waves. 3. Extreme rainfall.</evidence_text>
+        <page_number>102</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39947178959846497</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39947178959846497</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39947178959846497</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>63</evidence_index>
+        <evidence_text>The Aena Group has not identified any material risks or opportunities related to pollution, and therefore it has no financial effects related to this topic. The Company will take into account the anticipated financial effects in the event it identifies any future risks or opportunities.</evidence_text>
+        <page_number>138</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.46696120500564575</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.419263631105423</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.419263631105423</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>64</evidence_index>
+        <evidence_text>The Aena Group has not identified any material risks or opportunities related to water and marine resources, and therefore it has no financial effects related to these aspects. The Company will take into account the anticipated financial effects in the event it identifies any future risks or opportunities.</evidence_text>
+        <page_number>150</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.46388381719589233</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4249367117881775</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4249367117881775</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>65</evidence_index>
+        <evidence_text>The Aena Group has not identified any material risks or opportunities related to biodiversity, and therefore it has no financial effects related to this aspect. The Company will take into account the anticipated financial effects in the event it identifies any future risks or opportunities.</evidence_text>
+        <page_number>159</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4643615484237671</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4247281849384308</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4247281849384308</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>66</evidence_index>
+        <evidence_text>The Aena Group has not identified any material risks or opportunities related to pollution, and therefore it has no financial effects related to this aspect. The Company will take into account the anticipated financial effects in the event it identifies any future risks or opportunities.</evidence_text>
+        <page_number>169</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4732881784439087</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42186233401298523</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.42186233401298523</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>67</evidence_index>
+        <evidence_text>The present 2024 Sustainability Report of the Aena Group has been prepared in compliance with the requirements established in Act 11/2018, of December 28, for the disclosure of non-financial information and diversity. Additionally, and as the main novelty this year, the European Sustainability Reporting Standards (ESRS) defined in the Corporate Sustainability Reporting Directive (CSRD), have been taken into account, ensuring that our progress is measurable and verifiable in order to generate a real and positive impact.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3071024715900421</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>68</evidence_index>
+        <evidence_text>Through this report, the Aena Group demonstrates how it creates short-, medium- and long-term value, and presents information in a truthful, relevant and accurate manner, in accordance with new regulatory reporting requirements. The economic and financial information is supplemented with and integrated in the Sustainability Report, the Corporate Governance Report and the Annual Report on Remuneration, corresponding to the fiscal year 2024.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3220975995063782</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30216559767723083</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30216559767723083</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>69</evidence_index>
+        <evidence_text>This change has been made in order to align with the new European Union regulations which require a broader scope and greater detail in sustainability information. The CSRD provides stakeholders with standard and accurate sustainability information, in accordance with material impacts, risks and opportunities and their respective policies, actions, objectives and goals, improving transparency and facilitating comparability with other European market actors.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.47192418575286865</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3927282691001892</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3927282691001892</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>71</evidence_index>
+        <evidence_text>Regulation (EU) 2020/852 of the European Parliament and of the Council of 18 June 2020: establishes a framework to facilitate sustainable investments, requiring the disclosure of how and to what extent the company’s activities are linked to economic activities considered environmentally sustainable.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36044207215309143</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>72</evidence_index>
+        <evidence_text>The Task Force on Climate-Related Financial Disclosures (TCFD) recommendations.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36210960149765015</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31390106678009033</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31390106678009033</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>73</evidence_index>
+        <evidence_text>The Board of Directors is responsible for preparing, publishing and keeping updated the Climate Action Plan, along with the annual updated Reports that track progress toward the objectives established in the plan. These reports are prepared in alignment with the recommendations of the Working Group on the Disclosure of Climate-Related Financial Information (TCFD) and submitted to a consultative vote by the Annual General Meeting (AGM).</evidence_text>
+        <page_number>25</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35556554794311523</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3206520080566406</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3206520080566406</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>74</evidence_index>
+        <evidence_text>However, these controls are not currently formalised under a specific Internal Control System for Sustainability Information (SCIIS) as indicated by the new Corporate Sustainability Reporting Directive EU/2022/2464 (CSRD). For this reason, during fiscal year 2024, the Aena Group has continued to work on the progressive implementation of the SCIIS as a measure to reinforce the reliability of the information and comply with the requirements established in the CSRD, whose implementation completion is planned for fiscal year 2026.</evidence_text>
+        <page_number>38</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3027971684932709</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>75</evidence_index>
+        <evidence_text>During fiscal year 2024, the Aena Group has proceeded with the following actions related to the implementation of the SCIIS, in order to define a SCIIS model that guarantees the characteristics of the sustainability information required by the applicable regulations (applicability, faithful representation, comparability, verifiability and understanding):</evidence_text>
+        <page_number>39</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3816809058189392</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>76</evidence_index>
+        <evidence_text>The Aena Group’s SCIIS is being configured around the Committee of Sponsoring Organizations of the Treadway Committee (COSO) model and the Institute of Internal Auditors’ three-line model, by providing an integrated view of how different parts of the organisation interact effectively and in a coordinated manner. As a consequence, the processes of management and internal control of the relevant risks in the process of preparing and reporting the sustainability information of the Aena Group are more effective.</evidence_text>
+        <page_number>39</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37895119190216064</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36125606298446655</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36125606298446655</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>77</evidence_index>
+        <evidence_text>Thus, regarding climate change, the recommendations of the Financial Sustainability Board, through its Task Force on Climate related Financial Disclosures (TFCD), were taken into account for the preparation of the information corresponding to the government, strategy, risk and opportunity management, objectives, metrics and evolution included in the CAP.</evidence_text>
+        <page_number>44</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38581398129463196</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38581398129463196</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38581398129463196</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>78</evidence_index>
+        <evidence_text>Our materiality evaluation follows a systematic approach, in accordance with the requirements of ESRS 1, ESRS 2, SBM-2 and SBM-3 and the EFRAG Implementation Guidance Materiality Assessment, taking into account the activities carried out by the Company, the implications of its upwards and downwards value chain, the geographical area in which it operates (Brazil, Spain and the United Kingdom—Luton), as well as commitments, goals and ESG performance. The analysis includes the companies within the scope of this Sustainability Report.</evidence_text>
+        <page_number>56</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5413257479667664</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.44871434569358826</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.44871434569358826</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>79</evidence_index>
+        <evidence_text>Article 8, paragraph 1, of Regulation (EU) 2020/852 requires companies subject to Articles 19 bis or 29 bis of Directive 2013/34/EU of the European Parliament and of the Council to disclose the manner and the extent to which the company’s activities are associated with environmentally sustainable economic activities.</evidence_text>
+        <page_number>67</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3866528868675232</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33357661962509155</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33357661962509155</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>80</evidence_index>
+        <evidence_text>On the basis of the foregoing, the Aena Group discloses in the following sections the information related to the key performance indicators, accounting policy, assessment of compliance with Regulation (EU) 2020/852 and the contextual information that is applicable to facilitate the understanding of this information.</evidence_text>
+        <page_number>67</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33512336015701294</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>81</evidence_index>
+        <evidence_text>In order to determine whether the economic activities carried out by the Aena Group are eligible according to the EU taxonomy, an analysis has been carried out on the descriptions of the activities present in the following documents: Annexes I and II of the Delegated Regulation 2021/2139, for climate objectives. Annex I, II, III and IV of the Delegated Regulation 2023/2486, for the four environmental objectives.</evidence_text>
+        <page_number>70</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37528544664382935</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>83</evidence_index>
+        <evidence_text>According to the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD), these changes are classified as transition risks, which can impact Aena Spain in financial, operational and reputational terms.</evidence_text>
+        <page_number>100</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41470929980278015</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.41470929980278015</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.41470929980278015</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>84</evidence_index>
+        <evidence_text>London-Luton Airport’s climate change and adaptation analysis has been prepared based on the Adaptation Report of the Department for Environment, Food and Rural Affairs’ (hereinafter “DEFRA”), which presents the UK Government’s fourth Climate Change Risk Assessment (CCRA4).</evidence_text>
+        <page_number>101</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3421785533428192</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>87</evidence_index>
+        <evidence_text>The process to determine the material impacts, risks and opportunities related to biodiversity and ecosystems was carried out using the methodology described in the double materiality assessment (ESRS 2. IRO-1), in which the analysis of its assets and activities of, both within its own operations and its value chain is outlined in detail.</evidence_text>
+        <page_number>152</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.7039020657539368</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5247091054916382</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5247091054916382</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>88</evidence_index>
+        <evidence_text>The process for identifying the material impacts, risks and opportunities related to the Circular Economy and the use of resources was carried out using the methodology described in the double materiality assessment (ESRS 2. IRO-1), which provides a detailed analysis of its assets and activities, covering both its own operations and its value chain.</evidence_text>
+        <page_number>161</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.7231221199035645</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5419631004333496</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5419631004333496</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>91</evidence_index>
+        <evidence_text>The Aena Group currently has internal controls in the process of disclosing sustainability information, designed to ensure the accuracy and reliability of the reported data.</evidence_text>
+        <page_number>38</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3560622036457062</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>98</total_evidences>
+      <evidences_with_matches>74</evidences_with_matches>
+      <total_matches_found>204</total_matches_found>
+      <coverage_rate>0.7551020408163265</coverage_rate>
+      <avg_matches_per_evidence>2.0816326530612246</avg_matches_per_evidence>
+      <processing_time>15.042945146560669</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

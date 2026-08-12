@@ -1,0 +1,470 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ACS" year="2023" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>acs-annual-report-2023.pdf</file_name>
+  <processing_time>42.23585748672485</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>18</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Under one of those initiatives the Campaign for a Sustainable Future we partnered with two other organizations (the Center for Green Chemistry &amp; Green Engineering at Yale, and Beyond Benign) to roll out a new online platform in 2023.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>The site is engaging with the chemistry enterprise to spread the use of sustainable practices.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We also piloted new grant programs to support researchers who are exploring sustainable chemistry.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>The American Chemical Society (ACS) seeks to advance the broader chemistry enterprise and its practitioners for the benefit of Earth and all its people.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Another of these initiatives, the ACS Campaign for a Sustainable Future, had several notable successes.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>In partnership with Beyond Benign and the Center for Green Chemistry and Green Engineering at Yale, it launched the Green Chemistry for Sustainability platform.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>The site is intended to connect people and resources globally to accelerate research, innovation and commercialization of sustainable chemical processes and products.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>ACS hosted the 2023 Green Chemistry and Engineering Conference in Long Beach, California, on the theme, &quot;Closing the Loop: Chemistry for a Sustainable Future.&quot;</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>The 2nd Annual ACS Sustainability Summit: Reimagining Chemistry Education was held as a hybrid event in collaboration with Beyond Benign.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>And two new sustainability-related grant programs were established, awarding 12 grants totaling $500,000.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>More than half of the program's funds supported proposals related to sustainability.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>The Society advocated on several policy positions with the Biden administration in 2023.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Areas of focus included the federal STEM strategic plan, an EPA proposed ban on methylene chloride, federal agencies' open access plans, and the federal sustainable chemistry strategic plan.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for Measurement and reporting of Scope 1, 2 and 3 GHG emissions.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for Disclosure of climate risk assessments and scenario analyses (e.g., 1.5 °C pathways).</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for Implementation of adaptation measures such as flood defenses or heat-resistant infrastructure.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for Setting and tracking of short-term and long-term decarbonization targets.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for Carbon pricing, internal carbon budgets and offsetting strategies.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Under one of those initiatives the Campaign for a Sustainable Future we partnered with two other organizations (the Center for Green Chemistry &amp; Green Engineering at Yale, and Beyond Benign) to roll out a new online platform in 2023.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33573776483535767</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3288942575454712</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.32323265075683594</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>The site is engaging with the chemistry enterprise to spread the use of sustainable practices.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3311340808868408</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3237555921077728</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3107777535915375</similarity_score>
+          <label>E1-27</label>
+          <name>Description of process in relation to impacts on climate change</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Another of these initiatives, the ACS Campaign for a Sustainable Future, had several notable successes.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38144612312316895</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3085368871688843</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3062704801559448</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>In partnership with Beyond Benign and the Center for Green Chemistry and Green Engineering at Yale, it launched the Green Chemistry for Sustainability platform.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3175126910209656</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>The site is intended to connect people and resources globally to accelerate research, innovation and commercialization of sustainable chemical processes and products.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.332170307636261</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3212738335132599</similarity_score>
+          <label>E1-27</label>
+          <name>Description of process in relation to impacts on climate change</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>And two new sustainability-related grant programs were established, awarding 12 grants totaling $500,000.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35233378410339355</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>More than half of the program's funds supported proposals related to sustainability.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4389674663543701</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3645658791065216</similarity_score>
+          <label>E1-9</label>
+          <name>Financial resources allocated to action plan (CapEx)</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3579269051551819</similarity_score>
+          <label>E1-8</label>
+          <name>Financial resources allocated to action plan (OpEx)</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>The Society advocated on several policy positions with the Biden administration in 2023.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3429310917854309</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>Areas of focus included the federal STEM strategic plan, an EPA proposed ban on methylene chloride, federal agencies' open access plans, and the federal sustainable chemistry strategic plan.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3626605272293091</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3555257022380829</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3344607353210449</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>No relevant evidence found in the document for Measurement and reporting of Scope 1, 2 and 3 GHG emissions.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5669656991958618</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5514599084854126</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.545717716217041</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>No relevant evidence found in the document for Disclosure of climate risk assessments and scenario analyses (e.g., 1.5 °C pathways).</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.576073169708252</similarity_score>
+          <label>E1-42</label>
+          <name>Explanation of how climate scenarios used are compatible with critical climate-related assumptions made in financial statements</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5651180744171143</similarity_score>
+          <label>E1-39</label>
+          <name>Identification of transition events and assessment of exposure has been informed by climate-related scenario analysis</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5582507848739624</similarity_score>
+          <label>E1-41</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of transition risks and opportunities over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>No relevant evidence found in the document for Implementation of adaptation measures such as flood defenses or heat-resistant infrastructure.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4742594361305237</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.43743833899497986</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.40047264099121094</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>No relevant evidence found in the document for Setting and tracking of short-term and long-term decarbonization targets.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5659366250038147</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.48204198479652405</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4699796438217163</similarity_score>
+          <label>E1-5</label>
+          <name>Explanation of how targets are compatible with limiting of global warming to one and half degrees Celsius in line with Paris Agreement</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>No relevant evidence found in the document for Carbon pricing, internal carbon budgets and offsetting strategies.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4846819341182709</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4507269859313965</similarity_score>
+          <label>E1-57</label>
+          <name>Total amount of carbon credits outside value chain planned to be cancelled in future</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>ghgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.43829578161239624</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>18</total_evidences>
+    <evidences_with_matches>14</evidences_with_matches>
+    <total_matches_found>35</total_matches_found>
+    <coverage_rate>0.7777777777777778</coverage_rate>
+    <avg_matches_per_evidence>1.9444444444444444</avg_matches_per_evidence>
+    <processing_time>2.703754186630249</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

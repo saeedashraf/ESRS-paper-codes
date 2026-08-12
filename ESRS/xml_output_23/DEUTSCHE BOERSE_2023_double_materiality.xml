@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="DEUTSCHE BOERSE" year="2023" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>DEUTSCHE_BOERSE_sustainability_2023.pdf</file_name>
+  <processing_time>240.995046377182</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>238.56569147109985</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>223.43572115898132</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

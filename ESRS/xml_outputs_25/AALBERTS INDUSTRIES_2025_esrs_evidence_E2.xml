@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="AALBERTS INDUSTRIES" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>fy- 2025.pdf</file_name>
+  <processing_time>44.34861445426941</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>5</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Our sustainability commitments are on track with a SDG rate at 71%.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>We have made great progress on CO2 intensity reduction and an SDG rate of 71%.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>We will continue to focus on organic revenue growth, leadership positions, deploying the Aalberts way, and delivering on our sustainable commitments to enable a clean, smart and responsible future.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>This bolt-on acquisition complements Aalberts' boiler room technology and supports growth in energy and resource efficiency for buildings.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>No specific evidence found for E2's detailed requirements on air, water, and soil pollution prevention and control measures, monitoring, or remediation.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>No specific evidence found for E2's detailed requirements on air, water, and soil pollution prevention and control measures, monitoring, or remediation.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38383758068084717</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>5</total_evidences>
+    <evidences_with_matches>1</evidences_with_matches>
+    <total_matches_found>1</total_matches_found>
+    <coverage_rate>0.2</coverage_rate>
+    <avg_matches_per_evidence>0.2</avg_matches_per_evidence>
+    <processing_time>0.905250072479248</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

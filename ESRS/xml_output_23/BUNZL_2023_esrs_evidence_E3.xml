@@ -1,0 +1,180 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="BUNZL" year="2023" endpoint="esrs_evidence" standard_code="E3">
+  <success>True</success>
+  <file_name>sustainability-report-2023.pdf</file_name>
+  <processing_time>28.40986132621765</processing_time>
+  <standard_code>E3</standard_code>
+  <total_preliminary_evidences>10</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>No relevant evidence found in the document for total water withdrawal by source (surface, groundwater, municipal).</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for water consumption intensity (m³ per unit of production).</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for assessment of operations in water-stressed or water-scarce areas.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for effluent quality and compliance with discharge standards.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for measures to protect freshwater and marine biodiversity (e.g., buffer zones).</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for engagement with local communities on water stewardship initiatives.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Our suppliers, customers and investors all recognised that failing to take action on climate change within our supply chain would result in negative impacts to the local ecosystems and biodiversity in the regions we source products from.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for measures to protect freshwater and marine biodiversity (e.g., buffer zones) beyond general climate change impacts.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>During 2023, the world has again witnessed real, observable changes in the climate with flooding, droughts and severe heat waves continuing to affect the ecosystems and communities least able to withstand them.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>The planet's glaciers and oceans have also experienced changes; our ice caps are melting, sea levels are rising and oceans are warming and becoming more acidic.</text>
+      <page_number>5</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>No relevant evidence found in the document for total water withdrawal by source (surface, groundwater, municipal).</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38320988416671753</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>No relevant evidence found in the document for water consumption intensity (m³ per unit of production).</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3668551445007324</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>No relevant evidence found in the document for assessment of operations in water-stressed or water-scarce areas.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4820154905319214</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>No relevant evidence found in the document for effluent quality and compliance with discharge standards.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3290543556213379</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>No relevant evidence found in the document for measures to protect freshwater and marine biodiversity (e.g., buffer zones).</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.438022255897522</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>No relevant evidence found in the document for engagement with local communities on water stewardship initiatives.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42406195402145386</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>Our suppliers, customers and investors all recognised that failing to take action on climate change within our supply chain would result in negative impacts to the local ecosystems and biodiversity in the regions we source products from.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38768425583839417</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>No relevant evidence found in the document for measures to protect freshwater and marine biodiversity (e.g., buffer zones) beyond general climate change impacts.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.46946388483047485</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>10</total_evidences>
+    <evidences_with_matches>8</evidences_with_matches>
+    <total_matches_found>8</total_matches_found>
+    <coverage_rate>0.8</coverage_rate>
+    <avg_matches_per_evidence>0.8</avg_matches_per_evidence>
+    <processing_time>1.2471709251403809</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

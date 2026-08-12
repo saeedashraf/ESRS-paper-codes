@@ -1,0 +1,2691 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ENI" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>intro-just-transition-2024-eng.pdf</file_name>
+  <processing_time>96.88815808296204</processing_time>
+  <impact_materiality>
+    <success>True</success>
+    <evidences>
+      <total>84</total>
+      <processing_time>73.51034116744995</processing_time>
+      <evidence>
+        <text>The 2030 Agenda for Sustainable Development, presented in September 2015, identifies the 17 Sustainable Development Goals (SDGs) which represent the common targets of sustainable development on the current complex social problems. These goals are an important reference for the international community and Eni in managing activities in those Countries in which it operates.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Disclaimer Eni for 2024 is a document published on a yearly basis that contains forward-looking statements related to the different topics covered therein. Forward-looking statements are founded on Eni management's reasonable assumptions and beliefs given the information available to them at the time the statements are made. Nevertheless, by their nature, forward-looking statements involve an element of uncertainty as they relate to events and depend on circumstances that may or may not occur in the future and which are, in whole or in part, beyond Eni's control and reasonable prediction. Actual results may differ from those expressed in such statements, depending on a variety of factors, including, without limitation: the fluctuation of the demand, the offer and pricing of oil and natural gas and other petroleum products, the actual operating performances, the general macroeconomic conditions, geopolitical factors and changes in the economic and regulatory framework in many of the Countries in which Eni operates, the achievements reached in the development and use of new technologies, development of scientific research, changes in the stakeholders' expectations and other changes to business conditions. The readers of the document are therefore invited to take into account a possible discrepancy between the forward-looking statements included and the results that may be achieved as a consequence of the events or factors indicated above.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Stakeholder engagement activities.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni's activities: the value chain</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Sustainability in the value chain.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Environmental protection.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Biodiversity.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Carbon neutrality by 2050..</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Appendix - Tables of indicators</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>2024, a year of concrete evidence of the execution of our strategy, confirmed the need to face the future with responsibility and vision: we continued on our path of transformation and achieved concrete results, the outcome of an industrial model that aims to embrace environmental, economic and social sustainability.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, we achieved a reduction in net Scope 1 and 2 emissions of 55% for Upstream and 37% for Eni compared to 2018.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>2024 saw the publication of our first Methane Report, which underlines our commitment to transparency and reporting on our activities to bring methane emissions close to zero by 2030, using the most innovative technologies and expanding international collaborations with other industry and supply chain players.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>As part of the CEO Water Mandate initiative, we have also made a commitment to achieve water positivity in at least 30% of the sites operated with withdrawals of freshwater greater than 0.5 Mm³/year in water-stressed areas by 2035.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Plenitude has achieved more than 4 GW of installed capacity from renewable sources and aims to reach 10 GW by 2028, and up to 15 GW by 2030, integrating the production from renewable sources with the sale of energy and energy solutions to households and businesses and with an extensive network of charging points for electric vehicles.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>By 2030, Enilive plans to raise it to over 5 million tons/year and to increase the optionality of Sustainable Aviation Fuel (SAF) production to over 2 million tons, depending on market needs.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>This transformation path will entail a reduction in emissions of about 1 million tons of CO,, about 40% of Versalis's emissions in Italy.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Just Transition remains a central element of our action, based on respect for the dignity of every person, integrity, recognition of the value of dialogue with our stakeholders and transparency.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In line with the 'Dual Flag' approach, we work with host Countries to ensure that the transformation generates concrete benefits for communities.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, we strengthened our agreement with the International Labour Organization (ILO) and the International Finance Corporation (IFC) to promote safe and inclusive working conditions along the agri-feedstock supply chain, a key sector for biofuel production, in line with Eni's integrated business model, which promotes sustainable development and the creation of long-term partnerships to generate lasting shared value.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>For us, creating partnerships with local and international entities, plays a key role in promoting projects that improve access to energy, water, health and education and ensure economic diversification.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni's path is guided by a clear vision, built on the integration of business and sustainability, growth and responsibility. With the contribution of our people and our stakeholders, we will continue to generate value for the society and the communities, turn challenges into opportunities, and chart new paths to safer, more sustainable energy for all.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>This year saw an important change in sustainability reporting: the entry into force of the Euro-pean Corporate Sustainability Reporting Directive (CSRD), which regulates mandatory sustai-nability reporting and introduces new European Sustainability Reporting Standards (ESRS). Therefore, this year Eni prepared its first Sustainability Statement in line with the European legislation.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The 2024 materiality analysis, updated according to ESRS standards and by applying the principle of double materiality, is also the reference for Eni in order to identify the most re-levant sustainability issues for the company and its stakeholders. For a detailed description of the process and results of this analysis, please refer to the Sustainability Statement.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The quantitative data are provided over two years of comparison and are in line with the scope explained in the 'Reporting principles and criteria' section of the Sustainability Statement.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni for is part of Eni's broader sustainability reporting system, part of the company's com-mitment to transparency and disclosure. This system includes both mandatory reporting documents such as the Sustainability Statement and the Slavery and Human Trafficking Statement, as well as voluntary documents such as local reports, subsidiary reports and thematic reports (e.g. reports on human rights, on methane emissions and on people-centred transition).</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Countries with Eni presence AMERICAS 7 COUNTRIES EUROPE 23 COUNTRIES AFRICA 13 COUNTRIES ASIA AND OCEANIA 21 COUNTRIES</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Obtained OGMP 2.0 Gold Standard reporting and published the first Methane Report / Joined the Coalition for LNG Emission Abatement towards Net Zero / Memorandum of Understanding with SOCAR for greenhouse gas emissions reduction and energy efficiency in the upstream sector in Azerbaijan / Launched a project to protect the forests of the Great Limpopo Transfrontier Park in Mozambique / Agreement in Côte d'Ivoire to protect and restore 14 forests on 155,000 hectares.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Following the fire at the fuel depot in Calenzano (Italy) in December 2024, Eni expressed its sympathy to the families of those who died and to those involved in the accident, and assured the competent authorities of its full cooperation in investigating the circumstances.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni is an energy company, integrated along the entire value chain. It has a significant presence in the traditional activities of exploration and pro-duction of conventional oil and gas and in the marketing of gas/LNG through an extensive supply portfolio.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>In the downstream oil/petrochemicals industry, a major process of tran-sformation and reconversion is underway. Eni is engaged through inno-vative business models in the development of new energies and decar-bonization services: renewables from solar/wind, biofuels, biochemistry, CO₂ capture/sequestration and research lines on new energy paradigms (magnetic fusion, chemical recycling of plastics).</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group's distin-ctive strategy is founded on competitive advantages, in-house expertise and proprietary technologies as reference points with the aim to grow, create value and transform the Company.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>In activities related to the energy transition, Eni's satellite model invol-ves the establishment of entities engaged in the development of pro-ducts and solutions with reduced carbon footprint, capable, thanks to the entry of dedicated capital, of growing autonomously and financially independently, releasing value for the parent company, as evidenced by the successes of Enilive and Plenitude.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The effective execution of the strategy is based on financial discipline in costs and investments and a robust capital structure, with the help of solid corporate governance and risk identification and management processes, allows for continued investment in the business and competitive returns to shareholders.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The achievement of the Net Zero goal by 2050 involves the use of available technologies capable of immediately contributing to the reduction of emissions, such as: gas component as a bridge energy source in the transition, flanked by investments to reduce CO, and methane emissions; traditional refining technologies applied in the production of biofuels, using raw materials of organic origin, not competing with the food chain in the context of the development of agri-business to contribute to the decarbonization of transport without sudden changes to existing infra-structures; renewables through increased installed capacity and integration with the retail business, leveraging a large customer base; Carbon Capture Utilization and/or Storage (CCUS), able to provide a concrete contribution to the reduction of emissions, in particular in hard-to-abate sectors, thanks to the development of hubs for the sto-rage of CO₂; technologies for the production of bioplastics and mechanical recycling of used plastics.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The scale use of these solutions together with research and develop-ment of breakthrough technologies, such as magnetic confinement fu-sion, can contribute to change the energy paradigm in the long-term.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>OUR VALUE CHAIN (diagram showing AGRI-FEEDSTOCK, PURCHASE OF GAS FROM THIRD PARTIES, OIL AND GAS PRODUCTION, PRODUCTION FROM RENEWABLE SOURCES, TRADING &amp; SHIPPING, TRANSMISSION NETWORK, REMEDIATION, WATER AND WASTE INTO DEVELOPMENT, CARBON OFFSETS, CO2 CAPTURE, STORAGE AND USE OF CO2)</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni's business model supports the company's commitment to a socially fair energy tran-sition and is aimed at achieving solid financial returns and creating long-term value for the stakeholders through a strong presence along the energy value chain.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>The company's mission integrates the Sustainable Development Goals (SDGs) of the 2030 Agenda of the United Nations.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni is committed to contribute to ensuring energy security, leveraging on a global por-tfolio and on alliances with producing Countries.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Essential to achieve these objectives, the partnerships and alliances with stakeholders are used to ensure an active involvement in the definition of Eni's activities and in the transformation of the energetic system.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni is present along the entire value chain - from exploration, development and extraction of resources to the marketing of energy, products and services to end customers - de-veloping robust models of integrated business that enhance their industrial assets and customer base.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>This integrated model is supported by the Corporate Governance system, based on the transparency and integrity principles, and the Integrated Risk Management process, whi-ch is functional to ensure, through the assessment and analysis of the risks and oppor-tunities of the reference context, informed and strategic decisions and the materiality analysis that explores the most significant impacts generated by Eni on the economy, environment and people, including those on human rights.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>The operation of the business model is based on the best possible use of all resources (inputs) available to the organization and their transformation into output, through the implementation of the strategy. Intangible resources are an integral part of the Eni's value creation process and include people's skills, innovation and relations with stakeholders, which is matter of disclosure in the sustainability reporting.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni also organically combines its business plan with the principles of environmental and social sustainability, articula-ting its actions along five guidelines, each oriented towards specific results (outcomes):</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>CARBON NEUTRALITY BY 2050 Eni has embarked on a path that will lead to the decarbonization of processes and products by 2050, con-sidering the emissions generated along the entire life cycle of energy products. This path, achieved through existing and evolving technologies, will allow Eni to break down its carbon footprint, both in terms of net emis-sions and net carbon intensity.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>ENVIRONMENTAL PROTECTION Eni is committed to protect the environment through the search for innovative solutions aimed at reducing the impact of its operations, ensuring efficient use of natural resources, the protection of biodiversity and water re-sources, and the promotion of development models based on regenerative principles of the circular economy, with the aim of maximizing the recovery and valorization of waste and scraps.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>VALUE OF OUR PEOPLE Eni recognizes the value of its people as a fundamental element for the success of the company and for this reason guarantees a working environment free from any form of discrimination that favors the full develop-ment of everyone's potential, promoting the development of a culture based on dissemination of knowledge. Eni also complies with the highest international standards in terms of health and safety and adopts appropria-te measures aimed at protecting people and assets.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>ALLIANCES FOR DEVELOPMENT Eni aims to contribute to the reduction of energy poverty in the Countries in which it operates, integrating the development of industrial projects and initiatives aimed at host communities, transferring know-how and skills to local partners.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>According to the so-called 'Dual Flag' approach, Eni's action is based on a deep respect for the individual, on knowledge of local instances and on the willingness to engage alongside Countries to pro-mote the sustainable development, also through partnerships with nationally and internationally recognized actors.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>In these Countries, Eni promotes initiatives to support local communities to promote, in addition to the access to energy, economic diversification, training, community health, access to water and sanitation and land protection, in collaboration with international actors and in line with National Development Plans and the 2030 Agenda.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>SUSTAINABILITY IN THE VALUE CHAIN Eni promotes the sustainable development of its supply chain, recognizing its key role in the transformation path undertaken. Through a systemic and inclusive approach, Eni shares values, commitments and targets with its suppliers, supporting and involving them in the growth path. Jointly, Eni supports its customers by offering cut-ting-edge energy solutions to help them play a leading role in the energy transition and communicates with them in an honest and transparent way, providing quality products and services in line with their needs.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni's business model is developed along these five lines by leveraging the development and application of innovative technologies and the process digitization. In implementing this model, Eni guarantees respect for human rights in the context of its activities and promotes them with its partners and stakeholders, also pursu-ing operations based on the values of responsibility, integrity and transparency.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>VALUE CREATION FOR ALL STAKEHOLDERS Through an integrated presence across the entire energy value chain</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>STRATEGY AND TARGET SUSTAINABLE DEVELOPMENT GOALS</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>CORPORATE GOVERNANCE (diagram element)</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>RISK MANAGEMENT (diagram element)</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Net Carbon Footprint Eni Scope 1+2 (mln ton CO₂eq.) 23.6</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Net Carbon Footprint upstream Scope 1+2 (mln ton Co₂eq.) 6.8</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Reuse of fresh water (%) 90</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>People reached with local development projects over 2 million</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>EV charging points (thousand of units) 21.31</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Biofuels sales (ktons) 9822</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Natural gas sales (bcm) 50.9</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Women in managerial positions +3.4% vs. 2020</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>TRIR (total recordable injuries/worked hours) 0.69</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Energy production from renewable sources (TWh) 4,71</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>LNG volumes contracted (MTPA) 13.4</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Production of hydrocarbons (Kboe/d) 1,707</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Fresh water withdrawals (mm³) 127</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>R&amp;D expenditure (€ mln) 178</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Patents 10,244</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Training hours (thousand) 1,027</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Investments for local development (€ mln) 88.8</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Gas &amp; power customers (million) 10¹</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Employees 32,4923</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Oil &amp; gas exp/development licenses (thousand km²) 211</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Net proved reserves (bn boe) 6.5</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Net Invested Capital (€ bln) 74.3</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Capex (€ bln) 8.8</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Contribution of portfolio operations (€ bln) 3.5 (proforma)</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Shareholders remuneration(€ bln) 5.1</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Adjusted Cash Flow (€ bln) 13.6</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Proforma adj EBIT (€ bln) 14.3</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Leverage proforma 0.15</text>
+        <page_number>9</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>The 2030 Agenda for Sustainable Development, presented in September 2015, identifies the 17 Sustainable Development Goals (SDGs) which represent the common targets of sustainable development on the current complex social problems. These goals are an important reference for the international community and Eni in managing activities in those Countries in which it operates.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3954140841960907</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3307768702507019</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32106584310531616</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>Disclaimer Eni for 2024 is a document published on a yearly basis that contains forward-looking statements related to the different topics covered therein. Forward-looking statements are founded on Eni management's reasonable assumptions and beliefs given the information available to them at the time the statements are made. Nevertheless, by their nature, forward-looking statements involve an element of uncertainty as they relate to events and depend on circumstances that may or may not occur in the future and which are, in whole or in part, beyond Eni's control and reasonable prediction. Actual results may differ from those expressed in such statements, depending on a variety of factors, including, without limitation: the fluctuation of the demand, the offer and pricing of oil and natural gas and other petroleum products, the actual operating performances, the general macroeconomic conditions, geopolitical factors and changes in the economic and regulatory framework in many of the Countries in which Eni operates, the achievements reached in the development and use of new technologies, development of scientific research, changes in the stakeholders' expectations and other changes to business conditions. The readers of the document are therefore invited to take into account a possible discrepancy between the forward-looking statements included and the results that may be achieved as a consequence of the events or factors indicated above.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35412174463272095</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>Stakeholder engagement activities.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4393673837184906</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39931541681289673</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3987612724304199</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>Eni's activities: the value chain</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34742966294288635</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3214588463306427</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31781572103500366</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>Sustainability in the value chain.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4926871657371521</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42719244956970215</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37833166122436523</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>Environmental protection.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39486387372016907</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35667020082473755</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3208205997943878</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>Biodiversity.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.47701239585876465</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30760958790779114</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30126631259918213</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>Carbon neutrality by 2050..</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35323572158813477</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31465867161750793</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>Appendix - Tables of indicators</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34006017446517944</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33495277166366577</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3254832923412323</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>2024, a year of concrete evidence of the execution of our strategy, confirmed the need to face the future with responsibility and vision: we continued on our path of transformation and achieved concrete results, the outcome of an industrial model that aims to embrace environmental, economic and social sustainability.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3693080544471741</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31950029730796814</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31012555956840515</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>2024 saw the publication of our first Methane Report, which underlines our commitment to transparency and reporting on our activities to bring methane emissions close to zero by 2030, using the most innovative technologies and expanding international collaborations with other industry and supply chain players.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3295897841453552</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3218774199485779</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31235939264297485</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>As part of the CEO Water Mandate initiative, we have also made a commitment to achieve water positivity in at least 30% of the sites operated with withdrawals of freshwater greater than 0.5 Mm³/year in water-stressed areas by 2035.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38957226276397705</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3509373664855957</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3028348982334137</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>Just Transition remains a central element of our action, based on respect for the dignity of every person, integrity, recognition of the value of dialogue with our stakeholders and transparency.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3235095739364624</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>In 2024, we strengthened our agreement with the International Labour Organization (ILO) and the International Finance Corporation (IFC) to promote safe and inclusive working conditions along the agri-feedstock supply chain, a key sector for biofuel production, in line with Eni's integrated business model, which promotes sustainable development and the creation of long-term partnerships to generate lasting shared value.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3019622564315796</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>For us, creating partnerships with local and international entities, plays a key role in promoting projects that improve access to energy, water, health and education and ensure economic diversification.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3166911005973816</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3024555444717407</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>Eni's path is guided by a clear vision, built on the integration of business and sustainability, growth and responsibility. With the contribution of our people and our stakeholders, we will continue to generate value for the society and the communities, turn challenges into opportunities, and chart new paths to safer, more sustainable energy for all.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3346090316772461</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31098854541778564</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>This year saw an important change in sustainability reporting: the entry into force of the Euro-pean Corporate Sustainability Reporting Directive (CSRD), which regulates mandatory sustai-nability reporting and introduces new European Sustainability Reporting Standards (ESRS). Therefore, this year Eni prepared its first Sustainability Statement in line with the European legislation.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4947555363178253</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35202956199645996</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>The 2024 materiality analysis, updated according to ESRS standards and by applying the principle of double materiality, is also the reference for Eni in order to identify the most re-levant sustainability issues for the company and its stakeholders. For a detailed description of the process and results of this analysis, please refer to the Sustainability Statement.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4852507710456848</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4792191684246063</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4710063934326172</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>The quantitative data are provided over two years of comparison and are in line with the scope explained in the 'Reporting principles and criteria' section of the Sustainability Statement.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5224979519844055</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3572269082069397</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.335516095161438</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>Eni for is part of Eni's broader sustainability reporting system, part of the company's com-mitment to transparency and disclosure. This system includes both mandatory reporting documents such as the Sustainability Statement and the Slavery and Human Trafficking Statement, as well as voluntary documents such as local reports, subsidiary reports and thematic reports (e.g. reports on human rights, on methane emissions and on people-centred transition).</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.44877058267593384</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3780944347381592</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35194653272628784</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>Obtained OGMP 2.0 Gold Standard reporting and published the first Methane Report / Joined the Coalition for LNG Emission Abatement towards Net Zero / Memorandum of Understanding with SOCAR for greenhouse gas emissions reduction and energy efficiency in the upstream sector in Azerbaijan / Launched a project to protect the forests of the Great Limpopo Transfrontier Park in Mozambique / Agreement in Côte d'Ivoire to protect and restore 14 forests on 155,000 hectares.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3363445997238159</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32949161529541016</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32905900478363037</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>In the downstream oil/petrochemicals industry, a major process of tran-sformation and reconversion is underway. Eni is engaged through inno-vative business models in the development of new energies and decar-bonization services: renewables from solar/wind, biofuels, biochemistry, CO₂ capture/sequestration and research lines on new energy paradigms (magnetic fusion, chemical recycling of plastics).</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35398703813552856</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3432101011276245</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32143497467041016</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>In activities related to the energy transition, Eni's satellite model invol-ves the establishment of entities engaged in the development of pro-ducts and solutions with reduced carbon footprint, capable, thanks to the entry of dedicated capital, of growing autonomously and financially independently, releasing value for the parent company, as evidenced by the successes of Enilive and Plenitude.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31902506947517395</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>The effective execution of the strategy is based on financial discipline in costs and investments and a robust capital structure, with the help of solid corporate governance and risk identification and management processes, allows for continued investment in the business and competitive returns to shareholders.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3194385766983032</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30067288875579834</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>The achievement of the Net Zero goal by 2050 involves the use of available technologies capable of immediately contributing to the reduction of emissions, such as: gas component as a bridge energy source in the transition, flanked by investments to reduce CO, and methane emissions; traditional refining technologies applied in the production of biofuels, using raw materials of organic origin, not competing with the food chain in the context of the development of agri-business to contribute to the decarbonization of transport without sudden changes to existing infra-structures; renewables through increased installed capacity and integration with the retail business, leveraging a large customer base; Carbon Capture Utilization and/or Storage (CCUS), able to provide a concrete contribution to the reduction of emissions, in particular in hard-to-abate sectors, thanks to the development of hubs for the sto-rage of CO₂; technologies for the production of bioplastics and mechanical recycling of used plastics.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3816487193107605</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34772253036499023</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3126060664653778</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>OUR VALUE CHAIN (diagram showing AGRI-FEEDSTOCK, PURCHASE OF GAS FROM THIRD PARTIES, OIL AND GAS PRODUCTION, PRODUCTION FROM RENEWABLE SOURCES, TRADING &amp; SHIPPING, TRANSMISSION NETWORK, REMEDIATION, WATER AND WASTE INTO DEVELOPMENT, CARBON OFFSETS, CO2 CAPTURE, STORAGE AND USE OF CO2)</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40936940908432007</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3875638246536255</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3800280690193176</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>The company's mission integrates the Sustainable Development Goals (SDGs) of the 2030 Agenda of the United Nations.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4129432141780853</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3074621558189392</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3005549907684326</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Essential to achieve these objectives, the partnerships and alliances with stakeholders are used to ensure an active involvement in the definition of Eni's activities and in the transformation of the energetic system.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.321005254983902</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3141113817691803</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>Eni is present along the entire value chain - from exploration, development and extraction of resources to the marketing of energy, products and services to end customers - de-veloping robust models of integrated business that enhance their industrial assets and customer base.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30785226821899414</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>This integrated model is supported by the Corporate Governance system, based on the transparency and integrity principles, and the Integrated Risk Management process, whi-ch is functional to ensure, through the assessment and analysis of the risks and oppor-tunities of the reference context, informed and strategic decisions and the materiality analysis that explores the most significant impacts generated by Eni on the economy, environment and people, including those on human rights.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.48511260747909546</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.47759953141212463</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4670417904853821</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>The operation of the business model is based on the best possible use of all resources (inputs) available to the organization and their transformation into output, through the implementation of the strategy. Intangible resources are an integral part of the Eni's value creation process and include people's skills, innovation and relations with stakeholders, which is matter of disclosure in the sustainability reporting.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4290705919265747</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3799612522125244</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36921459436416626</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>Eni also organically combines its business plan with the principles of environmental and social sustainability, articula-ting its actions along five guidelines, each oriented towards specific results (outcomes):</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.47663062810897827</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3929567039012909</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3927463889122009</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>CARBON NEUTRALITY BY 2050 Eni has embarked on a path that will lead to the decarbonization of processes and products by 2050, con-sidering the emissions generated along the entire life cycle of energy products. This path, achieved through existing and evolving technologies, will allow Eni to break down its carbon footprint, both in terms of net emis-sions and net carbon intensity.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3012356758117676</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>45</evidence_index>
+        <evidence_text>ENVIRONMENTAL PROTECTION Eni is committed to protect the environment through the search for innovative solutions aimed at reducing the impact of its operations, ensuring efficient use of natural resources, the protection of biodiversity and water re-sources, and the promotion of development models based on regenerative principles of the circular economy, with the aim of maximizing the recovery and valorization of waste and scraps.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4061375856399536</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3974384665489197</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3926534652709961</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>In these Countries, Eni promotes initiatives to support local communities to promote, in addition to the access to energy, economic diversification, training, community health, access to water and sanitation and land protection, in collaboration with international actors and in line with National Development Plans and the 2030 Agenda.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3397594094276428</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.328589528799057</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32652342319488525</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>50</evidence_index>
+        <evidence_text>SUSTAINABILITY IN THE VALUE CHAIN Eni promotes the sustainable development of its supply chain, recognizing its key role in the transformation path undertaken. Through a systemic and inclusive approach, Eni shares values, commitments and targets with its suppliers, supporting and involving them in the growth path. Jointly, Eni supports its customers by offering cut-ting-edge energy solutions to help them play a leading role in the energy transition and communicates with them in an honest and transparent way, providing quality products and services in line with their needs.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36956703662872314</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36328548192977905</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3166459798812866</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>51</evidence_index>
+        <evidence_text>Eni's business model is developed along these five lines by leveraging the development and application of innovative technologies and the process digitization. In implementing this model, Eni guarantees respect for human rights in the context of its activities and promotes them with its partners and stakeholders, also pursu-ing operations based on the values of responsibility, integrity and transparency.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30865469574928284</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30485621094703674</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>52</evidence_index>
+        <evidence_text>VALUE CREATION FOR ALL STAKEHOLDERS Through an integrated presence across the entire energy value chain</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3464358448982239</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31933239102363586</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.310441792011261</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>53</evidence_index>
+        <evidence_text>STRATEGY AND TARGET SUSTAINABLE DEVELOPMENT GOALS</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.44612711668014526</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35142606496810913</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3416525721549988</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>54</evidence_index>
+        <evidence_text>CORPORATE GOVERNANCE (diagram element)</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31817322969436646</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>55</evidence_index>
+        <evidence_text>RISK MANAGEMENT (diagram element)</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4262506663799286</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38970962166786194</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36543595790863037</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>56</evidence_index>
+        <evidence_text>Net Carbon Footprint Eni Scope 1+2 (mln ton CO₂eq.) 23.6</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36142560839653015</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34671875834465027</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3432896137237549</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>57</evidence_index>
+        <evidence_text>Net Carbon Footprint upstream Scope 1+2 (mln ton Co₂eq.) 6.8</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3799843192100525</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3790239691734314</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36014822125434875</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>58</evidence_index>
+        <evidence_text>Reuse of fresh water (%) 90</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37015867233276367</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30092042684555054</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>68</evidence_index>
+        <evidence_text>Fresh water withdrawals (mm³) 127</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33843696117401123</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>79</evidence_index>
+        <evidence_text>Contribution of portfolio operations (€ bln) 3.5 (proforma)</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3180592954158783</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>84</total_evidences>
+      <evidences_with_matches>46</evidences_with_matches>
+      <total_matches_found>112</total_matches_found>
+      <coverage_rate>0.5476190476190477</coverage_rate>
+      <avg_matches_per_evidence>1.3333333333333333</avg_matches_per_evidence>
+      <processing_time>12.900763273239136</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>55</total>
+      <processing_time>70.23764634132385</processing_time>
+      <evidence>
+        <text>2024, a year of concrete evidence of the execution of our strategy, confirmed the need to face the future with responsibility and vision: we continued on our path of transformation and achieved concrete results, the outcome of an industrial model that aims to embrace environmental, economic and social sustainability.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>2024 saw the publication of our first Methane Report, which underlines our commitment to transparency and reporting on our activities to bring methane emissions close to zero by 2030, using the most innovative technologies and expanding international collaborations with other industry and supply chain players.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>As part of the CEO Water Mandate initiative, we have also made a commitment to achieve water positivity in at least 30% of the sites operated with withdrawals of freshwater greater than 0.5 Mm³/year in water-stressed areas by 2035.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Plenitude has achieved more than 4 GW of installed capacity from renewable sources and aims to reach 10 GW by 2028, and up to 15 GW by 2030, integrating the production from renewable sources with the sale of energy and energy solutions to households and businesses and with an extensive network of charging points for electric vehicles.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>For us, creating partnerships with local and international entities, plays a key role in promoting projects that improve access to energy, water, health and education and ensure economic diversification.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni's path is guided by a clear vision, built on the integration of business and sustainability, growth and responsibility. With the contribution of our people and our stakeholders, we will continue to generate value for the society and the communities, turn challenges into opportunities, and chart new paths to safer, more sustainable energy for all.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni is an energy company, integrated along the entire value chain. It has a significant presence in the traditional activities of exploration and pro-duction of conventional oil and gas and in the marketing of gas/LNG through an extensive supply portfolio.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>In the downstream oil/petrochemicals industry, a major process of tran-sformation and reconversion is underway. Eni is engaged through inno-vative business models in the development of new energies and decar-bonization services: renewables from solar/wind, biofuels, biochemistry, CO₂ capture/sequestration and research lines on new energy paradigms (magnetic fusion, chemical recycling of plastics).</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>In activities related to the energy transition, Eni's satellite model invol-ves the establishment of entities engaged in the development of pro-ducts and solutions with reduced carbon footprint, capable, thanks to the entry of dedicated capital, of growing autonomously and financially independently, releasing value for the parent company, as evidenced by the successes of Enilive and Plenitude.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The effective execution of the strategy is based on financial discipline in costs and investments and a robust capital structure, with the help of solid corporate governance and risk identification and management processes, allows for continued investment in the business and competitive returns to shareholders.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The achievement of the Net Zero goal by 2050 involves the use of available technologies capable of immediately contributing to the reduction of emissions, such as: gas component as a bridge energy source in the transition, flanked by investments to reduce CO, and methane emissions; traditional refining technologies applied in the production of biofuels, using raw materials of organic origin, not competing with the food chain in the context of the development of agri-business to contribute to the decarbonization of transport without sudden changes to existing infra-structures; renewables through increased installed capacity and integration with the retail business, leveraging a large customer base; Carbon Capture Utilization and/or Storage (CCUS), able to provide a concrete contribution to the reduction of emissions, in particular in hard-to-abate sectors, thanks to the development of hubs for the sto-rage of CO₂; technologies for the production of bioplastics and mechanical recycling of used plastics.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni's business model supports the company's commitment to a socially fair energy tran-sition and is aimed at achieving solid financial returns and creating long-term value for the stakeholders through a strong presence along the energy value chain.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni is present along the entire value chain - from exploration, development and extraction of resources to the marketing of energy, products and services to end customers - de-veloping robust models of integrated business that enhance their industrial assets and customer base.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>This integrated model is supported by the Corporate Governance system, based on the transparency and integrity principles, and the Integrated Risk Management process, whi-ch is functional to ensure, through the assessment and analysis of the risks and oppor-tunities of the reference context, informed and strategic decisions and the materiality analysis that explores the most significant impacts generated by Eni on the economy, environment and people, including those on human rights.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>The operation of the business model is based on the best possible use of all resources (inputs) available to the organization and their transformation into output, through the implementation of the strategy. Intangible resources are an integral part of the Eni's value creation process and include people's skills, innovation and relations with stakeholders, which is matter of disclosure in the sustainability reporting.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>According to the so-called 'Dual Flag' approach, Eni's action is based on a deep respect for the individual, on knowledge of local instances and on the willingness to engage alongside Countries to pro-mote the sustainable development, also through partnerships with nationally and internationally recognized actors.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>In these Countries, Eni promotes initiatives to support local communities to promote, in addition to the access to energy, economic diversification, training, community health, access to water and sanitation and land protection, in collaboration with international actors and in line with National Development Plans and the 2030 Agenda.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni's business model is developed along these five lines by leveraging the development and application of innovative technologies and the process digitization. In implementing this model, Eni guarantees respect for human rights in the context of its activities and promotes them with its partners and stakeholders, also pursu-ing operations based on the values of responsibility, integrity and transparency.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>VALUE CREATION FOR ALL STAKEHOLDERS Through an integrated presence across the entire energy value chain</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>Nevertheless, by their nature, forward-looking statements involve an element of uncertainty as they relate to events and depend on circumstances that may or may not occur in the future and which are, in whole or in part, beyond Eni's control and reasonable prediction. Actual results may differ from those expressed in such statements, depending on a variety of factors, including, without limitation: the fluctuation of the demand, the offer and pricing of oil and natural gas and other petroleum products, the actual operating performances, the general macroeconomic conditions, geopolitical factors and changes in the economic and regulatory framework in many of the Countries in which Eni operates, the achievements reached in the development and use of new technologies, development of scientific research, changes in the stakeholders' expectations and other changes to business conditions.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>The reporting of GHG emissions and related targets is not to be understood as the assumption of any legal responsibility in relation to the effects of said GHG emissions.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We live in times of rapid and complex change. Profound geopolitical evolutions, environmental challenges and technological revolutions are reshaping the routes to global growth and energy security. The result is a context of unprecedented fragmentation, uncertainty and volatility, in which the ability to adapt no longer appears to be a sufficient lever: we need to put all our skills into play in order to lead the response to change, anticipating new trends through innovative solutions, carefully assessing risks and courageously seizing opportunities.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, we achieved a reduction in net Scope 1 and 2 emissions of 55% for Upstream and 37% for Eni compared to 2018. In line with the path started more than a decade ago, we have continued to pay particular attention to reducing methane emissions, one of the most effective levers for contributing right away to curbing global warming.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In the meantime, we have made significant progress in the execution of our satellite model: an innovative approach that is now well-established, which involves the creation of integrated businesses capable of generating value along all directions of the transition, attracting aligned capital that recognizes their market value.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Concrete examples of this are the entries of KKR and EIP into the share capital of Enilive and Plenitude respectively, with a market recognition of an enterprise value at very high multiples of more than €21 billion.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In this way, we make the energy transition profitable by developing new self-sustained businesses, accelerating the transformation with flexibility and industrial vision, and supporting customers in decarbonization.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Enilive, a company dedicated to mobility products and services, is among the global leaders in the production of HVO (Hydrogenated Vegetable Oil) biofuels, which are a concrete solution to contribute to the decarbonization of road, air, sea and rail transport. In 2024, Enilive's biorefining capacity was 1.65 million tons. By 2030, Enilive plans to raise it to over 5 million tons/year and to increase the optionality of Sustainable Aviation Fuel (SAF) production to over 2 million tons, depending on market needs.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>At the same time, we set out the relaunch of Versalis, towards greater financial sustainability, with a €2 billion transformation plan of investments in Italy by 2029, oriented towards a high-value downstream portfolio, focused on specialized compounding and polymers, biochemistry and products from the circular economy.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>This transformation path will entail a reduction in emissions of about 1 million tons of CO₂, about 40% of Versalis's emissions in Italy.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Thanks to the progress in CO₂ capture and storage projects in Italy, with the start of Phase 1 of the Ravenna CCS Project, and in the UK, with the financial close in April 2025 of the Liverpool Bay CCS project, we have laid the foundations for the creation of a new transition-related satellite in the field of Carbon Capture and Storage.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Innovation continues to be our driving force and a key asset in the transition path. In the past year, for example, we have started up HPC6, our new supercomputer, which currently ranks fifth globally and first in Europe in the TOP500 ranking, and we have created Eniquantic, our new quantum computing technology development company, as well as continued the development of cutting-edge technologies, such as magnetic confinement fusion, in collaboration with Commonwealth Fusion Systems.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Just Transition remains a central element of our action, based on respect for the dignity of every person, integrity, recognition of the value of dialogue with our stakeholders and transparency. In 2024 we also strengthened actions to prevent and combat violence against women, through a specific program involving Eni and its satellite companies.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In line with the 'Dual Flag' approach, we work with host Countries to ensure that the transformation generates concrete benefits for communities. In 2024, we strengthened our agreement with the International Labour Organization (ILO) and the International Finance Corporation (IFC) to promote safe and inclusive working conditions along the agri-feedstock supply chain, a key sector for biofuel production, in line with Eni's integrated business model, which promotes sustainable development and the creation of long-term partnerships to generate lasting shared value.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Finally, we cannot refrain from turning our thoughts to the accident that occurred at the Calenzano fuel depot. It was a great tragedy, with the loss of human lives, which deeply affected each one of us and in the area to which we care the most: safety. In this regard, Eni is fully cooperating with the Judicial Authorities so that maximum clarity can be shed on what happened.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>This year saw an important change in sustainability reporting: the entry into force of the European Corporate Sustainability Reporting Directive (CSRD), which regulates mandatory sustai-nability reporting and introduces new European Sustainability Reporting Standards (ESRS). Therefore, this year Eni prepared its first Sustainability Statement in line with the European legislation.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>With the aim of making Eni For a document capable of communicating the strategy effectively to stakeholders, case studies, insights and interviews have been integrated to give concrete form to Eni's commitments and actions, while reference is made to the Sustainability Statement for some specific aspects, such as, for example, the internal control system and the integrated risk management model.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The 2024 materiality analysis, updated according to ESRS standards and by applying the principle of double materiality, is also the reference for Eni in order to identify the most relevant sustainability issues for the company and its stakeholders.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The 2024 edition of Eni For combines qualitative information and performance indicators in a single document. The 'Tables of Indicators' section includes precise references to indicators already present in the Sustainability Statement, which is subject to limited assu-rance by the appointed auditing firm.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>In addition, this document presents some additional KPIs compared to the Sustainability Statement in line with the specific needs of certain stakeholders. The quantitative data are provided over two years of comparison and are in line with the scope explained in the 'Reporting principles and criteria' section of the Sustainability Statement.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni for is part of Eni's broader sustainability reporting system, part of the company's commitment to transparency and disclosure. This system includes both mandatory reporting documents such as the Sustainability Statement and the Slavery and Human Trafficking Statement, as well as voluntary documents such as local reports, subsidiary reports and the-matic reports (e.g. reports on human rights, on methane emissions and on people-centred transition).</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni has a large custo-mer base of both industrial and end-user customers. The Group's distin-ctive strategy is founded on competitive advantages, in-house expertise and proprietary technologies as reference points with the aim to grow, create value and transform the Company.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>In traditional activities, growth and returns leverage on successful exploration, with an option for ear-ly monetisation of discoveries, efficient resource development and the establishment of independent entities in synergy with qualified partners, in focused geographic areas, to pursue development opportunities and profitability.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The 'OUR VALUE CHAIN' diagram explicitly shows 'Third Party Industry,' 'Agri-feedstock,' 'Purchase of Gas from Third Parties,' 'Oil and Gas Production,' 'Production from Renewable Sources,' 'Trading &amp; Shipping,' 'Transmission Network,' 'Customers and Consumers,' 'Suppliers,' 'Host Countries.'</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni has embarked on a path that will lead to the decarbonization of processes and products by 2050, con-sidering the emissions generated along the entire life cycle of energy products. This path, achieved through existing and evolving technologies, will allow Eni to break down its carbon footprint, both in terms of net emis-sions and net carbon intensity.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>In this context, Eni believes that natural gas has a role as a bridge energy source in the transition, following its accessibility, reliability, versatility and reduced carbon content compared to other fossil fuels, and in a complementary way with respect to other technological and energy solutions that will gradually become more and more relevant in facing energy demand.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni is committed to protect the environment through the search for innovative solutions aimed at reducing the impact of its operations, ensuring efficient use of natural resources, the protection of biodiversity and water re-sources, and the promotion of development models based on regenerative principles of the circular economy, with the aim of maximizing the recovery and valorization of waste and scraps.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni recognizes the value of its people as a fundamental element for the success of the company and for this reason guarantees a working environment free from any form of discrimination that favors the full develop-ment of everyone's potential, promoting the development of a culture based on dissemination of knowledge. Eni also complies with the highest international standards in terms of health and safety and adopts appropria-te measures aimed at protecting people and assets.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni aims to contribute to the reduction of energy poverty in the Countries in which it operates, integrating the development of industrial projects and initiatives aimed at host communities, transferring know-how and skills to local partners.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Eni promotes the sustainable development of its supply chain, recognizing its key role in the transformation path undertaken. Through a systemic and inclusive approach, Eni shares values, commitments and targets with its suppliers, supporting and involving them in the growth path. Jointly, Eni supports its customers by offering cut-ting-edge energy solutions to help them play a leading role in the energy transition and communicates with them in an honest and transparent way, providing quality products and services in line with their needs.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>FINANCIAL PERFORMANCE Shareholders remuneration(€ bln) 5.1 Adjusted Cash Flow (€ bln) 13.6 Proforma adj EBIT (€ bln) 14.3 Leverage proforma 0.15</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>ENVIRONMENT Net Carbon Footprint Eni Scope 1+2 (mln ton CO₂eq.) 23.6 Net Carbon Footprint upstream Scope 1+2 (mln ton Co₂eq.) 6.8 Reuse of fresh water (%) 90</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>LOCAL COMMUNITIES Taxes paid (€ bln) 5.8 People reached with local development projects over 2 million</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>CUSTOMERS AND CONSUMERS EV charging points (thousand of units) 21.3 Biofuels sales (ktons) 982 Natural gas sales (bcm) 50.9</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>The 'INTEGRATED VALUE CHAIN' diagram shows 'GLOBAL NATURAL RESOURCES,' 'PROPRIETARY TECHNOLOGIES AND BREAKTHROUGH,' 'OPERATIONAL EXCELLENCE,' 'ENERGY SOURCES DIVERSIFICATION' as inputs, and 'INDUSTRIAL TRANSFORMATION,' 'TRANSITION BUSINESSES,' 'LARGE PORTFOLIO OF OPPORTUNITIES' as part of the value chain, leading to 'FINANCIAL PERFORMANCE,' 'ENVIRONMENT,' 'INDUSTRIAL PERFORMANCE,' 'LOCAL COMMUNITIES,' 'CUSTOMERS AND CONSUMERS.'</text>
+        <page_number>9</page_number>
+      </evidence>
+      <evidence>
+        <text>The 'INTEGRATED VALUE CHAIN' diagram shows 'CORPORATE GOVERNANCE' and 'RISK MANAGEMENT' as overarching elements.</text>
+        <page_number>9</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>2024, a year of concrete evidence of the execution of our strategy, confirmed the need to face the future with responsibility and vision: we continued on our path of transformation and achieved concrete results, the outcome of an industrial model that aims to embrace environmental, economic and social sustainability.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38884902000427246</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38884902000427246</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38884902000427246</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>For us, creating partnerships with local and international entities, plays a key role in promoting projects that improve access to energy, water, health and education and ensure economic diversification.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30268430709838867</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30268430709838867</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30268430709838867</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>Eni's path is guided by a clear vision, built on the integration of business and sustainability, growth and responsibility. With the contribution of our people and our stakeholders, we will continue to generate value for the society and the communities, turn challenges into opportunities, and chart new paths to safer, more sustainable energy for all.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34123265743255615</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34123265743255615</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34123265743255615</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>In the downstream oil/petrochemicals industry, a major process of tran-sformation and reconversion is underway. Eni is engaged through inno-vative business models in the development of new energies and decar-bonization services: renewables from solar/wind, biofuels, biochemistry, CO₂ capture/sequestration and research lines on new energy paradigms (magnetic fusion, chemical recycling of plastics).</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32143497467041016</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30849307775497437</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30849307775497437</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>In activities related to the energy transition, Eni's satellite model invol-ves the establishment of entities engaged in the development of pro-ducts and solutions with reduced carbon footprint, capable, thanks to the entry of dedicated capital, of growing autonomously and financially independently, releasing value for the parent company, as evidenced by the successes of Enilive and Plenitude.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32420605421066284</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32420605421066284</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32420605421066284</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>The effective execution of the strategy is based on financial discipline in costs and investments and a robust capital structure, with the help of solid corporate governance and risk identification and management processes, allows for continued investment in the business and competitive returns to shareholders.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4300863742828369</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4300863742828369</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4300863742828369</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>Eni's business model supports the company's commitment to a socially fair energy tran-sition and is aimed at achieving solid financial returns and creating long-term value for the stakeholders through a strong presence along the energy value chain.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33707329630851746</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33707329630851746</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33707329630851746</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>Eni is present along the entire value chain - from exploration, development and extraction of resources to the marketing of energy, products and services to end customers - de-veloping robust models of integrated business that enhance their industrial assets and customer base.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34301650524139404</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34301650524139404</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34301650524139404</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>This integrated model is supported by the Corporate Governance system, based on the transparency and integrity principles, and the Integrated Risk Management process, whi-ch is functional to ensure, through the assessment and analysis of the risks and oppor-tunities of the reference context, informed and strategic decisions and the materiality analysis that explores the most significant impacts generated by Eni on the economy, environment and people, including those on human rights.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.516818642616272</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.516818642616272</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.516818642616272</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>The operation of the business model is based on the best possible use of all resources (inputs) available to the organization and their transformation into output, through the implementation of the strategy. Intangible resources are an integral part of the Eni's value creation process and include people's skills, innovation and relations with stakeholders, which is matter of disclosure in the sustainability reporting.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5095337629318237</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5095337629318237</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5095337629318237</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>Eni's business model is developed along these five lines by leveraging the development and application of innovative technologies and the process digitization. In implementing this model, Eni guarantees respect for human rights in the context of its activities and promotes them with its partners and stakeholders, also pursu-ing operations based on the values of responsibility, integrity and transparency.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36689358949661255</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36689358949661255</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36689358949661255</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>VALUE CREATION FOR ALL STAKEHOLDERS Through an integrated presence across the entire energy value chain</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3669087886810303</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3669087886810303</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3669087886810303</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>Nevertheless, by their nature, forward-looking statements involve an element of uncertainty as they relate to events and depend on circumstances that may or may not occur in the future and which are, in whole or in part, beyond Eni's control and reasonable prediction. Actual results may differ from those expressed in such statements, depending on a variety of factors, including, without limitation: the fluctuation of the demand, the offer and pricing of oil and natural gas and other petroleum products, the actual operating performances, the general macroeconomic conditions, geopolitical factors and changes in the economic and regulatory framework in many of the Countries in which Eni operates, the achievements reached in the development and use of new technologies, development of scientific research, changes in the stakeholders' expectations and other changes to business conditions.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3193321228027344</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3193321228027344</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3193321228027344</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>We live in times of rapid and complex change. Profound geopolitical evolutions, environmental challenges and technological revolutions are reshaping the routes to global growth and energy security. The result is a context of unprecedented fragmentation, uncertainty and volatility, in which the ability to adapt no longer appears to be a sufficient lever: we need to put all our skills into play in order to lead the response to change, anticipating new trends through innovative solutions, carefully assessing risks and courageously seizing opportunities.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4587409496307373</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4587409496307373</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4587409496307373</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>In the meantime, we have made significant progress in the execution of our satellite model: an innovative approach that is now well-established, which involves the creation of integrated businesses capable of generating value along all directions of the transition, attracting aligned capital that recognizes their market value.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3599224090576172</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3599224090576172</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3599224090576172</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>In this way, we make the energy transition profitable by developing new self-sustained businesses, accelerating the transformation with flexibility and industrial vision, and supporting customers in decarbonization.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3279650807380676</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3279650807380676</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3279650807380676</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>In line with the 'Dual Flag' approach, we work with host Countries to ensure that the transformation generates concrete benefits for communities. In 2024, we strengthened our agreement with the International Labour Organization (ILO) and the International Finance Corporation (IFC) to promote safe and inclusive working conditions along the agri-feedstock supply chain, a key sector for biofuel production, in line with Eni's integrated business model, which promotes sustainable development and the creation of long-term partnerships to generate lasting shared value.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31065863370895386</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31065863370895386</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31065863370895386</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>With the aim of making Eni For a document capable of communicating the strategy effectively to stakeholders, case studies, insights and interviews have been integrated to give concrete form to Eni's commitments and actions, while reference is made to the Sustainability Statement for some specific aspects, such as, for example, the internal control system and the integrated risk management model.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4414670467376709</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4414670467376709</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4414670467376709</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>The 2024 materiality analysis, updated according to ESRS standards and by applying the principle of double materiality, is also the reference for Eni in order to identify the most relevant sustainability issues for the company and its stakeholders.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4793429374694824</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3890686631202698</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3890686631202698</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>The 2024 edition of Eni For combines qualitative information and performance indicators in a single document. The 'Tables of Indicators' section includes precise references to indicators already present in the Sustainability Statement, which is subject to limited assu-rance by the appointed auditing firm.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3439233601093292</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>In addition, this document presents some additional KPIs compared to the Sustainability Statement in line with the specific needs of certain stakeholders. The quantitative data are provided over two years of comparison and are in line with the scope explained in the 'Reporting principles and criteria' section of the Sustainability Statement.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34473466873168945</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33519110083580017</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33519110083580017</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Eni for is part of Eni's broader sustainability reporting system, part of the company's commitment to transparency and disclosure. This system includes both mandatory reporting documents such as the Sustainability Statement and the Slavery and Human Trafficking Statement, as well as voluntary documents such as local reports, subsidiary reports and the-matic reports (e.g. reports on human rights, on methane emissions and on people-centred transition).</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3129968047142029</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>In traditional activities, growth and returns leverage on successful exploration, with an option for ear-ly monetisation of discoveries, efficient resource development and the establishment of independent entities in synergy with qualified partners, in focused geographic areas, to pursue development opportunities and profitability.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36806440353393555</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3647920787334442</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3647920787334442</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>The 'OUR VALUE CHAIN' diagram explicitly shows 'Third Party Industry,' 'Agri-feedstock,' 'Purchase of Gas from Third Parties,' 'Oil and Gas Production,' 'Production from Renewable Sources,' 'Trading &amp; Shipping,' 'Transmission Network,' 'Customers and Consumers,' 'Suppliers,' 'Host Countries.'</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3353743851184845</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3353743851184845</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3353743851184845</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>45</evidence_index>
+        <evidence_text>Eni is committed to protect the environment through the search for innovative solutions aimed at reducing the impact of its operations, ensuring efficient use of natural resources, the protection of biodiversity and water re-sources, and the promotion of development models based on regenerative principles of the circular economy, with the aim of maximizing the recovery and valorization of waste and scraps.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3449181914329529</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3072873055934906</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3072873055934906</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>Eni promotes the sustainable development of its supply chain, recognizing its key role in the transformation path undertaken. Through a systemic and inclusive approach, Eni shares values, commitments and targets with its suppliers, supporting and involving them in the growth path. Jointly, Eni supports its customers by offering cut-ting-edge energy solutions to help them play a leading role in the energy transition and communicates with them in an honest and transparent way, providing quality products and services in line with their needs.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32514142990112305</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32514142990112305</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32514142990112305</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>50</evidence_index>
+        <evidence_text>ENVIRONMENT Net Carbon Footprint Eni Scope 1+2 (mln ton CO₂eq.) 23.6 Net Carbon Footprint upstream Scope 1+2 (mln ton Co₂eq.) 6.8 Reuse of fresh water (%) 90</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3482523560523987</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3286857604980469</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3286857604980469</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>53</evidence_index>
+        <evidence_text>The 'INTEGRATED VALUE CHAIN' diagram shows 'GLOBAL NATURAL RESOURCES,' 'PROPRIETARY TECHNOLOGIES AND BREAKTHROUGH,' 'OPERATIONAL EXCELLENCE,' 'ENERGY SOURCES DIVERSIFICATION' as inputs, and 'INDUSTRIAL TRANSFORMATION,' 'TRANSITION BUSINESSES,' 'LARGE PORTFOLIO OF OPPORTUNITIES' as part of the value chain, leading to 'FINANCIAL PERFORMANCE,' 'ENVIRONMENT,' 'INDUSTRIAL PERFORMANCE,' 'LOCAL COMMUNITIES,' 'CUSTOMERS AND CONSUMERS.'</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4627525508403778</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4627525508403778</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4627525508403778</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>54</evidence_index>
+        <evidence_text>The 'INTEGRATED VALUE CHAIN' diagram shows 'CORPORATE GOVERNANCE' and 'RISK MANAGEMENT' as overarching elements.</evidence_text>
+        <page_number>9</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.46179842948913574</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.46179842948913574</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.46179842948913574</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>55</total_evidences>
+      <evidences_with_matches>29</evidences_with_matches>
+      <total_matches_found>83</total_matches_found>
+      <coverage_rate>0.5272727272727272</coverage_rate>
+      <avg_matches_per_evidence>1.509090909090909</avg_matches_per_evidence>
+      <processing_time>7.724013328552246</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

@@ -1,0 +1,2361 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="TATE  LYLE" year="2024" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>ehs-reporting-criteria-2024-annual-report-final.pdf</file_name>
+  <processing_time>41.339189529418945</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>70</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>This document sets out the scope, principles, and methodologies used in reporting environment, health, &amp; safety (EH&amp;S) metrics in the Environment, Health &amp; Safety section of Tate &amp; Lyle's 2024 Annual Report.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The reported data accurately reflects our performance and serves the general needs of the Report's users.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Information reported is transparent to enable the Report's users to have confidence in the integrity of the data and information we report.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>The data reported is meaningful and consistent with the definitions, scope and boundaries stated in these Reporting Criteria.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Consistent data scope and methodologies are used year-to-year and between our base year (2019) and subsequent years to provide accurate and transparent performance comparisons over time.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Any material changes in data scope or measurement methodologies versus the previous reporting year, or the base year, are made clear.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental, Health &amp; Safety related performance data is reported by calendar year (i.e., 01 January 2023 through 31 December 2023) to ensure compliance with regulatory reporting requirements.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental performance data is reported from Tate &amp; Lyle-owned and joint-venture manufacturing sites where Tate &amp; Lyle has operational control or responsibility for environmental compliance.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Stand-alone offices and R&amp;D centers which together generate less than 1% of Tate &amp; Lyle's total Scope 1 and Scope 2 greenhouse gas (GHG) emissions.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>Purchased services, capital goods, well-to-wheel emissions for US based transportation under Scope 3 categories 4, 6, 7 and 9 which together generate less than 2% of Tate &amp; Lyle's total Scope 3 GHG emissions.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>All EH&amp;S facility data referred to herein, except Scope 3 GHG emissions, is audited pursuant to internal procedure which requires internal EH&amp;S professionals to review performance data on a regular basis.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>All publicly reported environmental data is audited by Tate &amp; Lyle's internal audit team and third-party auditors annually with the exception of Scope 3 for which select categories are selected for audit.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>The following Scope 3 categories were audited for the 2024 Annual Report: purchased goods and services (category 1), waste generated in operations (category 5), business travel (category 6) and investments (category 15 – third party audit details provided by Primient).</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy Use DEFINITION: The consumption of fuel, steam, and electricity.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>SCOPE: Tate &amp; Lyle-controlled manufacturing sites per the Reporting Boundaries section above.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>DATA SOURCE: Primarily based on third party invoices or, in their absence, from calibrated meter readings associated with the consumption of: Natural gas, gasoline/petrol, gas/diesel oil, residual fuel oil, liquified petroleum gas (LPG), and biomass Onsite Combined Heat and Power (CHP) plants Purchased electricity – Where process and non-process energy uses are metered separately, only the process energy is reported; where process and non-process electricity uses are metered together, both are reported. Purchased steam Fuel for onsite mobile equipment</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>METHOD: Invoiced fuel, steam and electricity usage is entered into Benchmark, which converts reported units (e.g., m3, scf, kg, short tons, litres, kWh, mmBtu, etc.) to GJ by applying the most appropriate and recent calorific conversion factors from the sources given and in accordance with the reporting guidance.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>CONVERSION FACTOR SOURCES The International System of Units (SI) – Conversion Factors for General Use, U.S. Dept. of Commerce, Technology Administration, National Institute of Standards and Technology, 2006</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, U.S. Environmental Protection Agency (EPA), revised 08 Feb 2019</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental Reporting Guidelines: Including streamlined energy and carbon reporting guidance, HM Government, March 2019</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Greenhouse Gases (GHG), Scope 1 &amp; 2 DEFINITION: The GHG emissions resulting from onsite energy consumption</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>GREENHOUSE GASES: carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFC), perfluorocarbons (PFC), sulfur hexafluoride (SF6) and nitrogen trifluoride (NF3)</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>SCOPE 1 EMISSIONS: emissions from the onsite combustion of fuel</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>SCOPE 2 EMISSIONS: emissions from purchased electricity, steam, heat or cooling</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>BIOENERGY: energy generated from the conversion of solid, liquid, and gaseous products derived from biomass</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>BIOMASS: any organic matter (i.e., biological material) available on a renewable basis. This includes feedstock derived from animals or plants, such as wood and agricultural crops, and organic waste from municipal and industrial sources.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>LOCATION-BASED METHOD: a method to calculate Scope 2 emissions which reflects the average emissions intensity of grids on which energy consumption occurs over a defined time period (using mostly grid-average emission factor data).</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>MARKET-BASED METHOD: a method to calculate Scope 2 emissions which reflects emissions from electricity that companies have purposefully chosen (or their lack of choice).</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>The Science Based Targets initiative approved target language (as of April 2024): Tate &amp; Lyle PLC commits to reduce absolute scope 1 and 2 GHG emissions 30% by 2030 from a 2019 base year. The target boundary includes biogenic emissions and removals from bioenergy feedstocks.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>DATA SOURCE: Energy usage Contractual instruments for the sale and purchase of energy where available (i.e., renewable energy certificates)</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>UNITS: Tonnes carbon dioxide equivalent (CO2e) A tonne of carbon dioxide equivalent (CO2e) comprises one metric tonne of carbon dioxide or an amount of any other GHG with an equivalent global warming potential, calculated consistently with international carbon reporting practice.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>METHOD: Benchmark converts reported fuel and energy quantities to tonnes CO2e by applying the most relevant emission factors available at the time of reporting from the sources below and in accordance with the calculation sources below. Scope 2 emissions are reported according to both the location- and market-based methods.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>EMISSION FACTOR SOURCE Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, US EPA, revised 08 Feb 2019 The Netherlands: list of fuels and standard CO2 emission factors, Netherlands Enterprise Agency, 2020 U.S. Environmental Protection Agency Emissions and Generation Integrated Database (eGRID) International Energy Authority (IEA), January 2024 Greenhouse gas reporting: conversion factors 2023, UK Government, Department for Business, Energy &amp; Industrial Strategy, June 2024</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>The Greenhouse Gas Protocol, a corporate Accounting and Reporting Standard, WBCSD/WRI, Revised 2015</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>GHG Protocol Scope 2 Guidance: An amendment to the GHG Protocol Corporate Standard, WBCSD/WRI, 2015</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>SBTI Corporate Near-term Criteria and Recommendations, Version 5.2, March 2024</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Greenhouse Gases (GHG), Scope 3 DEFINITION: The GHG emissions arising from Tate &amp; Lyle's value chain, which include carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFC), perfluorocarbons (PFC), sulfur hexafluoride (SF6) and nitrogen trifluoride (NF3) as applicable.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>The Science Based Targets initiative approved target language (as of April 2024): Tate &amp; Lyle PLC also commits to reduce absolute scope 3 GHG emissions 15% over the same target period [by 2030 from a 2019 base year].</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>SCOPE: Following a screening exercise of all 15 Scope 3 categories, the following were deemed to be relevant for Tate &amp; Lyle and 2019 emissions estimated. Relevant emissions categories are reported on each year through 2022:</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>PURCHASED GOODS AND SERVICES (Category 1): Embodied carbon associated with goods and services purchased by Tate &amp; Lyle.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>CAPTIAL GOODS: Embodied carbon associated with capital goods purchased by Tate &amp; Lyle.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>FUEL AND ENERGY RELATED ACTIVITIES NOT INCLUDED IN SCOPE 1 AND 2 (Category 3): Emissions from transmission and distribution losses from purchased electricity and steam, and well-to-tank (WTT) emissions.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>UPSTREAM TRANSPORTATION (Category 4): Emissions from the transport of materials to Tate &amp; Lyle facilities.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>WASTE GENERATED IN OPERATIONS (Category 5): Emissions from solid waste disposal.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>BUSINESS TRAVEL (Category 6): Emissions from business related travel</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>EMPLOYEE COMMUTING (Category 7): emissions from Tate &amp; Lyle employees commuting to work.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>DOWNSTREAM TRANSPORTATION (Category 9): Emissions from the transportation and distribution of goods from Tate &amp; Lyle facilities to customers.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>PROCESSING OF SOLD PRODUCTS (Category 10): Emissions from the processing of sold products by Tate &amp; Lyle's customers.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>END OF LIFE TREATMENT OF SOLD PRODUCTS (Category 12): Emissions from the eventual end-of-life of Tate &amp; Lyle's products.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>INVESTMENTS (Category 15): Emissions from investments including joint ventures that do not meet the reporting criteria for reporting under Scope 1 and 2</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>EXCLUDED CATEGORIES The following Scope 3 categories were assessed and deemed not relevant sources for Tate &amp; Lyle: Upstream Leased Assets (Category 8), Use of Sold Products (Category 11), Downstream Leased Assets (Category 13) and Franchises (Category 14).</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>DATA SOURCE: GHG emissions have been calculated using activity data from Tate &amp; Lyle databases and emissions factors from the sources listed in the Method section below.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>UNITS: Tonnes CO2e</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>2019 BASELINE Of the categories included in the Scope above, the largest proportion of emissions &gt;95% are attributed to the four Scope 3 categories listed below, hence further calculations were undertaken to refine these four emission estimates. Emissions from the other five Scope 3 categories were estimated by multiplying representative activity data by relevant conversion factors and, where required, were extrapolated to estimate the annual emissions for the baseline year (2019).</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>PURCHASED GOODS AND SERVICES: Calculated by multiplying 2019 procurement data by appropriate emissions selected from the following: US-based corn through the Truterra partnership Stevia through a Life Cycle Analysis Ecolnvent v3.5 factors for all other materials</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>UPSTREAM AND DOWNSTREAM TRANSPORTATION AND DISTRIBUTION: Calculated by multiplying either the number of shipments or total weight of shipments and distance travelled for 2019 by appropriate conversion factors from the following: US EPA Emission Factors for Greenhouse Gas Inventories (Note: To align with rest of world reporting, an uplift based on BEIS emission factors was applied to kgCO2e calculations, to account for WTT in North American calculations.) BEIS 2019 Conversion Factors for Company Reporting Ecolnvent v3.5 factors</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>INVESTMENTS: Calculated using Primient's 2019 Scope 1 and 2 emissions apportioned to Tate &amp; Lyle's investment in Primient. Tate &amp; Lyle now holds a 49.9% interest in Primient.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>PROCESSING OF SOLD PRODUCTS: Estimated by determining the proportion of customer Scope 1 &amp; 2 emissions attributable to Tate &amp; Lyle. In absence of more specific data, it was assumed that this proportion aligns with the ratio of Tate &amp; Lyle's net sales to a particular customer, as it compares to the raw material portion of that customer's cost of goods sold (COGS.).</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>ANNUAL PERFORMANCE SCOPE &amp; PERFORMANCE MEASUREMENT METHODOLOGY The scope of annual performance measurements includes Scope 3 categories for which there has been statistically significant changes in GHG emissions due to initiatives, interventions, or emission factors.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>2023 FOOTPRINT The following updates have been made as part of Tate &amp; Lyle's 2023 annual performance measurement:</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>PURCHASED GOODS AND SERVICES: The following data was updated: Quantities of corn, stevia and tapioca starch purchased for 2023. Emission factors for corn from Truterra (independently verified through the Primient/Truterra partnership) Emission factors for stevia (life cycle analysis) Emissions factors through a combination of primary data sources and where unavailable, the use of Ecoinvent factors v3.8 for all other materials.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>FUEL AND ENERGY RELATED ACTIVTIES (NOT INCLUDED IN SCOPE 1 OR 2): Updated based on 2023 fuel and electricity usage, and the appropriate 2023 Department for Energy Security and Net Zero (DESNZ) Conversion Factors for Company Reporting</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>WASTE GENERATED IN OPERATIONS: Updated with 2023 activity data for waste disposal using the following sources: U.S. EPA factors (2023 GHG emission factors hub) for all reporting facilities in the United States</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>BUSINESS TRAVEL: Updated based on business related travel including flights, hotel stays, rail and car rentals using DESNZ_2023 UK Government conversion factors for company reporting of greenhouse gas emissions, Greenhouse gas reporting: conversion factors 2023</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>UPSTREAM AND DOWNSTREAM TRANSPORTATION AND DISTRIBUTION: Emission factors for both Scope 3 categories were revised across all transport modes using the following sources: US EPA Emission Factors for Greenhouse Gas Inventories, 2022 (Note: To align with rest of world reporting, an uplift based on BEIS emission factors have been applied to kgCO2e calculations, to account for WTT in North American calculations.) DESNZ 2023 UK Government conversion factors for company reporting of greenhouse gas emissions, Greenhouse gas reporting: conversion factors 2023.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>PROCESSING OF SOLD PRODUCTS: Emissions were revised by determining the proportion of customer Scope 1 &amp; 2 emissions attributable to Tate &amp; Lyle for 2023.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>INVESTMENTS: Updated with Primient's 2023 Scope 1 and 2 emissions apportioned to Tate &amp; Lyle's investment in Primient. Tate &amp; Lyle now holds a 49.9% interest in Primient.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 emissions categories that were deemed relevant in the 2019 baseline, but not listed above were not updated in 2023.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>REPORTING METHODOLOGY SBTI Corporate Near-Term Criteria, Version 5.1, March 2024</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Greenhouse Gas Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard, WRI / WBCSD, May 2013</text>
+      <page_number>6</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>This document sets out the scope, principles, and methodologies used in reporting environment, health, &amp; safety (EH&amp;S) metrics in the Environment, Health &amp; Safety section of Tate &amp; Lyle's 2024 Annual Report.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39737260341644287</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.38088884949684143</similarity_score>
+          <label>E1-28</label>
+          <name>Description of process in relation to climate-related physical risks in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.36798951029777527</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>The reported data accurately reflects our performance and serves the general needs of the Report's users.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34583723545074463</similarity_score>
+          <label>E1-49</label>
+          <name>Disclosure of past progress made in meeting target before current base year</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.31374654173851013</similarity_score>
+          <label>E1-22</label>
+          <name>Disclosure of how resilience analysis has been conducted</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.30799445509910583</similarity_score>
+          <label>E1-7</label>
+          <name>Disclosure of significant operational expenditures (Opex) and (or) capital expenditures (Capex) required for implementation of action plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Information reported is transparent to enable the Report's users to have confidence in the integrity of the data and information we report.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37589484453201294</similarity_score>
+          <label>E1-22</label>
+          <name>Disclosure of how resilience analysis has been conducted</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.35506540536880493</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.35498547554016113</similarity_score>
+          <label>E1-49</label>
+          <name>Disclosure of past progress made in meeting target before current base year</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>The data reported is meaningful and consistent with the definitions, scope and boundaries stated in these Reporting Criteria.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3755451738834381</similarity_score>
+          <label>E1-42</label>
+          <name>Explanation of how climate scenarios used are compatible with critical climate-related assumptions made in financial statements</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.35327187180519104</similarity_score>
+          <label>E1-38</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified transition events has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3515995740890503</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Consistent data scope and methodologies are used year-to-year and between our base year (2019) and subsequent years to provide accurate and transparent performance comparisons over time.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5110805630683899</similarity_score>
+          <label>E1-49</label>
+          <name>Disclosure of past progress made in meeting target before current base year</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3859163522720337</similarity_score>
+          <label>E1-23</label>
+          <name>Date of resilience analysis</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>date</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3853430151939392</similarity_score>
+          <label>E1-11</label>
+          <name>Explanation of any objective or plans (CapEx, CapEx plans, OpEx) for aligning economic activities (revenues, CapEx, OpEx) with criteria established in Commission Delegated Regulation 2021/2139</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Any material changes in data scope or measurement methodologies versus the previous reporting year, or the base year, are made clear.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5379670262336731</similarity_score>
+          <label>E1-49</label>
+          <name>Disclosure of past progress made in meeting target before current base year</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.40740519762039185</similarity_score>
+          <label>E1-7</label>
+          <name>Disclosure of significant operational expenditures (Opex) and (or) capital expenditures (Capex) required for implementation of action plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.40332719683647156</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>Environmental, Health &amp; Safety related performance data is reported by calendar year (i.e., 01 January 2023 through 31 December 2023) to ensure compliance with regulatory reporting requirements.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41780611872673035</similarity_score>
+          <label>E1-49</label>
+          <name>Disclosure of past progress made in meeting target before current base year</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3673979640007019</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3439139723777771</similarity_score>
+          <label>E1-29</label>
+          <name>Climate-related hazards have been identified over short-, medium- and long-term time horizons</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>Environmental performance data is reported from Tate &amp; Lyle-owned and joint-venture manufacturing sites where Tate &amp; Lyle has operational control or responsibility for environmental compliance.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35148149728775024</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3484296202659607</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.337405800819397</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>Stand-alone offices and R&amp;D centers which together generate less than 1% of Tate &amp; Lyle's total Scope 1 and Scope 2 greenhouse gas (GHG) emissions.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5345300436019897</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5254545211791992</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5198465585708618</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>Purchased services, capital goods, well-to-wheel emissions for US based transportation under Scope 3 categories 4, 6, 7 and 9 which together generate less than 2% of Tate &amp; Lyle's total Scope 3 GHG emissions.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5698087215423584</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5267486572265625</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5238818526268005</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>All EH&amp;S facility data referred to herein, except Scope 3 GHG emissions, is audited pursuant to internal procedure which requires internal EH&amp;S professionals to review performance data on a regular basis.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4564417898654938</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.45631712675094604</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4547422528266907</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>All publicly reported environmental data is audited by Tate &amp; Lyle's internal audit team and third-party auditors annually with the exception of Scope 3 for which select categories are selected for audit.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42981022596359253</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.39286282658576965</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3728310465812683</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>The following Scope 3 categories were audited for the 2024 Annual Report: purchased goods and services (category 1), waste generated in operations (category 5), business travel (category 6) and investments (category 15 – third party audit details provided by Primient).</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5091869235038757</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4881914556026459</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4871172308921814</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>SCOPE: Tate &amp; Lyle-controlled manufacturing sites per the Reporting Boundaries section above.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4115406274795532</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4023997187614441</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.35682085156440735</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>DATA SOURCE: Primarily based on third party invoices or, in their absence, from calibrated meter readings associated with the consumption of: Natural gas, gasoline/petrol, gas/diesel oil, residual fuel oil, liquified petroleum gas (LPG), and biomass Onsite Combined Heat and Power (CHP) plants Purchased electricity – Where process and non-process energy uses are metered separately, only the process energy is reported; where process and non-process electricity uses are metered together, both are reported. Purchased steam Fuel for onsite mobile equipment</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5327328443527222</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4615711271762848</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.41423505544662476</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>METHOD: Invoiced fuel, steam and electricity usage is entered into Benchmark, which converts reported units (e.g., m3, scf, kg, short tons, litres, kWh, mmBtu, etc.) to GJ by applying the most appropriate and recent calorific conversion factors from the sources given and in accordance with the reporting guidance.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.469822496175766</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.38688236474990845</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.38080692291259766</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, U.S. Environmental Protection Agency (EPA), revised 08 Feb 2019</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5222797393798828</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5120224952697754</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5003026723861694</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Environmental Reporting Guidelines: Including streamlined energy and carbon reporting guidance, HM Government, March 2019</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5400225520133972</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.481703519821167</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4713252782821655</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>Greenhouse Gases (GHG), Scope 1 &amp; 2 DEFINITION: The GHG emissions resulting from onsite energy consumption</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6561338901519775</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.644842803478241</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6214553117752075</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>GREENHOUSE GASES: carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFC), perfluorocarbons (PFC), sulfur hexafluoride (SF6) and nitrogen trifluoride (NF3)</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4949202537536621</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4805912375450134</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4182901978492737</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>SCOPE 1 EMISSIONS: emissions from the onsite combustion of fuel</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6017377376556396</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5675351619720459</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5298792719841003</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>SCOPE 2 EMISSIONS: emissions from purchased electricity, steam, heat or cooling</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6608150601387024</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6446502804756165</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6183567643165588</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>BIOMASS: any organic matter (i.e., biological material) available on a renewable basis. This includes feedstock derived from animals or plants, such as wood and agricultural crops, and organic waste from municipal and industrial sources.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31402307748794556</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>26</evidence_index>
+      <evidence_text>LOCATION-BASED METHOD: a method to calculate Scope 2 emissions which reflects the average emissions intensity of grids on which energy consumption occurs over a defined time period (using mostly grid-average emission factor data).</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6568665504455566</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5653996467590332</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5640037655830383</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>MARKET-BASED METHOD: a method to calculate Scope 2 emissions which reflects emissions from electricity that companies have purposefully chosen (or their lack of choice).</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6975207328796387</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6543439626693726</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5889037847518921</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>The Science Based Targets initiative approved target language (as of April 2024): Tate &amp; Lyle PLC commits to reduce absolute scope 1 and 2 GHG emissions 30% by 2030 from a 2019 base year. The target boundary includes biogenic emissions and removals from bioenergy feedstocks.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.48344361782073975</similarity_score>
+          <label>E1-5</label>
+          <name>Explanation of how targets are compatible with limiting of global warming to one and half degrees Celsius in line with Paris Agreement</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.46667373180389404</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.46476900577545166</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>DATA SOURCE: Energy usage Contractual instruments for the sale and purchase of energy where available (i.e., renewable energy certificates)</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5880594849586487</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4159284234046936</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3927125334739685</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>UNITS: Tonnes carbon dioxide equivalent (CO2e) A tonne of carbon dioxide equivalent (CO2e) comprises one metric tonne of carbon dioxide or an amount of any other GHG with an equivalent global warming potential, calculated consistently with international carbon reporting practice.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4534754753112793</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3849024474620819</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3827344477176666</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>METHOD: Benchmark converts reported fuel and energy quantities to tonnes CO2e by applying the most relevant emission factors available at the time of reporting from the sources below and in accordance with the calculation sources below. Scope 2 emissions are reported according to both the location- and market-based methods.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5289286375045776</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5092120170593262</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.505835235118866</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>EMISSION FACTOR SOURCE Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, US EPA, revised 08 Feb 2019 The Netherlands: list of fuels and standard CO2 emission factors, Netherlands Enterprise Agency, 2020 U.S. Environmental Protection Agency Emissions and Generation Integrated Database (eGRID) International Energy Authority (IEA), January 2024 Greenhouse gas reporting: conversion factors 2023, UK Government, Department for Business, Energy &amp; Industrial Strategy, June 2024</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5368425846099854</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4873812794685364</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.48665493726730347</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>The Greenhouse Gas Protocol, a corporate Accounting and Reporting Standard, WBCSD/WRI, Revised 2015</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.534210741519928</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5184664726257324</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.518166720867157</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>GHG Protocol Scope 2 Guidance: An amendment to the GHG Protocol Corporate Standard, WBCSD/WRI, 2015</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6115052700042725</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5881204605102539</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5629284381866455</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>SBTI Corporate Near-term Criteria and Recommendations, Version 5.2, March 2024</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4102588891983032</similarity_score>
+          <label>E1-31</label>
+          <name>Short-, medium- and long-term time horizons have been defined</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3866192400455475</similarity_score>
+          <label>E1-19</label>
+          <name>Date of adoption of transition plan for undertakings not having adopted transition plan yet</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>gYear</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3813396394252777</similarity_score>
+          <label>E1-36</label>
+          <name>Transition events have been identified over short-, medium- and long-term time horizons</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>Greenhouse Gases (GHG), Scope 3 DEFINITION: The GHG emissions arising from Tate &amp; Lyle's value chain, which include carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFC), perfluorocarbons (PFC), sulfur hexafluoride (SF6) and nitrogen trifluoride (NF3) as applicable.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5743259787559509</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5469200611114502</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5429807305335999</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>The Science Based Targets initiative approved target language (as of April 2024): Tate &amp; Lyle PLC also commits to reduce absolute scope 3 GHG emissions 15% over the same target period [by 2030 from a 2019 base year].</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4604344964027405</similarity_score>
+          <label>E1-5</label>
+          <name>Explanation of how targets are compatible with limiting of global warming to one and half degrees Celsius in line with Paris Agreement</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.44238948822021484</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.43988853693008423</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>SCOPE: Following a screening exercise of all 15 Scope 3 categories, the following were deemed to be relevant for Tate &amp; Lyle and 2019 emissions estimated. Relevant emissions categories are reported on each year through 2022:</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5814118385314941</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5531373023986816</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5444125533103943</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>PURCHASED GOODS AND SERVICES (Category 1): Embodied carbon associated with goods and services purchased by Tate &amp; Lyle.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42664700746536255</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4227924048900604</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.42203468084335327</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>CAPTIAL GOODS: Embodied carbon associated with capital goods purchased by Tate &amp; Lyle.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44132909178733826</similarity_score>
+          <label>E1-12</label>
+          <name>Significant CapEx for coal-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4367640018463135</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4306710958480835</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>FUEL AND ENERGY RELATED ACTIVITIES NOT INCLUDED IN SCOPE 1 AND 2 (Category 3): Emissions from transmission and distribution losses from purchased electricity and steam, and well-to-tank (WTT) emissions.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5058192610740662</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.504707932472229</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.501781165599823</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>UPSTREAM TRANSPORTATION (Category 4): Emissions from the transport of materials to Tate &amp; Lyle facilities.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4109281003475189</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4080929756164551</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.39550432562828064</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>WASTE GENERATED IN OPERATIONS (Category 5): Emissions from solid waste disposal.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4870474338531494</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.44642555713653564</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.44523072242736816</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>BUSINESS TRAVEL (Category 6): Emissions from business related travel</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5104694366455078</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5006034970283508</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.49106428027153015</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>EMPLOYEE COMMUTING (Category 7): emissions from Tate &amp; Lyle employees commuting to work.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45302051305770874</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.43551334738731384</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4058280289173126</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>DOWNSTREAM TRANSPORTATION (Category 9): Emissions from the transportation and distribution of goods from Tate &amp; Lyle facilities to customers.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3820751905441284</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3778536915779114</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3749696612358093</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>PROCESSING OF SOLD PRODUCTS (Category 10): Emissions from the processing of sold products by Tate &amp; Lyle's customers.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38910984992980957</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3846397399902344</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3733726143836975</similarity_score>
+          <label>E1-28</label>
+          <name>Description of process in relation to climate-related physical risks in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>END OF LIFE TREATMENT OF SOLD PRODUCTS (Category 12): Emissions from the eventual end-of-life of Tate &amp; Lyle's products.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3731364607810974</similarity_score>
+          <label>E1-57</label>
+          <name>Total amount of carbon credits outside value chain planned to be cancelled in future</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>ghgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.36913713812828064</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.362731397151947</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>INVESTMENTS (Category 15): Emissions from investments including joint ventures that do not meet the reporting criteria for reporting under Scope 1 and 2</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5212647914886475</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4988427460193634</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.49461060762405396</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>50</evidence_index>
+      <evidence_text>EXCLUDED CATEGORIES The following Scope 3 categories were assessed and deemed not relevant sources for Tate &amp; Lyle: Upstream Leased Assets (Category 8), Use of Sold Products (Category 11), Downstream Leased Assets (Category 13) and Franchises (Category 14).</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44489091634750366</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4390815496444702</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.43679502606391907</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>DATA SOURCE: GHG emissions have been calculated using activity data from Tate &amp; Lyle databases and emissions factors from the sources listed in the Method section below.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.592318058013916</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5056307911872864</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5030195713043213</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>UNITS: Tonnes CO2e</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5603540539741516</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4950146973133087</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.49249669909477234</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>2019 BASELINE Of the categories included in the Scope above, the largest proportion of emissions &gt;95% are attributed to the four Scope 3 categories listed below, hence further calculations were undertaken to refine these four emission estimates. Emissions from the other five Scope 3 categories were estimated by multiplying representative activity data by relevant conversion factors and, where required, were extrapolated to estimate the annual emissions for the baseline year (2019).</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5943409204483032</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5868164300918579</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5460784435272217</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>PURCHASED GOODS AND SERVICES: Calculated by multiplying 2019 procurement data by appropriate emissions selected from the following: US-based corn through the Truterra partnership Stevia through a Life Cycle Analysis Ecolnvent v3.5 factors for all other materials</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4840460419654846</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.48239076137542725</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4754500687122345</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>55</evidence_index>
+      <evidence_text>UPSTREAM AND DOWNSTREAM TRANSPORTATION AND DISTRIBUTION: Calculated by multiplying either the number of shipments or total weight of shipments and distance travelled for 2019 by appropriate conversion factors from the following: US EPA Emission Factors for Greenhouse Gas Inventories (Note: To align with rest of world reporting, an uplift based on BEIS emission factors was applied to kgCO2e calculations, to account for WTT in North American calculations.) BEIS 2019 Conversion Factors for Company Reporting Ecolnvent v3.5 factors</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4993743896484375</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4453595280647278</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.43410664796829224</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>INVESTMENTS: Calculated using Primient's 2019 Scope 1 and 2 emissions apportioned to Tate &amp; Lyle's investment in Primient. Tate &amp; Lyle now holds a 49.9% interest in Primient.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3646507263183594</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3577725291252136</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.35015708208084106</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>PROCESSING OF SOLD PRODUCTS: Estimated by determining the proportion of customer Scope 1 &amp; 2 emissions attributable to Tate &amp; Lyle. In absence of more specific data, it was assumed that this proportion aligns with the ratio of Tate &amp; Lyle's net sales to a particular customer, as it compares to the raw material portion of that customer's cost of goods sold (COGS.).</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5138536095619202</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4674517512321472</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.45132744312286377</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>ANNUAL PERFORMANCE SCOPE &amp; PERFORMANCE MEASUREMENT METHODOLOGY The scope of annual performance measurements includes Scope 3 categories for which there has been statistically significant changes in GHG emissions due to initiatives, interventions, or emission factors.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5579235553741455</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5403520464897156</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5229334831237793</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>59</evidence_index>
+      <evidence_text>2023 FOOTPRINT The following updates have been made as part of Tate &amp; Lyle's 2023 annual performance measurement:</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3755490779876709</similarity_score>
+          <label>E1-49</label>
+          <name>Disclosure of past progress made in meeting target before current base year</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3381609320640564</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3323596715927124</similarity_score>
+          <label>E1-11</label>
+          <name>Explanation of any objective or plans (CapEx, CapEx plans, OpEx) for aligning economic activities (revenues, CapEx, OpEx) with criteria established in Commission Delegated Regulation 2021/2139</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>60</evidence_index>
+      <evidence_text>PURCHASED GOODS AND SERVICES: The following data was updated: Quantities of corn, stevia and tapioca starch purchased for 2023. Emission factors for corn from Truterra (independently verified through the Primient/Truterra partnership) Emission factors for stevia (life cycle analysis) Emissions factors through a combination of primary data sources and where unavailable, the use of Ecoinvent factors v3.8 for all other materials.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4059443175792694</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.38966524600982666</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.38880836963653564</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>61</evidence_index>
+      <evidence_text>FUEL AND ENERGY RELATED ACTIVTIES (NOT INCLUDED IN SCOPE 1 OR 2): Updated based on 2023 fuel and electricity usage, and the appropriate 2023 Department for Energy Security and Net Zero (DESNZ) Conversion Factors for Company Reporting</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4947979152202606</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.49299901723861694</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.49035581946372986</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>62</evidence_index>
+      <evidence_text>WASTE GENERATED IN OPERATIONS: Updated with 2023 activity data for waste disposal using the following sources: U.S. EPA factors (2023 GHG emission factors hub) for all reporting facilities in the United States</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5061495304107666</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.44701695442199707</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4457491338253021</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>63</evidence_index>
+      <evidence_text>BUSINESS TRAVEL: Updated based on business related travel including flights, hotel stays, rail and car rentals using DESNZ_2023 UK Government conversion factors for company reporting of greenhouse gas emissions, Greenhouse gas reporting: conversion factors 2023</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4398590922355652</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.42419061064720154</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.42258140444755554</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>64</evidence_index>
+      <evidence_text>UPSTREAM AND DOWNSTREAM TRANSPORTATION AND DISTRIBUTION: Emission factors for both Scope 3 categories were revised across all transport modes using the following sources: US EPA Emission Factors for Greenhouse Gas Inventories, 2022 (Note: To align with rest of world reporting, an uplift based on BEIS emission factors have been applied to kgCO2e calculations, to account for WTT in North American calculations.) DESNZ 2023 UK Government conversion factors for company reporting of greenhouse gas emissions, Greenhouse gas reporting: conversion factors 2023.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5417687296867371</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5392019748687744</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.521092414855957</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>65</evidence_index>
+      <evidence_text>PROCESSING OF SOLD PRODUCTS: Emissions were revised by determining the proportion of customer Scope 1 &amp; 2 emissions attributable to Tate &amp; Lyle for 2023.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5198503136634827</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.470029354095459</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.44211456179618835</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>66</evidence_index>
+      <evidence_text>INVESTMENTS: Updated with Primient's 2023 Scope 1 and 2 emissions apportioned to Tate &amp; Lyle's investment in Primient. Tate &amp; Lyle now holds a 49.9% interest in Primient.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36816710233688354</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3645023703575134</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3529984951019287</similarity_score>
+          <label>E1-12</label>
+          <name>Significant CapEx for coal-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>67</evidence_index>
+      <evidence_text>Scope 3 emissions categories that were deemed relevant in the 2019 baseline, but not listed above were not updated in 2023.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5543256402015686</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5355650186538696</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5063231587409973</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>68</evidence_index>
+      <evidence_text>REPORTING METHODOLOGY SBTI Corporate Near-Term Criteria, Version 5.1, March 2024</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4320058226585388</similarity_score>
+          <label>E1-31</label>
+          <name>Short-, medium- and long-term time horizons have been defined</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4181597828865051</similarity_score>
+          <label>E1-24</label>
+          <name>Time horizons applied for resilience analysis</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4069530963897705</similarity_score>
+          <label>E1-37</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to transition events</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>69</evidence_index>
+      <evidence_text>Greenhouse Gas Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard, WRI / WBCSD, May 2013</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6210157871246338</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5915239453315735</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5803951025009155</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>70</total_evidences>
+    <evidences_with_matches>67</evidences_with_matches>
+    <total_matches_found>199</total_matches_found>
+    <coverage_rate>0.9571428571428572</coverage_rate>
+    <avg_matches_per_evidence>2.842857142857143</avg_matches_per_evidence>
+    <processing_time>11.21129035949707</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

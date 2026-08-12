@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="TRELLEBORG B" year="2025" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>trelleborg-annual-report-2025.pdf</file_name>
+  <processing_time>256.2891912460327</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>236.18443393707275</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>254.26330614089966</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

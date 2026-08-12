@@ -1,0 +1,102 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ASML HLDG" year="2023" endpoint="esrs_evidence" standard_code="E4">
+  <success>True</success>
+  <file_name>2023-annual-report-based-on-us-gaap-m7rf6.pdf</file_name>
+  <processing_time>201.01600766181946</processing_time>
+  <standard_code>E4</standard_code>
+  <total_preliminary_evidences>13</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>We are also committed to using water responsibly. This includes acting to preserve water quality and conservation across our operations and in the communities where we operate.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, we identified our impact on the environment through emission of nitrogen oxides (NOx), non-methane volatile organic compounds (NMVOC) and hydrogen (H2) from manufacturing as a new material topic. We are developing a process to formally manage and report this topic starting in 2024.</text>
+      <page_number>82</page_number>
+    </evidence>
+    <evidence>
+      <text>In the coming years, we plan to expand the use of solar panels on our sites in EMEA, the US and Asia. We aim to have more than 20,000 solar panels on our roofs by 2025. This would give us a total energy saving of around 40 TJ per year and a total CO2 emission reduction of around 5 kt per year. This is equivalent to the energy use of (on average) 3,900 households per year, taking 2,100 cars off the road or planting around 250,000 new trees (around six trees for every ASML employee).</text>
+      <page_number>82</page_number>
+    </evidence>
+    <evidence>
+      <text>The presence of hazardous materials is a risk to our ability to achieve our goal of sending zero waste from operations to landfill or incineration. In some countries, there is also the risk that our waste hauler may not be able to identify companies able to recycle some of our waste.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Materials used in EUV sources undergo rigorous conditions, including exposure to high temperatures, thermal cycling, corrosive liquid tin, high pressures, pressure cycling and hydrogen. These materials, such as strategic tantalum alloys and molybdenum, are both limited in availability and costly. Ongoing trials are focused on preventing the use of virgin material by extending the lifespan of materials used in the system, enhancing material quality in the production process and improving application conditions.</text>
+      <page_number>94</page_number>
+    </evidence>
+    <evidence>
+      <text>Our repair centers work with local suppliers and specialized repair partners to create a local ecosystem. By enabling repair and reuse activities and taking ownership of repairs close to where materials are needed, we are able to reduce logistics time, cost of stocking parts and our environmental impact (by reducing scrap and GHG emissions). Our customers benefit from reduced service costs and improved material availability.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>We are improving the reuse of packaging, lockings and plugs from the field and factory. We aim toward 100% recyclable packaging with an eye on minimizing waste and environmental impact.</text>
+      <page_number>98</page_number>
+    </evidence>
+    <evidence>
+      <text>Recycling our waste plays a key role in closing the material loop – by 2030, we want to avoid energy recovery, incineration and landfill as much as possible. Our aim is to recycle materials instead of incinerating or disposing of them to landfill. Understanding our waste streams is key to identifying opportunities to increase recycling of both hazardous and non-hazardous waste.</text>
+      <page_number>99</page_number>
+    </evidence>
+    <evidence>
+      <text>Our so-called piranha solution – used in etching processes to remove organic residues from substrates – represents about two-thirds of our hazardous waste. We will investigate specific solutions, such as the feasibility of reprocessing our piranha solution for reuse as sulfuric acid in a different market.</text>
+      <page_number>102</page_number>
+    </evidence>
+    <evidence>
+      <text>Climate change and increased water demand combine to mean that droughts have become more extreme and unpredictable, and water is becoming a scarce resource in some locations. ... Despite our relatively low level of water usage, as a responsible business we promote efficient water use and recycling across our sites and processes.</text>
+      <page_number>103</page_number>
+    </evidence>
+    <evidence>
+      <text>Green communities: We contribute to the current and future livability of local communities by improving the quantity and quality of nature. The main program focus is on nature and biodiversity, which concentrates on two outcomes: getting more green spaces in the community, and improving the quality of green spaces via collaboration with external partners.</text>
+      <page_number>149</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023, we supported the Arboretum in Eindhoven with investing in equipment and tools required for the organization and maintenance of Park Meerland, and IVN in Heeze-Leende with the creation of a safe route for amphibians to move around the area.</text>
+      <page_number>149</page_number>
+    </evidence>
+    <evidence>
+      <text>Planting of 100,000s of trees in the metropolitan region in and around Eindhoven, the Netherlands</text>
+      <page_number>150</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>In 2023, we identified our impact on the environment through emission of nitrogen oxides (NOx), non-methane volatile organic compounds (NMVOC) and hydrogen (H2) from manufacturing as a new material topic. We are developing a process to formally manage and report this topic starting in 2024.</evidence_text>
+      <page_number>82</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3371770977973938</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>The presence of hazardous materials is a risk to our ability to achieve our goal of sending zero waste from operations to landfill or incineration. In some countries, there is also the risk that our waste hauler may not be able to identify companies able to recycle some of our waste.</evidence_text>
+      <page_number>93</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33027195930480957</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>13</total_evidences>
+    <evidences_with_matches>2</evidences_with_matches>
+    <total_matches_found>2</total_matches_found>
+    <coverage_rate>0.15384615384615385</coverage_rate>
+    <avg_matches_per_evidence>0.15384615384615385</avg_matches_per_evidence>
+    <processing_time>1.6809523105621338</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

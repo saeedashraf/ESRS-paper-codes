@@ -1,0 +1,695 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="AIB GROUP" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>sustainability-disclosures-tables-2024.pdf</file_name>
+  <processing_time>36.80074453353882</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>60</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Equator Principles: The Equator Principles is a risk management framework for financial institutions for determining, assessing and managing environmental and social risk in projects.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>2-25 Processes to remediate negative impacts</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Culture &amp; Reputation, AFR, pages 104-106</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>2-27 Compliance with laws and regulations</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Corporate Governance Ethics &amp; Accountability, AFR, pages 101-103</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>305-1 Direct (Scope 1) GHG emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Methodology for Calculating GHG Emissions, Climate &amp; Environmental Action, AFR, pages 77-79</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>305-2 Energy indirect (Scope 2) GHG emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>305-3 Other indirect (Scope 3) GHG emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>305-4 GHG emissions intensity</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>305-5 Reduction of GHG emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Water and waste in our operations</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste consumption (metric tonnes)</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Total waste used/recycled/sold 2023: 527</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Total waste used/recycled/sold 2022: 587</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Total waste used/recycled/sold 2021: 522</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Total waste disposed 2023: 250</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Total waste disposed 2022: 216</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Total waste disposed 2021: 216</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste landfilled 2023: 5</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste landfilled 2022: 1</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste landfilled 2021: 1</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste incinerated with energy recovery 2023: 242</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste incinerated with energy recovery 2022: 213</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste incinerated with energy recovery 2021: 212</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste incinerated without energy recovery 2023: 0</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste incinerated without energy recovery 2022: 0</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste incinerated without energy recovery 2021: 0</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste otherwise disposed 2023: 0</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste otherwise disposed 2022: 0</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste otherwise disposed 2021: 0</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste with unknown disposal method 2023: 3</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste with unknown disposal method 2022: 2</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste with unknown disposal method 2021: 3</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Total waste generated 2023: 776</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Total waste generated 2022: 803</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Total waste generated 2021: 738</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Water use - Operations</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumed &amp; withdrawn (megalitres) 2023: 69</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumed &amp; withdrawn (megalitres) 2022: 81</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumed &amp; withdrawn (megalitres) 2021: 77</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste Notes: Waste data is reported one year in arrears. Data from 2022 onwards incorporates Goodbody locations.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Water Notes: Water data is reported one year in arrears. Data from 2022 onwards incorporates Goodbody locations.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>We are reporting discharged water as water consumed.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>There are no other sources of withdrawals.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Water use is measured based on utility bills from water utility providers.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Where data is not available it is extrapolated using intensity figures.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Climate - finance new green lending to support the transition to a low-carbon economy and is aligned to SDG 13 'Climate Action', where 'CO2 emissions per capita' is a key metric.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>In a national context, the Climate Action and Low Carbon Development Bill 2021 requires a 51% reduction in national GHG emissions by 2030 and for Ireland to achieve net zero by 2050.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Climate Action Fund provides green lending and finances energy efficiency infrastructure and technology development for climate change mitigation and adaptation solutions.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>We also support our retail customers to have access to more environmentally friendly and economically efficient housing through different green products, such as our green mortgage offerings.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>The Board Risk Committee (BRC) receives updates regarding the effectiveness of the Group's policies and programmes, which relate to identifying, managing and mitigating ESG risks, including climate risk, in connection with the Group's operations and ensuring compliance with regulatory requirements and industry standards.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Housing was selected as a material topic by our stakeholders, while climate and environmental related issues were ranked in the top six issues.</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>The Equator Principles is a risk management framework for financial institutions for determining, assessing and managing environmental and social risk in projects.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>In October 2021, AIB signed up to the Equator principles.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>AIB conduct assessments for environmental and social risks in line with the Equator Principles and relevant International Finance Corporation (IFC) Performance Standards.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Under the Equator Principles, projects can be categorized as A, B+, B or C. Projects that are deemed to be a Category A &amp; B+ are projects with potential significant environmental and social risk, whereas Category B &amp; C projects have limited adverse and minimal adverse environmental and social risk, respectively.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>AIB successfully implemented the Equator Principles across the relevant business units in A in 2023.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, training continues to be rolled out to all Relationship Managers that lend to projects that are in scope for the Equator Principles.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>AIB is submitting Equator Principles reporting for FY2024 for all the applicable loan commitments made in the period.</text>
+      <page_number>9</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Equator Principles: The Equator Principles is a risk management framework for financial institutions for determining, assessing and managing environmental and social risk in projects.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31351709365844727</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>2-25 Processes to remediate negative impacts</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.49257373809814453</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Culture &amp; Reputation, AFR, pages 104-106</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3092750310897827</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Corporate Governance Ethics &amp; Accountability, AFR, pages 101-103</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3149871826171875</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>305-1 Direct (Scope 1) GHG emissions</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3314577341079712</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>Methodology for Calculating GHG Emissions, Climate &amp; Environmental Action, AFR, pages 77-79</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31141093373298645</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>305-2 Energy indirect (Scope 2) GHG emissions</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30575406551361084</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>305-3 Other indirect (Scope 3) GHG emissions</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3705514669418335</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>Water and waste in our operations</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3921847343444824</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>Total waste disposed 2023: 250</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.311889111995697</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Waste landfilled 2023: 5</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3390578031539917</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>Waste landfilled 2022: 1</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32323694229125977</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>Waste landfilled 2021: 1</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32349884510040283</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>Waste otherwise disposed 2023: 0</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34544819593429565</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>Waste otherwise disposed 2022: 0</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3153189718723297</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>Waste otherwise disposed 2021: 0</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3028719127178192</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>Waste with unknown disposal method 2023: 3</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34410858154296875</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>Waste with unknown disposal method 2022: 2</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30716240406036377</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>Waste with unknown disposal method 2021: 3</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3080393075942993</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>Waste Notes: Waste data is reported one year in arrears. Data from 2022 onwards incorporates Goodbody locations.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33398672938346863</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>We are reporting discharged water as water consumed.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30364030599594116</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>Climate - finance new green lending to support the transition to a low-carbon economy and is aligned to SDG 13 'Climate Action', where 'CO2 emissions per capita' is a key metric.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.352070689201355</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>The Board Risk Committee (BRC) receives updates regarding the effectiveness of the Group's policies and programmes, which relate to identifying, managing and mitigating ESG risks, including climate risk, in connection with the Group's operations and ensuring compliance with regulatory requirements and industry standards.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3544735312461853</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>Housing was selected as a material topic by our stakeholders, while climate and environmental related issues were ranked in the top six issues.</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35155871510505676</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>The Equator Principles is a risk management framework for financial institutions for determining, assessing and managing environmental and social risk in projects.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3486440181732178</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>55</evidence_index>
+      <evidence_text>AIB conduct assessments for environmental and social risks in line with the Equator Principles and relevant International Finance Corporation (IFC) Performance Standards.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4406891465187073</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>Under the Equator Principles, projects can be categorized as A, B+, B or C. Projects that are deemed to be a Category A &amp; B+ are projects with potential significant environmental and social risk, whereas Category B &amp; C projects have limited adverse and minimal adverse environmental and social risk, respectively.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3898395299911499</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>AIB successfully implemented the Equator Principles across the relevant business units in A in 2023.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31334957480430603</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>59</evidence_index>
+      <evidence_text>AIB is submitting Equator Principles reporting for FY2024 for all the applicable loan commitments made in the period.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32781100273132324</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>60</total_evidences>
+    <evidences_with_matches>29</evidences_with_matches>
+    <total_matches_found>29</total_matches_found>
+    <coverage_rate>0.48333333333333334</coverage_rate>
+    <avg_matches_per_evidence>0.48333333333333334</avg_matches_per_evidence>
+    <processing_time>9.299268960952759</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

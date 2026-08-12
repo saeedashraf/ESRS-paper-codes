@@ -1,0 +1,842 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="BIOMERIEUX" year="2023" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>AG2023_RSE_RapportOTI_2022.pdf</file_name>
+  <processing_time>61.55840253829956</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>63</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>bioMérieux assesses its impact on the environment (soil, water, air, noise, energy, waste, etc.). Its initiatives are part of an approach based on non-wasteful and responsible use of natural resources and primary raw materials.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>The Company has introduced a Health, Safety and Environment management system. It covers the design, manufacture and maintenance of instruments and software, the design and manufacture of reagents for in vitro diagnostic tests. It has been rolled out on bio-industrial sites, at R&amp;D centers and subsidiaries. This management system is based on continuous improvement following the Plan-Do-Check-Act (PDCA) principle.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>The Health, Safety and Environment (HSE) department reports to the Manufacturing &amp; Supply Chain director, a member of the Company's Executive Committee. The orientations, policy, objectives and monitoring of results are supervised by the quarterly HSE Steering Committee, which is attended by the Chairman and CEO and several members of the Executive Committee (representing global quality functions for manufacturing &amp; supply chain, R&amp;D, human resources &amp; CSR, finance, purchasing, information systems, and clinical operations).</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>The implementation of policy is the responsibility of each entity which is responsible for ensuring that the environmental consequences of bioMérieux's activities are managed.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>The HSE department has the following roles and responsibilities: • monitoring all regulatory requirements in its field at international, national and local levels, including for hazardous substances: REACH, Biocides, GHS, CLP, ROHS;</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>• developing and implementing processes and procedures to ensure compliance with regulatory requirements;</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>• contributing to managing the risk of breakdowns in production and the supply chain (identification of major risks and management of business continuity plans);</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>• preliminary environmental impact analysis for new capital expenditure projects (expansion, new location, increase in production capacity, etc.). For new constructions, detailed guidelines are provided in the document entitled &quot;HSE requirements for new constructions and major renovations.&quot;</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, the Company provides numerous training courses on environmental protection: • at the arrival of every new employee;</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>• for the deployment of the environmental management system on the sites, in accordance with ISO 14001: raising awareness of environmental impacts and best practices in prevention and training in internal environmental auditing;</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>• for the projects to reduce waste and energy consumption: ad hoc training in the relevant functions (production operators, packaging teams) to reduce unwarranted product scrap (see Section 3.5.2.5).</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>In late 2022, the North Ryde industrial site in Sydney obtained initial ISO 14001 certification. As such, it joins the sites of Craponne, Combourg, Marcy-l'Étoile, La Balme, Saint-Vulbas, Grenoble and Verniolle (France), Tres Cantos (Spain), Florence (Italy) and Durham, St. Louis and Lombard (United States), bringing the total number of certified production sites to 86%.</text>
+      <page_number>10</page_number>
+    </evidence>
+    <evidence>
+      <text>The emissions categories assessed include Scopes 1, 2 and 3 of the GreenHouseGas (GHG) Protocol, as described in Section 3.9.3.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Over the period from 2019 to 2022, bioMérieux exhibited very strong business growth while keeping its scope 1 &amp; 2 emissions constant, mainly through energy efficiency actions implemented each year and the installation of photovoltaic panels in 2021. In 2022, the planning of decarbonization actions has been established and is being pursued. Some decarbonization actions in 2022 will continue to be deployed in 2023.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>The methodology for calculating scope 1 &amp; 2 emissions has been reviewed in 2022 in order to: • reinforce the consideration of the Market Based methodology of the GHG Protocol applied at the beginning of 2022 on scope 2 emissions for 2019 to 2021;</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>• change the basis of scope 2 emission factors to ensure it is updated dynamically This new basis was used to recalculate the emission volumes from 2019 to 2022:</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>• change the basis of scope 1 emission factors that included upstream emissions until 2021, when a specific calculation of these emissions was integrated for the first time in the Company's scope 3. The volumes of scope 1 emissions have been recalculated with this new basis for emission factors for the years 2019 to 2022.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>bioMérieux will file an update file with SBTi during 2023, taking into account volume variations for 2019 to 2022.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste generated in operations</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>3.5.2.2 Ecodesign of products Ecodesign involves incorporating environmental criteria from the product (or service) design stage. The aim is to reduce its impacts on the planet and increase its environmental performance throughout its life-cycle.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>The product life-cycle includes all the stages necessary for its production (extraction of raw materials, transport, processing, manufacture of raw materials and parts, product manufacture), its distribution, its use and end of life.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>bioMérieux's ecodesign approach covers the environmental performance of new projects as well as products that are already on the market. It should enable bioMérieux to optimize the environmental impact for its activities, as well as for its suppliers and customers.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>To better understand and classify product environmental issues in priority order, bioMérieux conducts Life-Cycle Analyses(1) (LCA) of two major ranges (VIDAS and VITEK), relating to complete solutions (instrument, reagents and consumables).</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>These LCAs highlighted that: • the use of the instrument by the customer, through electricity consumption, is the life-cycle step that contributes the most to the environmental footprint of these two solutions;</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>• the distribution of reagents to customers is the step generating the second-highest environmental impact, followed by their production (for the VITEK® range).</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>These first LCAs enabled the Company to classify its actions in order of priority, in order to make its ecodesign approach as effective as possible. The following aspects now guide all the decisions relative to the environmental performance of products: • energy performance of instruments;</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>• optimization of packaging and reduction of single use plastics;</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>• establishment of a circular economy.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Ecodesign has been integrated into the development process for new products. Thus, any new development project for a product is subject to at least three ecodesign actions. The environmental assessment of each project is carried out by means of sixty questions.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Ecodesign is also applied when existing products are reviewed. For example, teams are working on extending the shelf life of certain reagents. In order to deploy the environmental progress plan across all of the Company's business lines, holistic governance has been put in place based on: • a dedicated steering committee composed of members of the Executive Committee representing the R&amp;D, manufacturing &amp; supply chain, marketing and HSE functions, which meets three times a year;</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>VIDAS® KUBETM, A NEW ECODESIGNED AUTOMATED SYSTEM ... Energy consumption was reduced by up to 52%. Other ecodesign criteria have been introduced, such as repairability to extend its useful life, and modularity, which facilitates adapting its capacity to the needs of the laboratory.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>MORE ENVIRONMENTALLY SOUND PACKAGING After replacing white boxes with brown boxes in the production line for VIDAS® reagents and Petri dish culture media in 2022, bioMérieux has undertaken to adopt this ecopackaging for the TEMPO®, NUCLISENS® and GENE-UP® ranges as well as for the tubes and bottles produced on the Combourg site. Simultaneously, cardboard packages are optimized (reduced thickness and flap size), which has already achieved a saving of 110 metric tons of cardboard per year.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>The Company has also set up a program seeking to improve its tertiary packaging practices. Annual improvement actions are sought in each country where packaging operations are carried out. For example, in 2022, the Brazil subsidiary conducted actions to eliminate polystyrene foam as thermal insulation for finished products that must be kept at a controlled temperature.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>A saving of six metric tons of material will therefore be achieved each year. An action plan has been developed for 2023. Since the footprint of finished products is also partially due to CO2 emissions for their transport, actions are also being taken in this area (see Section 3.5.2.1).</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>3.5.2.3 Water management Water is used by the Company in formulating its products. It is also used in refrigerating facilities, such as cold storage rooms, in controlled atmosphere areas and as a coolant in the manufacturing process. In this case, the Company prioritizes closed-circuit systems.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>For the water needs of its manufacturing sites, bioMérieux uses the local water supply. The Company does not directly extract water from the natural environment, except for the cooling requirements of its logistics platform located in Saint-Vulbas (France). At this site, a heat exchanger makes it possible to use the temperature difference with the local groundwater. Water extracted from the groundwater is discharged after heat exchange, and has no direct contact with the cooling circuit water. Official authorization is required to use the groundwater in this way.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>As regards possible seasonal restrictions, bioMérieux strives to comply with occasional water-use restrictions issued by local authorities in the event of drought, for example, regarding watering green spaces.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>bioMérieux's initiatives to reduce water consumption at its industrial sites involve the optimization of its manufacturing processes (reviewing water requirements and replacing old equipment with more efficient equipment or less wasteful technologies).</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2022, the consumption of public water and groundwater and the amount of wastewater discharged by the Company are detailed below, according to the organizational scope covered (see Section 3.9):</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Wastewater discharged Estimates in thousands of m³</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>Wastewater discharged in relation to revenue m³ per million euros</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>3.5.2.5 Waste management The Company optimizes waste management, sorts waste at source and develops channels to recover and recycle materials and energy. As for hazardous waste, which is primarily made up of waste contaminated by chemical or biological agents connected with production or laboratory activities, the Company has implemented a strict policy of sorting at source and disposal by companies licensed to process such waste. All of the Company's sites have waste storage facilities.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste reduction: the Company optimizes the quantity of materials used for packaging (wood, paper, cardboard, and plastic). For example, the switch from printed to electronic format for instruction notices for reagents has made it possible to reduce the size of secondary packaging.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste recovery: the Company is increasing the proportion of recycled, composted, regenerated or incinerated waste from which energy can be recovered. The Marcy l'Étoile and Combourg sites in France, are &quot;zero landfill&quot; sites. Furthermore, organic waste at the Corporate restaurants in Marcy l'Étoile, Durham, Craponne and La Balme is sorted and sent to a composting facility. bioMérieux's Salt Lake City site has been recognized by the Thomas A. Martin Business Recycler of the Year award. Each year, the Recycling Coalition of Utah (RCU) recognizes the efforts of the &quot;best of the best&quot; recycling programs.&quot;</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste sorting: sorting and recycling guides are available to employees. The Company raises awareness among employees of best practices in this area at events such as the National Sustainable Development Week in France. Containers for sorting waste (electronics, batteries, masks, etc.) are provided to employees who can use them for personal waste.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>Food waste: the Company contracts a food services provider to manage its Corporate restaurants - in particular for its sites in La Balme, Craponne and Marcy l'Étoile (France). As part of the fight against food waste, bioMérieux and its subcontractor periodically undertake an analysis of thrown-out food in order to assess its origins and reduce the phenomenon.</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2022, the waste generated (including hazardous waste) by the Company is detailed below, according to the organizational scope covered (see Section 3.9):</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>TOTAL AMOUNT OF WASTE GENERATED Estimates in thousands of metric tons</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>O/W Hazardous waste</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>Percentage of hazardous waste</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste generation in relation to revenue Metric tons per million euros</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>PERCENTAGE OF RECYCLED WASTE or regenerated or incinerated with energy recovery or composted</text>
+      <page_number>17</page_number>
+    </evidence>
+    <evidence>
+      <text>several sites have worked since 2015 with their subcontractors in charge of managing green spaces to improve this management for purposes of preserving the environment through, for example, avoiding the use of pesticides and fertilizers, development of no-mow areas, mulching of trees and beds, careful choice of tree species, installation of beehives and insect hotels, etc.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>The Company undertakes to: ... • protect the environment by preventing pollution risks, reducing the carbon footprint of its activities, and reducing waste production; • fulfill legal and other requirements; • factor health, safety and environmental protection into product life-cycle processes; • continually improve its health, safety and environment management system and performance;</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>bioMérieux's performance results from the global rollout by the HSE Department of many processes and tools. For example: • a tool for reporting hazardous situations and suggestions for improvements (about 5,000 cases reported annually by all employees). Accordingly, employees are encouraged to express their concerns about a situation that could generate a risk of accident, harm to people, pollution, etc. using a program called NearMiss. This application is available to all employees, especially on mobile phones since 2021;</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>• inspections and audits of activities to verify the adequacy of preventive measures;</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>• some employees take the HSE and ISO 14001/ISO 45001 internal auditor training,</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Water-related indicators: ... • discharge of industrial effluents (thousand m³).</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste-related indicators: ... waste from contaminated soil is excluded from the indicator reported in Chapter 3. They are, however, reported by the Company's entities and monitored, but as they are liabilities, they do not necessarily reflect the Company's business to which the reduction efforts relate.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>• hazardous waste: total amount of hazardous waste produced (metric tons). Hazardous waste is waste with one or more properties that poses a threat to human health or the environment, and requires special processing. This category includes chemical waste, infectious waste, or waste electrical and electronic equipment;</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 ... Fugitive direct emissions ... Emissions of refrigerant gases after accidental leakage. This data is collected via environmental reporting</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental information Quantitative information (including key performance indicators) Scopes 1 and 2 greenhouse gas emissions. Scope 3 greenhouse gas emissions. Total waste generated and recycled waste. Total water consumption.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>Qualitative information (actions or results) Results of the environmental policy with respect to managing energy, waste and water. Initial results of the product life cycle analysis program. Climate change (significant emission categories due to activity, and reduction targets).</text>
+      <page_number>52</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>bioMérieux assesses its impact on the environment (soil, water, air, noise, energy, waste, etc.). Its initiatives are part of an approach based on non-wasteful and responsible use of natural resources and primary raw materials.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4113222360610962</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>The Company has introduced a Health, Safety and Environment management system. It covers the design, manufacture and maintenance of instruments and software, the design and manufacture of reagents for in vitro diagnostic tests. It has been rolled out on bio-industrial sites, at R&amp;D centers and subsidiaries. This management system is based on continuous improvement following the Plan-Do-Check-Act (PDCA) principle.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3242936134338379</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>The implementation of policy is the responsibility of each entity which is responsible for ensuring that the environmental consequences of bioMérieux's activities are managed.</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32486486434936523</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>The HSE department has the following roles and responsibilities: • monitoring all regulatory requirements in its field at international, national and local levels, including for hazardous substances: REACH, Biocides, GHS, CLP, ROHS;</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30941808223724365</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>• contributing to managing the risk of breakdowns in production and the supply chain (identification of major risks and management of business continuity plans);</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35235756635665894</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>• preliminary environmental impact analysis for new capital expenditure projects (expansion, new location, increase in production capacity, etc.). For new constructions, detailed guidelines are provided in the document entitled &quot;HSE requirements for new constructions and major renovations.&quot;</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4289293885231018</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>• for the deployment of the environmental management system on the sites, in accordance with ISO 14001: raising awareness of environmental impacts and best practices in prevention and training in internal environmental auditing;</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36022406816482544</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>• for the projects to reduce waste and energy consumption: ad hoc training in the relevant functions (production operators, packaging teams) to reduce unwarranted product scrap (see Section 3.5.2.5).</evidence_text>
+      <page_number>10</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31390175223350525</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>The emissions categories assessed include Scopes 1, 2 and 3 of the GreenHouseGas (GHG) Protocol, as described in Section 3.9.3.</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35897883772850037</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>• change the basis of scope 1 emission factors that included upstream emissions until 2021, when a specific calculation of these emissions was integrated for the first time in the Company's scope 3. The volumes of scope 1 emissions have been recalculated with this new basis for emission factors for the years 2019 to 2022.</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3349883556365967</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Waste generated in operations</evidence_text>
+      <page_number>12</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37482213973999023</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>3.5.2.2 Ecodesign of products Ecodesign involves incorporating environmental criteria from the product (or service) design stage. The aim is to reduce its impacts on the planet and increase its environmental performance throughout its life-cycle.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33131104707717896</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>bioMérieux's ecodesign approach covers the environmental performance of new projects as well as products that are already on the market. It should enable bioMérieux to optimize the environmental impact for its activities, as well as for its suppliers and customers.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3165251612663269</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>To better understand and classify product environmental issues in priority order, bioMérieux conducts Life-Cycle Analyses(1) (LCA) of two major ranges (VIDAS and VITEK), relating to complete solutions (instrument, reagents and consumables).</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3510711193084717</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>These first LCAs enabled the Company to classify its actions in order of priority, in order to make its ecodesign approach as effective as possible. The following aspects now guide all the decisions relative to the environmental performance of products: • energy performance of instruments;</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38050317764282227</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>• establishment of a circular economy.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3113556504249573</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>Ecodesign has been integrated into the development process for new products. Thus, any new development project for a product is subject to at least three ecodesign actions. The environmental assessment of each project is carried out by means of sixty questions.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3169563412666321</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>Ecodesign is also applied when existing products are reviewed. For example, teams are working on extending the shelf life of certain reagents. In order to deploy the environmental progress plan across all of the Company's business lines, holistic governance has been put in place based on: • a dedicated steering committee composed of members of the Executive Committee representing the R&amp;D, manufacturing &amp; supply chain, marketing and HSE functions, which meets three times a year;</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3472919166088104</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>A saving of six metric tons of material will therefore be achieved each year. An action plan has been developed for 2023. Since the footprint of finished products is also partially due to CO2 emissions for their transport, actions are also being taken in this area (see Section 3.5.2.1).</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3314289450645447</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>In 2022, the consumption of public water and groundwater and the amount of wastewater discharged by the Company are detailed below, according to the organizational scope covered (see Section 3.9):</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3819166421890259</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>Wastewater discharged in relation to revenue m³ per million euros</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34723442792892456</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>3.5.2.5 Waste management The Company optimizes waste management, sorts waste at source and develops channels to recover and recycle materials and energy. As for hazardous waste, which is primarily made up of waste contaminated by chemical or biological agents connected with production or laboratory activities, the Company has implemented a strict policy of sorting at source and disposal by companies licensed to process such waste. All of the Company's sites have waste storage facilities.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4169873297214508</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>Waste reduction: the Company optimizes the quantity of materials used for packaging (wood, paper, cardboard, and plastic). For example, the switch from printed to electronic format for instruction notices for reagents has made it possible to reduce the size of secondary packaging.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3234807252883911</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>Waste sorting: sorting and recycling guides are available to employees. The Company raises awareness among employees of best practices in this area at events such as the National Sustainable Development Week in France. Containers for sorting waste (electronics, batteries, masks, etc.) are provided to employees who can use them for personal waste.</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31296634674072266</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>In 2022, the waste generated (including hazardous waste) by the Company is detailed below, according to the organizational scope covered (see Section 3.9):</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4162951111793518</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>TOTAL AMOUNT OF WASTE GENERATED Estimates in thousands of metric tons</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30159854888916016</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>O/W Hazardous waste</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3691789209842682</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>Percentage of hazardous waste</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3295195698738098</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>50</evidence_index>
+      <evidence_text>Waste generation in relation to revenue Metric tons per million euros</evidence_text>
+      <page_number>17</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35535669326782227</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>The Company undertakes to: ... • protect the environment by preventing pollution risks, reducing the carbon footprint of its activities, and reducing waste production; • fulfill legal and other requirements; • factor health, safety and environmental protection into product life-cycle processes; • continually improve its health, safety and environment management system and performance;</evidence_text>
+      <page_number>29</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4388669729232788</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>bioMérieux's performance results from the global rollout by the HSE Department of many processes and tools. For example: • a tool for reporting hazardous situations and suggestions for improvements (about 5,000 cases reported annually by all employees). Accordingly, employees are encouraged to express their concerns about a situation that could generate a risk of accident, harm to people, pollution, etc. using a program called NearMiss. This application is available to all employees, especially on mobile phones since 2021;</evidence_text>
+      <page_number>29</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30420738458633423</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>55</evidence_index>
+      <evidence_text>• inspections and audits of activities to verify the adequacy of preventive measures;</evidence_text>
+      <page_number>29</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3081802725791931</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>Water-related indicators: ... • discharge of industrial effluents (thousand m³).</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3777066171169281</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>Waste-related indicators: ... waste from contaminated soil is excluded from the indicator reported in Chapter 3. They are, however, reported by the Company's entities and monitored, but as they are liabilities, they do not necessarily reflect the Company's business to which the reduction efforts relate.</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.48254865407943726</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>59</evidence_index>
+      <evidence_text>• hazardous waste: total amount of hazardous waste produced (metric tons). Hazardous waste is waste with one or more properties that poses a threat to human health or the environment, and requires special processing. This category includes chemical waste, infectious waste, or waste electrical and electronic equipment;</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3311021327972412</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>60</evidence_index>
+      <evidence_text>Scope 1 ... Fugitive direct emissions ... Emissions of refrigerant gases after accidental leakage. This data is collected via environmental reporting</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39800965785980225</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>61</evidence_index>
+      <evidence_text>Environmental information Quantitative information (including key performance indicators) Scopes 1 and 2 greenhouse gas emissions. Scope 3 greenhouse gas emissions. Total waste generated and recycled waste. Total water consumption.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45048487186431885</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>62</evidence_index>
+      <evidence_text>Qualitative information (actions or results) Results of the environmental policy with respect to managing energy, waste and water. Initial results of the product life cycle analysis program. Climate change (significant emission categories due to activity, and reduction targets).</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.46437081694602966</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>63</total_evidences>
+    <evidences_with_matches>38</evidences_with_matches>
+    <total_matches_found>38</total_matches_found>
+    <coverage_rate>0.6031746031746031</coverage_rate>
+    <avg_matches_per_evidence>0.6031746031746031</avg_matches_per_evidence>
+    <processing_time>8.441266775131226</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="SYMRISE" year="2023" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>SYMRISE_sustainability_2023.pdf</file_name>
+  <processing_time>204.65995073318481</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>196.42038083076477</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>202.6421582698822</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

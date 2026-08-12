@@ -1,0 +1,2831 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="SOFTCAT" year="2025" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>Sustainability_Report_2025.pdf</file_name>
+  <processing_time>74.67977619171143</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>83</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>The report shares our actions across a broad range of environmental and social sustainability touchpoints, from emissions and circularity to social value, employee engagement and the charitable and voluntary work of our people, frequently via our employee resource groups.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Each year, we submit our environmental disclosure survey to CDP. This process ensures we remain vigilant and transparent in our progress towards net zero.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>ISO 14001 is an internationally agreed standard that sets out the requirements for an environmental management system. Our compliance means we use resources efficiently and reduce waste where possible.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>The ISO 50001 framework requirements mean we have a robust policy for optimising energy use, with clear targets and objectives.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Softcat was the first IT company in Europe to have its net zero targets approved by SBTi. We continue to work tirelessly towards reaching our goals.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Softcat is part of this movement of IT and tech-oriented companies who are committed to decarbonisation and boosting verifiable sustainability.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>We have established our 10 in 10 plan, the roadmap which supports our ambition to achieve net zero by 2040, and we have started to achieve elements of it.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>We are also looking ahead to develop more detailed plans to transition to net zero.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>For this reason, we have changed the way we report this year to align more closely with the EU Sustainability Reporting Standards (ESRS), even though we are not within the scope of the EU Corporate Sustainability Reporting Directive (CSRD) that would make such reporting mandatory.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Softcat ranked 185th globally on TIME's' list for 2025, moving up 100 places from the previous year. This recognition highlights significant progress in sustainability and ESG performance. The Financial Times² has listed Softcat as one of Europe's Climate Leaders for 2025. Both lists had rigorous methodology, including reductions in Scope 1 and 2 GHG emissions, SBTi targets, and value chains.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Technology is inevitably reliant on energy. AI is hungrier still, using around 33 times more energy than machines running task-specific software, according to Cornell University research. The head of National Grid has said that the UK's electricity demand from data centres will rise six-fold in the next ten years.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>We are pleased to see that the UK is developing its plans to align clean energy generation with AI infrastructure needs, but there remains a clear and urgent need for every country to go further and faster.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Increased energy demands are driving a data centre 'land grab', the growing frequency with which land close to power infrastructure is being used for data centres. The environmental considerations of this expansion are compounded by the need for water.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>13 CLIMATE ACTION Take urgent action to combat climate change and its impacts.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>The results of this materiality assessment, developed through surveys and interviews with suppliers, partners, vendors, and customers, have informed Softcat's strategy and approach, effectively acting as a check and balance on our SDG-led strategy.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>The new building has been designed to boost employee productivity, wellbeing and enjoyment of the work environment. The office reuses assets from our previous Birmingham site, including furniture and IT equipment, and uses green energy wherever it can.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>With lots of cycle spaces and just a few minutes from rail and bus hubs, the new office encourages the team to reduce the carbon footprint of their travel to and from work.</text>
+      <page_number>14</page_number>
+    </evidence>
+    <evidence>
+      <text>As part of our office leasing strategy, we are prioritising gas-free properties where possible which meet some of the industry's leading construction and operational certification standards.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>BREEAM The Building Research Establishment Environmental Assessment Method (BREEAM) assesses buildings based on sustainability criteria such as energy use, materials, and ecological impact. We will target base buildings with BREEAM certification.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>LEED Developed by the US Green Building Council, Leadership in Energy and Environmental Design (LEED) focuses on energy efficiency, water conservation, and sustainable materials.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>SKA Developed by the Royal Institution of Chartered Surveyors (RICS), SKA focuses on the sustainability of fit-out projects, particularly in areas such as energy efficiency, waste management and environmental impact. We will target Silver or Gold SKA ratings for all new offices or relocations.</text>
+      <page_number>15</page_number>
+    </evidence>
+    <evidence>
+      <text>All emissions data within this report has been assured by global certification body NQA in accordance with ISO 14064-1.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Softcat's scale means that we are not currently within the scope of the EU Corporate Sustainability Reporting Directive (CSRD) – which was designed to improve the quality and consistency of corporate sustainability reporting. Yet we believe the directive's requirement for open, transparent reporting aligns with our values and approach. We have therefore aligned content in this report with the EU Sustainability Reporting Standards (ESRS), the reporting guidelines that companies must follow to meet the requirements of CSRD.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Our ambition is to be a net-zero organisation by 2040 – ten years ahead of the deadline set by the UK government.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>This year, our Scope 3 emissions have increased. Our Scope 1 emissions have increased significantly for reasons explained in this section (page 22).</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>We have eliminated our Scope 2 emissions. Emissions intensity, which measures emissions while taking account of growth, has fallen. Our 10 in 10 plan (see page 21) is driving us towards our net-zero goal.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>For Softcat's CEO and CFO, a bonus of 20% of their salary is based on non-financial metrics, including specific environment-related objectives and performance. Part of the criteria for achieving this bonus is continual improvement in the reporting, verification and assurance of carbon emissions data.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>In the UK, the Companies (Strategic Report) (Climate-related Financial Disclosure) Regulations 2022 (UK CFD) requires publicly listed and large private organisations to make disclosures relating to climate-related risks and opportunities.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Our disclosures meet the requirements of the Financial Conduct Authority's (FCA) Listing Rule 6.6.6R in respect of the recommended disclosures from the Task Force on Climate-related Financial Disclosures (TCFD).</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Our full climate-related financial disclosures are set out in our 2025 Annual Report14.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>In line with the CFD, since 2022 we have conducted annual climate scenario analyses to better understand the potential impacts and opportunities for Softcat against possible climate futures.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>This year we have updated the scenarios, analysing the potential financial impact of a range of physical risks (such as the increased frequency of weather events), transition risks (e.g. the cost of transitioning to low-carbon technology) and opportunities (e.g. developing new sustainability offerings based on evolving needs in the market) over the short, medium and long term.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Our analysis identified no major or catastrophic net risk exposures in the short term but did identify opportunities, which we continue to explore and develop.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Following our review, we do not envisage that adaptation and transition to a lower-carbon world will require a fundamental shift in the way we do business or a major change to our business model. Nor do we envisage that we will need to make major divestments, acquisitions or other significant capital allocation decisions to take climate change into consideration.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Environmental and Energy Policy Statement15 supports Softcat's goals to decarbonise our supply chain, minimise our impact on the environment and add value to our staff, partners, and customers' environmental ambitions.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>The statement sets out 13 commitments which include: • Setting and reviewing environmental and energy objectives and targets according to our sustainability framework and maintaining the carbon reduction plan. • Continually improving our environmental and energy performance, and • Looking to minimise the use of energy and natural resources and maximise the use of renewable energy sources.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>This reporting year, we have started to see the full effect of the carbon reduction initiatives we have put in place over the past few years. Replacing the company's vehicle fleet with electric vehicles (EVs), installing solar panels at our Marlow HQ, and using renewable energy to power our offices (via renewable electricity tariffs or Energy Attribute Certificates - EACs) have helped to mitigate and even eliminate emissions related to the energy and fuel required to run our direct operations.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>The solar panels at our HQ in Marlow go beyond reducing emissions and allow us to generate our own energy on site. Our transition to 100% renewable energy has won awards (see bottom right).</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on most recent calculations and approximations, our initiatives are saving (or are estimated to save) significant amounts of carbon: • Solar panel installation – 40 tCO₂e • Switching to a wholly EV company car fleet - 61.25 t CO₂e • Renewable energy mix – 378.8 tCO2e</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>Investment has been an essential element of all our carbon reduction and sustainability initiatives and we have dedicated budgets for specific energy saving and reduction projects, broader sustainability initiatives, and also for company-wide sustainability training.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>Next steps include tackling emissions in our services and value chain and involving our people in making a real difference.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>Business Transformation Director, Alastair Wynn discussed Softcat's work in encouraging suppliers to follow its lead and sign up to science-based carbon reduction targets: &quot;Seven of Softcat's top 100 vendors, distributors and services partners have had their targets approved by the SBTi, with a further 16 having set targets. We need to make sure that every single partner we operate with has some net-zero commitments that ideally align with ours.&quot;</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>Softcat celebrates double award win at CRN Sustainability in Tech Awards [...] for completing our transition to 100% renewable energy across all our locations, entirely eliminating our Scope 2 emissions.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>The MDL service is one of our most carbon intensive. Prioritising it was an important factor in achieving carbon neutrality for our existing services, one of our 10 in 10 targets.</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>A carbon neutral service is one for which all the emissions generated in its delivery have been calculated, with a carbon reduction plan developed to address them. In the case of our MDL service, we have offset 213 tCO₂e emissions – the equivalent of travelling 1,522,516 km in a car – using a carbon removal project.</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>We aim to achieve a 45% reduction in gross emissions by 2030 and a 90% reduction on gross emissions (that is, net-zero GHG emissions across our value chain) by 2040 (both based on FY2021 baseline). In 2022, our targets for net zero were approved by the SBTi.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Helping us to achieve net zero by 2040 - ten years ahead of the deadline set by the UK Government - is our 10 in 10 carbon reduction plan. This Softcat Board approved plan sets out ten targets.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Emissions Goal: Scope 1 and 2, 40% reduction by 2030. Status: In progress.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Emissions Goal: Scope 3, 45% reduction by 2030. Status: In progress.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Emissions Goal: Scope 1, 2 and 3, 90% reduction by 2040. Status: In progress.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Year 2022: Softcat to be carbon neutral across Scopes 1,2 and 3 (FERA, Employee Commuting, Business Travel, Waste). Progress: Complete.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Year 2023: Migration to 100% EV pool Fleet. Progress: Complete.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Year 2024: 100% Renewable Electricity across all locations. Progress: Complete.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Year 2025: Managed Supply Chain (75% of revenue with SBTI or Net Zero target). Progress: In Progress.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Year 2026: Softcat 'Certified Carbon Neutral' services - PAS2060 services migrated to new ISO 14068-1 standard. Progress: In Progress.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Year 2027: 100% of deliveries to be completed using low emissions delivery services. Progress: In Progress.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Year 2029: All suppliers and partners to use 100% renewable electricity across their UK operations. Progress: In Progress.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Year 2030: 40% reduction scope 1 &amp; 2 and 45% reduction of scope 3 emissions. Progress: In Progress.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Our complete 10 in 10 targets are as follows: Year 2031: Zero to landfill across Softcat UK locations. Progress: In Progress.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2023 we completed the migration of the entire fleet of pool cars to EV. In 2024, we ensured 100% of the energy we use is renewable.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>We continue to power our offices using 100% renewable electricity where possible. The solar panels installed at our Marlow HQ generated 162MWh of electricity (equivalent to the energy needs of 4,700 average houses), about 20% of the office's requirement.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>For the remainder, and for all our other offices, we buy electricity using a green (renewable) tariff. Where we cannot do this, due either to availability or contractual restrictions, we buy unbundled EACs to invest an equivalent amount of energy in renewable infrastructure.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>In FY2025, Softcat's Scope 2 market-based emissions (that is, indirect greenhouse gas emissions resulting from the purchase of electricity, steam, heat, or cooling) prior to applying EACs were 88 tCO2e, a reduction of 14% on FY2024. Applying the EACs has reduced them to zero.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>We continue to work to reduce gas usage in our offices through alternative heating technology. Our new, energy efficient offices (see page 15) take us a step closer in this respect and their impact should be clear by our next report.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Overall market-based greenhouse gas (GHG) emissions in FY2025 amounted to 363,223.56 tCO₂e, a 6% increase on FY2024.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Scope 1 emissions (that is, the direct GHG emissions released from sources we own or control) increased between FY2024 and FY2025. This was largely driven by outcomes from annual mechanical equipment maintenance at our Marlow office and the temporary overlap caused by relocating three offices, which briefly increased the number of office locations.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>We are, however, pleased to report that, having completed the switch to an entirely EV pool fleet, our mobile combustion emissions have been reduced to zero.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 emissions reduced again in FY2025 and we have purchased renewable energy contracts and EACs to account for the remaining energy consumed at our sites worldwide. This has brought our market-based Scope 2 emissions to zero.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Reporting our FY2025 Scope 3 emissions (that is, indirect GHG emissions in our value chain not included in Scopes 1 or 2) first required the recalculation of figures for FY2024 to address some historical miscalculations. Using these recalculated figures, our Scope 3 emissions increased by 6% between FY2024 and FY2025. 98.7% of emissions come from two categories: purchased goods and services, and use of sold products.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Hardware is the most material driver of emissions across all categories, affecting emissions in purchased goods and services, upstream transportation and distribution, and use of sold products. It is responsible for 49% of emissions overall.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Increases in emissions deriving from goods for resale were mitigated by a 19% reduction in use of sold products, largely driven by grid decarbonisation. This means that, despite selling more products (thereby increasing emissions for that category), those products are increasingly powered by renewables, mitigating emissions impact. This highlights how external initiatives (e.g. grid decarbonisation) can impact Softcat's emissions.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Although overall emissions have increased, emissions intensity (that is, the amount of GHG when measured against a specific metric) has decreased.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Across all three scopes, emissions intensity by employee has fallen by 2% between FY2024 and FY2025 and intensity by revenue has fallen by 16%, indicating that, even as Softcat continues to grow, we are still making progress in emissions reduction against business growth.</text>
+      <page_number>22</page_number>
+    </evidence>
+    <evidence>
+      <text>Our emissions have been calculated using the GHG Protocol Corporate Accounting and Reporting Standard, together with the latest emission factors from DEFRA and other third-party sources where necessary. Recalculation of figures for FY2024 have occurred to address historical miscalculations.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>Internal carbon pricing Organisations use internal carbon pricing to assign a monetary value to their greenhouse gas emissions. This is a voluntary measure designed to influence business decisions and prepare for future regulations. We do not currently use any internal carbon pricing. In 2024, however, we began a review of internal carbon pricing and the role it may play within the business. Work is continuing on this, particularly regarding its potential to drive additional positive behaviours/decision making that further reduce our impact on climate change.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste is one aspect of our Scope 3 emissions over which we can exert control. The more we grow circularity within the business, the less waste we produce and the more we reduce our Scope 3 emissions.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Managed Device Lifecycle service (delivered by Softcat and our partners) helps customers extend the life of equipment, enabling them to benefit from emissions avoidance and cost savings.</text>
+      <page_number>24</page_number>
+    </evidence>
+    <evidence>
+      <text>Our ESG Policy includes information relating to waste in operations, while our Sustainable Procurement Policy includes a statement regarding our suppliers offering sustainable solutions.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>We aim to send zero waste to landfill by 2031, one of our 10 in 10 plan ambitions.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>Through the Tech Devices - Link 4 framework agreement, the NHS will receive a wide range of tech equipment, including carbon-neutral remanufactured and refurbished laptops. Supplied via Softcat and key partners, the refurbished laptops are the highest quality non-new laptops on the market and will make a significant contribution towards the NHS' ESG goals, without compromising IT requirements.</text>
+      <page_number>25</page_number>
+    </evidence>
+    <evidence>
+      <text>Our emissions have been calculated using the GHG Protocol Corporate Accounting and Reporting Standard, together with the latest emission factors from DEFRA and other third-party sources where necessary. All figures in tCO₂e. Change calculated between FY2024 and FY2025. Recalculation of figures for FY2024 and FY2023 have occurred to address historical miscalculations.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions reduction goals The following disclosures are made based on Softcat's emissions reduction goals, which are: • For Scope 1 and 2 emissions, a 40% reduction by 2030. • For Scope 3 emissions, a 45% reduction by 2030. • For Scope 1, 2 and 3 emissions, a 90% reduction by 2040. These targets refer to a baseline year of FY21.</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>Percentage of senior leadership remuneration that is linked to climate-related considerations Our CEO and CFO have a bonus of 20% of their salary based on non-financial metrics, including specific environmental related objectives and performance.</text>
+      <page_number>55</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>The report shares our actions across a broad range of environmental and social sustainability touchpoints, from emissions and circularity to social value, employee engagement and the charitable and voluntary work of our people, frequently via our employee resource groups.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42032623291015625</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.42029350996017456</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.41154301166534424</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Each year, we submit our environmental disclosure survey to CDP. This process ensures we remain vigilant and transparent in our progress towards net zero.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5228222012519836</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5056833624839783</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4298169016838074</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>ISO 14001 is an internationally agreed standard that sets out the requirements for an environmental management system. Our compliance means we use resources efficiently and reduce waste where possible.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39066165685653687</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.31420350074768066</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>The ISO 50001 framework requirements mean we have a robust policy for optimising energy use, with clear targets and objectives.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4092598855495453</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4061211049556732</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3920068144798279</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Softcat was the first IT company in Europe to have its net zero targets approved by SBTi. We continue to work tirelessly towards reaching our goals.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32398703694343567</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3137233853340149</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Softcat is part of this movement of IT and tech-oriented companies who are committed to decarbonisation and boosting verifiable sustainability.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3437197208404541</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.34332475066185</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.33574435114860535</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>We have established our 10 in 10 plan, the roadmap which supports our ambition to achieve net zero by 2040, and we have started to achieve elements of it.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.49020862579345703</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4735151529312134</similarity_score>
+          <label>E1-18</label>
+          <name>Explanation of progress in implementing transition plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.46558576822280884</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>We are also looking ahead to develop more detailed plans to transition to net zero.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5194643139839172</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4827149212360382</similarity_score>
+          <label>E1-18</label>
+          <name>Explanation of progress in implementing transition plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4206485152244568</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>For this reason, we have changed the way we report this year to align more closely with the EU Sustainability Reporting Standards (ESRS), even though we are not within the scope of the EU Corporate Sustainability Reporting Directive (CSRD) that would make such reporting mandatory.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4348341226577759</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.39057156443595886</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.384196400642395</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>Softcat ranked 185th globally on TIME's' list for 2025, moving up 100 places from the previous year. This recognition highlights significant progress in sustainability and ESG performance. The Financial Times² has listed Softcat as one of Europe's Climate Leaders for 2025. Both lists had rigorous methodology, including reductions in Scope 1 and 2 GHG emissions, SBTi targets, and value chains.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36331045627593994</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3307514786720276</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.31443971395492554</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>We are pleased to see that the UK is developing its plans to align clean energy generation with AI infrastructure needs, but there remains a clear and urgent need for every country to go further and faster.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37980222702026367</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3254458010196686</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.31401434540748596</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>Increased energy demands are driving a data centre 'land grab', the growing frequency with which land close to power infrastructure is being used for data centres. The environmental considerations of this expansion are compounded by the need for water.</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36928093433380127</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.34775376319885254</similarity_score>
+          <label>E1-12</label>
+          <name>Significant CapEx for coal-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3373008966445923</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>13 CLIMATE ACTION Take urgent action to combat climate change and its impacts.</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4683239459991455</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4631388783454895</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.42374497652053833</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>The results of this materiality assessment, developed through surveys and interviews with suppliers, partners, vendors, and customers, have informed Softcat's strategy and approach, effectively acting as a check and balance on our SDG-led strategy.</evidence_text>
+      <page_number>12</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42806488275527954</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3952998220920563</similarity_score>
+          <label>E1-38</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified transition events has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.37672898173332214</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>With lots of cycle spaces and just a few minutes from rail and bus hubs, the new office encourages the team to reduce the carbon footprint of their travel to and from work.</evidence_text>
+      <page_number>14</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3206188678741455</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.30612319707870483</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3025779724121094</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>As part of our office leasing strategy, we are prioritising gas-free properties where possible which meet some of the industry's leading construction and operational certification standards.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4349731504917145</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4053489565849304</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.39562180638313293</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>BREEAM The Building Research Establishment Environmental Assessment Method (BREEAM) assesses buildings based on sustainability criteria such as energy use, materials, and ecological impact. We will target base buildings with BREEAM certification.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35005271434783936</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3228597939014435</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.31739872694015503</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>LEED Developed by the US Green Building Council, Leadership in Energy and Environmental Design (LEED) focuses on energy efficiency, water conservation, and sustainable materials.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33157938718795776</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3140221834182739</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.30875882506370544</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>SKA Developed by the Royal Institution of Chartered Surveyors (RICS), SKA focuses on the sustainability of fit-out projects, particularly in areas such as energy efficiency, waste management and environmental impact. We will target Silver or Gold SKA ratings for all new offices or relocations.</evidence_text>
+      <page_number>15</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33642083406448364</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.31142449378967285</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3088840842247009</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>All emissions data within this report has been assured by global certification body NQA in accordance with ISO 14064-1.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47316718101501465</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4479444622993469</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4458451569080353</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>Softcat's scale means that we are not currently within the scope of the EU Corporate Sustainability Reporting Directive (CSRD) – which was designed to improve the quality and consistency of corporate sustainability reporting. Yet we believe the directive's requirement for open, transparent reporting aligns with our values and approach. We have therefore aligned content in this report with the EU Sustainability Reporting Standards (ESRS), the reporting guidelines that companies must follow to meet the requirements of CSRD.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39598172903060913</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.35579097270965576</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3507537841796875</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>Our ambition is to be a net-zero organisation by 2040 – ten years ahead of the deadline set by the UK government.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4391847848892212</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3711961805820465</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3711162805557251</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>24</evidence_index>
+      <evidence_text>This year, our Scope 3 emissions have increased. Our Scope 1 emissions have increased significantly for reasons explained in this section (page 22).</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6083324551582336</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.606705367565155</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5669443607330322</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>We have eliminated our Scope 2 emissions. Emissions intensity, which measures emissions while taking account of growth, has fallen. Our 10 in 10 plan (see page 21) is driving us towards our net-zero goal.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5424840450286865</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5318341255187988</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5089588761329651</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>26</evidence_index>
+      <evidence_text>For Softcat's CEO and CFO, a bonus of 20% of their salary is based on non-financial metrics, including specific environment-related objectives and performance. Part of the criteria for achieving this bonus is continual improvement in the reporting, verification and assurance of carbon emissions data.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4706593453884125</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.45049411058425903</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4316892623901367</similarity_score>
+          <label>E1-3</label>
+          <name>Explanation of climate-related considerations that are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>In the UK, the Companies (Strategic Report) (Climate-related Financial Disclosure) Regulations 2022 (UK CFD) requires publicly listed and large private organisations to make disclosures relating to climate-related risks and opportunities.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.49974003434181213</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4960756301879883</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.48595333099365234</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>Our disclosures meet the requirements of the Financial Conduct Authority's (FCA) Listing Rule 6.6.6R in respect of the recommended disclosures from the Task Force on Climate-related Financial Disclosures (TCFD).</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4920276999473572</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4759584665298462</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.45911991596221924</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>Our full climate-related financial disclosures are set out in our 2025 Annual Report14.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5579885244369507</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5452588796615601</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5365215539932251</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>In line with the CFD, since 2022 we have conducted annual climate scenario analyses to better understand the potential impacts and opportunities for Softcat against possible climate futures.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5468370914459229</similarity_score>
+          <label>E1-42</label>
+          <name>Explanation of how climate scenarios used are compatible with critical climate-related assumptions made in financial statements</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5459145307540894</similarity_score>
+          <label>E1-41</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of transition risks and opportunities over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5107016563415527</similarity_score>
+          <label>E1-39</label>
+          <name>Identification of transition events and assessment of exposure has been informed by climate-related scenario analysis</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>This year we have updated the scenarios, analysing the potential financial impact of a range of physical risks (such as the increased frequency of weather events), transition risks (e.g. the cost of transitioning to low-carbon technology) and opportunities (e.g. developing new sustainability offerings based on evolving needs in the market) over the short, medium and long term.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7133570909500122</similarity_score>
+          <label>E1-41</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of transition risks and opportunities over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.7130391597747803</similarity_score>
+          <label>E1-34</label>
+          <name>Explanation of how climate-related scenario analysis has been used to inform identification and assessment of physical risks over short, medium and long-term</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6278762817382812</similarity_score>
+          <label>E1-29</label>
+          <name>Climate-related hazards have been identified over short-, medium- and long-term time horizons</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>Our analysis identified no major or catastrophic net risk exposures in the short term but did identify opportunities, which we continue to explore and develop.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5057775974273682</similarity_score>
+          <label>E1-38</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified transition events has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5003840327262878</similarity_score>
+          <label>E1-32</label>
+          <name>Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.47306889295578003</similarity_score>
+          <label>E1-30</label>
+          <name>Undertaking has screened whether assets and business activities may be exposed to climate-related hazards</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>Following our review, we do not envisage that adaptation and transition to a lower-carbon world will require a fundamental shift in the way we do business or a major change to our business model. Nor do we envisage that we will need to make major divestments, acquisitions or other significant capital allocation decisions to take climate change into consideration.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5706848502159119</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5589848756790161</similarity_score>
+          <label>E1-26</label>
+          <name>Description of ability to adjust or adapt strategy and business model to climate change</name>
+          <area_of_reporting>Strategy</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5015597343444824</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>Our Environmental and Energy Policy Statement15 supports Softcat's goals to decarbonise our supply chain, minimise our impact on the environment and add value to our staff, partners, and customers' environmental ambitions.</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4098582863807678</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.38797369599342346</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3742152452468872</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>The statement sets out 13 commitments which include: • Setting and reviewing environmental and energy objectives and targets according to our sustainability framework and maintaining the carbon reduction plan. • Continually improving our environmental and energy performance, and • Looking to minimise the use of energy and natural resources and maximise the use of renewable energy sources.</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5184122920036316</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.463623583316803</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.45679664611816406</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>This reporting year, we have started to see the full effect of the carbon reduction initiatives we have put in place over the past few years. Replacing the company's vehicle fleet with electric vehicles (EVs), installing solar panels at our Marlow HQ, and using renewable energy to power our offices (via renewable electricity tariffs or Energy Attribute Certificates - EACs) have helped to mitigate and even eliminate emissions related to the energy and fuel required to run our direct operations.</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5044265389442444</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.459908664226532</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.457634299993515</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>The solar panels at our HQ in Marlow go beyond reducing emissions and allow us to generate our own energy on site. Our transition to 100% renewable energy has won awards (see bottom right).</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40291228890419006</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3837164342403412</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3536704480648041</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Based on most recent calculations and approximations, our initiatives are saving (or are estimated to save) significant amounts of carbon: • Solar panel installation – 40 tCO₂e • Switching to a wholly EV company car fleet - 61.25 t CO₂e • Renewable energy mix – 378.8 tCO2e</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.523627758026123</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4489051103591919</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4473250210285187</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>Investment has been an essential element of all our carbon reduction and sustainability initiatives and we have dedicated budgets for specific energy saving and reduction projects, broader sustainability initiatives, and also for company-wide sustainability training.</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4652535915374756</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.44425278902053833</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.441201388835907</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>Next steps include tackling emissions in our services and value chain and involving our people in making a real difference.</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5058768391609192</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.48454517126083374</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4390889108181</similarity_score>
+          <label>E1-28</label>
+          <name>Description of process in relation to climate-related physical risks in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>Business Transformation Director, Alastair Wynn discussed Softcat's work in encouraging suppliers to follow its lead and sign up to science-based carbon reduction targets: &quot;Seven of Softcat's top 100 vendors, distributors and services partners have had their targets approved by the SBTi, with a further 16 having set targets. We need to make sure that every single partner we operate with has some net-zero commitments that ideally align with ours.&quot;</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3853403925895691</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.35002294182777405</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.33936357498168945</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>Softcat celebrates double award win at CRN Sustainability in Tech Awards [...] for completing our transition to 100% renewable energy across all our locations, entirely eliminating our Scope 2 emissions.</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36238977313041687</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.35034361481666565</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.33940258622169495</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>The MDL service is one of our most carbon intensive. Prioritising it was an important factor in achieving carbon neutrality for our existing services, one of our 10 in 10 targets.</evidence_text>
+      <page_number>20</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4364134967327118</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4178496301174164</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.40068086981773376</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>A carbon neutral service is one for which all the emissions generated in its delivery have been calculated, with a carbon reduction plan developed to address them. In the case of our MDL service, we have offset 213 tCO₂e emissions – the equivalent of travelling 1,522,516 km in a car – using a carbon removal project.</evidence_text>
+      <page_number>20</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.444573312997818</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.42948341369628906</similarity_score>
+          <label>E1-57</label>
+          <name>Total amount of carbon credits outside value chain planned to be cancelled in future</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>ghgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4247734546661377</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>We aim to achieve a 45% reduction in gross emissions by 2030 and a 90% reduction on gross emissions (that is, net-zero GHG emissions across our value chain) by 2040 (both based on FY2021 baseline). In 2022, our targets for net zero were approved by the SBTi.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5198373794555664</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.49777352809906006</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.481158047914505</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>Helping us to achieve net zero by 2040 - ten years ahead of the deadline set by the UK Government - is our 10 in 10 carbon reduction plan. This Softcat Board approved plan sets out ten targets.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.453747034072876</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4081045985221863</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.38443633913993835</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Emissions Goal: Scope 1 and 2, 40% reduction by 2030. Status: In progress.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4828389883041382</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4819797873497009</similarity_score>
+          <label>E1-5</label>
+          <name>Explanation of how targets are compatible with limiting of global warming to one and half degrees Celsius in line with Paris Agreement</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.48000335693359375</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Emissions Goal: Scope 3, 45% reduction by 2030. Status: In progress.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4909510910511017</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4778773784637451</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4724991023540497</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Emissions Goal: Scope 1, 2 and 3, 90% reduction by 2040. Status: In progress.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.48058706521987915</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.47967663407325745</similarity_score>
+          <label>E1-5</label>
+          <name>Explanation of how targets are compatible with limiting of global warming to one and half degrees Celsius in line with Paris Agreement</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4711332321166992</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>50</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Year 2022: Softcat to be carbon neutral across Scopes 1,2 and 3 (FERA, Employee Commuting, Business Travel, Waste). Progress: Complete.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4548861086368561</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4330466389656067</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.40321671962738037</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Year 2023: Migration to 100% EV pool Fleet. Progress: Complete.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44672250747680664</similarity_score>
+          <label>E1-18</label>
+          <name>Explanation of progress in implementing transition plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3974928855895996</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3841525912284851</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Year 2024: 100% Renewable Electricity across all locations. Progress: Complete.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37888258695602417</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3587050437927246</similarity_score>
+          <label>E1-18</label>
+          <name>Explanation of progress in implementing transition plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.35855352878570557</similarity_score>
+          <label>E1-49</label>
+          <name>Disclosure of past progress made in meeting target before current base year</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Year 2025: Managed Supply Chain (75% of revenue with SBTI or Net Zero target). Progress: In Progress.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39828014373779297</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3965058922767639</similarity_score>
+          <label>E1-18</label>
+          <name>Explanation of progress in implementing transition plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.38078850507736206</similarity_score>
+          <label>E1-49</label>
+          <name>Disclosure of past progress made in meeting target before current base year</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Year 2026: Softcat 'Certified Carbon Neutral' services - PAS2060 services migrated to new ISO 14068-1 standard. Progress: In Progress.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4183961749076843</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.40493759512901306</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.39943206310272217</similarity_score>
+          <label>E1-18</label>
+          <name>Explanation of progress in implementing transition plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>55</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Year 2027: 100% of deliveries to be completed using low emissions delivery services. Progress: In Progress.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41827628016471863</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3938748240470886</similarity_score>
+          <label>E1-18</label>
+          <name>Explanation of progress in implementing transition plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3744643032550812</similarity_score>
+          <label>E1-5</label>
+          <name>Explanation of how targets are compatible with limiting of global warming to one and half degrees Celsius in line with Paris Agreement</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Year 2029: All suppliers and partners to use 100% renewable electricity across their UK operations. Progress: In Progress.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43954458832740784</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.38839322328567505</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3813057541847229</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Year 2030: 40% reduction scope 1 &amp; 2 and 45% reduction of scope 3 emissions. Progress: In Progress.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47968077659606934</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4771496653556824</similarity_score>
+          <label>E1-5</label>
+          <name>Explanation of how targets are compatible with limiting of global warming to one and half degrees Celsius in line with Paris Agreement</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4518083333969116</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>Our complete 10 in 10 targets are as follows: Year 2031: Zero to landfill across Softcat UK locations. Progress: In Progress.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37421637773513794</similarity_score>
+          <label>E1-18</label>
+          <name>Explanation of progress in implementing transition plan</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.36054161190986633</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3522040843963623</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>59</evidence_index>
+      <evidence_text>In 2023 we completed the migration of the entire fleet of pool cars to EV. In 2024, we ensured 100% of the energy we use is renewable.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3573606014251709</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.34445708990097046</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3230147361755371</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>60</evidence_index>
+      <evidence_text>We continue to power our offices using 100% renewable electricity where possible. The solar panels installed at our Marlow HQ generated 162MWh of electricity (equivalent to the energy needs of 4,700 average houses), about 20% of the office's requirement.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37415504455566406</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.35457104444503784</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3286222815513611</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>61</evidence_index>
+      <evidence_text>For the remainder, and for all our other offices, we buy electricity using a green (renewable) tariff. Where we cannot do this, due either to availability or contractual restrictions, we buy unbundled EACs to invest an equivalent amount of energy in renewable infrastructure.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.496203750371933</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.43120652437210083</similarity_score>
+          <label>E1-51</label>
+          <name>Net revenue from activities other than in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4049864113330841</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>62</evidence_index>
+      <evidence_text>In FY2025, Softcat's Scope 2 market-based emissions (that is, indirect greenhouse gas emissions resulting from the purchase of electricity, steam, heat, or cooling) prior to applying EACs were 88 tCO2e, a reduction of 14% on FY2024. Applying the EACs has reduced them to zero.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6015446186065674</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5431992411613464</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5250324606895447</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>63</evidence_index>
+      <evidence_text>We continue to work to reduce gas usage in our offices through alternative heating technology. Our new, energy efficient offices (see page 15) take us a step closer in this respect and their impact should be clear by our next report.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4261397123336792</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4168366491794586</similarity_score>
+          <label>E1-14</label>
+          <name>Significant CapEx for gas-related economic activities</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.39687779545783997</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>64</evidence_index>
+      <evidence_text>Overall market-based greenhouse gas (GHG) emissions in FY2025 amounted to 363,223.56 tCO₂e, a 6% increase on FY2024.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6051474809646606</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5837844014167786</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5031390190124512</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>65</evidence_index>
+      <evidence_text>Our Scope 1 emissions (that is, the direct GHG emissions released from sources we own or control) increased between FY2024 and FY2025. This was largely driven by outcomes from annual mechanical equipment maintenance at our Marlow office and the temporary overlap caused by relocating three offices, which briefly increased the number of office locations.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6149667501449585</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5951747894287109</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5853720903396606</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>66</evidence_index>
+      <evidence_text>We are, however, pleased to report that, having completed the switch to an entirely EV pool fleet, our mobile combustion emissions have been reduced to zero.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.377643883228302</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3482682704925537</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3472944498062134</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>67</evidence_index>
+      <evidence_text>Scope 2 emissions reduced again in FY2025 and we have purchased renewable energy contracts and EACs to account for the remaining energy consumed at our sites worldwide. This has brought our market-based Scope 2 emissions to zero.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6139516830444336</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5525323152542114</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5491931438446045</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>68</evidence_index>
+      <evidence_text>Reporting our FY2025 Scope 3 emissions (that is, indirect GHG emissions in our value chain not included in Scopes 1 or 2) first required the recalculation of figures for FY2024 to address some historical miscalculations. Using these recalculated figures, our Scope 3 emissions increased by 6% between FY2024 and FY2025. 98.7% of emissions come from two categories: purchased goods and services, and use of sold products.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6162906885147095</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5623664855957031</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5489339232444763</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>69</evidence_index>
+      <evidence_text>Hardware is the most material driver of emissions across all categories, affecting emissions in purchased goods and services, upstream transportation and distribution, and use of sold products. It is responsible for 49% of emissions overall.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4858119487762451</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4451618790626526</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.41400146484375</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>70</evidence_index>
+      <evidence_text>Increases in emissions deriving from goods for resale were mitigated by a 19% reduction in use of sold products, largely driven by grid decarbonisation. This means that, despite selling more products (thereby increasing emissions for that category), those products are increasingly powered by renewables, mitigating emissions impact. This highlights how external initiatives (e.g. grid decarbonisation) can impact Softcat's emissions.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4824877977371216</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4810231328010559</similarity_score>
+          <label>E1-56</label>
+          <name>Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4716525673866272</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>71</evidence_index>
+      <evidence_text>Although overall emissions have increased, emissions intensity (that is, the amount of GHG when measured against a specific metric) has decreased.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5544838309288025</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.40774160623550415</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.39879167079925537</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>72</evidence_index>
+      <evidence_text>Across all three scopes, emissions intensity by employee has fallen by 2% between FY2024 and FY2025 and intensity by revenue has fallen by 16%, indicating that, even as Softcat continues to grow, we are still making progress in emissions reduction against business growth.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44406336545944214</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4289249777793884</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4074748754501343</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>73</evidence_index>
+      <evidence_text>Our emissions have been calculated using the GHG Protocol Corporate Accounting and Reporting Standard, together with the latest emission factors from DEFRA and other third-party sources where necessary. Recalculation of figures for FY2024 have occurred to address historical miscalculations.</evidence_text>
+      <page_number>23</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5887630581855774</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5087419152259827</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4973704218864441</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>74</evidence_index>
+      <evidence_text>Internal carbon pricing Organisations use internal carbon pricing to assign a monetary value to their greenhouse gas emissions. This is a voluntary measure designed to influence business decisions and prepare for future regulations. We do not currently use any internal carbon pricing. In 2024, however, we began a review of internal carbon pricing and the role it may play within the business. Work is continuing on this, particularly regarding its potential to drive additional positive behaviours/decision making that further reduce our impact on climate change.</evidence_text>
+      <page_number>23</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45507845282554626</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4418346881866455</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4376617670059204</similarity_score>
+          <label>E1-57</label>
+          <name>Total amount of carbon credits outside value chain planned to be cancelled in future</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>ghgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>75</evidence_index>
+      <evidence_text>Waste is one aspect of our Scope 3 emissions over which we can exert control. The more we grow circularity within the business, the less waste we produce and the more we reduce our Scope 3 emissions.</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4867132902145386</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4753327965736389</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4423137307167053</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>76</evidence_index>
+      <evidence_text>Our Managed Device Lifecycle service (delivered by Softcat and our partners) helps customers extend the life of equipment, enabling them to benefit from emissions avoidance and cost savings.</evidence_text>
+      <page_number>24</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3871467709541321</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3449510633945465</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3023095726966858</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>77</evidence_index>
+      <evidence_text>Our ESG Policy includes information relating to waste in operations, while our Sustainable Procurement Policy includes a statement regarding our suppliers offering sustainable solutions.</evidence_text>
+      <page_number>25</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47160306572914124</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.42365750670433044</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3856024742126465</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>78</evidence_index>
+      <evidence_text>We aim to send zero waste to landfill by 2031, one of our 10 in 10 plan ambitions.</evidence_text>
+      <page_number>25</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3683445155620575</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3443319797515869</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3209933638572693</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>79</evidence_index>
+      <evidence_text>Through the Tech Devices - Link 4 framework agreement, the NHS will receive a wide range of tech equipment, including carbon-neutral remanufactured and refurbished laptops. Supplied via Softcat and key partners, the refurbished laptops are the highest quality non-new laptops on the market and will make a significant contribution towards the NHS' ESG goals, without compromising IT requirements.</evidence_text>
+      <page_number>25</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3368721008300781</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>80</evidence_index>
+      <evidence_text>Our emissions have been calculated using the GHG Protocol Corporate Accounting and Reporting Standard, together with the latest emission factors from DEFRA and other third-party sources where necessary. All figures in tCO₂e. Change calculated between FY2024 and FY2025. Recalculation of figures for FY2024 and FY2023 have occurred to address historical miscalculations.</evidence_text>
+      <page_number>50</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.6122313737869263</similarity_score>
+          <label>E1-55</label>
+          <name>Total GHG emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5165726542472839</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5085687637329102</similarity_score>
+          <label>E1-10</label>
+          <name>Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>81</evidence_index>
+      <evidence_text>Emissions reduction goals The following disclosures are made based on Softcat's emissions reduction goals, which are: • For Scope 1 and 2 emissions, a 40% reduction by 2030. • For Scope 3 emissions, a 45% reduction by 2030. • For Scope 1, 2 and 3 emissions, a 90% reduction by 2040. These targets refer to a baseline year of FY21.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5011829137802124</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.48821431398391724</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4730560779571533</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>82</evidence_index>
+      <evidence_text>Percentage of senior leadership remuneration that is linked to climate-related considerations Our CEO and CFO have a bonus of 20% of their salary based on non-financial metrics, including specific environmental related objectives and performance.</evidence_text>
+      <page_number>55</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.7428619265556335</similarity_score>
+          <label>E1-2</label>
+          <name>Percentage of remuneration recognised that is linked to climate related considerations</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>percent</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.6602126359939575</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.6436526775360107</similarity_score>
+          <label>E1-3</label>
+          <name>Explanation of climate-related considerations that are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>83</total_evidences>
+    <evidences_with_matches>81</evidences_with_matches>
+    <total_matches_found>239</total_matches_found>
+    <coverage_rate>0.9759036144578314</coverage_rate>
+    <avg_matches_per_evidence>2.8795180722891565</avg_matches_per_evidence>
+    <processing_time>16.190528392791748</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

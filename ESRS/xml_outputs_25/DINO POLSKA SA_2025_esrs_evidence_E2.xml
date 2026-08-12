@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="DINO POLSKA SA" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>DINO-POLSKA-Management-Report-for-1H-2025-.pdf</file_name>
+  <processing_time>33.93565845489502</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>1</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>No specific textual evidence found in the document directly addressing E2 requirements for air, water, and soil pollution, prevention, control measures, monitoring, reporting, risk assessments, remediation, BAT, or compliance records.</text>
+      <page_number>5</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>No specific textual evidence found in the document directly addressing E2 requirements for air, water, and soil pollution, prevention, control measures, monitoring, reporting, risk assessments, remediation, BAT, or compliance records.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4225975275039673</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>1</total_evidences>
+    <evidences_with_matches>1</evidences_with_matches>
+    <total_matches_found>1</total_matches_found>
+    <coverage_rate>1.0</coverage_rate>
+    <avg_matches_per_evidence>1.0</avg_matches_per_evidence>
+    <processing_time>0.14526653289794922</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

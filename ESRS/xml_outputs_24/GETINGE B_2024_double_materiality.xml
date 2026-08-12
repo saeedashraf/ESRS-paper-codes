@@ -1,0 +1,2494 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="GETINGE B" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>getinge_climate_disclosure_2024-107792-en.pdf</file_name>
+  <processing_time>101.01390981674194</processing_time>
+  <impact_materiality>
+    <success>True</success>
+    <evidences>
+      <total>56</total>
+      <processing_time>77.0733687877655</processing_time>
+      <evidence>
+        <text>Getinge operates in 40 countries, maintains production facilities in Europe, Asia, and America, and sells its products in more than 135 countries.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge makes efforts to decrease impact across the full value chain, which encompasses in-house research and development, production, marketing, sales, logistics, as well as the lifecycle management of products involving customers, end-users, and end-of-life disposal.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Carbon emissions are prevalent at most stages of this value chain, with significant emissions arising from purchased goods and services, transportation of goods to and from production sites, and the use of sold products.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Aligned with Getinge's commitment to lowering climate impact, the company established a climate target in 2023 aligned with the Science Based Targets initiative (SBTi). The company has established both near-term and long-term emission reduction goals inline with the Paris Agreement's objective to limit global warming to 1.5°C, which are now validated by SBTi.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Net zero emissions scope 1, 2 &amp; 3 by 2050, which means reducing all emissions by at least 90% compared with the base year 2021.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>The near-term targets are to reduce: • Scope 1 &amp; 2 emissions by at least 90% and o Scope 3 emissions by at least 25% by 2030 (base year 2021).</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>This report presents the results and analysis of Getinge's greenhouse gas emissions for the year 2024 including the emissions from the base year 2021. It also includes an overview of the methods employed to quantify these emissions.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>The Greenhouse Gas Protocol (GHG Protocol) has been used to calculate the carbon emissions from Getinge. The protocol is the most recognised global standard for calculating greenhouse gas emissions from a company's operations.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>The calculations have been carried out according to the three associated standards: The Corporate Standard, The Corporate Value Chain (scope 3) Standard and the Technical Guidance for Calculating Scope 3 Emissions.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 1 represents direct emissions from the operations, Getinge includes leased vehicles in its scope 1 emissions.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3 comprises other indirect emissions, both upstream and downstream in the value chain, arising from activities such as purchased travel, transportation, production of purchased goods and services, and commuting trips of employees.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>For this climate statement, the operational control approach has been chosen. Greenhouse gas emissions are classified as direct emissions when the activity gives rise to emissions during use, for example when leasing vehicles or operating in rented premises. All other methodology used for calculations and reporting are described in the chapter &quot;Methodology and calculations (Appendix)&quot;.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge's climate disclosure includes all emissions in scope 1 and 2. Greenhouse gas emissions in Getinge's value chain are reported in scope 3 and are categorised according to the GHG protocol in 15 different categories.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Table 1 below shows which scope 3 categories are included and excluded in the climate accounts.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>A description of the calculation methods for all scopes and categories, including details on data sources, assumptions, default values and emission factors, is available in the Methodologies and calculations section of the appendix of this report.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge has been working on emissions calculations for scope 1, 2 and 3 since the base year 2021 constantly seeking to improve the measurements and methods used.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge has been committed to refining and advancing the methods, continuously striving to enhance the quality of the calculations.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The changes made over the years have been designed to improve outcomes, however, these changes have had an impact on the interpretation of the short-term results.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Specifically, when interpreting the result in category 3.1 &quot;Purchased goods and services&quot; since a large share of the calculations made are based on both spend and weight of material. Getinge have noticed that the categorizations and values of the data made in previous years were sometimes less accurate and is working to identify and correct the data.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Moving forward, Getinge is committed to enhancing the quality of specific emission categories to strengthen the reliability and comparability of emission calculations over time.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, efforts to further enhance the quality of Getinge's sustainability data have resulted in the restatement of some data regarding climate and energy for the period 2021-2024.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The gas metric was restated for three legal entities in Germany, which transitioned to more granular measurement methodologies. The metrics related to gas and electricity for one legal entity were corrected and the reporting process was improved to reduce the risk of inaccuracies going forward.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 1 data for leased vehicles has been restated, as the new method is more coherent over the reporting period 2021-2024.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, Getinge continued to take important steps regarding scope 3 emissions in its business units to understand the measures that will make the greatest difference for reducing emissions and achieving the company's near and long-term targets.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The three main areas where reduction continues to be key to achieving the targets are: • purchased goods and services • upstream and downstream transportation • emissions from the use of sold products</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Reducing emissions from purchased goods and services is challenging in the medtech industry due to the regulated nature of the industry. Despite this, Getinge is taking steps which will reduce emissions both in the near- and longer-term perspectives.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The supply chain engagement activities initiated in 2022 continued in 2024 with a focus on direct suppliers of goods that have a relatively high emission impact (metals, plastics, and electronics). The aim is to obtain primary environmental data on products including emissions, and to partner with existing suppliers to support their carbon emission reduction journeys.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge provides improved operating instructions and engages in active dialogue with customers, to support emission reduction.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge has implemented Life Cycle Assessments (LCA) for products and conducted more than 10 full studies up to date. In addition, the EcoDesign process mandates that all new products are to be assessed according to this LCA methodology.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The result from the LCA studies aids in communicating the product's environmental impact, identifies where to focus to reduce emissions, optimizes resource use, provides a data-driven basis for informed decision making in product development and supports the EcoDesign process.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Partnerships upstream to ensure reduction of emissions from suppliers as well as finding alternative materials to replace high emitting existing materials.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Partnerships downstream to promote the shift to renewable sources of electricity.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 1: Direct emissions Heating and other fuel consumption in production sites and company vehicles are included in scope 1. Note that leased vehicles are also included in scope 1 for the reporting, the methodology is described under category 3.8.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Activity data: A record of all fuel consumption during the measurement period (monthly), including gas and oil consumption is collected.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Emission factors: Global scope 1 emission factor for fuel combustion is from the Department for Business, Energy and Industrial Strategy 2021 Government GHG Conversion Factors for Company Reporting, in line with IPCC 2006 Guidelines for National Greenhouse Gas Inventories. Emission factors for refrigerants are from DEFRA UK database. Emission factors for leased vehicles are from DEFRA's &quot;UK Government Conversion Factors for Company Reporting&quot; for the respective years 2021-2024 was applied in estimates.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 2: Purchased energy Scope 2 encompasses electricity and heating in production sites and offices. According to the GHG protocol guidelines for scope 2, emissions from electricity consumption are calculated using either a location-based method or a market-based method.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Location-based emissions consider the carbon intensity of the local electricity grid where an organization operates. Market-based emissions consider the actual energy sources an organization has chosen to purchase. If an organization buys renewable energy, the emission factor is typically assigned as zero. This climate disclosure uses the market-based method.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>For plastics, metals and electronics, the calculations are based on both spend data and weight of the materials where available. Material emission factors used are the following: US Commodities and Industries v1.1, DEFRA UK database, EPA database, the Zero carbon product database and Ecolnvent.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: Assumed value on the type of plastic(s) each supplier delivers to Getinge. Assumed value on price per kg to calculate the total weight of each plastic type. A scale-up factor based on spend was used to cover all plastic goods.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Emission factors: Metal emission factors are from the Zero carbon product database. The emission factors have values based on the origin countries of the metal and are then weighed to a general factor depending on the share of where the metals are bought and share of recycled (secondary) metals.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: To include emissions from further processing of metals after production, each factor is increased with 20%. The emission factors are based on the mix of origin of countries 2021.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.4-Upstream transportation and distribution The emissions represented in category 3.4 are based on the transportation services that Getinge has purchased during the year. The inbound and outbound transports in the value chain have been separated in the calculations.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: Inbound: The distance of each transport is estimated based on the region which the goods are transported from and the region where the goods are transported to. Inbound: The type of transport mode used is estimated based on whether it is a domestic, inter-continental or intra-continental transport. Outbound: To cover the forwarders that could not provide an emission or transport report, Getinge scale up the results based on spend.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.5-Waste generated in operations This category is only based on weight data of waste produced at Getinge production sites.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.8-Upstream leased assets The emissions represented in 3.8 are based on Getinge's leased vehicles and leased spaces during the year. Note: Since Getinge uses an operational control approach, these emissions will be included in scope 1 and 2 emissions when reporting.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: To calculate the WTT emission factors, an assumed value of 15% is added to the calculations. Based on the fact that most of the leased vehicles use diesel as fuel. For the vehicles with no specific data on WLTP emissions, an average WLTP factor representing traditional diesel engine was used.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.9-Downstream transportation and distribution The emissions represented in 3.9 should be based on the transportation of products that Getinge does not purchase or have control over. Data for this type of transportation was not readily available, and this category has therefore been based on a calculation that the transportation that is paid for by customers is around 5% of all total outbound transports.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.10-Processing of sold products Not applicable for Getinge.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.11-Use of sold products The emissions represented in 3.11 are based on the expected energy consumption from Getinge's sold products during their lifetime.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Activity data: Number of sold products that consume direct energy, sold during the measurement period. Estimated energy profile for the sold products during its lifetime. Lifetime expectancy is calculated to be on average 10 years</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: The expected energy profile is not available for every type of product sold, therefore an average energy profile for a category of products has been applied.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Since Getinge does not have availability over the type of electricity or steam their customers will use, global emission factors for the electricity and steam consumption have been applied.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.12-End-of-life treatment of sold products The emissions represented in 3.12 should be based on the total weight of the products sold by Getinge during the year. This data was not readily available for the calculated year and is thus correlated to the materials purchased for the products that are produced.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.13-Downstream leased assets Not applicable for Getinge.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.14-Franchises Not applicable for Getinge.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.15 - Investments Not applicable for Getinge.</text>
+        <page_number>7</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>Getinge makes efforts to decrease impact across the full value chain, which encompasses in-house research and development, production, marketing, sales, logistics, as well as the lifecycle management of products involving customers, end-users, and end-of-life disposal.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38451874256134033</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3572649359703064</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33075791597366333</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>Carbon emissions are prevalent at most stages of this value chain, with significant emissions arising from purchased goods and services, transportation of goods to and from production sites, and the use of sold products.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3907606601715088</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38180336356163025</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3412795066833496</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>Aligned with Getinge's commitment to lowering climate impact, the company established a climate target in 2023 aligned with the Science Based Targets initiative (SBTi). The company has established both near-term and long-term emission reduction goals inline with the Paris Agreement's objective to limit global warming to 1.5°C, which are now validated by SBTi.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3476858139038086</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34490230679512024</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>Net zero emissions scope 1, 2 &amp; 3 by 2050, which means reducing all emissions by at least 90% compared with the base year 2021.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36200541257858276</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3351803123950958</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3143022060394287</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>The near-term targets are to reduce: • Scope 1 &amp; 2 emissions by at least 90% and o Scope 3 emissions by at least 25% by 2030 (base year 2021).</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37154698371887207</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3697269558906555</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34661799669265747</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>This report presents the results and analysis of Getinge's greenhouse gas emissions for the year 2024 including the emissions from the base year 2021. It also includes an overview of the methods employed to quantify these emissions.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3614756166934967</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34223201870918274</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31178468465805054</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>The Greenhouse Gas Protocol (GHG Protocol) has been used to calculate the carbon emissions from Getinge. The protocol is the most recognised global standard for calculating greenhouse gas emissions from a company's operations.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31851428747177124</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>The calculations have been carried out according to the three associated standards: The Corporate Standard, The Corporate Value Chain (scope 3) Standard and the Technical Guidance for Calculating Scope 3 Emissions.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4529179632663727</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4062965512275696</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39211875200271606</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>Scope 3 comprises other indirect emissions, both upstream and downstream in the value chain, arising from activities such as purchased travel, transportation, production of purchased goods and services, and commuting trips of employees.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3840963840484619</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37834441661834717</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37244075536727905</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>For this climate statement, the operational control approach has been chosen. Greenhouse gas emissions are classified as direct emissions when the activity gives rise to emissions during use, for example when leasing vehicles or operating in rented premises. All other methodology used for calculations and reporting are described in the chapter &quot;Methodology and calculations (Appendix)&quot;.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4672536849975586</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4020128846168518</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3604465126991272</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>Getinge's climate disclosure includes all emissions in scope 1 and 2. Greenhouse gas emissions in Getinge's value chain are reported in scope 3 and are categorised according to the GHG protocol in 15 different categories.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4019784927368164</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3578217625617981</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3245539665222168</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>Table 1 below shows which scope 3 categories are included and excluded in the climate accounts.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4817957282066345</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3596551716327667</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3572225272655487</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>A description of the calculation methods for all scopes and categories, including details on data sources, assumptions, default values and emission factors, is available in the Methodologies and calculations section of the appendix of this report.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4107382893562317</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37962424755096436</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3754259943962097</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>Getinge has been working on emissions calculations for scope 1, 2 and 3 since the base year 2021 constantly seeking to improve the measurements and methods used.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3687629699707031</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36177265644073486</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34610018134117126</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>Specifically, when interpreting the result in category 3.1 &quot;Purchased goods and services&quot; since a large share of the calculations made are based on both spend and weight of material. Getinge have noticed that the categorizations and values of the data made in previous years were sometimes less accurate and is working to identify and correct the data.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3190188705921173</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>Moving forward, Getinge is committed to enhancing the quality of specific emission categories to strengthen the reliability and comparability of emission calculations over time.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3197534680366516</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>In 2024, efforts to further enhance the quality of Getinge's sustainability data have resulted in the restatement of some data regarding climate and energy for the period 2021-2024.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.428733229637146</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35120850801467896</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30462172627449036</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>Scope 1 data for leased vehicles has been restated, as the new method is more coherent over the reporting period 2021-2024.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3417133092880249</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>In 2024, Getinge continued to take important steps regarding scope 3 emissions in its business units to understand the measures that will make the greatest difference for reducing emissions and achieving the company's near and long-term targets.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32317179441452026</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30864477157592773</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3025876581668854</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>The three main areas where reduction continues to be key to achieving the targets are: • purchased goods and services • upstream and downstream transportation • emissions from the use of sold products</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39947086572647095</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36068904399871826</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3397487998008728</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>The supply chain engagement activities initiated in 2022 continued in 2024 with a focus on direct suppliers of goods that have a relatively high emission impact (metals, plastics, and electronics). The aim is to obtain primary environmental data on products including emissions, and to partner with existing suppliers to support their carbon emission reduction journeys.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.47259244322776794</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4304134249687195</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4287814497947693</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>Getinge provides improved operating instructions and engages in active dialogue with customers, to support emission reduction.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31520986557006836</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>Getinge has implemented Life Cycle Assessments (LCA) for products and conducted more than 10 full studies up to date. In addition, the EcoDesign process mandates that all new products are to be assessed according to this LCA methodology.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4469349980354309</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4043273329734802</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.402132511138916</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>The result from the LCA studies aids in communicating the product's environmental impact, identifies where to focus to reduce emissions, optimizes resource use, provides a data-driven basis for informed decision making in product development and supports the EcoDesign process.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.49359291791915894</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.46126413345336914</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.45108944177627563</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>Partnerships upstream to ensure reduction of emissions from suppliers as well as finding alternative materials to replace high emitting existing materials.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4646289050579071</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.46213018894195557</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4516199231147766</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>Scope 1: Direct emissions Heating and other fuel consumption in production sites and company vehicles are included in scope 1. Note that leased vehicles are also included in scope 1 for the reporting, the methodology is described under category 3.8.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36160242557525635</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36071503162384033</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3467939496040344</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>Scope 2: Purchased energy Scope 2 encompasses electricity and heating in production sites and offices. According to the GHG protocol guidelines for scope 2, emissions from electricity consumption are calculated using either a location-based method or a market-based method.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32944759726524353</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32672715187072754</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3208087682723999</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>Location-based emissions consider the carbon intensity of the local electricity grid where an organization operates. Market-based emissions consider the actual energy sources an organization has chosen to purchase. If an organization buys renewable energy, the emission factor is typically assigned as zero. This climate disclosure uses the market-based method.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3764827847480774</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3385579586029053</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33011987805366516</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>For plastics, metals and electronics, the calculations are based on both spend data and weight of the materials where available. Material emission factors used are the following: US Commodities and Industries v1.1, DEFRA UK database, EPA database, the Zero carbon product database and Ecolnvent.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4358510375022888</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3969123661518097</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37292587757110596</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Emission factors: Metal emission factors are from the Zero carbon product database. The emission factors have values based on the origin countries of the metal and are then weighed to a general factor depending on the share of where the metals are bought and share of recycled (secondary) metals.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30364441871643066</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>Assumptions: To include emissions from further processing of metals after production, each factor is increased with 20%. The emission factors are based on the mix of origin of countries 2021.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40425917506217957</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4028967618942261</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38485634326934814</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>Scope 3.4-Upstream transportation and distribution The emissions represented in category 3.4 are based on the transportation services that Getinge has purchased during the year. The inbound and outbound transports in the value chain have been separated in the calculations.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34359630942344666</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3428868055343628</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3110252618789673</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>Scope 3.5-Waste generated in operations This category is only based on weight data of waste produced at Getinge production sites.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3502943217754364</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32111790776252747</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3161812424659729</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>Scope 3.8-Upstream leased assets The emissions represented in 3.8 are based on Getinge's leased vehicles and leased spaces during the year. Note: Since Getinge uses an operational control approach, these emissions will be included in scope 1 and 2 emissions when reporting.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3187432289123535</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3022235035896301</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>46</evidence_index>
+        <evidence_text>Scope 3.9-Downstream transportation and distribution The emissions represented in 3.9 should be based on the transportation of products that Getinge does not purchase or have control over. Data for this type of transportation was not readily available, and this category has therefore been based on a calculation that the transportation that is paid for by customers is around 5% of all total outbound transports.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33072429895401</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32129305601119995</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3075698912143707</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>Scope 3.10-Processing of sold products Not applicable for Getinge.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3261786997318268</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31961339712142944</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3166303038597107</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>Scope 3.11-Use of sold products The emissions represented in 3.11 are based on the expected energy consumption from Getinge's sold products during their lifetime.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.351273775100708</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3360036015510559</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.311764657497406</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>Activity data: Number of sold products that consume direct energy, sold during the measurement period. Estimated energy profile for the sold products during its lifetime. Lifetime expectancy is calculated to be on average 10 years</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3034796416759491</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>52</evidence_index>
+        <evidence_text>Scope 3.12-End-of-life treatment of sold products The emissions represented in 3.12 should be based on the total weight of the products sold by Getinge during the year. This data was not readily available for the calculated year and is thus correlated to the materials purchased for the products that are produced.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38268184661865234</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37378057837486267</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35459476709365845</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>55</evidence_index>
+        <evidence_text>Scope 3.15 - Investments Not applicable for Getinge.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3108249306678772</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>56</total_evidences>
+      <evidences_with_matches>40</evidences_with_matches>
+      <total_matches_found>102</total_matches_found>
+      <coverage_rate>0.7142857142857143</coverage_rate>
+      <avg_matches_per_evidence>1.8214285714285714</avg_matches_per_evidence>
+      <processing_time>8.219053983688354</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>93</total>
+      <processing_time>74.25275421142578</processing_time>
+      <evidence>
+        <text>Getinge makes efforts to decrease impact across the full value chain, which encompasses in-house research and development, production, marketing, sales, logistics, as well as the lifecycle management of products involving customers, end-users, and end-of-life disposal.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Carbon emissions are prevalent at most stages of this value chain, with significant emissions arising from purchased goods and services, transportation of goods to and from production sites, and the use of sold products.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Net zero emissions scope 1, 2 &amp; 3 by 2050, which means reducing all emissions by at least 90% compared with the base year 2021.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>This report presents the results and analysis of Getinge's greenhouse gas emissions for the year 2024 including the emissions from the base year 2021. It also includes an overview of the methods employed to quantify these emissions.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>The Greenhouse Gas Protocol (GHG Protocol) has been used to calculate the carbon emissions from Getinge. The protocol is the most recognised global standard for calculating greenhouse gas emissions from a company's operations.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>The calculations have been carried out according to the three associated standards: The Corporate Standard, The Corporate Value Chain (scope 3) Standard and the Technical Guidance for Calculating Scope 3 Emissions.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 1 represents direct emissions from the operations, Getinge includes leased vehicles in its scope 1 emissions.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3 comprises other indirect emissions, both upstream and downstream in the value chain, arising from activities such as purchased travel, transportation, production of purchased goods and services, and commuting trips of employees.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge's climate disclosure includes all emissions in scope 1 and 2. Greenhouse gas emissions in Getinge's value chain are reported in scope 3 and are categorised according to the GHG protocol in 15 different categories.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>A description of the calculation methods for all scopes and categories, including details on data sources, assumptions, default values and emission factors, is available in the Methodologies and calculations section of the appendix of this report.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge has been working on emissions calculations for scope 1, 2 and 3 since the base year 2021 constantly seeking to improve the measurements and methods used.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge has been committed to refining and advancing the methods, continuously striving to enhance the quality of the calculations.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, efforts to further enhance the quality of Getinge's sustainability data have resulted in the restatement of some data regarding climate and energy for the period 2021-2024.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 1 data for leased vehicles has been restated, as the new method is more coherent over the reporting period 2021-2024.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, Getinge continued to take important steps regarding scope 3 emissions in its business units to understand the measures that will make the greatest difference for reducing emissions and achieving the company's near and long-term targets.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge provides improved operating instructions and engages in active dialogue with customers, to support emission reduction.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The result from the LCA studies aids in communicating the product's environmental impact, identifies where to focus to reduce emissions, optimizes resource use, provides a data-driven basis for informed decision making in product development and supports the EcoDesign process.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Partnerships upstream to ensure reduction of emissions from suppliers as well as finding alternative materials to replace high emitting existing materials.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Partnerships downstream to promote the shift to renewable sources of electricity.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Activity data: A record of all fuel consumption during the measurement period (monthly), including gas and oil consumption is collected.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: Assumed value on the type of plastic(s) each supplier delivers to Getinge. Assumed value on price per kg to calculate the total weight of each plastic type. A scale-up factor based on spend was used to cover all plastic goods.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: To include emissions from further processing of metals after production, each factor is increased with 20%. The emission factors are based on the mix of origin of countries 2021.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: Inbound: The distance of each transport is estimated based on the region which the goods are transported from and the region where the goods are transported to. Inbound: The type of transport mode used is estimated based on whether it is a domestic, inter-continental or intra-continental transport. Outbound: To cover the forwarders that could not provide an emission or transport report, Getinge scale up the results based on spend.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: To calculate the WTT emission factors, an assumed value of 15% is added to the calculations. Based on the fact that most of the leased vehicles use diesel as fuel. For the vehicles with no specific data on WLTP emissions, an average WLTP factor representing traditional diesel engine was used.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: The expected energy profile is not available for every type of product sold, therefore an average energy profile for a category of products has been applied.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Since Getinge does not have availability over the type of electricity or steam their customers will use, global emission factors for the electricity and steam consumption have been applied.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Aligned with Getinge's commitment to lowering climate impact, the company established a climate target in 2023 aligned with the Science Based Targets initiative (SBTi).</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>The company has established both near-term and long-term emission reduction goals inline with the Paris Agreement's objective to limit global warming to 1.5°C, which are now validated by SBTi.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>The near-term targets are to reduce: Scope 1 &amp; 2 emissions by at least 90% and Scope 3 emissions by at least 25% by 2030 (base year 2021).</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 2 includes indirect emissions generated during the production of purchased electricity, district heating, cooling, and process steam. Getinge includes leased office spaces in its scope 2 emissions.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>The total results for the carbon calculation by scope and category are displayed in the table below. Getinge's total greenhouse gas emissions for 2024 were 600 805 ton CO2eq.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Recalculations of the previous year's emissions, due to update in methodology, are included in this figure.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge's total scope 1 and 2 emissions for 2024 reveal a reduction of 19% compared with 2023 and 51% vs. baseline 2021.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions of scope 1 &amp; 2 from production facilities are 73% lower than base year 2021.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>When it comes to scope 3 emissions there is a modest reduction of less than 5% compared to the prior year, alongside a 4% reduction compared to baseline 2021.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge has dedicated considerable effort towards achieving a stable and credible assessment of emissions in these areas, however work is ongoing to further improve the assessment.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge have noticed that the categorizations and values of the data made in previous years were sometimes less accurate and is working to identify and correct the data.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge is committed to enhancing the quality of specific emission categories to strengthen the reliability and comparability of emission calculations over time.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The gas metric was restated for three legal entities in Germany, which transitioned to more granular measurement methodologies.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The metrics related to gas and electricity for one legal entity were corrected and the reporting process was improved to reduce the risk of inaccuracies going forward.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 2 data for leased spaces has been restated, as a number of production sites were double counted and already included in production figures.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>With regards to scope 3, a minor error in outbound goods transport calculations was found which now has been corrected.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The emissions of scope 1 &amp; 2 from production have seen a significant reduction (see graph 1 below) mostly attributed to the shift from fossil-based to renewable sources of energy and to other actions such as energy efficiency investments, and shifting to LED-lighting.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Energy efficiency has partially contributed to the reduction in emissions as can be seen by graph 2 below.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The most significant reduction in emissions in 2024 was the result of production units reporting the purchase of international renewable energy certificates (iRECs) for all of 2024.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>As a result, the reported scope 1 and 2 emissions and share of renewable energy continued to decrease during the year, resulting in 70% of the energy used in production at a global level coming from renewable sources (see graph 3 below).</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The electrification of Getinge's leased vehicles continued in 2024. As can be seen in graph 4 the emissions from leased vehichles has decreased by 30% compared to base year 2021.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The three main areas where reduction continues to be key to achieving the targets are: purchased goods and services, upstream and downstream transportation, emissions from the use of sold products.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Reducing emissions from purchased goods and services is challenging in the medtech industry due to the regulated nature of the industry.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge is taking steps which will reduce emissions both in the near- and longer-term perspectives.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The supply chain engagement activities initiated in 2022 continued in 2024 with a focus on direct suppliers of goods that have a relatively high emission impact (metals, plastics, and electronics).</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The aim is to obtain primary environmental data on products including emissions, and to partner with existing suppliers to support their carbon emission reduction journeys.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>This reduction is estimated to have an impact of between 5-20% of emissions from purchased goods.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The more significant impact will come from the work that has started in the three business areas to identify which materials can be replaced with lower-emission alternatives, recycled metals in larger products such as washers and sterilizers and understanding how bio-based and other alternative plastics can replace fossil-based plastics.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The impact from these actions will be visible first in the long term as the process of replacing materials is expected to take time.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Goods transportation emissions have continued to decrease during 2024 as a result of shifting transport mode from air freight to sea freight on several logistics routes most notably between Europe and US.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>The decrease represents a reduction of more than 30% compared to the base year.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>For products such as sterilizers and washer-disinfectors with high energy consumption in the use phase, Getinge continuously explores ways to improve energy efficiency.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>A key approach is applying EcoDesign principles in product development.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>For example, the GEW 888 neo washer/ dryer, launched in 2024, features a compact design and resource efficient technology, reducing energy consumption by up to 25% compared to its predecessor, depending on configuration.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>A reduction of the carbon footprint in the customer use phase requires a reduction in fossil generated electricity in favor of electricity produced from non-fossil sources.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Instructions and an enhanced dialogue with business partners are measures that will be important for ensuring a continuous reduction in emissions from the use of products.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>During 2024 the emissions from use of sold products saw a decrease of around 8%.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>During 2024, the three business areas in Getinge have worked on developing carbon emission reduction roadmaps.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Getinge has implemented Life Cycle Assessments (LCA) for products and conducted more than 10 full studies up to date.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>In addition, the EcoDesign process mandates that all new products are to be assessed according to this LCA methodology.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>One example is that biobased plastics can replace fossil-based plastics. During 2024, Getinge reached one important milestone by developing a DPTE-BetaBag® where the beta port is made from renewable plastics replacing the previous fossil-based polycarbonate (PC).</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Continued focus on modal shift for goods transport and collaboration with suppliers to make logistics efficient and reduce emissions.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Emission factors: Global scope 1 emission factor for fuel combustion is from the Department for Business, Energy and Industrial Strategy 2021 Government GHG Conversion Factors for Company Reporting, in line with IPCC 2006 Guidelines for National Greenhouse Gas Inventories.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 2 encompasses electricity and heating in production sites and offices. According to the GHG protocol guidelines for scope 2, emissions from electricity consumption are calculated using either a location-based method or a market-based method.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Activity data: All purchased electricity and district heating during the measurement period (monthly) is collected.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>The emissions represented in category 3.1 are based on the services and products Getinge has purchased during the year. These purchases were divided into five different categories: Plastics, Metals, Electronics and Electrical, Other, Purchased services.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>For plastics, metals and electronics, the calculations are based on both spend data and weight of the materials where available.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Material emission factors used are the following: US Commodities and Industries v1.1, DEFRA UK database, EPA database, the Zero carbon product database and Ecolnvent.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: The categorization of different products into a product group. The specific mix of materials included in the emission factors applied to the product groups.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: The categorization into specific purchase types. The specific mix of emission factors to build the specific emission factors to the purchase types.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: The categorization into specific service types. The mapping of specific emission factors to specific service types.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.2-Capital goods: This category is only based on spend data of larger investments that Getinge has made over the measurement period.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: USD to SEK factor used is the same year on year.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>The emissions represented in category 3.3 are based on calculations in scope 1 and 2 (including leased assets).</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>The emissions represented in category 3.4 are based on the transportation services that Getinge has purchased during the year. The inbound and outbound transports in the value chain have been separated in the calculations.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3.5-Waste generated in operations: This category is only based on weight data of waste produced at Getinge production sites.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The emissions represented in this category are based on data supplied from global supplier BCD, which gives an emission report that lists emissions from Getinge.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: All business travel is covered in travel agency data.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The emissions represented in 3.7 are based on the number of Getinge's employees and estimations on travel behavior.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: It is assumed that individual coworkers travel either by car or public transport and the mix between these modes is also assumed. Assumed average length of distance travelled. Assumed number of average working days per year.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The emissions represented in 3.8 are based on Getinge's leased vehicles and leased spaces during the year. Note: Since Getinge uses an operational control approach, these emissions will be included in scope 1 and 2 emissions when reporting.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: The energy consumption is based on average consumption factors per area from CREEM.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The emissions represented in 3.9 should be based on the transportation of products that Getinge does not purchase or have control over. Data for this type of transportation was not readily available, and this category has therefore been based on a calculation that the transportation that is paid for by customers is around 5% of all total outbound transports.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The emissions represented in 3.11 are based on the expected energy consumption from Getinge's sold products during their lifetime.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Lifetime expectancy is calculated to be on average 10 years.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The emissions represented in 3.12 should be based on the total weight of the products sold by Getinge during the year. This data was not readily available for the calculated year and is thus correlated to the materials purchased for the products that are produced.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions: Material bought is the same as material sold.</text>
+        <page_number>7</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>Getinge makes efforts to decrease impact across the full value chain, which encompasses in-house research and development, production, marketing, sales, logistics, as well as the lifecycle management of products involving customers, end-users, and end-of-life disposal.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3842582702636719</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3842582702636719</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3842582702636719</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>Carbon emissions are prevalent at most stages of this value chain, with significant emissions arising from purchased goods and services, transportation of goods to and from production sites, and the use of sold products.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3466678261756897</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3466678261756897</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3466678261756897</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>The calculations have been carried out according to the three associated standards: The Corporate Standard, The Corporate Value Chain (scope 3) Standard and the Technical Guidance for Calculating Scope 3 Emissions.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3737572729587555</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3308955430984497</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3308955430984497</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>Scope 3 comprises other indirect emissions, both upstream and downstream in the value chain, arising from activities such as purchased travel, transportation, production of purchased goods and services, and commuting trips of employees.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3416491746902466</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3416491746902466</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3416491746902466</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>A description of the calculation methods for all scopes and categories, including details on data sources, assumptions, default values and emission factors, is available in the Methodologies and calculations section of the appendix of this report.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3580564856529236</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>Getinge has been working on emissions calculations for scope 1, 2 and 3 since the base year 2021 constantly seeking to improve the measurements and methods used.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3033350110054016</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>In 2024, Getinge continued to take important steps regarding scope 3 emissions in its business units to understand the measures that will make the greatest difference for reducing emissions and achieving the company's near and long-term targets.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3061724901199341</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3061724901199341</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3061724901199341</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>The result from the LCA studies aids in communicating the product's environmental impact, identifies where to focus to reduce emissions, optimizes resource use, provides a data-driven basis for informed decision making in product development and supports the EcoDesign process.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4605090022087097</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3720046877861023</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3720046877861023</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>Partnerships upstream to ensure reduction of emissions from suppliers as well as finding alternative materials to replace high emitting existing materials.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4432699680328369</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3705155849456787</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3705155849456787</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>Assumptions: To include emissions from further processing of metals after production, each factor is increased with 20%. The emission factors are based on the mix of origin of countries 2021.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3644365072250366</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>The near-term targets are to reduce: Scope 1 &amp; 2 emissions by at least 90% and Scope 3 emissions by at least 25% by 2030 (base year 2021).</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3128640055656433</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>Getinge has dedicated considerable effort towards achieving a stable and credible assessment of emissions in these areas, however work is ongoing to further improve the assessment.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3549978733062744</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>The metrics related to gas and electricity for one legal entity were corrected and the reporting process was improved to reduce the risk of inaccuracies going forward.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3146809935569763</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>The emissions of scope 1 &amp; 2 from production have seen a significant reduction (see graph 1 below) mostly attributed to the shift from fossil-based to renewable sources of energy and to other actions such as energy efficiency investments, and shifting to LED-lighting.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.304836630821228</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>The three main areas where reduction continues to be key to achieving the targets are: purchased goods and services, upstream and downstream transportation, emissions from the use of sold products.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3223528563976288</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3223528563976288</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3223528563976288</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>50</evidence_index>
+        <evidence_text>The supply chain engagement activities initiated in 2022 continued in 2024 with a focus on direct suppliers of goods that have a relatively high emission impact (metals, plastics, and electronics).</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39602458477020264</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37898439168930054</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37898439168930054</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>51</evidence_index>
+        <evidence_text>The aim is to obtain primary environmental data on products including emissions, and to partner with existing suppliers to support their carbon emission reduction journeys.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4254947900772095</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33295881748199463</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33295881748199463</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>53</evidence_index>
+        <evidence_text>The more significant impact will come from the work that has started in the three business areas to identify which materials can be replaced with lower-emission alternatives, recycled metals in larger products such as washers and sterilizers and understanding how bio-based and other alternative plastics can replace fossil-based plastics.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.447969913482666</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3905835747718811</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3905835747718811</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>54</evidence_index>
+        <evidence_text>The impact from these actions will be visible first in the long term as the process of replacing materials is expected to take time.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4429044723510742</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.348402738571167</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.348402738571167</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>58</evidence_index>
+        <evidence_text>A key approach is applying EcoDesign principles in product development.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4063671827316284</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.359188973903656</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.359188973903656</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>61</evidence_index>
+        <evidence_text>Instructions and an enhanced dialogue with business partners are measures that will be important for ensuring a continuous reduction in emissions from the use of products.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3707459270954132</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3707459270954132</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3707459270954132</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>63</evidence_index>
+        <evidence_text>During 2024, the three business areas in Getinge have worked on developing carbon emission reduction roadmaps.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3221270740032196</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3221270740032196</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3221270740032196</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>64</evidence_index>
+        <evidence_text>Getinge has implemented Life Cycle Assessments (LCA) for products and conducted more than 10 full studies up to date.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3740571141242981</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>65</evidence_index>
+        <evidence_text>In addition, the EcoDesign process mandates that all new products are to be assessed according to this LCA methodology.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4399857819080353</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3145025074481964</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3145025074481964</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>67</evidence_index>
+        <evidence_text>Continued focus on modal shift for goods transport and collaboration with suppliers to make logistics efficient and reduce emissions.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38762354850769043</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38762354850769043</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38762354850769043</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>72</evidence_index>
+        <evidence_text>For plastics, metals and electronics, the calculations are based on both spend data and weight of the materials where available.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35501211881637573</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>73</evidence_index>
+        <evidence_text>Material emission factors used are the following: US Commodities and Industries v1.1, DEFRA UK database, EPA database, the Zero carbon product database and Ecolnvent.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33419132232666016</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>74</evidence_index>
+        <evidence_text>Assumptions: The categorization of different products into a product group. The specific mix of materials included in the emission factors applied to the product groups.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37896209955215454</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>75</evidence_index>
+        <evidence_text>Assumptions: The categorization into specific purchase types. The specific mix of emission factors to build the specific emission factors to the purchase types.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3155848979949951</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>79</evidence_index>
+        <evidence_text>The emissions represented in category 3.3 are based on calculations in scope 1 and 2 (including leased assets).</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31207072734832764</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>81</evidence_index>
+        <evidence_text>Scope 3.5-Waste generated in operations: This category is only based on weight data of waste produced at Getinge production sites.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3047114610671997</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>92</evidence_index>
+        <evidence_text>Assumptions: Material bought is the same as material sold.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3058016896247864</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>93</total_evidences>
+      <evidences_with_matches>32</evidences_with_matches>
+      <total_matches_found>66</total_matches_found>
+      <coverage_rate>0.34408602150537637</coverage_rate>
+      <avg_matches_per_evidence>0.7096774193548387</avg_matches_per_evidence>
+      <processing_time>13.701961755752563</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

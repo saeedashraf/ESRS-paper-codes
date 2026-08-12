@@ -1,0 +1,62 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="BARCLAYS" year="2023" endpoint="esrs_evidence" standard_code="E3">
+  <success>True</success>
+  <file_name>2023 Barclays ESG Reporting Framework.pdf</file_name>
+  <processing_time>26.543221712112427</processing_time>
+  <standard_code>E3</standard_code>
+  <total_preliminary_evidences>3</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Category 5 Waste generated in operations: Includes emissions from third-party disposal and treatment of waste generated through our operations. Also includes emissions from water purchased and discharged from Barclays-owned sites.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Included in this category are emissions from water which are calculated using DEFRA emissions factors for our global water consumption. Water data is provided by utility providers and where we have billing gaps, the same model used for Scope 2 electricity has been used to calculate modelled water consumption.</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Category 5 Waste generated in operations: Includes emissions from third-party disposal and treatment of waste generated through our operations. Also includes emissions from water purchased and discharged from Barclays-owned sites.</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3115474581718445</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Included in this category are emissions from water which are calculated using DEFRA emissions factors for our global water consumption. Water data is provided by utility providers and where we have billing gaps, the same model used for Scope 2 electricity has been used to calculate modelled water consumption.</evidence_text>
+      <page_number>13</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4437853991985321</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>3</total_evidences>
+    <evidences_with_matches>2</evidences_with_matches>
+    <total_matches_found>2</total_matches_found>
+    <coverage_rate>0.6666666666666666</coverage_rate>
+    <avg_matches_per_evidence>0.6666666666666666</avg_matches_per_evidence>
+    <processing_time>0.40984272956848145</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

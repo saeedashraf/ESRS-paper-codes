@@ -1,0 +1,779 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="BEAZLEY" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>annual-report-2024.pdf</file_name>
+  <processing_time>105.66329860687256</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>51</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Overall carbon emissions 6,708.4 tCO₂e (2023: 6,998.8 tCO₂e)</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>During 2024, we continued to use our environmental management system and leveraged sustainability data to appraise and inform our procurement decisions. Our focus now is on embedding this approach beyond our operations and into our claims supply chain.</text>
+      <page_number>28</page_number>
+    </evidence>
+    <evidence>
+      <text>Having launched our net-zero transition plan in 2024, we aim to continue to focus on progress on our sustainability journey – enhancing our data collection capabilities to support our ambitions.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Reduction in Normalised Greenhouse Gas Emissions 2024 Performance (target) 54.4% (50% against 2019 baseline)</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>Greenhouse Gas Emissions per FTE 2024: 2.57 Tonnes CO2e/FTE</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>Weighted Average Carbon Intensity (WACI) of our corporate bond and equity portfolios 2024: 46.7 Tonnes CO2e/$m revenue</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>Key metrics Scope 1 and 2 emissions (tCO2e) 2024 Performance (target) 820 tCO²e (less than 856 tCO²e for 1.5° alignment)</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>The Group COO is a member of the Executive Committee and is responsible for ensuring we consider climate-related matters across our business operations, including office energy consumption, the use of data centres, and procurement.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>The Head of Financial Climate Risk reports to the CUO, and is responsible for overseeing the integration of climate-related risk into underwriting, coordinates climate risk initiatives, and provides expertise to strengthen Beazley's climate risk management.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>The Head of Exposure Management reports to the CUO, and leads the team responsible for developing approaches to monitoring the aggregation of exposure to natural catastrophes.</text>
+      <page_number>35</page_number>
+    </evidence>
+    <evidence>
+      <text>The CRWG, predominantly chaired by the CUO in 2024, was established to embed climate-related risk into the underwriting process. It oversees climate risk projects and activities, and is involved in decision-making on climate related matters.</text>
+      <page_number>37</page_number>
+    </evidence>
+    <evidence>
+      <text>The ECRG also provides input on the prioritisation of risks (incl. climate risk) identified for quantification and assessment. This informal group is focused on looking at risks which may have the potential to impact the business in the future. As our main climate-related risks have already been established, the group’s focus is often on secondary impacts, such as broader environmental consequences as a result of a warmer climate i.e. increased prevalence of insect-borne diseases.</text>
+      <page_number>37</page_number>
+    </evidence>
+    <evidence>
+      <text>Physical-related risk - physical changes to weather patterns and natural disaster risks; the impact of natural disasters causing damage to the assets we insure.</text>
+      <page_number>38</page_number>
+    </evidence>
+    <evidence>
+      <text>Liability-related claims relating to greenwashing</text>
+      <page_number>38</page_number>
+    </evidence>
+    <evidence>
+      <text>Reputational incidents arising from the underwriting of, or investment in, companies which have a significant impact on climate change</text>
+      <page_number>38</page_number>
+    </evidence>
+    <evidence>
+      <text>It should be noted that how climate related matters feed into the business planning process is something that continues to be developed. An example of this is our exploration of setting carbon reduction targets for Beazley's underwriting portfolio, which is discussed at the end of section 2.3 of the TCFD report.</text>
+      <page_number>39</page_number>
+    </evidence>
+    <evidence>
+      <text>For physical risk, scenario analysis completed as part of ORSA submissions, and realistic disaster scenario (RDS) monitoring completed by the PDEMG allows for regular monitoring of Beazley’s exposure to various physical climate risks.</text>
+      <page_number>41</page_number>
+    </evidence>
+    <evidence>
+      <text>Beazley's PDEMG issues monthly physical peril exposure reports to monitor our exposure to various physical climate risks.</text>
+      <page_number>41</page_number>
+    </evidence>
+    <evidence>
+      <text>Beazley’s CCMG monitors the greenwashing scenario quarterly.</text>
+      <page_number>41</page_number>
+    </evidence>
+    <evidence>
+      <text>Once the most material physical risks to Beazley are identified, a number of steps may be undertaken to manage and mitigate these risks. Where we undertake actions such as developing climate-change conditioned views of risk, adjusting our pricing to account for climate change impacts, and producing metrics to help inform our underwriters of their exposure to climate change, we start first by focusing on the perils identified as most material by the materiality assessment, in order to focus our efforts in the areas with the most impact to Beazley.</text>
+      <page_number>42</page_number>
+    </evidence>
+    <evidence>
+      <text>As Beazley developed its transition plan, published in Q4 2024 on our website, consideration was given to the materiality of the carbon emissions associated with our Operations in comparison to those in Underwriting and Investments.</text>
+      <page_number>42</page_number>
+    </evidence>
+    <evidence>
+      <text>As Beazley worked to develop its transition plan, we carried out an assessment measuring our Scope 1, 2 and 3 emissions volumes.</text>
+      <page_number>43</page_number>
+    </evidence>
+    <evidence>
+      <text>This resulted in the development of our first transition plan, which encapsulates reduction targets for our scope 1 and 2 emissions, as well as broader initiatives which will help us first better understand our scope 3 emissions, before then being able to develop further plans in the future.</text>
+      <page_number>43</page_number>
+    </evidence>
+    <evidence>
+      <text>Based on the 2024 physical risk materiality assessment for our underwriting, and as indicated in the figure below, the US was determined as the most material geographical location in which the Group operates and underwrites. North Atlantic hurricane was identified as our most material climate-impacted peril, followed by US Inland Flood, US Wildfire and US Severe Convective Storm. (SCS). Details of how these are managed is outlined in section 4.3.2 of the TCFD report.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>Our findings revealed that the United States and the Netherlands stand out as the countries with the highest underlying levels of climate litigation risk for our underwriting, driven by an active not-for-profit litigation environment and significant numbers of relevant and material test cases and greenwashing claims in both jurisdictions.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>Oil, Gas &amp; Consumable fuels were also identified as a high-risk sector owing to the sector’s contribution to global emissions making businesses in this sector a key target for privately funded litigation.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>For material physical perils that are affected by climate change, adjustments are made to the pricing model to reflect their risk profile. These adjustments apply an uplift to pricing of these perils to account for the increases to physical risk due to climate change. ... By the end of 2023, climate adjusted pricing trends had been introduced for US Wildfire, US Inland Flood, US Hurricane, US Hail, US Tornado and US Winterstorm.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>Property underwriters are provided with tools and metrics to identify and monitor their regional exposure to various forms of catastrophe risk, to plan their yearly growth and set risk appetites for individual regions. Where climate change conditioned catastrophe models are available, scenario analyses are conducted at a regional level to show how different regions may be affected by climate risks over time.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>We have already delivered this capability for US hurricane and have extended climate-change conditioned modelling to include US flood, US wildfire and US severe convective storm.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, this culminated in the creation of a climate litigation heat map, which will allow us to better understand climate litigation hotspots. To complement this, we have begun to monitor and record climate litigation claims, in order for us to explore if this data could form part of our future analysis.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>Building on a future temperature scenario analysis being developed for US hurricane in 2023, a future temperature scenario analysis for US inland flood was developed in 2024.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>Align the decarbonisation of our Scope 1 and 2 emissions with a 1.5-degree pathway, with targets set out to 2034 (per our Transition plan). ... The operations element of our transition plan will focus on reducing carbon emissions from the offices we lease by working with our landlords and encouraging the use of renewable electricity.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>Ensure all Beazley offices derive their electricity from renewable sources (where possible). This is a long-term objective, as laid out in our Transition Plan, which has been set for 2032.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>Business travel is a major contributor to our Scope 3 emissions. To address this, we have implemented an internal carbon budget system, purely for business travel, similar to a financial budget.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>Carbon offsets are expected to form part of our approach to managing carbon emissions in the future, although our key priority is to avoid using carbon offsets where possible.</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>Data collection – Once frameworks are in place, work with stakeholders to improve the collection and reporting of emissions data to more accurately track progress of the transition.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2022, we undertook a review on how Beazley's current and planned product suite applies to industries and sub-industries that are key to the green/clean technology element of the transition to net zero. ... This exercise clearly showed that there is a demand for products and services for renewable energies (wind, solar, hydro-electric, wave &amp; tidal, geo-thermal, and hydrogen), as well being demand for green technology (carbon capture &amp; storage, battery technology, recycling) and green services, (green consulting, technical services, green finance).</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>For US Hurricane (our most material physical peril), location-level climate risk metrics are provided to underwriters within our property pricing tool, to help identify and mitigate physical climate risks.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, we began development of a Climate Change Spotlight report for some Property underwriting teams, which we aim to use in 2025. The Climate Change Spotlight report will allow underwriters to share Beazley’s climate risk insights with our clients.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>For these risks, underwriters are encouraged to liaise with clients to understand whether they are aware of the climate-related risks they are exposed to, and what protection measures and emergency responses are in place.</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Improving the availability of carbon emission data for the clients we insure so that we can set reduction targets in the future. We plan to achieve this through client engagement, collaboration with third parties, and industry initiatives.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>In January 2022, we adopted a policy to preclude underwriting of any new thermal coal, oil tar sands, or arctic energy exploration projects, or businesses generating more than 5% of their revenues from these areas.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>The link between climate-related matters and biodiversity is gaining more prominence. In order to better understand this link, as well as how we can support the preservation of biodiversity, we have set an objective to increase our preparedness for a greater focus on nature related risks in 2025.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>The parameters used to develop this model are now used to inform Beazley’s climate change-conditioned view of risk material, physical risk perils and location-level climate change metrics. These parameters are: • Future emissions follow the RCP 4.5 emissions pathway; • A very late and more aggressive policy transition. Assumes annual emissions do not decrease before 2030.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, we have extended this scenario analysis to include US flood, our next most material climate-impacted peril. In 2025 we plan on introducing future temperature scenario analysis for US wildfire, as we continue to extend scenario analysis to include additional perils in order of materiality to Beazley.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>By repeating scenario analysis, underwriters can monitor how their exposure to future climate risk changes as their portfolios evolve, enabling them to make informed decisions about managing or growing their underwriting book. This also helps to integrate scenario analysis into our processes for monitoring catastrophe risk.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>We have developed a RDS, quantifying our exposure to a hypothetical scenario in which a number of our insureds are impacted by a series of mass greenwashing claims. In 2024, following an independent review in 2023 of our Greenwashing RDS with external climate litigation specialists, our Exposure Management team implemented a series of recommendations to improve our RDS. Actions resulting from these recommendations included expanding the scope of the RDS to include analysis of additional industry sectors exposed to risk of greenwashing claims, investigation of alternative modelling approaches and enhanced documentation of RDS assumptions and methodology.</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>As part of our 2024 ORSA, Beazley’s risk management team developed a multi-year, holistic climate change scenario, encompassing risks arising from climate change across physical, transition (related to our investments only) and litigation climate risks, and reflecting the materiality of this risk to Beazley and its local entities. The risk team facilitated workshops with relevant first line members to produce the following narrative to inform the following hypothetical scenario: • Physical Risk: There is a clustering of severe hurricanes. This leads to significant claims,which in turn leads to greater public awareness of increasing climate change risks. ... • Litigation Risk: The shift in public perception following the severe hurricanes leads to increased climate litigation activity and a series of greenwashing claims, impacting insured parties.</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>Beazley utilises physical damage catastrophe models, such as those created by Moody's proprietary modelling system RMS, to help understand the implications of physical events. The Group has licensed, and validated, the RMS climate-adjusted model for our most material peril, US Hurricane, and has validated more climate-adjusted models during 2024 which will be adopted from 2025 onwards (i.e. US Inland Flood).</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>Beazley has a suite of RDSs, which are run on a regular basis in order to determine the impact of different risks. The suite of scenarios includes both natural catastrophe RDSs and climate litigation RDSs, as well as man-made related scenarios such as Cyber.</text>
+      <page_number>52</page_number>
+    </evidence>
+    <evidence>
+      <text>This includes compliance with regulatory demands and legislation. It also extends to voluntary initiatives Beazley is a member of, such as the UN Principles for Sustainable Insurance</text>
+      <page_number>52</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>During 2024, we continued to use our environmental management system and leveraged sustainability data to appraise and inform our procurement decisions. Our focus now is on embedding this approach beyond our operations and into our claims supply chain.</evidence_text>
+      <page_number>28</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3317774534225464</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Weighted Average Carbon Intensity (WACI) of our corporate bond and equity portfolios 2024: 46.7 Tonnes CO2e/$m revenue</evidence_text>
+      <page_number>31</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3259979486465454</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>Key metrics Scope 1 and 2 emissions (tCO2e) 2024 Performance (target) 820 tCO²e (less than 856 tCO²e for 1.5° alignment)</evidence_text>
+      <page_number>31</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3178616762161255</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>The Head of Financial Climate Risk reports to the CUO, and is responsible for overseeing the integration of climate-related risk into underwriting, coordinates climate risk initiatives, and provides expertise to strengthen Beazley's climate risk management.</evidence_text>
+      <page_number>35</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3038194179534912</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>The ECRG also provides input on the prioritisation of risks (incl. climate risk) identified for quantification and assessment. This informal group is focused on looking at risks which may have the potential to impact the business in the future. As our main climate-related risks have already been established, the group’s focus is often on secondary impacts, such as broader environmental consequences as a result of a warmer climate i.e. increased prevalence of insect-borne diseases.</evidence_text>
+      <page_number>37</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3787374496459961</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>Physical-related risk - physical changes to weather patterns and natural disaster risks; the impact of natural disasters causing damage to the assets we insure.</evidence_text>
+      <page_number>38</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3906059265136719</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>Liability-related claims relating to greenwashing</evidence_text>
+      <page_number>38</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.474315345287323</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>Reputational incidents arising from the underwriting of, or investment in, companies which have a significant impact on climate change</evidence_text>
+      <page_number>38</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5419189929962158</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>It should be noted that how climate related matters feed into the business planning process is something that continues to be developed. An example of this is our exploration of setting carbon reduction targets for Beazley's underwriting portfolio, which is discussed at the end of section 2.3 of the TCFD report.</evidence_text>
+      <page_number>39</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4092722237110138</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>For physical risk, scenario analysis completed as part of ORSA submissions, and realistic disaster scenario (RDS) monitoring completed by the PDEMG allows for regular monitoring of Beazley’s exposure to various physical climate risks.</evidence_text>
+      <page_number>41</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3705253005027771</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>Beazley's PDEMG issues monthly physical peril exposure reports to monitor our exposure to various physical climate risks.</evidence_text>
+      <page_number>41</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36138102412223816</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Beazley’s CCMG monitors the greenwashing scenario quarterly.</evidence_text>
+      <page_number>41</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3850574195384979</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Once the most material physical risks to Beazley are identified, a number of steps may be undertaken to manage and mitigate these risks. Where we undertake actions such as developing climate-change conditioned views of risk, adjusting our pricing to account for climate change impacts, and producing metrics to help inform our underwriters of their exposure to climate change, we start first by focusing on the perils identified as most material by the materiality assessment, in order to focus our efforts in the areas with the most impact to Beazley.</evidence_text>
+      <page_number>42</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4184723198413849</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>As Beazley developed its transition plan, published in Q4 2024 on our website, consideration was given to the materiality of the carbon emissions associated with our Operations in comparison to those in Underwriting and Investments.</evidence_text>
+      <page_number>42</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40799644589424133</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>As Beazley worked to develop its transition plan, we carried out an assessment measuring our Scope 1, 2 and 3 emissions volumes.</evidence_text>
+      <page_number>43</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3377980589866638</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>This resulted in the development of our first transition plan, which encapsulates reduction targets for our scope 1 and 2 emissions, as well as broader initiatives which will help us first better understand our scope 3 emissions, before then being able to develop further plans in the future.</evidence_text>
+      <page_number>43</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3379037380218506</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>Based on the 2024 physical risk materiality assessment for our underwriting, and as indicated in the figure below, the US was determined as the most material geographical location in which the Group operates and underwrites. North Atlantic hurricane was identified as our most material climate-impacted peril, followed by US Inland Flood, US Wildfire and US Severe Convective Storm. (SCS). Details of how these are managed is outlined in section 4.3.2 of the TCFD report.</evidence_text>
+      <page_number>44</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41530609130859375</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>24</evidence_index>
+      <evidence_text>Our findings revealed that the United States and the Netherlands stand out as the countries with the highest underlying levels of climate litigation risk for our underwriting, driven by an active not-for-profit litigation environment and significant numbers of relevant and material test cases and greenwashing claims in both jurisdictions.</evidence_text>
+      <page_number>44</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33426523208618164</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>Oil, Gas &amp; Consumable fuels were also identified as a high-risk sector owing to the sector’s contribution to global emissions making businesses in this sector a key target for privately funded litigation.</evidence_text>
+      <page_number>44</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4002024531364441</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>26</evidence_index>
+      <evidence_text>For material physical perils that are affected by climate change, adjustments are made to the pricing model to reflect their risk profile. These adjustments apply an uplift to pricing of these perils to account for the increases to physical risk due to climate change. ... By the end of 2023, climate adjusted pricing trends had been introduced for US Wildfire, US Inland Flood, US Hurricane, US Hail, US Tornado and US Winterstorm.</evidence_text>
+      <page_number>46</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32653388381004333</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>Align the decarbonisation of our Scope 1 and 2 emissions with a 1.5-degree pathway, with targets set out to 2034 (per our Transition plan). ... The operations element of our transition plan will focus on reducing carbon emissions from the offices we lease by working with our landlords and encouraging the use of renewable electricity.</evidence_text>
+      <page_number>47</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3063405156135559</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>Business travel is a major contributor to our Scope 3 emissions. To address this, we have implemented an internal carbon budget system, purely for business travel, similar to a financial budget.</evidence_text>
+      <page_number>47</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3090622127056122</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>Data collection – Once frameworks are in place, work with stakeholders to improve the collection and reporting of emissions data to more accurately track progress of the transition.</evidence_text>
+      <page_number>48</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31587761640548706</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>In 2022, we undertook a review on how Beazley's current and planned product suite applies to industries and sub-industries that are key to the green/clean technology element of the transition to net zero. ... This exercise clearly showed that there is a demand for products and services for renewable energies (wind, solar, hydro-electric, wave &amp; tidal, geo-thermal, and hydrogen), as well being demand for green technology (carbon capture &amp; storage, battery technology, recycling) and green services, (green consulting, technical services, green finance).</evidence_text>
+      <page_number>48</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31359052658081055</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>For US Hurricane (our most material physical peril), location-level climate risk metrics are provided to underwriters within our property pricing tool, to help identify and mitigate physical climate risks.</evidence_text>
+      <page_number>48</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31316491961479187</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>In 2024, we began development of a Climate Change Spotlight report for some Property underwriting teams, which we aim to use in 2025. The Climate Change Spotlight report will allow underwriters to share Beazley’s climate risk insights with our clients.</evidence_text>
+      <page_number>48</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3019670248031616</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>For these risks, underwriters are encouraged to liaise with clients to understand whether they are aware of the climate-related risks they are exposed to, and what protection measures and emergency responses are in place.</evidence_text>
+      <page_number>48</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34269285202026367</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>Improving the availability of carbon emission data for the clients we insure so that we can set reduction targets in the future. We plan to achieve this through client engagement, collaboration with third parties, and industry initiatives.</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30255359411239624</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>In January 2022, we adopted a policy to preclude underwriting of any new thermal coal, oil tar sands, or arctic energy exploration projects, or businesses generating more than 5% of their revenues from these areas.</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31101030111312866</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>The link between climate-related matters and biodiversity is gaining more prominence. In order to better understand this link, as well as how we can support the preservation of biodiversity, we have set an objective to increase our preparedness for a greater focus on nature related risks in 2025.</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32719144225120544</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>The parameters used to develop this model are now used to inform Beazley’s climate change-conditioned view of risk material, physical risk perils and location-level climate change metrics. These parameters are: • Future emissions follow the RCP 4.5 emissions pathway; • A very late and more aggressive policy transition. Assumes annual emissions do not decrease before 2030.</evidence_text>
+      <page_number>50</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3627825379371643</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>In 2024, we have extended this scenario analysis to include US flood, our next most material climate-impacted peril. In 2025 we plan on introducing future temperature scenario analysis for US wildfire, as we continue to extend scenario analysis to include additional perils in order of materiality to Beazley.</evidence_text>
+      <page_number>50</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35188254714012146</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>We have developed a RDS, quantifying our exposure to a hypothetical scenario in which a number of our insureds are impacted by a series of mass greenwashing claims. In 2024, following an independent review in 2023 of our Greenwashing RDS with external climate litigation specialists, our Exposure Management team implemented a series of recommendations to improve our RDS. Actions resulting from these recommendations included expanding the scope of the RDS to include analysis of additional industry sectors exposed to risk of greenwashing claims, investigation of alternative modelling approaches and enhanced documentation of RDS assumptions and methodology.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4409169554710388</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>As part of our 2024 ORSA, Beazley’s risk management team developed a multi-year, holistic climate change scenario, encompassing risks arising from climate change across physical, transition (related to our investments only) and litigation climate risks, and reflecting the materiality of this risk to Beazley and its local entities. The risk team facilitated workshops with relevant first line members to produce the following narrative to inform the following hypothetical scenario: • Physical Risk: There is a clustering of severe hurricanes. This leads to significant claims,which in turn leads to greater public awareness of increasing climate change risks. ... • Litigation Risk: The shift in public perception following the severe hurricanes leads to increased climate litigation activity and a series of greenwashing claims, impacting insured parties.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43607524037361145</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>Beazley utilises physical damage catastrophe models, such as those created by Moody's proprietary modelling system RMS, to help understand the implications of physical events. The Group has licensed, and validated, the RMS climate-adjusted model for our most material peril, US Hurricane, and has validated more climate-adjusted models during 2024 which will be adopted from 2025 onwards (i.e. US Inland Flood).</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33644944429397583</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>Beazley has a suite of RDSs, which are run on a regular basis in order to determine the impact of different risks. The suite of scenarios includes both natural catastrophe RDSs and climate litigation RDSs, as well as man-made related scenarios such as Cyber.</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3388248085975647</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>50</evidence_index>
+      <evidence_text>This includes compliance with regulatory demands and legislation. It also extends to voluntary initiatives Beazley is a member of, such as the UN Principles for Sustainable Insurance</evidence_text>
+      <page_number>52</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31476283073425293</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>51</total_evidences>
+    <evidences_with_matches>37</evidences_with_matches>
+    <total_matches_found>37</total_matches_found>
+    <coverage_rate>0.7254901960784313</coverage_rate>
+    <avg_matches_per_evidence>0.7254901960784313</avg_matches_per_evidence>
+    <processing_time>6.839951515197754</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

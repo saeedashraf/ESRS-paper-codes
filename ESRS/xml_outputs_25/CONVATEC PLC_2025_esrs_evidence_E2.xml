@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="CONVATEC PLC" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>convatec-2025-annual-results-transcript.pdf</file_name>
+  <processing_time>28.02255892753601</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>1</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>No relevant evidence found in the document for E2: Addresses air, water, and soil pollution including prevention and control measures.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>No relevant evidence found in the document for E2: Addresses air, water, and soil pollution including prevention and control measures.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.451305091381073</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>1</total_evidences>
+    <evidences_with_matches>1</evidences_with_matches>
+    <total_matches_found>1</total_matches_found>
+    <coverage_rate>1.0</coverage_rate>
+    <avg_matches_per_evidence>1.0</avg_matches_per_evidence>
+    <processing_time>0.16359686851501465</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

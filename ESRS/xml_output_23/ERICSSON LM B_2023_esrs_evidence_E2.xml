@@ -1,0 +1,810 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ERICSSON LM B" year="2023" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>ERICSSON_LM_B_sustainability_2023.pdf</file_name>
+  <processing_time>79.31340861320496</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>55</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Ericsson has identified potential material impacts related to pollution both upstream and downstream in its value chain. As regards the upstream value chain, all manufacturing of electronic equipment today requires small volumes of substances of concern and sometimes substances of very high concern. Downstream in the value chain, negative impacts can also occur if end-of-life products are not properly disposed of or recycled. Ericsson's own manufactur- ing processes primarily involve assembling products and components manufactured by other actors upstream in the value chain. Hence, no significant amounts of such substances are used in Ericsson's own operations.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Fossil fuel energy generation is a significant source of air pollution. It is an indirect environmental impact from the electricity consumption of network equipment, which is especially relevant in markets where fossil energy sources make up a significant share of the energy mix.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Increasing regulation on the use of certain substances may drive increased compliance costs as well as increased costs to research and develop alterna- tive solutions and substances, exemplified with the recent proposal on restrict- ing the use of PFAS1) in the European Union. In addition, the availability of alternatives may be limited, meaning they could come at a higher price than substances currently used.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's Code of Conduct (CoC) for Business Partners requires suppliers to identify the environmental aspects and associated impacts and minimize adverse effects on the community, environment and natural resources within their operations, while safeguarding the health and safety of the public. The CoC is based on the Responsible Business Alliance Code of Conduct but also includes Ericsson-specific requirements and is part of standard-supplier contracts. It is available in multiple languages on the Company's website.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>For suppliers of hardware components or products, construction work, supply services, field maintenance and network rollout operations, as well as those with high environmental risks where their operations significantly impact the environment, Ericsson has additional environmental requirements. Among others, these require the suppliers to comply with the requirements in the Ericsson Lists of Banned and Restricted Substances related to substances used in production processes. The requirements are applicable when designing, purchasing and manufacturing components and products, including batteries and packaging. Substitution of substances under observation is recommended as a precautionary approach.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson collects material declarations from its suppliers. Upon request, sup- pliers are expected to declare the full material content of products delivered to Ericsson. This includes substances on the REACH2) candidate list and declarations of the use of certain critical raw materials (as defined in the EU Critical Raw Materials List). In addition, there is a SCIP (Substances of Concern In articles, as such or in complex objects (Products)) reporting process in place to fulfill requirements in the EU Waste Framework Directive. All electronic products may contain small traces of declarable substances through impurities that are near impossible to eliminate, and which fall below the threshold for what needs to be declared. Ericsson continuously works to avoid inclusion of harmful substances in products and components.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>See note E4 for information about Ericsson's product take-back program, which is part of the Company's extended producer responsibility.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>While not related to any identified material impacts, risks or opportunities, Ericsson discloses emissions of air pollutants derived from its own operations, as this information is frequently asked for by external stakeholders.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>Other emissions to air1) (metric tons) NOx 2023: 38, 2022: 49, 2021: 54. SOx 2023: 62, 2022: 61, 2021: 63. Particle matters 2023: 11, 2022: 12, 2021: 13.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>Material impacts related to water have been identified upstream in the value chain, primarily linked to the manufacturing of semiconductors and extraction of natural resources such as minerals used in electronic hardware. Semiconductor manufacturing requires high quality water. Often freshwater is used, which may cause impact on the water availability in adjacent com- munities if not managed properly. Mining of minerals may impact water in several stages of the mining process, which may impact both the availability of freshwater as well as the quality of the water.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson has not identified any material water-related impacts in its own operations or downstream in the value chain. Ericsson does not use water in its assembly processes, meaning water used at facilities is primarily used for sanitary purposes and comes from municipal water supplies. Freshwater is not directly drawn from ground or surface water sources. Ericsson's products and services do not consume water in their use phase.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>As water is a key input in certain parts of Ericsson's upstream value chain, water shortages affecting these parts of the value chain could lead to supply chain disruptions. Under the Current Policies scenario considered as part of Ericsson's climate scenario analysis (see further details in note E1), several regions where Ericsson suppliers are located, including manufacturers of semiconductors in Southeast Asia, are at risk of high-water stress in the future, which could cause shortages of manufacturing inputs.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's Code of Conduct (CoC) for Business Partners requires suppliers to reduce the use of natural resources, including water. The CoC is based on the Responsible Business Alliance Code of Conduct with additional Ericsson- specific requirements and is part of standard-supplier contracts. It is available in multiple languages on the Company's website.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>For suppliers of hardware components or products, construction work, supply services, field maintenance and network rollout operations, as well as those with high environmental risks where their operations significantly impact the environment, Ericsson has additional environmental requirements. Among others, these require the supplier to measure and control emissions to water and ensure proper treatment of all effluents of wastewater. Further, suppliers shall control and measure their water usage. If water consumption is identified as a significant environmental aspect, the business partner must develop a water management plan to minimize the overall water consumption, recycle used water or by any other means reduce their impact.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson conducts audits of first-tier suppliers to verify adherence to the CoC. Currently, the focus of the CoC audits as relates to water is on assessing sup- pliers' wastewater management practices. In 2023, no major nonconformities related to water management were identified.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption 1) (m³) Own operations 2023: 906,800, 2022: 1,053,200, 2021: 1,150,000.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Water consumption intensity (m³/net sales MSEK) Own operations 2023: 3.44, 2022: 3.88, 2021: 4.95.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's Sustainability policy states that life-cycle assessment methodology shall be used to determine significant environmental aspects, and reduce the negative environmental impacts of its own operations and take a precaution- ary approach to environmental challenges. Ericsson shall also apply design to ensure continuous environmental improvements with a life-cycle perspective on the portfolio. In addition, the policy states that Ericsson shall provide product take-back services and assist customers in end-of-life management of products and solutions.</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's Code of Conduct (CoC) for Business Partners requires suppliers to identify their environmental aspects and associated impacts, and minimize adverse effects on the community, environment, and natural resources within their operations, while safeguarding the health and safety of the public. The CoC is based on the Responsible Business Alliance Code of Conduct but also includes Ericsson-specific requirements and is part of standard-supplier contracts. It is available in multiple languages on the Company's website.</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>For suppliers of hardware components or products, construction work, supply services, field maintenance and network rollout operations, as well as those with high environmental risks where their operations significantly impact the environment, Ericsson has additional environmental requirements. Among others, these require the supplier to reduce, where possible, the presence of dangerous goods, chemicals, hazardous waste and other substances or materi- als posing a hazard to humans or the environment, as well as implement a systematic approach to identify, manage, reduce and responsibly dispose of or recycle non-hazardous solid waste. The supplier is also required to conserve the use of natural resources, including water, fossil fuels, minerals and virgin forest products, by practices such as modifying production, maintenance and facility processes, materials substitution, reuse, conservation and recycling.</text>
+      <page_number>20</page_number>
+    </evidence>
+    <evidence>
+      <text>The waste generated from Ericsson's own operations is primarily office waste. Waste generated at production sites is managed according to local legislation by contracted waste management companies.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Collected EoL product volumes by disposal method (metric tons) Reuse 2023: 36, 2022: 25, 2021: 2. Recycling 2023: 3,581, 2022: 4,636, 2021: 5,211. Energy recovery (incineration) 2023: 151, 2022: 146, 2021: 164. Landfill 2023: 101, 2022: 18, 2021: 12. Total 2023: 3,869, 2022: 4,825, 2021: 5,389.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Generated waste by disposal method1) 2) (metric tons) Total weight generated (A+B) 2023: 7,182, 2022: 8,130. Waste diverted from disposal Hazardous waste 2023: 3, 2022: 3. Preparation for reuse 2023: 38, 2022: 49. Recycling 2023: 3,435, 2022: 3,831. Other recovery operations 2023: 344, 2022: 0. Non-hazardous waste Preparation for reuse 2023: 157, 2022: 332. Recycling 2023: 3,979, 2022: 4,215. Other recovery operations 2023: 3,203, 2022: 3,915. A. Total weight diverted from disposal 2023: 3,979, 2022: 4,215. Share diverted from disposal out of total weight generated (%) 2023: 55, 2022: 52. Waste directed to disposal Hazardous waste Incineration 2023: 43, 2022: 29. Landfill 2023: 19, 2022: 32. Other disposal methods 2023: 0, 2022: 0. Non-hazardous waste Incineration 2023: 1,613, 2022: 2,089. Landfill 2023: 1,528, 2022: 1,762. Other disposal methods 2023: 3, 2022: 3. B. Total weight diverted from disposal 2023: 3,203, 2022: 3,915. Share directed to disposal out of total weight generated (%) 2023: 45, 2022: 48. Weight of non-recycled waste 2023: 3,709, 2022: 4,251. Share of non-recycled waste (%) 2023: 52, 2022: 52.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's Sustainability policy is the Company's foundation for environmental management. The policy articulates, among other things, that Ericsson shall use LCA methodology to determine its significant environmental aspects and to assess the environmental impact of ICT, that it shall reduce the negative environmental impact of its own operations and take a precautionary approach to environmental challenges and apply design to ensure continuous environ- mental improvements with a life-cycle perspective regarding its portfolio.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>In adherence with the Sustainability policy, Ericsson continuously strives to minimize the negative impacts of its own operations. The Company's Environmental Management System (EMS) is certified to the ISO 14001:2015 standard, covering management, research, product management, develop- ment and supply, sales and installation, and maintenance of hardware, software, services and solutions for ICT. The EMS, as an integrated part of the Ericsson Group Management System, builds on Group-wide processes such as audits and assessments as well as management reviews.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental aspects are assessed to identify those that are significant, which forms the basis for setting targets. Environmental regulation is periodi- cally monitored and evaluated on a country level to ensure that Ericsson meets environmental compliance obligations.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition to Ericsson's Enterprise Risk Management (ERM) framework, a specific Environmental Risk Management framework, which is aligned to ERM, is in place. The Company has an incident reporting system through which employees and suppliers are encouraged to report environmental incidents. Incident reporting is part of the environmental requirements for suppliers included in the Ericsson Code of Conduct for Business Partners.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Consequently, Ericsson addresses its biodiversity-related impacts through its efforts within climate change mitigation, work to reduce pollution, and its transition to a circular economy. Biodiversity, including ecosystems, is therefore not managed or reported on as a standalone matter.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>Metrics Incidents reported (No.) Significant environmental incidents 1) 2023: 0, 2022: 0, 2021: 0. 1) A significant environmental incident is defined as an unplanned event that has resulted in, or may result in, severe long-term negative environmental impact, including impact on air, water, land, natural resources, flora and/or fauna.</text>
+      <page_number>26</page_number>
+    </evidence>
+    <evidence>
+      <text>The Audit and Compliance Committee oversees Ericsson's Ethics and Compliance program and whistleblower procedures, and reviews the Group's handling of information and cybersecurity, data privacy, and its environmental, social and governance (ESG) reporting practices.</text>
+      <page_number>39</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's Code of Conduct (CoC) for Business Partners outlines expectations on Ericsson, its suppliers and other business partners in key areas such as business ethics and anti-corruption, labor and human rights, occupational health and safety, environment and climate change. It is a binding requirement for all business partners.</text>
+      <page_number>39</page_number>
+    </evidence>
+    <evidence>
+      <text>Foundational policies and steering documents</text>
+      <page_number>39</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's operations are currently certified to ISO 9001 (Quality), ISO 14001 (Environment), ISO 45001 (Health and Safety) and ISO 27001 (Information Security).</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>There are also dedicated risk management frameworks aligned with the ERM framework that cover specific areas of risks such as anti-corruption, environment, health and safety, and information security.</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>Employees are expected to report concerns related to corruption, fraud, accounting, internal controls, human rights matters or other matters that could constitute a breach of law, or that could harm the business or reputation of Ericsson, its employees and shareholders directly to their manager, the superior of a manager or to the People or Legal and Compliance departments. In addi- tion, the Company promotes transparency through the maintenance of the Ericsson Compliance Line, a dedicated communication channel for employees and external stakeholders to report any compliance concerns either by a secure website or by phone.</text>
+      <page_number>41</page_number>
+    </evidence>
+    <evidence>
+      <text>Reported concerns by category (No.) Other4) 2023: 298, 2022: 272. 4) Includes reported concerns related to environmental sustainability, health and safety, as well as con- cerns which were assessed as not constituting compliance concerns, such as product quality issues, employees testing the Compliance Line, or comments of a general nature. When applicable, these cases were referred directly to the relevant units to address in accordance with their processes.</text>
+      <page_number>42</page_number>
+    </evidence>
+    <evidence>
+      <text>Material environmental impacts related to the upstream value chain are primarily greenhouse gas (GHG) emissions from resource extraction, manufacturing and transportation, use of natural resources and possible inclusion of banned or restricted substances in Ericsson's hardware, as well as freshwater use in primarily resource extraction activities as well as in semiconductor manufacturing. More information on these impacts is available in notes E1 to E4.</text>
+      <page_number>43</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson's Code of Conduct (CoC) for Business Partners is the foundation for the Company's work with responsible sourcing. The CoC covers four main areas: anti-corruption and business ethics, human and labor rights, safe and healthy working conditions, and environmental management.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>Alongside the CoC, specific environmental and OHS requirements on business partners and suppliers involved in certain activities with higher environmental impact or with higher risks to workers' health and safety are also part of relevant supplier contracts and can also be accessed through the Company's website.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>Within Ericsson's sourcing organization, a dedicated unit is responsible for driving sustainability-related initiatives and with a focus on supplier alignment with environmental and OHS expectations, as well as adherence to the CoC in the supply chain. The scope of the Responsible Sourcing program mirrors the topics covered in the CoC.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>Suppliers' environmental performance and audit findings closure status are monitored via supplier performance cards together with other criteria such as quality and timely deliveries.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>The overall audit criteria is adherence to the CoC, with specific criteria including, but not being limited to, employment conditions such as working hours, wages and management dialogue, OHS matters such as accident and incident prevention, chemical handling as well as communication of requirements to sub-suppliers and contractors.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-conformities are required to be addressed through time-specific correc- tive action plans. Since the CoC is part of standard supplier contracts, suppliers failing to adhere to it may have their contracts terminated.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson also conducts audits to verify compliance to contractual agree- ments between suppliers and Ericsson. These are performed by Ericsson's internal auditors and follow the principles of ISO 9011 Guidelines for Auditing Management Systems. Besides the CoC, other criteria such as trade compli- ance, business continuity management and security are in the scope of these audits.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>Training and awareness raising: Ericsson offers free training through its website to its suppliers and business partners. Besides general training on the CoC, targeted content covering anti- corruption, human rights, conflict minerals and OHS is also available via the Company's website. For suppliers in scope of the supplier engagement target, Ericsson offers training on climate change mitigation.</text>
+      <page_number>44</page_number>
+    </evidence>
+    <evidence>
+      <text>Audit findings per category (2023) (%) Environmental management 2023: 4, 2022: 3, 2021: 3.</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>Ericsson contributes to consultations and hearings on strategies and legislative proposals in the area of environment and climate. The Company's approach is to advocate clear environmental legal requirements that are effective, based on science and that promote the environmental performance of the sector.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>Main topics and concerns raised</text>
+      <page_number>48</page_number>
+    </evidence>
+    <evidence>
+      <text>Air pollution</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of concern and very high concern</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Water resources</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>Natural resources and circularity</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>The report has been subject to assurance procedures by the Company's statu- tory auditors in accordance with the assurance standard ISAE 3000. The report as a whole has been subject to limited assurance procedures. Additionally, information on GHG emissions in Scope 1, 2 and Scope 3 categories Business travel and Downstream transportation, presented in note E1, as well as infor- mation on the share of women per employee category, presented in note S1, have been subject to reasonable assurance procedures. The assurance report can be found on page 50.</text>
+      <page_number>50</page_number>
+    </evidence>
+    <evidence>
+      <text>Information in note E2 about other emissions to air has been restated for the years 2022 and 2021, as Ericsson has redefined the scope of this disclosure. The new scope is aligned to the boundaries of direct Scope 1 emissions as set forth by the GHG Protocol. Previously, the scope included indirect sources of emissions, including purchased energy at facilities, business travel, com- muting and transport. The resulting changes are presented below.</text>
+      <page_number>51</page_number>
+    </evidence>
+    <evidence>
+      <text>Other emissions to air (metric tons) After restatements 2022: NOx 49, SOx 61, Particle matters 12. 2021: NOx 54, SOx 63, Particle matters 13. Prior to restatements 2022: NOx 682, SOx 657, Particle matters 71. 2021: NOx 645, SOx 694, Particle matters 77.</text>
+      <page_number>51</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Ericsson has identified potential material impacts related to pollution both upstream and downstream in its value chain. As regards the upstream value chain, all manufacturing of electronic equipment today requires small volumes of substances of concern and sometimes substances of very high concern. Downstream in the value chain, negative impacts can also occur if end-of-life products are not properly disposed of or recycled. Ericsson's own manufactur- ing processes primarily involve assembling products and components manufactured by other actors upstream in the value chain. Hence, no significant amounts of such substances are used in Ericsson's own operations.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4517773985862732</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Fossil fuel energy generation is a significant source of air pollution. It is an indirect environmental impact from the electricity consumption of network equipment, which is especially relevant in markets where fossil energy sources make up a significant share of the energy mix.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32101696729660034</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Increasing regulation on the use of certain substances may drive increased compliance costs as well as increased costs to research and develop alterna- tive solutions and substances, exemplified with the recent proposal on restrict- ing the use of PFAS1) in the European Union. In addition, the availability of alternatives may be limited, meaning they could come at a higher price than substances currently used.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36344343423843384</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>Ericsson's Code of Conduct (CoC) for Business Partners requires suppliers to identify the environmental aspects and associated impacts and minimize adverse effects on the community, environment and natural resources within their operations, while safeguarding the health and safety of the public. The CoC is based on the Responsible Business Alliance Code of Conduct but also includes Ericsson-specific requirements and is part of standard-supplier contracts. It is available in multiple languages on the Company's website.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31681281328201294</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>For suppliers of hardware components or products, construction work, supply services, field maintenance and network rollout operations, as well as those with high environmental risks where their operations significantly impact the environment, Ericsson has additional environmental requirements. Among others, these require the suppliers to comply with the requirements in the Ericsson Lists of Banned and Restricted Substances related to substances used in production processes. The requirements are applicable when designing, purchasing and manufacturing components and products, including batteries and packaging. Substitution of substances under observation is recommended as a precautionary approach.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3642919957637787</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Ericsson collects material declarations from its suppliers. Upon request, sup- pliers are expected to declare the full material content of products delivered to Ericsson. This includes substances on the REACH2) candidate list and declarations of the use of certain critical raw materials (as defined in the EU Critical Raw Materials List). In addition, there is a SCIP (Substances of Concern In articles, as such or in complex objects (Products)) reporting process in place to fulfill requirements in the EU Waste Framework Directive. All electronic products may contain small traces of declarable substances through impurities that are near impossible to eliminate, and which fall below the threshold for what needs to be declared. Ericsson continuously works to avoid inclusion of harmful substances in products and components.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3959078788757324</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>While not related to any identified material impacts, risks or opportunities, Ericsson discloses emissions of air pollutants derived from its own operations, as this information is frequently asked for by external stakeholders.</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.444345086812973</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>Other emissions to air1) (metric tons) NOx 2023: 38, 2022: 49, 2021: 54. SOx 2023: 62, 2022: 61, 2021: 63. Particle matters 2023: 11, 2022: 12, 2021: 13.</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30340611934661865</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>Material impacts related to water have been identified upstream in the value chain, primarily linked to the manufacturing of semiconductors and extraction of natural resources such as minerals used in electronic hardware. Semiconductor manufacturing requires high quality water. Often freshwater is used, which may cause impact on the water availability in adjacent com- munities if not managed properly. Mining of minerals may impact water in several stages of the mining process, which may impact both the availability of freshwater as well as the quality of the water.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40302613377571106</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>As water is a key input in certain parts of Ericsson's upstream value chain, water shortages affecting these parts of the value chain could lead to supply chain disruptions. Under the Current Policies scenario considered as part of Ericsson's climate scenario analysis (see further details in note E1), several regions where Ericsson suppliers are located, including manufacturers of semiconductors in Southeast Asia, are at risk of high-water stress in the future, which could cause shortages of manufacturing inputs.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3441207706928253</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>For suppliers of hardware components or products, construction work, supply services, field maintenance and network rollout operations, as well as those with high environmental risks where their operations significantly impact the environment, Ericsson has additional environmental requirements. Among others, these require the supplier to measure and control emissions to water and ensure proper treatment of all effluents of wastewater. Further, suppliers shall control and measure their water usage. If water consumption is identified as a significant environmental aspect, the business partner must develop a water management plan to minimize the overall water consumption, recycle used water or by any other means reduce their impact.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38149747252464294</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>Ericsson's Sustainability policy states that life-cycle assessment methodology shall be used to determine significant environmental aspects, and reduce the negative environmental impacts of its own operations and take a precaution- ary approach to environmental challenges. Ericsson shall also apply design to ensure continuous environmental improvements with a life-cycle perspective on the portfolio. In addition, the policy states that Ericsson shall provide product take-back services and assist customers in end-of-life management of products and solutions.</evidence_text>
+      <page_number>20</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36381497979164124</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Ericsson's Code of Conduct (CoC) for Business Partners requires suppliers to identify their environmental aspects and associated impacts, and minimize adverse effects on the community, environment, and natural resources within their operations, while safeguarding the health and safety of the public. The CoC is based on the Responsible Business Alliance Code of Conduct but also includes Ericsson-specific requirements and is part of standard-supplier contracts. It is available in multiple languages on the Company's website.</evidence_text>
+      <page_number>20</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3151244521141052</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>For suppliers of hardware components or products, construction work, supply services, field maintenance and network rollout operations, as well as those with high environmental risks where their operations significantly impact the environment, Ericsson has additional environmental requirements. Among others, these require the supplier to reduce, where possible, the presence of dangerous goods, chemicals, hazardous waste and other substances or materi- als posing a hazard to humans or the environment, as well as implement a systematic approach to identify, manage, reduce and responsibly dispose of or recycle non-hazardous solid waste. The supplier is also required to conserve the use of natural resources, including water, fossil fuels, minerals and virgin forest products, by practices such as modifying production, maintenance and facility processes, materials substitution, reuse, conservation and recycling.</evidence_text>
+      <page_number>20</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3975744843482971</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>Collected EoL product volumes by disposal method (metric tons) Reuse 2023: 36, 2022: 25, 2021: 2. Recycling 2023: 3,581, 2022: 4,636, 2021: 5,211. Energy recovery (incineration) 2023: 151, 2022: 146, 2021: 164. Landfill 2023: 101, 2022: 18, 2021: 12. Total 2023: 3,869, 2022: 4,825, 2021: 5,389.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31034812331199646</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>Generated waste by disposal method1) 2) (metric tons) Total weight generated (A+B) 2023: 7,182, 2022: 8,130. Waste diverted from disposal Hazardous waste 2023: 3, 2022: 3. Preparation for reuse 2023: 38, 2022: 49. Recycling 2023: 3,435, 2022: 3,831. Other recovery operations 2023: 344, 2022: 0. Non-hazardous waste Preparation for reuse 2023: 157, 2022: 332. Recycling 2023: 3,979, 2022: 4,215. Other recovery operations 2023: 3,203, 2022: 3,915. A. Total weight diverted from disposal 2023: 3,979, 2022: 4,215. Share diverted from disposal out of total weight generated (%) 2023: 55, 2022: 52. Waste directed to disposal Hazardous waste Incineration 2023: 43, 2022: 29. Landfill 2023: 19, 2022: 32. Other disposal methods 2023: 0, 2022: 0. Non-hazardous waste Incineration 2023: 1,613, 2022: 2,089. Landfill 2023: 1,528, 2022: 1,762. Other disposal methods 2023: 3, 2022: 3. B. Total weight diverted from disposal 2023: 3,203, 2022: 3,915. Share directed to disposal out of total weight generated (%) 2023: 45, 2022: 48. Weight of non-recycled waste 2023: 3,709, 2022: 4,251. Share of non-recycled waste (%) 2023: 52, 2022: 52.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3338865339756012</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>Ericsson's Sustainability policy is the Company's foundation for environmental management. The policy articulates, among other things, that Ericsson shall use LCA methodology to determine its significant environmental aspects and to assess the environmental impact of ICT, that it shall reduce the negative environmental impact of its own operations and take a precautionary approach to environmental challenges and apply design to ensure continuous environ- mental improvements with a life-cycle perspective regarding its portfolio.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33214718103408813</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>24</evidence_index>
+      <evidence_text>In adherence with the Sustainability policy, Ericsson continuously strives to minimize the negative impacts of its own operations. The Company's Environmental Management System (EMS) is certified to the ISO 14001:2015 standard, covering management, research, product management, develop- ment and supply, sales and installation, and maintenance of hardware, software, services and solutions for ICT. The EMS, as an integrated part of the Ericsson Group Management System, builds on Group-wide processes such as audits and assessments as well as management reviews.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32796093821525574</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>Environmental aspects are assessed to identify those that are significant, which forms the basis for setting targets. Environmental regulation is periodi- cally monitored and evaluated on a country level to ensure that Ericsson meets environmental compliance obligations.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3999890685081482</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>26</evidence_index>
+      <evidence_text>In addition to Ericsson's Enterprise Risk Management (ERM) framework, a specific Environmental Risk Management framework, which is aligned to ERM, is in place. The Company has an incident reporting system through which employees and suppliers are encouraged to report environmental incidents. Incident reporting is part of the environmental requirements for suppliers included in the Ericsson Code of Conduct for Business Partners.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35447990894317627</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>Consequently, Ericsson addresses its biodiversity-related impacts through its efforts within climate change mitigation, work to reduce pollution, and its transition to a circular economy. Biodiversity, including ecosystems, is therefore not managed or reported on as a standalone matter.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3517335057258606</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>Metrics Incidents reported (No.) Significant environmental incidents 1) 2023: 0, 2022: 0, 2021: 0. 1) A significant environmental incident is defined as an unplanned event that has resulted in, or may result in, severe long-term negative environmental impact, including impact on air, water, land, natural resources, flora and/or fauna.</evidence_text>
+      <page_number>26</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5207455158233643</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>There are also dedicated risk management frameworks aligned with the ERM framework that cover specific areas of risks such as anti-corruption, environment, health and safety, and information security.</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35236284136772156</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>Employees are expected to report concerns related to corruption, fraud, accounting, internal controls, human rights matters or other matters that could constitute a breach of law, or that could harm the business or reputation of Ericsson, its employees and shareholders directly to their manager, the superior of a manager or to the People or Legal and Compliance departments. In addi- tion, the Company promotes transparency through the maintenance of the Ericsson Compliance Line, a dedicated communication channel for employees and external stakeholders to report any compliance concerns either by a secure website or by phone.</evidence_text>
+      <page_number>41</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3072579801082611</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>Reported concerns by category (No.) Other4) 2023: 298, 2022: 272. 4) Includes reported concerns related to environmental sustainability, health and safety, as well as con- cerns which were assessed as not constituting compliance concerns, such as product quality issues, employees testing the Compliance Line, or comments of a general nature. When applicable, these cases were referred directly to the relevant units to address in accordance with their processes.</evidence_text>
+      <page_number>42</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37468957901000977</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>Material environmental impacts related to the upstream value chain are primarily greenhouse gas (GHG) emissions from resource extraction, manufacturing and transportation, use of natural resources and possible inclusion of banned or restricted substances in Ericsson's hardware, as well as freshwater use in primarily resource extraction activities as well as in semiconductor manufacturing. More information on these impacts is available in notes E1 to E4.</evidence_text>
+      <page_number>43</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44842529296875</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Alongside the CoC, specific environmental and OHS requirements on business partners and suppliers involved in certain activities with higher environmental impact or with higher risks to workers' health and safety are also part of relevant supplier contracts and can also be accessed through the Company's website.</evidence_text>
+      <page_number>44</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4117808938026428</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>Suppliers' environmental performance and audit findings closure status are monitored via supplier performance cards together with other criteria such as quality and timely deliveries.</evidence_text>
+      <page_number>44</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36076682806015015</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>The overall audit criteria is adherence to the CoC, with specific criteria including, but not being limited to, employment conditions such as working hours, wages and management dialogue, OHS matters such as accident and incident prevention, chemical handling as well as communication of requirements to sub-suppliers and contractors.</evidence_text>
+      <page_number>44</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3059563636779785</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>Non-conformities are required to be addressed through time-specific correc- tive action plans. Since the CoC is part of standard supplier contracts, suppliers failing to adhere to it may have their contracts terminated.</evidence_text>
+      <page_number>44</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3095700144767761</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>Audit findings per category (2023) (%) Environmental management 2023: 4, 2022: 3, 2021: 3.</evidence_text>
+      <page_number>45</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3856199383735657</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>Main topics and concerns raised</evidence_text>
+      <page_number>48</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3217540979385376</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>Air pollution</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36501169204711914</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>Substances of concern and very high concern</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4217833876609802</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>Natural resources and circularity</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30944058299064636</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>The report has been subject to assurance procedures by the Company's statu- tory auditors in accordance with the assurance standard ISAE 3000. The report as a whole has been subject to limited assurance procedures. Additionally, information on GHG emissions in Scope 1, 2 and Scope 3 categories Business travel and Downstream transportation, presented in note E1, as well as infor- mation on the share of women per employee category, presented in note S1, have been subject to reasonable assurance procedures. The assurance report can be found on page 50.</evidence_text>
+      <page_number>50</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3655315339565277</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>Information in note E2 about other emissions to air has been restated for the years 2022 and 2021, as Ericsson has redefined the scope of this disclosure. The new scope is aligned to the boundaries of direct Scope 1 emissions as set forth by the GHG Protocol. Previously, the scope included indirect sources of emissions, including purchased energy at facilities, business travel, com- muting and transport. The resulting changes are presented below.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3601740598678589</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>Other emissions to air (metric tons) After restatements 2022: NOx 49, SOx 61, Particle matters 12. 2021: NOx 54, SOx 63, Particle matters 13. Prior to restatements 2022: NOx 682, SOx 657, Particle matters 71. 2021: NOx 645, SOx 694, Particle matters 77.</evidence_text>
+      <page_number>51</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3598935902118683</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>55</total_evidences>
+    <evidences_with_matches>38</evidences_with_matches>
+    <total_matches_found>38</total_matches_found>
+    <coverage_rate>0.6909090909090909</coverage_rate>
+    <avg_matches_per_evidence>0.6909090909090909</avg_matches_per_evidence>
+    <processing_time>9.968110799789429</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

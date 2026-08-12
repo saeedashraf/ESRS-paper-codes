@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="MONCLER" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>moncler-group-consolidated-sustainability-statement-2024-highlights.pdf</file_name>
+  <processing_time>6.0881288051605225</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>0.7548155784606934</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>0.7520656585693359</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

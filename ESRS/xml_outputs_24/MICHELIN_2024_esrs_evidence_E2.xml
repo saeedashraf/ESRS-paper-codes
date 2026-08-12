@@ -1,0 +1,96 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="MICHELIN" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>xgawzwww0yl4un8ef9s2vaxu-2024-sustainability-statement.pdf</file_name>
+  <processing_time>243.7263309955597</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>4</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>With regard to the E2.4, 28(b) metric (microplastics generated or used), it has not been disclosed because the Group does not consider tire and road wear particles to be microplastics. Information on tire and road wear particles may be found in section 4.3.3 of this document.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>E2 Air and water pollution</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>E2 Air, water and soil pollution in the value chain</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>More stringent pollution regulatory standards could lead to lower maximum tire abrasion limits and pollutant loadings (TRWP) and substances (GPPD) and other substances, as well as to impacts on Michelin services.</text>
+      <page_number>19</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>With regard to the E2.4, 28(b) metric (microplastics generated or used), it has not been disclosed because the Group does not consider tire and road wear particles to be microplastics. Information on tire and road wear particles may be found in section 4.3.3 of this document.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35451632738113403</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>E2 Air and water pollution</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.376583456993103</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>E2 Air, water and soil pollution in the value chain</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4447310268878937</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>More stringent pollution regulatory standards could lead to lower maximum tire abrasion limits and pollutant loadings (TRWP) and substances (GPPD) and other substances, as well as to impacts on Michelin services.</evidence_text>
+      <page_number>19</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3687089681625366</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>4</total_evidences>
+    <evidences_with_matches>4</evidences_with_matches>
+    <total_matches_found>4</total_matches_found>
+    <coverage_rate>1.0</coverage_rate>
+    <avg_matches_per_evidence>1.0</avg_matches_per_evidence>
+    <processing_time>0.605222225189209</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

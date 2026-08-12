@@ -1,0 +1,66 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="A2A" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>a2a-2024.pdf</file_name>
+  <processing_time>24.7936532497406</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>4</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>The Group's commitment in Circular economy is completed by 0.5 billion euros investments aimed to reduce network leakages and develop new wastewater treatment plants.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>A2A aims to maintain leadership in the waste sector by treating over 7 million tons of waste in 2035 in over 70 plants, 11 of which are under construction. Investments in waste treatment aim to bridge the national infrastructure gap and promote waste enhancement through energy and material recovery.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>The targets for reducing direct emissions are confirmed aiming for a 65% decrease by 2035 compared to 2017 (Scope 1 and 2 at 226 gCO2/kWh by 2030), along with goals for lowering Scope 3 emissions related to the supply chain (-30% supply chain emissions in 2035 compared to 2023).</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>The Group's commitment in Circular economy is completed by 0.5 billion euros investments aimed to reduce network leakages and develop new wastewater treatment plants.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31550419330596924</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>A2A aims to maintain leadership in the waste sector by treating over 7 million tons of waste in 2035 in over 70 plants, 11 of which are under construction. Investments in waste treatment aim to bridge the national infrastructure gap and promote waste enhancement through energy and material recovery.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3300230801105499</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>4</total_evidences>
+    <evidences_with_matches>2</evidences_with_matches>
+    <total_matches_found>2</total_matches_found>
+    <coverage_rate>0.5</coverage_rate>
+    <avg_matches_per_evidence>0.5</avg_matches_per_evidence>
+    <processing_time>0.5136492252349854</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

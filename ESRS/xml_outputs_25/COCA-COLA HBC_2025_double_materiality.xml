@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="COCA-COLA HBC" year="2025" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>CCHBC-Integrated-Annual-Report-2025-Sustainability-Statement.pdf.downloadasset.pdf</file_name>
+  <processing_time>231.8878891468048</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>194.91149187088013</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>229.76209211349487</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

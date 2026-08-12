@@ -1,0 +1,109 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="BANK OF IRELAND" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>6159807-Sustainability-in-action-pdf-Aug-2025-update-FA_7654569.pdf</file_name>
+  <processing_time>28.612115621566772</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>11</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Monitor and reduce water and energy usage as well as waste generation. Management aims to make the following reductions in 2025: Electricity &amp; LPG by 5%; Water by 10%; General waste by 20%; Food waste by 5%.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Reuse or recycle 70% of greywater (for irrigation or flushing toilets) by end of 2025.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Partner with local organisations to donate 100% of safe, surplus food.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>3. Education &amp; Management - committed to implementing practices to protect our environment and are continuously working on the '50 Shades Greener Programme'.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Staff training on waste separation (reducing general waste). All food waste is converted to compost within 40 days. Carboard bailed and recycled.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Robot mowers save on fuel and manpower but also, because of the way they operate, have also reduced the use of fertilisers.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste management program requires constant work.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Water usage reduction across all departments.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>At Clíste Hospitality, Environmental, Social, and Governance (ESG) principles are embedded in the business strategy. Clíste is committed to building a sustainable and inclusive future by reducing environmental impact, enriching communities, and upholding the highest standards of governance.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Properties in the group are equipped with advanced energy, waste, and water metering systems, providing management real-time insights it needs to make smart, sustainable decisions.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Monitor and reduce water and energy usage as well as waste generation. Management aims to make the following reductions in 2025: Electricity &amp; LPG by 5%; Water by 10%; General waste by 20%; Food waste by 5%.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3042348027229309</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>3. Education &amp; Management - committed to implementing practices to protect our environment and are continuously working on the '50 Shades Greener Programme'.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3454974591732025</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>At Clíste Hospitality, Environmental, Social, and Governance (ESG) principles are embedded in the business strategy. Clíste is committed to building a sustainable and inclusive future by reducing environmental impact, enriching communities, and upholding the highest standards of governance.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3096623420715332</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>11</total_evidences>
+    <evidences_with_matches>3</evidences_with_matches>
+    <total_matches_found>3</total_matches_found>
+    <coverage_rate>0.2727272727272727</coverage_rate>
+    <avg_matches_per_evidence>0.2727272727272727</avg_matches_per_evidence>
+    <processing_time>1.4416625499725342</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

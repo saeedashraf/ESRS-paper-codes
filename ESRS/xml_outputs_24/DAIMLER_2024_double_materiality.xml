@@ -1,0 +1,2535 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="DAIMLER" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>daimler-truck-ir-annual-report-2024-incl-combined-management-report-dth-ag.pdf</file_name>
+  <processing_time>251.10955166816711</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>228.24530220031738</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>148</total>
+      <processing_time>149.5849859714508</processing_time>
+      <evidence>
+        <text>Our value chain includes all processes from raw material extraction to the end consumer. The procurement of raw materials and components from our global supplier network as well as their transport and logistics represent our upstream value chain. The main materials that we use to produce truck and buses include iron, steel and aluminum.</text>
+        <page_number>67</page_number>
+      </evidence>
+      <evidence>
+        <text>Activities in the downstream value chain include sales, the use of our products by end customers and recycling at the end of the vehicles' life cycle.</text>
+        <page_number>67</page_number>
+      </evidence>
+      <evidence>
+        <text>The Board of Management dealt with the material impacts, risks and opportunities identified in the double materiality analysis.</text>
+        <page_number>71</page_number>
+      </evidence>
+      <evidence>
+        <text>We use various future scenarios to analyze potential climate-related risks and opportunities. As part of a climate-related scenario analysis, we examined what consequences climate change could have on key locations of our Company (physical risks). The focus was on our upstream value chain and our own activities. As part of the double materiality analysis, the influences of climate policy and technology on our Company (transition risks) were also identified.</text>
+        <page_number>77</page_number>
+      </evidence>
+      <evidence>
+        <text>The significant climate-related hazards that cause physical risks are recorded both by region and by location type. These include offices and production facilities as well as Daimler Truck locations and those of our suppliers.</text>
+        <page_number>77</page_number>
+      </evidence>
+      <evidence>
+        <text>Around a fifth of greenhouse gas emissions in Europe are caused by road transport - the transport of goods and people. That is why, as part of our climate protection strategy and climate change adaptation, we regularly analyze material impacts, risks, and opportunities along the entire value chain.</text>
+        <page_number>80</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3 emissions take into account the emissions of other actors in the upstream and downstream value chain.</text>
+        <page_number>92</page_number>
+      </evidence>
+      <evidence>
+        <text>We focus on Scope 3 emission categories that have been identified as material based on their share of total Scope 3 emissions and our Company's impact on emissions reduction. The Scope 3 categories we have identified as material each represent equal to or more than 5% of total Scope 3 emissions. Therefore, we focus on two Scope 3 emission categories out of the total 15 emission categories. These are category 3.1 (purchased goods and services) and 3.11 (use of products sold). The scope of category 3.11 also includes emissions from vehicles on operating leases to our customers. Together combined these two accounts for more than 95% of our total Scope 3 emission inventory.</text>
+        <page_number>94</page_number>
+      </evidence>
+      <evidence>
+        <text>Our supply chain actions relate to our supplier business partners, to purchased parts and materials, and to transport routes to our production facilities.</text>
+        <page_number>99</page_number>
+      </evidence>
+      <evidence>
+        <text>By incorporating sustainability clauses into contractual terms with our suppliers, we can demand binding environmental standards, such as environmentally friendly production, reduction of energy, water consumption and waste, and chemical and hazardous substance management. We require suppliers who supply us with production material to have a certified environmental management system in accordance with ISO 14001, EMAS or comparable standards.</text>
+        <page_number>99</page_number>
+      </evidence>
+      <evidence>
+        <text>Our ambition is to be strongly committed to respect and support human rights, and we expect the same from our business partners. Material impacts, risks and opportunities related to human rights in the upstream value chain.</text>
+        <page_number>132</page_number>
+      </evidence>
+      <evidence>
+        <text>As part of the supplier compliance due diligence, in accordance with the German LkSG, direct suppliers of production materials and non production materials are regularly assessed for negative human rights impacts within the framework of the Human Rights CMS. This process aims to identify such impacts and, where necessary, effectively address them through measures.</text>
+        <page_number>135</page_number>
+      </evidence>
+      <evidence>
+        <text>With regard to dealing with potential negative impacts on human rights along the upstream value chain of production material, we place a particular focus on raw materials that are potentially mined or processed under conditions that are critical in terms of human rights. We conduct supply chain assessments with suppliers whose parts or components contain significant amounts of these raw materials to create transparency about upstream steps of the value chain.</text>
+        <page_number>135</page_number>
+      </evidence>
+      <evidence>
+        <text>Currently, a particular focus is on suppliers who supply us with batteries for our battery-powered vehicles, which also contain critical raw materials. The raw materials in focus include, in particular, lithium, cobalt, nickel, and graphite. Our supply chain assessments consist of three steps: 1. We create transparency along the respective raw material supply chains 2. We identify risk hotspots in these supply chains 3. If necessary, we define appropriate actions to mitigate negative impacts</text>
+        <page_number>136</page_number>
+      </evidence>
+      <evidence>
+        <text>Given the multiple interrelationships of - often complex and multi layered - supply and value chains, we consider joining forces with other companies in industry-specific or cross-sector initiatives to be particularly relevant in order to achieve effective impact, especially with regard to dealing with negative impacts on workers in the deeper upstream value chain.</text>
+        <page_number>136</page_number>
+      </evidence>
+      <evidence>
+        <text>Physical risks include dangers from extreme weather events and changes in climate patterns. For us, these risks are primarily relevant in the long-term. At the same time, acute effects from changing weather conditions are already becoming apparent today.</text>
+        <page_number>77</page_number>
+      </evidence>
+      <evidence>
+        <text>Daimler Truck has operating sites and suppliers worldwide and is therefore confronted with physical risks from acute and chronic weather changes across the Group. This particularly applies to heat waves, changing temperatures, drought, heavy rain and flooding, changing wind conditions, storms and other natural hazards.</text>
+        <page_number>77</page_number>
+      </evidence>
+      <evidence>
+        <text>Transition risks arise from adapting to climate-related changes, developments and uncertainties. Regulatory and market changes as well as technological developments and reputational risks have a strong impact on our Company, particularly during the product usage phase.</text>
+        <page_number>77</page_number>
+      </evidence>
+      <evidence>
+        <text>CO₂e emissions (Scope 1, 2, and 3) contribute to global warming (PHY) (L) - Our direct and indirect greenhouse gas emissions contribute to the increase in greenhouse gas concentrations in the atmosphere. This leads to acute and chronic changes in climate patterns, such as heatwaves, changing temperatures, droughts, heavy rainfall, floods and rising average temperatures.</text>
+        <page_number>80</page_number>
+      </evidence>
+      <evidence>
+        <text>Physical risks can cause production downtime and supply chain disruptions (PHY) - Acute climate risks such as extreme rainfall, heat waves, droughts, storms, and forest fires, as well as chronic risks due to changes in precipitation, can lead to disruptions in the value chain, energy supply, price fluctuations, and resource scarcity, which can ultimately lead to production losses.</text>
+        <page_number>80</page_number>
+      </evidence>
+      <evidence>
+        <text>Current and new regulations can lead to higher operating costs and liability problems (TRA) - Regulatory measures can lead to significant transitory risks. Current and new regulations to reduce fleet consumption and CO2e emissions from new vehicles can lead to higher operating costs and liability issues. The technological challenges in developing our vehicles to meet new regulations may also result in increased operating costs. Non-compliance with the regulations can lead to financial sanctions, reputational damage, recall and remediation costs, which can have a negative impact on operating results as well as liquidity and capital resources.</text>
+        <page_number>80</page_number>
+      </evidence>
+      <evidence>
+        <text>Disruptive technologies can cause risks in product development and increase research and development (R&amp;D) costs (TRA) - The development of battery-electric and hydrogen-based vehicles increases the complexity of our product portfolio and pricing and may impact customer demand and the expectations of our stakeholders. As a result, this may lead to longer development times and higher R&amp;D costs.</text>
+        <page_number>80</page_number>
+      </evidence>
+      <evidence>
+        <text>The slow development of the infrastructure for alternative drive technologies may limit the unit sales of these vehicles (TRA) - The infrastructure required for battery-electric and hydrogen-based vehicles (charging infrastructure, refueling station network for alternative liquid fuels such as hydrogen) is developing slowly and depends on political decisions. This can limit and delay the introduction of and market demand for vehicles with alternative drive technologies.</text>
+        <page_number>80</page_number>
+      </evidence>
+      <evidence>
+        <text>Global economic growth is expected to develop similarly in 2025 to that in the reporting year. However, geopolitical risks and increasing trade conflicts could have a negative impact on real economic development.</text>
+        <page_number>188</page_number>
+      </evidence>
+      <evidence>
+        <text>The further development and potential further escalation of the Russia-Ukraine war or, in the worst case, its expansion to other countries, continues to pose a major risk.</text>
+        <page_number>188</page_number>
+      </evidence>
+      <evidence>
+        <text>The unresolved trade conflict between the USA and China, which has been going on for several years now, continues to pose a significant risk to the further development of global trade. More and more areas are now affected by the conflict, and there is a threat of increasing technological and economic decoupling of the two countries.</text>
+        <page_number>188</page_number>
+      </evidence>
+      <evidence>
+        <text>Many countries and regions have already implemented stricter regulations to reduce the emissions and fuel consumption of vehicles or are currently in the process of introducing such legal requirements. They address, for instance, the environmental compatibility of vehicles, including limits on noise emissions, as well as pollutants from the emissions caused by production facilities. Failure to comply with the relevant regulations in the individual regions may result in considerable penalties and reputational risks and can even lead to vehicles no longer being registered in the affected markets.</text>
+        <page_number>190</page_number>
+      </evidence>
+      <evidence>
+        <text>The regulations for reducing vehicle emissions and fuel consumption also pose risks for Daimler Truck, as the strict legal requirements will be difficult to meet in some countries. This primarily affects the markets of the USA, Europe, Japan and, increasingly in the future, China. The ambitious targets, especially in Europe, cannot be achieved with conventional technology alone. The Daimler Truck Group must therefore use the latest technology in order to meet these requirements. The EU fleet targets for 2025 and 2030 already require significant reductions in CO₂-emissions that can only be achieved using battery-electric or hydrogen-based drive systems and with higher costs.</text>
+        <page_number>190</page_number>
+      </evidence>
+      <evidence>
+        <text>Daimler Truck has also been and may be subject of governmental inquiries or investigations regarding its or its joint ventures’ compliance or the compliance of its or its joint ventures’ employees, consultants, agents or partners, including joint venture partners, with matters such as export controls, sanctions or other governmental policies.</text>
+        <page_number>190</page_number>
+      </evidence>
+      <evidence>
+        <text>There is a risk that individual countries will increasingly resort to interventionist and protectionist measures in an attempt to protect or improve their competitiveness on the world market. The vehicle industry, including the commercial vehicle industry, is often seen as a key sector for generating domestic investments and increasing local value added along the entire value chain. This can lead to increased costs if production facilities have to be set up or expanded or local purchasing has to be increased. Cutting technological and economic links between major markets can also have an impact on earnings if research and development have to be conducted locally or value chains have to be adjusted because certain technologies cannot legally be used in the end products. Furthermore, attempts are being made to limit imports through market access barriers such as by making certification processes more difficult, delaying certifications, and imposing complex customs procedures as well as tariffs, as seen in the case of the USA import tariffs.</text>
+        <page_number>190</page_number>
+      </evidence>
+      <evidence>
+        <text>For the Industrial Business, risks and opportunities on the procurement side are mainly due to fluctuations in raw material and energy prices. Financial bottlenecks at suppliers, capacity restrictions due to supplier failure or exits, limited scope for negotiating prices of supplied parts, and the over- or underutilization of production capacities at suppliers can also lead to reduced earnings.</text>
+        <page_number>191</page_number>
+      </evidence>
+      <evidence>
+        <text>Finally, rapidly rising demand for certain new technologies, such as electrified powertrains, could require significant changes to the Daimler Truck Group’s supply chain and result in higher product costs and supply bottlenecks. An increasing shift to e-mobility and digitalization throughout the industry has resulted and is expected to continue to result in long-term increases in demand for battery cells, semiconductors and certain critical materials, such as lithium, necessary to manufacture them. Due to the limited pool of suppliers, price increases and constraints in the supply of these materials have occurred and may continue to occur.</text>
+        <page_number>191</page_number>
+      </evidence>
+      <evidence>
+        <text>Production and technology risks and opportunities: Technical developments and innovations are of key importance for the safe and sustainable mobility of the future. Through the design of the product range, technical innovations are integrated into the strategic product planning of the vehicle segments. Technology risks can arise especially as a result of increasing technical complexity, the continually growing range of requirements that need to be met regarding emissions, fuel consumption, and safety, as well as the need to meet and constantly raise the quality standards of the Daimler Truck Group.</text>
+        <page_number>192</page_number>
+      </evidence>
+      <evidence>
+        <text>In principle, there is a risk of internal bottlenecks due to low equipment availability or failures of production plants or factories, which would result in costs being incurred. A prolonged disruption at a manufacturing facility could result in production downtimes or temporary operation at reduced capacity preventing the Daimler Truck Group from completing production orders in a timely manner.</text>
+        <page_number>192</page_number>
+      </evidence>
+      <evidence>
+        <text>The ever-growing threat posed by cybercrime and the spread of aggressive malicious code give rise to risks that can affect the availability, integrity and confidentiality of information and IT supported operating resources. Despite extensive precautions, in the worst-case scenario, this can lead to a temporary interruption of IT supported business processes with severe negative effects on the Group’s earnings. In addition, the loss or misuse of sensitive data may under certain circumstances lead to a loss of reputation.</text>
+        <page_number>193</page_number>
+      </evidence>
+      <evidence>
+        <text>Personnel risks and opportunities: The Daimler Truck Group strives for good relationships with its employees, their trade unions as well as employee representative bodies and stakeholders. A number of collective agreements apply, some of which impose obligations and restrictions on the Daimler Truck Group in connection with reorganizations, restructurings or similar corporate actions and which it may not be able to extend, renew or replace in a favorable or timely manner or at all. Any deterioration of the relationships with trade unions, works councils and other employee representative bodies could adversely impact the Daimler Truck Group’s business operations. The Group could face strikes or other types of conflicts with trade unions, works councils or its employees in the future. Any such strikes, conflicts, work stoppages or other industrial actions may disrupt the Group’s production and sales activities, damage its reputation and adversely affect its customer relations.</text>
+        <page_number>193</page_number>
+      </evidence>
+      <evidence>
+        <text>Risks and opportunities can have a negative or positive effect on the Group’s profitability, liquidity and capital resources, and financial position. The probability of occurrence and impact of these risks and opportunities are listed in table ä B.95.</text>
+        <page_number>194</page_number>
+      </evidence>
+      <evidence>
+        <text>Daimler Truck is fundamentally exposed to risks and opportunities arising from changes in market prices such as exchange rates, interest rates and commodity prices. Changes in market prices can have a negative or positive effect on the Group’s profitability, financial and asset position.</text>
+        <page_number>194</page_number>
+      </evidence>
+      <evidence>
+        <text>Country risk describes the risk of a financial loss resulting from changes in political, economic, legal or social conditions in the respective country, for example due to sovereign measures such as expropriation or a ban on currency transfers.</text>
+        <page_number>195</page_number>
+      </evidence>
+      <evidence>
+        <text>Risks and opportunities from changes to credit ratings: Risks and opportunities exist in possible downgrades or upgrades to credit ratings assigned by the rating agencies to Daimler Truck Holding AG (and thus to the Group’s creditworthiness) or to bonds issued or guaranteed by members of the Daimler Truck Group. Downgrades may adversely affect the Group’s financing if they increase the cost of borrowing or limit the Group’s financing options. In addition, downgrades may discourage investors from investing in Daimler Truck Holding AG.</text>
+        <page_number>195</page_number>
+      </evidence>
+      <evidence>
+        <text>We announced that we intend to reduce our annual recurring costs in Europe by more than one billion euros. This will be an important step towards a lean and effective operating model. It will increase our competitiveness and – in view of the historic transformation of our industry to sustainable transportation – will give us more financial leeway to invest in new technologies, products and services.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>The transformation to locally zero-emission vehicles enables additional growth and business potential.</text>
+        <page_number>28</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial Services makes a significant contribution to Daimler Truck's service growth. The segment plans to increase its share of the core business of leasing and financing to around 30% of all trucks and buses sold by Daimler Truck in the medium term. Financial Services has also started a project to open up new markets in Eastern Europe. Financial Services also supports customers on their way to sustainable transport solutions with new products and services. For example, with Charging or FUSO Green Lease we are offering an eMobility ecosystem to our eCanter customers in Japan including leasing and maintenance contracts, solutions for charging infrastructure including charging management systems, battery guarantee options, connectivity offers as well as many other services.</text>
+        <page_number>29</page_number>
+      </evidence>
+      <evidence>
+        <text>Daimler Truck Financial Services on its way to becoming an integrated service provider for electromobility: The segment is building up new services that support the introduction of zero-emission vehicles. Daimler Truck Financial Services not only provides the financing for trucks and buses, but also offers customers a holistic ecosystem for vehicles and charging infrastructure from a single source together with Daimler Truck. The transformation into a full-service provider means additional growth opportunities with new products and business models that go beyond classic leasing and financing for trucks and buses.</text>
+        <page_number>38</page_number>
+      </evidence>
+      <evidence>
+        <text>Opportunity (OO) Energy-efficient practices and own generation of renewable energy can lead to cost reductions (TRA) - Implementing energy-efficient measures can reduce costs in the short term. In addition, procuring renewable energy and managing resources sustainably can lead to long-term cost savings and increase resilience to energy price fluctuations.</text>
+        <page_number>80</page_number>
+      </evidence>
+      <evidence>
+        <text>Positive impact (VC) We offer innovative products and services that reduce environmental impact (TRA) (L) - Our innovative products, such as battery-electric and hydrogen-based vehicles, reduce environmental impact. This is achieved, for example, through lower greenhouse gas emissions during production and utilisation as well as through the use of alternative materials.</text>
+        <page_number>80</page_number>
+      </evidence>
+      <evidence>
+        <text>In return, unforeseen trade easing could generate positive impulses and lead to more trade and higher growth. In this case, the Daimler Truck Group can also benefit.</text>
+        <page_number>188</page_number>
+      </evidence>
+      <evidence>
+        <text>Volatilities with regard to market developments can also lead to the overall market or regional framework conditions for the commercial vehicle industry developing better than assumed in the internal forecasts and premises, resulting in business opportunities in the market. Opportunities may also arise from an improvement in the competitive situation or a positive development of demand. Realization of the opportunities is supported by sales and marketing campaigns.</text>
+        <page_number>189</page_number>
+      </evidence>
+      <evidence>
+        <text>When purchasing vehicles from the Daimler Truck Group, customers are offered a wide range of financing and leasing options.</text>
+        <page_number>189</page_number>
+      </evidence>
+      <evidence>
+        <text>Efficiency improvements and cost savings are crucial for the Group to maintain its competitiveness and improve its profitability. Daimler Truck is in the midst of implementing a number of operational performance and cost-saving initiatives to reduce fixed and variable costs affecting profitability.</text>
+        <page_number>193</page_number>
+      </evidence>
+      <evidence>
+        <text>On the other hand, there is an accounting opportunity that tax benefits currently not recognized in full may be used or recognized in future years and could thus have a positive impact on the Group’s net profit.</text>
+        <page_number>197</page_number>
+      </evidence>
+      <evidence>
+        <text>Based on our revenue and earnings expectations for 2025, we plan to continue to invest heavily in transformation and thus in the attractiveness and future viability of our products and services.</text>
+        <page_number>201</page_number>
+      </evidence>
+      <evidence>
+        <text>For 2025, we are aiming for a liquidity level that is appropriate to the general risk situation on the financial markets and the risk profile of our Company. When measuring the amount of liquidity, possible risks in refinancing, for example due to temporary distortions on the financial markets, are also taken into account. We assume that we will have good access to the capital markets and the banking market in 2025. We want to cover our financial needs primarily through bonds, short-term bonds (commercial papers), bank loans and the securitization of receivables from financial services.</text>
+        <page_number>201</page_number>
+      </evidence>
+      <evidence>
+        <text>The value-based performance measurement system of Daimler Truck is intended to ensure that the interests and demands of investors are taken into account. The aim is to align the management of Daimler Truck with the development of the Company’s value. Consequently, the return expectations of Daimler Truck’s investors are also considered.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>EBIT is used as the measure of operating profit for the Group, the Industrial Business and its segments, as well as for Financial Services. As earnings before interest and income taxes, EBIT reflects the profit for which the segments are responsible.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>Return on sales is used to assess sales-based profitability in the Industrial Business. It is calculated as the ratio of EBIT to revenue.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>The return on capital employed is used to assess the profitability of the invested capital in the Industrial Business. It is calculated as the ratio of EBIT to the average operating net assets of the Industrial Business. If the return on capital employed exceeds the cost of capital rate before taxes, value is created from the perspective of shareholders.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>The main indicator of the financial strength of the Daimler Truck Group is the free cash flow of the Industrial Business.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>Net liquidity (Industrial Business): The net liquidity reflects the share of liquidity attributable to the Industrial Business after taking into account all financing liabilities of the Industrial Business. It is calculated as the total of the balance sheet positions of cash, cash equivalents and marketable debt securities and similar investments included in liquidity management, offset by the currency-hedged nominal amounts of financing liabilities. To the extent that the Group’s internal refinancing of the Financial Services business is provided by the companies of the Industrial Business, this amount is deducted in the calculation of the financing liabilities of the Industrial Business. The free cash flow of the Industrial Business represents the main driver of net liquidity.</text>
+        <page_number>41</page_number>
+      </evidence>
+      <evidence>
+        <text>Return on equity (Financial Services): For Financial Services, profitability is assessed on the basis of return on equity. The return on equity is calculated as EBIT divided by quarterly average equity. If the return on equity exceeds the cost of equity rate, value for shareholders is created in the Financial Services segment. The cost of equity rate for financial year 2024 is 14% before taxes. Based on adjusted EBIT, an adjusted return on equity for Financial Services is also reported.</text>
+        <page_number>41</page_number>
+      </evidence>
+      <evidence>
+        <text>The sustainability aspects are integrated into the Group-wide risk management process. This includes conditions, events or developments in the areas of environment, social, or corporate governance, the occurrence of which could actually or potentially affect on the profitability, liquidity and capital resources, and financial position as well as the reputation of the Daimler Truck Group.</text>
+        <page_number>73</page_number>
+      </evidence>
+      <evidence>
+        <text>The double materiality analysis is a fundamental tool to support our strategic decisions and helps us identify key sustainability topics for our reporting. As part of this analysis, we assess both our impact on ESG and their effect on our corporate development, performance and position.</text>
+        <page_number>76</page_number>
+      </evidence>
+      <evidence>
+        <text>In the reporting year, the identified material risks and opportunities had no current financial effect on our financial position, financial performance and cash flow. In addition, no material risks and opportunities could be identified for which there is a significant risk of material adjustment within the financial statement 2025 to the carrying amounts of assets and liabilities reported in the related financial statement.</text>
+        <page_number>78</page_number>
+      </evidence>
+      <evidence>
+        <text>A risk is defined as the danger that events, developments or actions will prevent the Group or one of its segments from achieving its goals. This includes financial and non-financial risks.</text>
+        <page_number>186</page_number>
+      </evidence>
+      <evidence>
+        <text>When assessing the extent of a risk or opportunity – unless otherwise reported – its impact is considered in relation to EBIT.</text>
+        <page_number>186</page_number>
+      </evidence>
+      <evidence>
+        <text>In order to assess the Group’s risk-bearing capacity, the potential effects of the risks on earning, are analyzed using a Monte Carlo simulation (confidence level: 99%). The aggregated risks are compared with the reported equity of the Daimler Truck Group as a risk cover.</text>
+        <page_number>186</page_number>
+      </evidence>
+      <evidence>
+        <text>Sustainability aspects are integrated into the Group-wide risk management process at Daimler Truck. These are conditions, events or developments relating to environment, social aspects or governance (environmental, social and governance – ESG), the occurrence of which may actually or potentially affect the profitability, liquidity and capital resources, and financial position of the Daimler Truck Group and its reputation.</text>
+        <page_number>186</page_number>
+      </evidence>
+      <evidence>
+        <text>Risks and opportunities can have a negative or positive effect on the Group’s profitability, liquidity and capital resources, and financial position.</text>
+        <page_number>194</page_number>
+      </evidence>
+      <evidence>
+        <text>Downgrades may adversely affect the Group’s financing if they increase the cost of borrowing or limit the Group’s financing options.</text>
+        <page_number>195</page_number>
+      </evidence>
+      <evidence>
+        <text>It cannot be ruled out that the regulatory risks and risks from legal proceedings discussed above, individually or in the aggregate, may materially adversely impact the profitability, liquidity and capital resources and financial position of the Group or any of its segments.</text>
+        <page_number>197</page_number>
+      </evidence>
+      <evidence>
+        <text>The overall estimated financial impact of the risks of the Daimler Truck Group increased compared to the prior year. A major driver is the increase of the legal and political framework risks, reflecting the geopolitical risk landscape and the possible spillover effects of different events around the globe on the Daimler Truck Group.</text>
+        <page_number>198</page_number>
+      </evidence>
+      <evidence>
+        <text>The reporting period for the Group Sustainability Statement corresponds to our financial year, which runs from January 01, 2024 to December 31, 2024. As part of our sustainability reporting, we define the relevant time horizons as follows: Our short-term time horizon refers to a one-year reporting period. The medium-term time horizon immediately follows the short-term time horizon and covers up to seven years. A long-term time horizon refers to periods of more than seven years. These periods align with the observation horizon of our risk and opportunity management system.</text>
+        <page_number>68</page_number>
+      </evidence>
+      <evidence>
+        <text>In the scenario analysis carried out for this financial year, we took into account the short-, medium-, and long-term time horizons (2030, 2050, 2080) for the two climate scenarios SSP1-2.6 and SSP5-8.5 (low- and high-emission scenarios) of the Intergovernmental Panel on Climate Change (IPCC), whereby a low and a high emissions scenario are taken into account in order to map a variety of possible physical scenarios.</text>
+        <page_number>77</page_number>
+      </evidence>
+      <evidence>
+        <text>A formal resilience analysis was not carried out in the 2024 reporting year.</text>
+        <page_number>78</page_number>
+      </evidence>
+      <evidence>
+        <text>Implementing energy-efficient measures can reduce costs in the short term. In addition, procuring renewable energy and managing resources sustainably can lead to long-term cost savings and increase resilience to energy price fluctuations.</text>
+        <page_number>80</page_number>
+      </evidence>
+      <evidence>
+        <text>From 2025, the production sites in India and Japan are expected to achieve CO₂e neutrality on the balance sheet. We are also aiming to achieve CO₂e neutrality on the balance sheet in the USA. By 2039, all production sites worldwide should be carbon-neutral on the balance sheet.</text>
+        <page_number>84</page_number>
+      </evidence>
+      <evidence>
+        <text>We are currently working on a Climate Transition Plan (CTP) for Daimler Truck that which takes into account short- and long-term climate risks and opportunities. In addition to Scope 1 and 2, it also includes strategic decarbonization targets for Scope 3 emissions. In doing so, we take into account climate-related disclosure requirements based on the European Sustainability Reporting Standard of EFRAG (ESRS E1). We plan to adopt the CTP in 2027.</text>
+        <page_number>85</page_number>
+      </evidence>
+      <evidence>
+        <text>As part of the planning process, risks and opportunities are tracked with an observation horizon of up to seven years. The reporting of risks and opportunities in the combined management report generally covers one year.</text>
+        <page_number>186</page_number>
+      </evidence>
+      <evidence>
+        <text>In order to assess the Group’s risk-bearing capacity, the potential effects of the risks on earning, are analyzed using a Monte Carlo simulation (confidence level: 99%).</text>
+        <page_number>186</page_number>
+      </evidence>
+      <evidence>
+        <text>Our outlook for the 2025 financial year is based on the Daimler Truck Business Planning of Daimler Truck Holding AG approved by the Board of Management and Supervisory Board. This planning takes into account current business development as well as possible opportunities and risks, which are explained in detail in the E Risk and Opportunity Report in the combined management report.</text>
+        <page_number>199</page_number>
+      </evidence>
+      <evidence>
+        <text>The discount rates are determined on the basis of the capital asset pricing model (CAPM), taking current market expectations into account. In determining the risk-adjusted interest rate for impairment-test purposes, specific peer-group information is used for beta factors, capital-structure data and cost of debt. Periods not covered by the forecast are taken into account by recognizing a residual value (terminal value), which does not include any growth rates.</text>
+        <page_number>216</page_number>
+      </evidence>
+      <evidence>
+        <text>For receivables from financial services, these forecasts are determined using a scenario analysis (baseline scenario, optimistic and pessimistic scenario).</text>
+        <page_number>217</page_number>
+      </evidence>
+      <evidence>
+        <text>The impairment test of the CGUs reflects these transformation targets within the forecast planning periods and in the calculation of the terminal value. The determination of the terminal value is based on a steady state. Since the main transformation objectives are outside of the detailed planning period, assumptions about the shifting of revenues, costs (incl. development costs) and corresponding investments are reflected in the terminal value.</text>
+        <page_number>221</page_number>
+      </evidence>
+      <evidence>
+        <text>The financial effects of deviations of the main factors are calculated with the use of sensitivity analyses.</text>
+        <page_number>222</page_number>
+      </evidence>
+      <evidence>
+        <text>In the past year, we achieved an adjusted EBIT of 4.7 billion euros and an adjusted return on sales in our Industrial Business of 8.9 percent.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>We announced that we intend to reduce our annual recurring costs in Europe by more than one billion euros.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>For the 2024 financial year, the cost of capital rate for the Industrial Business is 12% before taxes.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>The cost of equity rate for financial year 2024 is 14% before taxes.</text>
+        <page_number>41</page_number>
+      </evidence>
+      <evidence>
+        <text>The overall market, unit sales and revenue of Daimler Truck as well as the contract volume and new business of Financial Services are considered to be at the prior year’s level if they are in a range of minus 2.0% to +2.0%. A change in a range between below minus 2.0% and minus 7.5% or between above +2.0% and +7.5% is considered a slight decrease or a slight increase compared with the prior year. If the change is below minus 7.5% or above +7.5% compared with the prior year, this is classified as a significant decrease or a significant increase.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>EBIT and adjusted EBIT, research and development expenditures as well as investments in property, plant and equipment are considered to be at the prior year’s level if they are in a range of minus 5.0% to +5.0%. A change in a range between below minus 5.0% and minus 15.0% or between above +5.0% and +15.0% is considered a slight decrease or a slight increase compared with the prior year. If the change is below minus 15.0% or above +15.0% compared with the prior year, this is classified as a significant decrease or a significant increase.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>The free cash flow of the Industrial Business is considered to be at the prior year’s level if it is in a range of minus 10.0% to +10.0%. A change in a range between below minus 10.0% and minus 25.0% or between above +10.0% and +25.0% is considered a slight decrease or a slight increase compared with the prior year. If the change is below minus 25.0% or above +25.0% compared with the prior year, this is classified as a significant decrease or a significant increase.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>The Daimler Truck Group’s revenue in 2024 was at €54.1 billion, around 3% slightly below the prior year level of €55.9 billion. In the Industrial Business, revenue fell slightly by 5% to €50.7 billion (2023: €53.2 billion). The decline in revenue was mainly due to a decline in unit sales and negative exchange rate effects, particularly the conversion of Japanese yen and Brazilian real. Adjusted for exchange rate effects, the Group's revenue decreased by 1%. Improved net pricing in the automotive segments had an offsetting effect on revenue.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Cost of sales amounted to €42.9 billion in the reporting year and decreased by 2 % compared to the prior year. The decline in the cost of sales was mainly due to the change in unit sales and exchange rate effects. This was offset by higher manufacturing costs per unit, particularly due to the inflation-related increase in costs.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>At €3.0 billion, selling expenses were at the same level as the previous year. In the reporting year, a special item of €169 million was taken into account from the impairment of trade receivables, which arose as a result of the ongoing discussions with our partner on the China business. The ratio of selling expenses to revenue increased from 5.2% to 5.6%.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>In the past financial year, general administrative costs increased slightly from €2.4 billion to €2.6 billion. The ratio of general administrative costs to revenue rose from 4.3% to 4.8%.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>At €1.7 billion, research and non-capitalized development costs in the 2024 financial year were slightly below the prior-year level (2023: €1.8 billion). The decline is mainly due to a higher capitalization rate of development expenditure.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Other operating income was significantly below the prior-year level at €279 million (2023: €563 million). The decline was mainly due to other expenses, which also include provisions for liability and litigation risks as well as regulatory proceedings. In addition, there was a special item in the reporting year from the impairment of other financial assets in the amount of €32 million due to the ongoing discussions with our partner on the China business.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, result from equity-method investments, net, was minus €603 million (2023: minus €109 million), significantly below that of the previous year's level. The negative earnings contribution of the joint venture cellcentric GmbH &amp; Co. KG (cellcentric) increased to minus €404 million (2023: minus €50 million) and includes a non cash impairment of minus €281 million. This special item is related to the delayed development of the infrastructure for green hydrogen in the core regions of Europe and the USA, as well as the current uncertainty regarding the framework conditions in the USA.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>The other financial income/expense, net improved to minus €19 million (2023: €132 million), mainly due to exchange rate gains from foreign exchange valuation and lower expenses from equity instruments.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Earnings before interest and taxes (EBIT) of €3.6 billion in the 2024 financial year were significantly below that of the previous year's figure of €5.2 billion, mainly due to the lower unit sales volume and the special items described above.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Adjusted EBIT was €4.7 billion (2023: €5.5 billion).</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>The tax expense reported under income taxes decreased from €1,355 million to €736 million. The lower effective tax rate of 19.4% in the 2024 financial year (2023: 25.4%) resulted from higher tax income from previously unrecognized deferred tax assets.</text>
+        <page_number>47</page_number>
+      </evidence>
+      <evidence>
+        <text>Items at the corporate level resulted in expenses of €1,003 million in the 2024 financial year (2023: €448 million). The adjustments for M&amp;A-related matters amounting to €433 million (2023: €120 million) included expenses in connection with the impairment of the at-equity carrying amount of cellcentric amounting to €281 million, expenses related to the spin-off from Mercedes-Benz Group AG and expenses due to the intended merger of Mitsubishi Fuso Truck &amp; Bus Corporation and Hino Motors.</text>
+        <page_number>50</page_number>
+      </evidence>
+      <evidence>
+        <text>The return on capital employed of the Industrial Business was 31.1% in 2024 (2023: 44.6%). The significant decline compared to the prior year was due to the significantly lower EBIT.</text>
+        <page_number>51</page_number>
+      </evidence>
+      <evidence>
+        <text>Cash flow from operating activities ä B.11 in 2024 resulted in a cash inflow of €1.6 billion (2023: cash inflow €0.4 billion). Profit before income taxes was below the prior year mainly due to the lower unit sales volume and the special items in the result from equity method investments.</text>
+        <page_number>53</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, the free cash flow of the Industrial Business amounted to €3.2 billion (2023: €2.8 billion).</text>
+        <page_number>54</page_number>
+      </evidence>
+      <evidence>
+        <text>The increase in free cash flow of the Industrial Business by €0.3 billion to €3.2 billion was mainly due to a significant improvement in working capital, which offset the lower profit.</text>
+        <page_number>54</page_number>
+      </evidence>
+      <evidence>
+        <text>Since December 31, 2023 the net liquidity of the Industrial Business ä B.16 increased by €0.2 billion to €8.6 billion. The increase was mainly due to the positive free cash flow of the Industrial Business of €3.2 billion. This was offset by the dividend paid to the shareholders of Daimler Truck Holding AG of €1.5 billion, the cash outflow of €0.9 billion resulting from the share buyback program (including expenses for the implementation of the share buyback program) as well as the equity injection into Financial Services amounting to €0.5 billion.</text>
+        <page_number>55</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group’s equity increased compared to December 31, 2023 from €22.2 billion to €22.9 billion. The largest impact resulted from the Group’s net profit of €3.1 billion; this was partly offset by negative effects coming mainly from dividend payments to the shareholders of Daimler Truck Holding AG of €1.5 billion, the purchase of 23,509,721 shares for €0.9 billion as part of the share buyback program (including expenses for the implementation of the share buyback program), and from currency translation of €0.2 billion.</text>
+        <page_number>59</page_number>
+      </evidence>
+      <evidence>
+        <text>The adjusted return on sales of the Industrial Business reached a solid level of 8.9% (2023: 9.9%). Financial Services achieved an adjusted return on equity of 5.0% (2023: 9.1%) due to increased risk costs associated with the recession in the transport sector in America and credit defaults by individual customers.</text>
+        <page_number>60</page_number>
+      </evidence>
+      <evidence>
+        <text>The net profit of Daimler Truck Holding AG amounted to €1,643 million (2023: €5,262 million) and was therefore according to our expectations (as stated in the prior year’s outlook report) of a significant decrease in net profit. For the 2024 financial year, the company reported a distributable profit of €2,338 million (2023: €5,554 million). A proposal will be made to the Annual General Meeting to distribute €1,486 million (€1.90 per no-par-value share entitled to dividend) to the shareholders from the 2024 distributable profit of €852 million.</text>
+        <page_number>62</page_number>
+      </evidence>
+      <evidence>
+        <text>The financial performance criteria for the annual bonus are based on Daimler Truck's EBIT and the free cash flow of the Industrial Business. These financial criteria are weighted at 75% for the annual bonus.</text>
+        <page_number>75</page_number>
+      </evidence>
+      <evidence>
+        <text>The non-financial performance criteria are weighted at 25% for the annual bonus. The variable short-term Board of Management remuneration in the 2024 financial year included the topics of “unit sales of locally CO₂e-free vehicles” and “general wellbeing of employees” (wellbeing). These targets, with a total weighting of 25%, have been set with an individual weighting of 20% for locally CO2e free vehicles and 5% for wellbeing in the remuneration system.</text>
+        <page_number>75</page_number>
+      </evidence>
+      <evidence>
+        <text>For the 2024 VSEP tranche, the financial performance criterion used is the relative share price development in relation to the MSCI World Industrials Index. The non-financial performance criteria used are the reduction of CO₂e emissions from production facilities of the Daimler Truck Group and the proportion of female managers among all managers at levels 1 to 4 of the Group. The financial performance criterion accounts for 75% of the weighting, while the non-financial performance criteria collectively account for the remaining 25%.</text>
+        <page_number>75</page_number>
+      </evidence>
+      <evidence>
+        <text>SSP1-2.6: Energy is supplied from renewable sources and low climate adaptation costs due to extreme weather events are expected. Battery-electric and hydrogen-based vehicles and local public transport (LPT) dominate mobility.</text>
+        <page_number>77</page_number>
+      </evidence>
+      <evidence>
+        <text>SSP5-8.5: Fossil fuels will remain and high climate adaptation costs due to extreme weather events are expected. The combustion engine shapes mobility worldwide.</text>
+        <page_number>77</page_number>
+      </evidence>
+      <evidence>
+        <text>The Scope 1 and Scope 2 emissions of all production sites of the Daimler Truck Group are to be reduced by 42% by 2030 compared to 2021 values. This corresponds to a reduction from 878 ktCO₂e to 509 ktCO₂e.</text>
+        <page_number>84</page_number>
+      </evidence>
+      <evidence>
+        <text>By 2030, we aim to reduce production-related energy consumption by around 590 GWh by improving our energy efficiency. This reduction target is based on a model that uses the average energy consumption for 2013/2014 (3,861 GWh) and the expected production volumes.</text>
+        <page_number>85</page_number>
+      </evidence>
+      <evidence>
+        <text>Furthermore, by implementing these measures, we are pursuing the goal of reducing energy consumption per vehicle by 16% by 2030, also based on the average for 2013/2014.</text>
+        <page_number>85</page_number>
+      </evidence>
+      <evidence>
+        <text>Kawasaki plant, Japan: Installation of an additional large heat pump that can be operated significantly more efficiently than previous systems. This will save around 3,700 MWh of energy and around 700 t of CO₂e per year.</text>
+        <page_number>89</page_number>
+      </evidence>
+      <evidence>
+        <text>Wörth plant, Germany: Optimization of the ventilation systems, including the installation of a heat recovery system. Energy consumption can be reduced by around 2,700 MWh and CO₂e emissions by 460 t.</text>
+        <page_number>89</page_number>
+      </evidence>
+      <evidence>
+        <text>Aksaray plant, Türkiye: Renewal of the building control system for heating, ventilation, and air conditioning as well as optimization of the set parameters. This leads to an annual energy saving of around 1,300 MWh and a CO₂e reduction of around 230 t.</text>
+        <page_number>89</page_number>
+      </evidence>
+      <evidence>
+        <text>In the reporting year, we made investments (CapEx) of €725 million and operating expenditure for research and development (OpEx) of €1,277 million for projects related to the measures described for product development, supply chain and production and leading to a direct and indirect reduction in greenhouse gas emissions.</text>
+        <page_number>90</page_number>
+      </evidence>
+      <evidence>
+        <text>Our market-based CO₂e intensity is 7,191 t CO₂e / million € (Location-based 7,197 t CO₂e / million €). To calculate the intensity, we use the item revenue in the Consolidated Financial Statements and the total value of our CO₂e emissions (ä B.36).</text>
+        <page_number>92</page_number>
+      </evidence>
+      <evidence>
+        <text>Biogenic emissions in Scope 1 and Scope 2 (diesel, gasoline and district heating) amounted to 8,847 t CO2e in the reporting year. We assume that no significant biogenic emissions arise from our electricity purchases. Biogenic emissions in Scope 3 (from the use of products sold) amounted to 2,561,018 t CO2e in the reporting year.</text>
+        <page_number>92</page_number>
+      </evidence>
+      <evidence>
+        <text>We currently use secondary data to calculate our Scope 3 emissions. These are based on general industry standards, average values and published data sources that do not come directly from our suppliers or users. We have not yet integrated primary data that include specific, direct data from suppliers or vehicle users (e.g. life cycle impacts of purchased products and services as well as energy consumption and emissions during the use of our vehicles). Although secondary data allows us to estimate our emissions, we recognise that primary data is necessary for a more accurate and specific measurement. In order to increase the accuracy of our emissions calculations, we intend to gradually introduce a more precise data collection process.</text>
+        <page_number>94</page_number>
+      </evidence>
+      <evidence>
+        <text>A total of 442.5 kt of waste was generated in the reporting year. A total of 158.2 kt of waste was generated that was not recycled, which corresponds to a percentage share of 36% of the total waste generated.</text>
+        <page_number>104</page_number>
+      </evidence>
+      <evidence>
+        <text>In the 2024 reporting year, €791 million or 1.5% of the turnover was classified as taxonomy-aligned and €51,325 million or 94.9% as taxonomy-eligible. In the prior year, €508 million or 0.9% of turnover were classified as taxonomy aligned and €53,389 million or 95.5% as taxonomy eligible. The increase in taxonomy-aligned sales results from the increased sales of low-CO2e vehicles.</text>
+        <page_number>112</page_number>
+      </evidence>
+      <evidence>
+        <text>The investments within category “CapEx B” amount to €210 million in the reporting year 2024. The CapEx plan includes expenditures in a range of €3,700 million to €3,900 million which are planned for the period from 2025 to 2029.</text>
+        <page_number>112</page_number>
+      </evidence>
+      <evidence>
+        <text>In the 2024 reporting year, €305 million or 14.3% of operating expenditure was classified as taxonomy-aligned and €1,747 million or 81.8% as taxonomy-eligible. In the prior year, €288 million or 12.9% of operating expenditure were classified as taxonomy aligned and €1,908 million or 85.2% as taxonomy eligible. The higher EU Taxonomy aligned operating expenditure mainly result from increased non-capitalized research and development costs for completed and ongoing projects (+€17 million).</text>
+        <page_number>113</page_number>
+      </evidence>
+      <evidence>
+        <text>The average gross hourly wage was used to calculate the unadjusted gender pay gap. The key figure is the difference between the average gross hourly wage of male and female employees. This difference is divided by the average gross hourly wage of male employees and multiplied by 100. At Daimler Truck, the gender pay gap according to this calculation method is -15%, to the detriment of male employees.</text>
+        <page_number>125</page_number>
+      </evidence>
+      <evidence>
+        <text>The total annual compensation of the highest-paid individual in the Daimler Truck Group is 185 times the median total annual compensation of employees (excluding the highest-paid individual). At Daimler Truck, the highest-paid individual is the CEO of Daimler Truck. To determine the key figure, the total remuneration paid to the CEO in the reporting year was used as a comparison value. The comparison value was determined on the basis of the median of employees worldwide.</text>
+        <page_number>125</page_number>
+      </evidence>
+      <evidence>
+        <text>To quantify the risks and opportunities in the combined management report, the individual risks and opportunities are summarized for each category.</text>
+        <page_number>186</page_number>
+      </evidence>
+      <evidence>
+        <text>The value-at-risk calculations are based on the following assumptions: – potential losses related to fair value changes, and – a 99% confidence level at a holding period of five days.</text>
+        <page_number>195</page_number>
+      </evidence>
+      <evidence>
+        <text>The Daimler Truck Group calculates the value at risk for exchange rates according to the variance-covariance approach.</text>
+        <page_number>195</page_number>
+      </evidence>
+      <evidence>
+        <text>For the Industrial Business, we expect revenue of between €52 and €54 billion and an adjusted return on sales of 8% to 10%.</text>
+        <page_number>201</page_number>
+      </evidence>
+      <evidence>
+        <text>For the Trucks North America segment, we expect an adjusted return on sales of 11% to 13%.</text>
+        <page_number>201</page_number>
+      </evidence>
+      <evidence>
+        <text>In the Mercedes-Benz Trucks segment, we forecast an adjusted return on sales of 5% to 7%.</text>
+        <page_number>201</page_number>
+      </evidence>
+      <evidence>
+        <text>In the Trucks Asia segment, we expect an adjusted return on sales in a range of 4% to 6%.</text>
+        <page_number>201</page_number>
+      </evidence>
+      <evidence>
+        <text>For the Daimler Buses segment, we forecast an adjusted return on sales of 8% to 10%.</text>
+        <page_number>201</page_number>
+      </evidence>
+      <evidence>
+        <text>For the Financial Services segment, we forecast an adjusted return on equity of 8% to 10%.</text>
+        <page_number>201</page_number>
+      </evidence>
+      <evidence>
+        <text>We expect the free cash flow of the Industrial Business to decline by between 10% and 25%.</text>
+        <page_number>201</page_number>
+      </evidence>
+      <evidence>
+        <text>The discount rates are determined on the basis of the capital asset pricing model (CAPM), taking current market expectations into account. In determining the risk-adjusted interest rate for impairment-test purposes, specific peer-group information is used for beta factors, capital-structure data and cost of debt.</text>
+        <page_number>216</page_number>
+      </evidence>
+      <evidence>
+        <text>For receivables from financial services, expected credit losses are calculated using a statistical model that incorporates three major risk parameters: probability of default, loss given default and exposure at default. The estimation of these risk parameters incorporates all available relevant information, not only historical and current loss data, but also reasonable and supportable forward-looking information is considered. This information includes macroeconomic factors (e.g. gross domestic product growth, unemployment rate, consumer price index) and forecasts of future economic conditions.</text>
+        <page_number>217</page_number>
+      </evidence>
+      <evidence>
+        <text>The discount factors used to calculate the present values of defined benefit pension obligations are to be determined – with maturities and currencies matching the pension payments – by reference to market yields at the end of the reporting period on high-quality corporate bonds in the respective markets. For very long maturities, there are no high-quality, fixed-interest corporate bonds available as a benchmark. The respective discount factors are estimated by extrapolating current market rates along the yield curve.</text>
+        <page_number>218</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group provides various types of product warranties depending on the type of product and market conditions. Provisions for product warranties are generally recognized when vehicles are sold or when new warranty programs are initiated. Based on historical warranty claim experience, assumptions have to be made on the type and extent of future warranty claims and customer goodwill, as well as on possible recall campaigns per model series.</text>
+        <page_number>221</page_number>
+      </evidence>
+      <evidence>
+        <text>The calculation of provisions for pensions and similar obligations and the related pension cost are based on various actuarial valuations. The calculations are subject to various assumptions on matters such as current actuarially developed probabilities (e.g. discount factors and cost-of-living increases), future fluctuations with regard to age and period of service, and experience with the probability of occurrence of pension payments, annuities or lump sums.</text>
+        <page_number>222</page_number>
+      </evidence>
+      <evidence>
+        <text>Table ä C.85 shows the value at risk at period-end of the exchange rate risk for the 2024 and 2023 portfolios of derivative financial instruments, which were entered into primarily in connection with the vehicle business operations.</text>
+        <page_number>276</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>Our value chain includes all processes from raw material extraction to the end consumer. The procurement of raw materials and components from our global supplier network as well as their transport and logistics represent our upstream value chain. The main materials that we use to produce truck and buses include iron, steel and aluminum.</evidence_text>
+        <page_number>67</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3486291766166687</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3199147582054138</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3199147582054138</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>Activities in the downstream value chain include sales, the use of our products by end customers and recycling at the end of the vehicles' life cycle.</evidence_text>
+        <page_number>67</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3258824646472931</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3122718930244446</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3122718930244446</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>The Board of Management dealt with the material impacts, risks and opportunities identified in the double materiality analysis.</evidence_text>
+        <page_number>71</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.63665771484375</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5884546041488647</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5884546041488647</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>We use various future scenarios to analyze potential climate-related risks and opportunities. As part of a climate-related scenario analysis, we examined what consequences climate change could have on key locations of our Company (physical risks). The focus was on our upstream value chain and our own activities. As part of the double materiality analysis, the influences of climate policy and technology on our Company (transition risks) were also identified.</evidence_text>
+        <page_number>77</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5950479507446289</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5950479507446289</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5950479507446289</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>The significant climate-related hazards that cause physical risks are recorded both by region and by location type. These include offices and production facilities as well as Daimler Truck locations and those of our suppliers.</evidence_text>
+        <page_number>77</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.387851357460022</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.387851357460022</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.387851357460022</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>Around a fifth of greenhouse gas emissions in Europe are caused by road transport - the transport of goods and people. That is why, as part of our climate protection strategy and climate change adaptation, we regularly analyze material impacts, risks, and opportunities along the entire value chain.</evidence_text>
+        <page_number>80</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3763968348503113</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3763968348503113</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3763968348503113</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>Scope 3 emissions take into account the emissions of other actors in the upstream and downstream value chain.</evidence_text>
+        <page_number>92</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.357086181640625</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.357086181640625</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.357086181640625</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>We focus on Scope 3 emission categories that have been identified as material based on their share of total Scope 3 emissions and our Company's impact on emissions reduction. The Scope 3 categories we have identified as material each represent equal to or more than 5% of total Scope 3 emissions. Therefore, we focus on two Scope 3 emission categories out of the total 15 emission categories. These are category 3.1 (purchased goods and services) and 3.11 (use of products sold). The scope of category 3.11 also includes emissions from vehicles on operating leases to our customers. Together combined these two accounts for more than 95% of our total Scope 3 emission inventory.</evidence_text>
+        <page_number>94</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38387030363082886</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34275907278060913</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34275907278060913</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>Our supply chain actions relate to our supplier business partners, to purchased parts and materials, and to transport routes to our production facilities.</evidence_text>
+        <page_number>99</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37499070167541504</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37499070167541504</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37499070167541504</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>By incorporating sustainability clauses into contractual terms with our suppliers, we can demand binding environmental standards, such as environmentally friendly production, reduction of energy, water consumption and waste, and chemical and hazardous substance management. We require suppliers who supply us with production material to have a certified environmental management system in accordance with ISO 14001, EMAS or comparable standards.</evidence_text>
+        <page_number>99</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36170443892478943</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>Our ambition is to be strongly committed to respect and support human rights, and we expect the same from our business partners. Material impacts, risks and opportunities related to human rights in the upstream value chain.</evidence_text>
+        <page_number>132</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4494199752807617</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4494199752807617</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4494199752807617</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>As part of the supplier compliance due diligence, in accordance with the German LkSG, direct suppliers of production materials and non production materials are regularly assessed for negative human rights impacts within the framework of the Human Rights CMS. This process aims to identify such impacts and, where necessary, effectively address them through measures.</evidence_text>
+        <page_number>135</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.44476956129074097</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3495086431503296</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3495086431503296</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>With regard to dealing with potential negative impacts on human rights along the upstream value chain of production material, we place a particular focus on raw materials that are potentially mined or processed under conditions that are critical in terms of human rights. We conduct supply chain assessments with suppliers whose parts or components contain significant amounts of these raw materials to create transparency about upstream steps of the value chain.</evidence_text>
+        <page_number>135</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5284251570701599</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42838752269744873</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.42838752269744873</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>Currently, a particular focus is on suppliers who supply us with batteries for our battery-powered vehicles, which also contain critical raw materials. The raw materials in focus include, in particular, lithium, cobalt, nickel, and graphite. Our supply chain assessments consist of three steps: 1. We create transparency along the respective raw material supply chains 2. We identify risk hotspots in these supply chains 3. If necessary, we define appropriate actions to mitigate negative impacts</evidence_text>
+        <page_number>136</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.45001450181007385</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3611755669116974</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3611755669116974</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>Given the multiple interrelationships of - often complex and multi layered - supply and value chains, we consider joining forces with other companies in industry-specific or cross-sector initiatives to be particularly relevant in order to achieve effective impact, especially with regard to dealing with negative impacts on workers in the deeper upstream value chain.</evidence_text>
+        <page_number>136</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4390983581542969</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4390983581542969</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4390983581542969</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>Physical risks include dangers from extreme weather events and changes in climate patterns. For us, these risks are primarily relevant in the long-term. At the same time, acute effects from changing weather conditions are already becoming apparent today.</evidence_text>
+        <page_number>77</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43266260623931885</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.43266260623931885</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.43266260623931885</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>Daimler Truck has operating sites and suppliers worldwide and is therefore confronted with physical risks from acute and chronic weather changes across the Group. This particularly applies to heat waves, changing temperatures, drought, heavy rain and flooding, changing wind conditions, storms and other natural hazards.</evidence_text>
+        <page_number>77</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3455061912536621</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3455061912536621</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3455061912536621</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>Transition risks arise from adapting to climate-related changes, developments and uncertainties. Regulatory and market changes as well as technological developments and reputational risks have a strong impact on our Company, particularly during the product usage phase.</evidence_text>
+        <page_number>77</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5538519620895386</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5538519620895386</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5538519620895386</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>Physical risks can cause production downtime and supply chain disruptions (PHY) - Acute climate risks such as extreme rainfall, heat waves, droughts, storms, and forest fires, as well as chronic risks due to changes in precipitation, can lead to disruptions in the value chain, energy supply, price fluctuations, and resource scarcity, which can ultimately lead to production losses.</evidence_text>
+        <page_number>80</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42065319418907166</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42065319418907166</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.42065319418907166</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>Current and new regulations can lead to higher operating costs and liability problems (TRA) - Regulatory measures can lead to significant transitory risks. Current and new regulations to reduce fleet consumption and CO2e emissions from new vehicles can lead to higher operating costs and liability issues. The technological challenges in developing our vehicles to meet new regulations may also result in increased operating costs. Non-compliance with the regulations can lead to financial sanctions, reputational damage, recall and remediation costs, which can have a negative impact on operating results as well as liquidity and capital resources.</evidence_text>
+        <page_number>80</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4134347438812256</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4134347438812256</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4134347438812256</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>Disruptive technologies can cause risks in product development and increase research and development (R&amp;D) costs (TRA) - The development of battery-electric and hydrogen-based vehicles increases the complexity of our product portfolio and pricing and may impact customer demand and the expectations of our stakeholders. As a result, this may lead to longer development times and higher R&amp;D costs.</evidence_text>
+        <page_number>80</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3731890320777893</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3731890320777893</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3731890320777893</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>There is a risk that individual countries will increasingly resort to interventionist and protectionist measures in an attempt to protect or improve their competitiveness on the world market. The vehicle industry, including the commercial vehicle industry, is often seen as a key sector for generating domestic investments and increasing local value added along the entire value chain. This can lead to increased costs if production facilities have to be set up or expanded or local purchasing has to be increased. Cutting technological and economic links between major markets can also have an impact on earnings if research and development have to be conducted locally or value chains have to be adjusted because certain technologies cannot legally be used in the end products. Furthermore, attempts are being made to limit imports through market access barriers such as by making certification processes more difficult, delaying certifications, and imposing complex customs procedures as well as tariffs, as seen in the case of the USA import tariffs.</evidence_text>
+        <page_number>190</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38922232389450073</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38922232389450073</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38922232389450073</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>For the Industrial Business, risks and opportunities on the procurement side are mainly due to fluctuations in raw material and energy prices. Financial bottlenecks at suppliers, capacity restrictions due to supplier failure or exits, limited scope for negotiating prices of supplied parts, and the over- or underutilization of production capacities at suppliers can also lead to reduced earnings.</evidence_text>
+        <page_number>191</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.45078158378601074</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.45078158378601074</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.45078158378601074</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>Production and technology risks and opportunities: Technical developments and innovations are of key importance for the safe and sustainable mobility of the future. Through the design of the product range, technical innovations are integrated into the strategic product planning of the vehicle segments. Technology risks can arise especially as a result of increasing technical complexity, the continually growing range of requirements that need to be met regarding emissions, fuel consumption, and safety, as well as the need to meet and constantly raise the quality standards of the Daimler Truck Group.</evidence_text>
+        <page_number>192</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4599769711494446</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4599769711494446</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4599769711494446</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>In principle, there is a risk of internal bottlenecks due to low equipment availability or failures of production plants or factories, which would result in costs being incurred. A prolonged disruption at a manufacturing facility could result in production downtimes or temporary operation at reduced capacity preventing the Daimler Truck Group from completing production orders in a timely manner.</evidence_text>
+        <page_number>192</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31043773889541626</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31043773889541626</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31043773889541626</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>34</evidence_index>
+        <evidence_text>The ever-growing threat posed by cybercrime and the spread of aggressive malicious code give rise to risks that can affect the availability, integrity and confidentiality of information and IT supported operating resources. Despite extensive precautions, in the worst-case scenario, this can lead to a temporary interruption of IT supported business processes with severe negative effects on the Group’s earnings. In addition, the loss or misuse of sensitive data may under certain circumstances lead to a loss of reputation.</evidence_text>
+        <page_number>193</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39480024576187134</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39480024576187134</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39480024576187134</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>Personnel risks and opportunities: The Daimler Truck Group strives for good relationships with its employees, their trade unions as well as employee representative bodies and stakeholders. A number of collective agreements apply, some of which impose obligations and restrictions on the Daimler Truck Group in connection with reorganizations, restructurings or similar corporate actions and which it may not be able to extend, renew or replace in a favorable or timely manner or at all. Any deterioration of the relationships with trade unions, works councils and other employee representative bodies could adversely impact the Daimler Truck Group’s business operations. The Group could face strikes or other types of conflicts with trade unions, works councils or its employees in the future. Any such strikes, conflicts, work stoppages or other industrial actions may disrupt the Group’s production and sales activities, damage its reputation and adversely affect its customer relations.</evidence_text>
+        <page_number>193</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36115241050720215</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36115241050720215</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36115241050720215</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>Risks and opportunities can have a negative or positive effect on the Group’s profitability, liquidity and capital resources, and financial position. The probability of occurrence and impact of these risks and opportunities are listed in table ä B.95.</evidence_text>
+        <page_number>194</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5477724075317383</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5477724075317383</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5477724075317383</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>Daimler Truck is fundamentally exposed to risks and opportunities arising from changes in market prices such as exchange rates, interest rates and commodity prices. Changes in market prices can have a negative or positive effect on the Group’s profitability, financial and asset position.</evidence_text>
+        <page_number>194</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.425369530916214</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.425369530916214</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.425369530916214</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>Country risk describes the risk of a financial loss resulting from changes in political, economic, legal or social conditions in the respective country, for example due to sovereign measures such as expropriation or a ban on currency transfers.</evidence_text>
+        <page_number>195</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3470780551433563</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3470780551433563</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3470780551433563</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Risks and opportunities from changes to credit ratings: Risks and opportunities exist in possible downgrades or upgrades to credit ratings assigned by the rating agencies to Daimler Truck Holding AG (and thus to the Group’s creditworthiness) or to bonds issued or guaranteed by members of the Daimler Truck Group. Downgrades may adversely affect the Group’s financing if they increase the cost of borrowing or limit the Group’s financing options. In addition, downgrades may discourage investors from investing in Daimler Truck Holding AG.</evidence_text>
+        <page_number>195</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35614895820617676</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35614895820617676</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35614895820617676</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>We announced that we intend to reduce our annual recurring costs in Europe by more than one billion euros. This will be an important step towards a lean and effective operating model. It will increase our competitiveness and – in view of the historic transformation of our industry to sustainable transportation – will give us more financial leeway to invest in new technologies, products and services.</evidence_text>
+        <page_number>13</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3151051998138428</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3151051998138428</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3151051998138428</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>The transformation to locally zero-emission vehicles enables additional growth and business potential.</evidence_text>
+        <page_number>28</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3021155893802643</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3021155893802643</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3021155893802643</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>Opportunity (OO) Energy-efficient practices and own generation of renewable energy can lead to cost reductions (TRA) - Implementing energy-efficient measures can reduce costs in the short term. In addition, procuring renewable energy and managing resources sustainably can lead to long-term cost savings and increase resilience to energy price fluctuations.</evidence_text>
+        <page_number>80</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34873199462890625</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3486795425415039</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3486795425415039</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>45</evidence_index>
+        <evidence_text>Positive impact (VC) We offer innovative products and services that reduce environmental impact (TRA) (L) - Our innovative products, such as battery-electric and hydrogen-based vehicles, reduce environmental impact. This is achieved, for example, through lower greenhouse gas emissions during production and utilisation as well as through the use of alternative materials.</evidence_text>
+        <page_number>80</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37594252824783325</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37397345900535583</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37397345900535583</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>Volatilities with regard to market developments can also lead to the overall market or regional framework conditions for the commercial vehicle industry developing better than assumed in the internal forecasts and premises, resulting in business opportunities in the market. Opportunities may also arise from an improvement in the competitive situation or a positive development of demand. Realization of the opportunities is supported by sales and marketing campaigns.</evidence_text>
+        <page_number>189</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40930962562561035</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.40930962562561035</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.40930962562561035</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>51</evidence_index>
+        <evidence_text>Based on our revenue and earnings expectations for 2025, we plan to continue to invest heavily in transformation and thus in the attractiveness and future viability of our products and services.</evidence_text>
+        <page_number>201</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32812681794166565</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32812681794166565</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32812681794166565</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>60</evidence_index>
+        <evidence_text>The sustainability aspects are integrated into the Group-wide risk management process. This includes conditions, events or developments in the areas of environment, social, or corporate governance, the occurrence of which could actually or potentially affect on the profitability, liquidity and capital resources, and financial position as well as the reputation of the Daimler Truck Group.</evidence_text>
+        <page_number>73</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.44485586881637573</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.44485586881637573</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.44485586881637573</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>61</evidence_index>
+        <evidence_text>The double materiality analysis is a fundamental tool to support our strategic decisions and helps us identify key sustainability topics for our reporting. As part of this analysis, we assess both our impact on ESG and their effect on our corporate development, performance and position.</evidence_text>
+        <page_number>76</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5553402304649353</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5168842077255249</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5168842077255249</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>62</evidence_index>
+        <evidence_text>In the reporting year, the identified material risks and opportunities had no current financial effect on our financial position, financial performance and cash flow. In addition, no material risks and opportunities could be identified for which there is a significant risk of material adjustment within the financial statement 2025 to the carrying amounts of assets and liabilities reported in the related financial statement.</evidence_text>
+        <page_number>78</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5094276070594788</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4438748061656952</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4438748061656952</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>63</evidence_index>
+        <evidence_text>A risk is defined as the danger that events, developments or actions will prevent the Group or one of its segments from achieving its goals. This includes financial and non-financial risks.</evidence_text>
+        <page_number>186</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4310181736946106</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4310181736946106</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4310181736946106</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>64</evidence_index>
+        <evidence_text>When assessing the extent of a risk or opportunity – unless otherwise reported – its impact is considered in relation to EBIT.</evidence_text>
+        <page_number>186</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5263344049453735</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.522254467010498</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.522254467010498</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>65</evidence_index>
+        <evidence_text>In order to assess the Group’s risk-bearing capacity, the potential effects of the risks on earning, are analyzed using a Monte Carlo simulation (confidence level: 99%). The aggregated risks are compared with the reported equity of the Daimler Truck Group as a risk cover.</evidence_text>
+        <page_number>186</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3475399613380432</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3475399613380432</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3475399613380432</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>66</evidence_index>
+        <evidence_text>Sustainability aspects are integrated into the Group-wide risk management process at Daimler Truck. These are conditions, events or developments relating to environment, social aspects or governance (environmental, social and governance – ESG), the occurrence of which may actually or potentially affect the profitability, liquidity and capital resources, and financial position of the Daimler Truck Group and its reputation.</evidence_text>
+        <page_number>186</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40011900663375854</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.40011900663375854</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.40011900663375854</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>67</evidence_index>
+        <evidence_text>Risks and opportunities can have a negative or positive effect on the Group’s profitability, liquidity and capital resources, and financial position.</evidence_text>
+        <page_number>194</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5657922029495239</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5657922029495239</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5657922029495239</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>69</evidence_index>
+        <evidence_text>It cannot be ruled out that the regulatory risks and risks from legal proceedings discussed above, individually or in the aggregate, may materially adversely impact the profitability, liquidity and capital resources and financial position of the Group or any of its segments.</evidence_text>
+        <page_number>197</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4155407249927521</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4155407249927521</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4155407249927521</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>70</evidence_index>
+        <evidence_text>The overall estimated financial impact of the risks of the Daimler Truck Group increased compared to the prior year. A major driver is the increase of the legal and political framework risks, reflecting the geopolitical risk landscape and the possible spillover effects of different events around the globe on the Daimler Truck Group.</evidence_text>
+        <page_number>198</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40006399154663086</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.40006399154663086</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.40006399154663086</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>72</evidence_index>
+        <evidence_text>In the scenario analysis carried out for this financial year, we took into account the short-, medium-, and long-term time horizons (2030, 2050, 2080) for the two climate scenarios SSP1-2.6 and SSP5-8.5 (low- and high-emission scenarios) of the Intergovernmental Panel on Climate Change (IPCC), whereby a low and a high emissions scenario are taken into account in order to map a variety of possible physical scenarios.</evidence_text>
+        <page_number>77</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3522756099700928</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3522756099700928</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3522756099700928</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>73</evidence_index>
+        <evidence_text>A formal resilience analysis was not carried out in the 2024 reporting year.</evidence_text>
+        <page_number>78</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36697784066200256</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3168776035308838</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3168776035308838</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>74</evidence_index>
+        <evidence_text>Implementing energy-efficient measures can reduce costs in the short term. In addition, procuring renewable energy and managing resources sustainably can lead to long-term cost savings and increase resilience to energy price fluctuations.</evidence_text>
+        <page_number>80</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3097521662712097</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3097521662712097</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3097521662712097</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>76</evidence_index>
+        <evidence_text>We are currently working on a Climate Transition Plan (CTP) for Daimler Truck that which takes into account short- and long-term climate risks and opportunities. In addition to Scope 1 and 2, it also includes strategic decarbonization targets for Scope 3 emissions. In doing so, we take into account climate-related disclosure requirements based on the European Sustainability Reporting Standard of EFRAG (ESRS E1). We plan to adopt the CTP in 2027.</evidence_text>
+        <page_number>85</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37765204906463623</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36591073870658875</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36591073870658875</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>77</evidence_index>
+        <evidence_text>As part of the planning process, risks and opportunities are tracked with an observation horizon of up to seven years. The reporting of risks and opportunities in the combined management report generally covers one year.</evidence_text>
+        <page_number>186</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4903917610645294</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.45693108439445496</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.45693108439445496</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>78</evidence_index>
+        <evidence_text>In order to assess the Group’s risk-bearing capacity, the potential effects of the risks on earning, are analyzed using a Monte Carlo simulation (confidence level: 99%).</evidence_text>
+        <page_number>186</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3784755766391754</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3535442650318146</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3535442650318146</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>79</evidence_index>
+        <evidence_text>Our outlook for the 2025 financial year is based on the Daimler Truck Business Planning of Daimler Truck Holding AG approved by the Board of Management and Supervisory Board. This planning takes into account current business development as well as possible opportunities and risks, which are explained in detail in the E Risk and Opportunity Report in the combined management report.</evidence_text>
+        <page_number>199</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32825857400894165</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32825857400894165</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32825857400894165</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>81</evidence_index>
+        <evidence_text>For receivables from financial services, these forecasts are determined using a scenario analysis (baseline scenario, optimistic and pessimistic scenario).</evidence_text>
+        <page_number>217</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30980926752090454</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30980926752090454</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30980926752090454</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>82</evidence_index>
+        <evidence_text>The impairment test of the CGUs reflects these transformation targets within the forecast planning periods and in the calculation of the terminal value. The determination of the terminal value is based on a steady state. Since the main transformation objectives are outside of the detailed planning period, assumptions about the shifting of revenues, costs (incl. development costs) and corresponding investments are reflected in the terminal value.</evidence_text>
+        <page_number>221</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3096409738063812</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3096409738063812</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3096409738063812</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>83</evidence_index>
+        <evidence_text>The financial effects of deviations of the main factors are calculated with the use of sensitivity analyses.</evidence_text>
+        <page_number>222</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3542526960372925</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3542526960372925</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3542526960372925</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>102</evidence_index>
+        <evidence_text>Items at the corporate level resulted in expenses of €1,003 million in the 2024 financial year (2023: €448 million). The adjustments for M&amp;A-related matters amounting to €433 million (2023: €120 million) included expenses in connection with the impairment of the at-equity carrying amount of cellcentric amounting to €281 million, expenses related to the spin-off from Mercedes-Benz Group AG and expenses due to the intended merger of Mitsubishi Fuso Truck &amp; Bus Corporation and Hino Motors.</evidence_text>
+        <page_number>50</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30325862765312195</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30325862765312195</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30325862765312195</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>113</evidence_index>
+        <evidence_text>For the 2024 VSEP tranche, the financial performance criterion used is the relative share price development in relation to the MSCI World Industrials Index. The non-financial performance criteria used are the reduction of CO₂e emissions from production facilities of the Daimler Truck Group and the proportion of female managers among all managers at levels 1 to 4 of the Group. The financial performance criterion accounts for 75% of the weighting, while the non-financial performance criteria collectively account for the remaining 25%.</evidence_text>
+        <page_number>75</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3000328540802002</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>115</evidence_index>
+        <evidence_text>SSP5-8.5: Fossil fuels will remain and high climate adaptation costs due to extreme weather events are expected. The combustion engine shapes mobility worldwide.</evidence_text>
+        <page_number>77</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30382245779037476</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30382245779037476</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30382245779037476</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>122</evidence_index>
+        <evidence_text>In the reporting year, we made investments (CapEx) of €725 million and operating expenditure for research and development (OpEx) of €1,277 million for projects related to the measures described for product development, supply chain and production and leading to a direct and indirect reduction in greenhouse gas emissions.</evidence_text>
+        <page_number>90</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3037512004375458</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>132</evidence_index>
+        <evidence_text>To quantify the risks and opportunities in the combined management report, the individual risks and opportunities are summarized for each category.</evidence_text>
+        <page_number>186</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.537293016910553</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5102989077568054</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5102989077568054</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>147</evidence_index>
+        <evidence_text>Table ä C.85 shows the value at risk at period-end of the exchange rate risk for the 2024 and 2023 portfolios of derivative financial instruments, which were entered into primarily in connection with the vehicle business operations.</evidence_text>
+        <page_number>276</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30090802907943726</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30090802907943726</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30090802907943726</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>148</total_evidences>
+      <evidences_with_matches>63</evidences_with_matches>
+      <total_matches_found>183</total_matches_found>
+      <coverage_rate>0.42567567567567566</coverage_rate>
+      <avg_matches_per_evidence>1.2364864864864864</avg_matches_per_evidence>
+      <processing_time>20.611454963684082</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

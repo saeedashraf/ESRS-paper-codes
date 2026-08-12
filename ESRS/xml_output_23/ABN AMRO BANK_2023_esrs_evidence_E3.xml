@@ -1,0 +1,382 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ABN AMRO BANK" year="2023" endpoint="esrs_evidence" standard_code="E3">
+  <success>True</success>
+  <file_name>ABN_AMRO___Impact_Report_2023.pdf</file_name>
+  <processing_time>35.51653337478638</processing_time>
+  <standard_code>E3</standard_code>
+  <total_preliminary_evidences>23</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Water pollution</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>Use of scarce water</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>Water supply; sewerage, waste management and remediation activities</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>low</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>&lt;5%</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Other includes the following impacts: Gender inequality, child labour, use of scarce water, use of scarce materials, forced labour, occupational health and safety incidents, and water pollution</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Figures for 2023 compare with the following for the previous year: Total impact for 2022 is €105 million; water pollution - 10%, air pollution - 25%, contribution to climate change - 35%, land use - 30%.</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>Water pollution, from for example, cattle farmings</text>
+      <page_number>18</page_number>
+    </evidence>
+    <evidence>
+      <text>The sector with the highest negative impact on biodiversity is agriculture, mainly through environmental pollution caused by nitrogen from manure as well as land use required for the production of crops and the rearing of cattle.</text>
+      <page_number>19</page_number>
+    </evidence>
+    <evidence>
+      <text>In this analysis, we assumed that European water and air pollution and nature conservation regulations will be implemented and enforced strictly in the Netherlands over the coming seven years.</text>
+      <page_number>21</page_number>
+    </evidence>
+    <evidence>
+      <text>Water pollution avoided</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>54 Water pollution</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>55 Use of scarce water</text>
+      <page_number>29</page_number>
+    </evidence>
+    <evidence>
+      <text>Other drivers of biodiversity loss such as direct exploitation of natural resources and invasive species are not considered in our methodology. Reason for this is limited data availability.</text>
+      <page_number>39</page_number>
+    </evidence>
+    <evidence>
+      <text>Water: marine eutrophication Kg N emissions</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>Water: freshwater eutrophication Kg P emissions</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>Monetisation factors</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>Biodiversity loss is valued using ecosystem services</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions and land use is translated into biodiversity loss</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>Monetised impact allows comparison across all types of impacts</text>
+      <page_number>40</page_number>
+    </evidence>
+    <evidence>
+      <text>In other cases, scope was limited to reliable data only (for example, results for air and water pollution include only pollutants for which there is data on both emissions and valuations).</text>
+      <page_number>42</page_number>
+    </evidence>
+    <evidence>
+      <text>54 Water pollution: Negative impacts on water quality (e.g. due to the emission of pollutants), constituting negative impacts and external costs.</text>
+      <page_number>49</page_number>
+    </evidence>
+    <evidence>
+      <text>55 Use of scarce water: Use of scarce water resources makes them unavailable for others. This constitutes a negative impact and an external cost.</text>
+      <page_number>49</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Water pollution</evidence_text>
+      <page_number>12</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3490701913833618</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Use of scarce water</evidence_text>
+      <page_number>12</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39495548605918884</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Water supply; sewerage, waste management and remediation activities</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37947964668273926</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Other includes the following impacts: Gender inequality, child labour, use of scarce water, use of scarce materials, forced labour, occupational health and safety incidents, and water pollution</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42779356241226196</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>Figures for 2023 compare with the following for the previous year: Total impact for 2022 is €105 million; water pollution - 10%, air pollution - 25%, contribution to climate change - 35%, land use - 30%.</evidence_text>
+      <page_number>18</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4114357829093933</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>In this analysis, we assumed that European water and air pollution and nature conservation regulations will be implemented and enforced strictly in the Netherlands over the coming seven years.</evidence_text>
+      <page_number>21</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36052024364471436</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>Water pollution avoided</evidence_text>
+      <page_number>23</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3906922936439514</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>54 Water pollution</evidence_text>
+      <page_number>29</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3057731091976166</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>55 Use of scarce water</evidence_text>
+      <page_number>29</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38830721378326416</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>Other drivers of biodiversity loss such as direct exploitation of natural resources and invasive species are not considered in our methodology. Reason for this is limited data availability.</evidence_text>
+      <page_number>39</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34240445494651794</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>Water: marine eutrophication Kg N emissions</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3735201358795166</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>Water: freshwater eutrophication Kg P emissions</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31000518798828125</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>Monetisation factors</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31873083114624023</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Emissions and land use is translated into biodiversity loss</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31946298480033875</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Monetised impact allows comparison across all types of impacts</evidence_text>
+      <page_number>40</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38412636518478394</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>In other cases, scope was limited to reliable data only (for example, results for air and water pollution include only pollutants for which there is data on both emissions and valuations).</evidence_text>
+      <page_number>42</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3944251239299774</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>54 Water pollution: Negative impacts on water quality (e.g. due to the emission of pollutants), constituting negative impacts and external costs.</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4189605116844177</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>55 Use of scarce water: Use of scarce water resources makes them unavailable for others. This constitutes a negative impact and an external cost.</evidence_text>
+      <page_number>49</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4478479027748108</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>23</total_evidences>
+    <evidences_with_matches>18</evidences_with_matches>
+    <total_matches_found>18</total_matches_found>
+    <coverage_rate>0.782608695652174</coverage_rate>
+    <avg_matches_per_evidence>0.782608695652174</avg_matches_per_evidence>
+    <processing_time>3.1314218044281006</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

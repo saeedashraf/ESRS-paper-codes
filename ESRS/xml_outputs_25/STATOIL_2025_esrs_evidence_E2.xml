@@ -1,0 +1,1634 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="STATOIL" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>2025-annual-report-equinor.pdf</file_name>
+  <processing_time>178.32531714439392</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>96</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>E2 pollution - reported numbers from some of our international and partner-operated assets are derived from estimates.</text>
+      <page_number>84</page_number>
+    </evidence>
+    <evidence>
+      <text>All parter-operated assets have reported CO2 and CH4 data, and together with public information about the asset (type of installation, type of production, age, etc ), the reported CO2 emissions have been used as basis to estimate energy consumption and pollution to air if this was not reported by the asset.</text>
+      <page_number>84</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollution to water and waste have been estimated by using historical data where available or by using production volumes as a proxy and compare and adjust with available information from relevant and comparable own or partner operated assets.</text>
+      <page_number>84</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Environmental Policy describes our approach to the environment and nature. It applies across Equinor-operated assets and Equinor-controlled companies for all activities and phases of the capital value process. The Policy sets out how we seek to avoid, minimise, and mitigate potential direct negative impacts from our business activities and to support coordinated efforts that benefit nature in line with relevant international conventions and agreements, including the Paris Agreement and the Kunming–Montreal Global Biodiversity Framework. It also explains how we integrate environmental due diligence within our governance, risk and performance frameworks. Where potential impacts extend beyond Equinor-operated assets and Equinor-controlled companies, the Policy indicates how we aim to influence, engage and collaborate with relevant actors. For climate-related matters, the policy includes identifying actual and potential impacts, risks and opportunities related to greenhouse gases and other emissions to air as part of our due diligence approach.</text>
+      <page_number>89</page_number>
+    </evidence>
+    <evidence>
+      <text>E2 Pollution: Pollution of air and water. Material impact, risk or opportunity: Planned emissions to air and water (Negative actual impact), Major accidental pollution to air and water (Negative potential impact).</text>
+      <page_number>96</page_number>
+    </evidence>
+    <evidence>
+      <text>We have industry-leading performance with regards to methane emissions intensity, and have an ambition of keeping our operated methane emissions near zero or &lt;0.02% of marketed gas.</text>
+      <page_number>107</page_number>
+    </evidence>
+    <evidence>
+      <text>Methane emissions are typically associated with venting, incomplete combustion, crude storage and loading, and fugitive and equipment leaks. Emissions of methane associated with venting and incomplete combustion are quantified by either generic emissions factors, measurement-based emissions factors, detailed engineering calculations, simulation tools or continuous measurement, depending on the type of source.</text>
+      <page_number>115</page_number>
+    </evidence>
+    <evidence>
+      <text>Methane emissions from crude oil loading and storage are determined by loaded and stored volumes along with measurement-based emission factors. Fugitive leakages are determined by periodic detection campaigns in combination with experience-based leak factors. We use source-level quantification as a basis for our methane emissions reporting. However, as technology has evolved, we’re increasingly using site-level measurement to complement our emissions inventories. When there are discrepancies between the emissions quantified at the source-level and the site-level measurements, we investigate and correct the source-level quantification as needed.</text>
+      <page_number>115</page_number>
+    </evidence>
+    <evidence>
+      <text>Our oil and gas activities carry inherent environmental risks of pollution across our value chain, from operational emissions to air and discharges to water. Pollution in our value chain is mainly related to production or processing at our assets, while in the downstream, it is linked to waste handling and consumption of products.</text>
+      <page_number>119</page_number>
+    </evidence>
+    <evidence>
+      <text>Non-GHG emissions to air include air pollutants such as CO, SOx, NOx, PCB, nmVOC, particulate matter and metals. Discharges to water primarily consist of produced and process water, drainage water, drilling fluids and cuttings. These emissions and discharges may affect local air quality and contribute to the contamination of biota and sediments in the marine environment.</text>
+      <page_number>119</page_number>
+    </evidence>
+    <evidence>
+      <text>We continuously monitor and evaluate our performance, commit to comply with relevant regulations and strive to improve. Our governance, risk and performance frameworks intend to systematically manage environmental risk factors, prioritising to avoid or minimise negative impacts and focus on continuous improvement.</text>
+      <page_number>119</page_number>
+    </evidence>
+    <evidence>
+      <text>Oil and gas activities pose a potential risk of major accidents that may have significant impact on nature. Major accidental pollution to air may degrade air quality, damage ecosystems, or impact wildlife and flora via contamination. Major accidental pollution to water, such as an oil spill, may contaminate shorelines and damage natural habitats, leading to loss of flora and fauna and a consequent decline in biodiversity.</text>
+      <page_number>119</page_number>
+    </evidence>
+    <evidence>
+      <text>Depending on the substances involved (e.g. light or heavy hydrocarbons) a pollution accident may result in major environmental impact with long term pollution. Managing these risks is embedded in our business lifecycle, from evaluating business opportunities to delivering products and decommissioning.</text>
+      <page_number>119</page_number>
+    </evidence>
+    <evidence>
+      <text>We monitor our suppliers’ compliance through verifications, contractual requirements and environmental management. Should a major accidental pollution occur, established emergency response measures enable immediate action and efforts will be made to restore affected areas.</text>
+      <page_number>119</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollution control is an integrated part of our maintenance programs, management of technical integrity and process optimisation across all our operations. To reduce the risk of leakage and spills, equipment is evaluated and tagged based on its health, safety &amp; environment criticality. Maintenance activities are prioritised accordingly.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>We have both technical (e.g. valves, tanks, pumps.) and non-technical (e.g. organisational, procedural) barrier management systems in place to support risk reduction.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>We are continuously working to improve early detection of any signs of leakages from our infrastructure, and have now qualified the use of underwater drones to collect subsea leak detection data. Monitoring of our emissions and discharges helps ensure minimal environmental impact from our operations, with any deviations promptly addressed.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2025, measurements indicated a 3% reduction in NOx emissions and a 6% reduction in SOx emissions compared to the levels recorded in 2024 for our offshore assets.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>We regularly monitor environmental compliance performance through indicators and verify through internal audits, verifications and inspections. Scope and interval of internal inspections and verifications are risk-based.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>In addition, several internal networks are in place to ensure effective environmental management in our operations by integrating standards, developing best practices and work processes, and facilitate experience sharing across units.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>Continuous improvement regarding chemical optimisation and substitution of hazardous chemicals have been strategic priorities over several years and are embedded in our chemical management process.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>We hold yearly meetings with our chemical suppliers to discuss key topics such as substituting hazardous chemicals, testing and qualifying new alternatives, and upgrading equipment and processes to reduce chemical usage and discharges. This collaboration is essential to achieve our ambition to either substitute or significantly reduce the discharge of environmentally hazardous chemicals.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2025, our onshore facilities in Norway continued the efforts to certify their energy and environmental management system to ISO 14001 and ISO 50001. While the formal certification audits are aimed to be scheduled for 2026, significant progress has been made in standardizing practices, strengthening our environmental aspects, compliance evaluations, and raising general awareness.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>Guided by our Environmental Policy, to prevent major oil spill accidents, we continuously work to improve our oil spill preparedness and response efforts. Environmental risk- and oil spill preparedness analyses and oil spill response plans are regularly updated based on best available methodologies, risk models and business activity.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>Development and implementation of methodology is coordinated closely through national and international industry organisations, industry partners and academic partners.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>We are engaged in several research and development projects related to environmental risk and oil spill preparedness. We have supported experimental studies in SINTEF, independent research organization, showing effect of subsea dispersant injection also at shallower depths relevant for the Norwegian continental shelf. These studies are finalised and a module in Oil Spill Contingency and Response (OSCAR) is now available to realistically model subsea dispersant injection.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>We are part of a consortium of industry partners collaborating to develop a new subsea mechanical dispersion technology that can be used either as replacement, or in combination with subsea dispersant injection. Adding subsea mechanical dispersion to the toolbox can remove complex and expensive logistics of dispersants supply and vessels. The construction of a full-scale prototype has started, and is expected to be completed in 2026.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>Conducting training and exercises is central to develop and maintain a robust oil spill preparedness. This covers both regular training of the emergency response organization and field training with equipment and personnel near shore and offshore. This activity has been conducted as a component in the yearly training cycle for vessels and crew, and also as dedicated exercises. As in previous years, in 2025, we have emphasized vessel training and exercises under realistic and challenging conditions with, regards to wind, waves and low temperatures.</text>
+      <page_number>120</page_number>
+    </evidence>
+    <evidence>
+      <text>Review of environmental aspects is conducted according to our internal guidelines. The management is responsible for identification and implementation of relevant actions to mitigate and handle the identified environmental aspects, impacts and risks. We track the effectiveness of our policies and actions related to emissions to air and discharge to sea through close follow up of performance related to permit limits.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>We maintain a specific target for the frequency of oil spills and gas leakages across all Equinor operated assets, established through engagement with internal stakeholders and with reference to industry standards. This target reflects our commitment to identifying and managing both technical and non-technical barriers.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>The target is evaluated in the management information system (MIS) at various management levels to ensure that necessary actions are implemented and contribute to achieving the target.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>The target is 0.5 incidents per month. In 2025, the annual average was 0.58 incidents per month, exceeding the target and remaining unchanged from 2024. This performance highlights the need for continuous focus on strengthening barrier management and general awareness.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Frequency of oil spills and gas leakages Unit 2025 2024 2023 Instances per month Number 0.58 0.58 0.83</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Methodologies: The target includes incidents classified as red or yellow following Equinor’s risk matrix (e.g. &gt;0.1 kg/sec or brief leakages &gt;1kg). The target is an ongoing objective, without a specified baseline year or value. Performance against the target is evaluated in the management information system (MIS) across relevant management levels to ensure that necessary actions are implemented and support progress.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Our discharges to sea and emissions to air are carefully monitored, quantified and reported in accordance with national regulatory requirements. Measurements and calculations are carried out using industry standard methods, when available.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Accounting for emissions to air and discharges to sea is governed through Equinor’s management system.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Data from a wide range of source systems are systematically imported into our corporate environmental accounting tool and is subject to multi-level quality assurance. This process provides traceability, secures data quality and supports accurate performance management. The scope of data collected covers a broad span of our activities, including drilling, production, transport, and other operational processes, to support consistent accounting and performance management.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Annually reported environmental data for our Norwegian assets, including emissions and discharges, are made publicly available by the Norwegian Environmental Agency on www.norskeutslipp.no. Environmental monitoring results are also made publicly available in national environmental data platforms where applicable.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Selected environmental data is subject to external verification in addition to the one conducted by the assurance provider for the sustainability statement. Analyses for discharges to sea and environmental monitoring are performed by accredited or independent third-party laboratories.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Environmental data reported through national schemes for Norwegian assets are subject to additional external quality assurance. For our operated assets, emissions to air and discharges to sea that exceed the Annex II thresholds of the European Pollutant Release and Transfer Register (E-PRTR) are presented in the tables below. Amounts represent the total quantity of each pollutant above the reporting threshold for each asset.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Overall, we report a decreasing trend of NOx emissions to air compared with 2024. The 6% reduction reflects the absence of mobile drilling activity on Johan Sverdrup, continued electrification efforts at Troll C and turnaround activities at the Hammerfest LNG plant and Mongstad facility.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Reported SOx emissions have increased compared with 2024. This increase is attributed to 2.5 months of turnaround activities at the Mongstad facility. However, our offshore assets show an overall decreasing trend in SOx emissions. The 6% reduction for offshore assets is linked to the transfer of operatorship for the Peregrino field in November 2025.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Compared with 2024, reported emissions of HFCs to air from our operated assets have increased. The increase is primarily attributable to accidental releases occurring at Gullfaks and turnaround activities at the Mongstad facility. These events have contributed significantly to the overall yearly emission level. Follow-up activities and corrective actions have been initiated in accordance with relevant operational and environmental management requirements.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2025, an increase in the reported discharges to sea of Benzene (as BTEX), Phenols and PAH is observed compared with 2024. This increase is primarily attributable to changes in calculation methodology and improved data quality and collection. This ensures more accurate and conservative estimates of discharges. Consequently, the change does not reflect an actual decline in environmental performance, but rather a methodological adjustment that ensures more precise reporting in accordance with current requirements and quality standards.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>In November 2025, Equinor Refining Norway AS (“Equinor Mongstad”) was charged with violations of the Pollution Control Act. The case concerns historical emissions and discharges that the company itself has uncovered, investigated, and improved. The proposed penalty from Økokrim is a fine of NOK 220 million and a confiscation claim of NOK 500 million. Equinor has contested the penalty notice from Økokrim and intends to litigate this matter.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>On December 31, 2024 approximately 77 m3 crude oil was unintentionally discharged from the Njord A platform due to failure in the produced water treatment system. Equinor's internal investigation has been completed and confirms that the incident could not have developed into a major incident. There is no documented oil-damaged wildlife or other environmental damage following the spill. The mapping and collection of oil clumps has been completed for 2025 and Equinor plans to undertake inspection and verification activities in 2026. The investigation highlights several areas for improvement to strengthen accident prevention and oil spill preparedness. Key findings cover the cause of the spill, preparedness and response, and will be followed up as learning points through mitigating actions. Two research and development initiatives to be followed up are improvement of oil drift modelling of waxy oils, and fate of stranded waxy oils.</text>
+      <page_number>121</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants emitted to air: Benzene (Kg/year) 2025 Operational control: 7,973, Financial control: 6,607. 2024 Operational control: 7,514, Financial control: 376.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants emitted to air: Carbon monoxide (CO) (Kg/year) 2025 Operational control: 1,879,275, Financial control: 2,424,552. 2024 Operational control: 1,727,252, Financial control: 2,994,753.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants emitted to air: Hydro-fluorocarbons (HFCs) (Kg/year) 2025 Operational control: 1,031, Financial control: 796. 2024 Operational control: 214, Financial control: 52.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants emitted to air: Nickel and compounds (Kg/year) 2025 Operational control: 51, Financial control: 51. 2024 Operational control: —, Financial control: —.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants emitted to air: Nitrogen oxides (NOx/NO2) (Kg/year) 2025 Operational control: 27,094,096, Financial control: 15,766,798. 2024 Operational control: 28,760,543, Financial control: 18,461,758.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants emitted to air: Non-methane volatile organic compounds (nmVOC) (Kg/year) 2025 Operational control: 24,328,589, Financial control: 16,633,773. 2024 Operational control: 24,282,556, Financial control: 17,590,041.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants emitted to air: Particulate matter (PM10) (Kg/year) 2025 Operational control: 71,746, Financial control: 79,220. 2024 Operational control: 83,100, Financial control: 115,856.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants emitted to air: PCDD + PCDF (dioxins + furans) (Kg/year) 2025 Operational control: 0.0250, Financial control: 0.0092. 2024 Operational control: 0.0206, Financial control: 0.0206.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants emitted to air: Polychlorinated biphenyls (PCBs) (Kg/year) 2025 Operational control: —, Financial control: —. 2024 Operational control: 0.1174, Financial control: 0.1174.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants emitted to air: Zinc and compounds (as Zn) (Kg/year) 2025 Operational control: 432, Financial control: 432. 2024 Operational control: 434, Financial control: 434.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants emitted to air: Sulphur oxides (SOx/SO2) (Kg/year) 2025 Operational control: 1,524,984, Financial control: 1,316,353. 2024 Operational control: 1,006,704, Financial control: 717,372.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Arsenic and compounds (as As) (Kg/year) 2025 Operational control: 512, Financial control: 195. 2024 Operational control: 526, Financial control: 192.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Benzene (as BTEX) (Kg/year) 2025 Operational control: 1,246,077, Financial control: 532,778. 2024 Operational control: 509,248, Financial control: 230,933.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Benzen (Kg/year) 2025 Operational control: 621,244, Financial control: 257,492. 2024 Operational control: —, Financial control: —.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Toluene (Kg/year) 2025 Operational control: 412,707, Financial control: 176,458. 2024 Operational control: —, Financial control: —.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Ethyl benzene (Kg/year) 2025 Operational control: 32,942, Financial control: 13,566. 2024 Operational control: —, Financial control: —.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Xylene (Kg/year) 2025 Operational control: 177,448, Financial control: 73,911. 2024 Operational control: —, Financial control: —.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Benzo (g,h,i) pyrelene (Kg/year) 2025 Operational control: 3, Financial control: 1. 2024 Operational control: —, Financial control: —.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Cadmium and compounds (as Cd) (Kg/year) 2025 Operational control: —, Financial control: 22. 2024 Operational control: —, Financial control: 11.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Chromium and compounds (as Cr) (Kg/year) 2025 Operational control: 59, Financial control: 38. 2024 Operational control: 81, Financial control: 41.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Copper and compounds (as Cu) (Kg/year) 2025 Operational control: —, Financial control: 22. 2024 Operational control: —, Financial control: 25.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Cyanides (as total CN) (Kg/year) 2025 Operational control: 61, Financial control: 61. 2024 Operational control: 64, Financial control: 64.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Lead and compounds (as Pb) (Kg/year) 2025 Operational control: —, Financial control: —. 2024 Operational control: 28, Financial control: 17.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Mercury and compounds (as Hg) (Kg/year) 2025 Operational control: —, Financial control: —. 2024 Operational control: —, Financial control: 0.412.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Naphthalene (Kg/year) 2025 Operational control: 28,652, Financial control: 12,847. 2024 Operational control: 26,900, Financial control: 17,132.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Nickel and compounds (as Ni) (Kg/year) 2025 Operational control: 121, Financial control: 75. 2024 Operational control: 36, Financial control: 36.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Phenols (Kg/year) 2025 Operational control: 244,477, Financial control: 108,716. 2024 Operational control: 111,170, Financial control: 54,273.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Polycyclic aromatic hydrocarbons (PAHs) (Kg/year) 2025 Operational control: 68,520, Financial control: 29,402. 2024 Operational control: 10, Financial control: 176.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Nitrogen (Kg/year) 2025 Operational control: 57,710, Financial control: 57,710. 2024 Operational control: 51,083, Financial control: 51,083.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Organic carbon (TOC) (Kg/year) 2025 Operational control: 64,121, Financial control: 64,121. 2024 Operational control: 73,583, Financial control: 73,583.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Phosphorus (Kg/year) 2025 Operational control: 8,028, Financial control: 8,028. 2024 Operational control: 8,474, Financial control: 8,474.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollutants discharged to water: Zinc and compounds (as Zn) (Kg/year) 2025 Operational control: 535, Financial control: 567. 2024 Operational control: 396, Financial control: 172.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Methodologies: The reported amounts of pollutants to sea are based on measurements from 2025, except for assets in countries where measurement of pollutants to water are not mandatory. For these assets, in Brazil and US, estimates are reported. For partner-operated assets, pollution are reported based on equity share and information provided by the operator. The scope of the consolidation includes all assets in Equinor’s financial reporting that are operated by Equinor. If assets consist of multiple facilities, these facilities are grouped according to regulation in the environmental permit issued by the national regulator. Pollutant contributions of partner-operated assets with less than 1.5% of Equinor’s production volume are excluded. There is a change in the assets included in operational control boundaries from 2025 related to Technical Service Provider arrangements, see section BP-2 for details.</text>
+      <page_number>122</page_number>
+    </evidence>
+    <evidence>
+      <text>Material impact: Wastewater and drilling waste. In line with the principle of maintaining resource value, a key objective of the circular economy is also reducing waste. Our activities generate substantial volumes of waste, with wastewater and drilling waste being the two primary waste streams. We strive to minimise waste generation, and continuously seek new ways to reduce waste volumes at the source and maximise the reuse and recycling of materials.</text>
+      <page_number>128</page_number>
+    </evidence>
+    <evidence>
+      <text>Our waste procedure focuses on proper storage, handling, labelling, and declaration. We adopt a risk-based approach that prioritises waste reduction through avoidance and minimisation, while exploring opportunities for reuse, recycling and value creation. Each installation must have a waste handling plan compliant with national legislation. Waste disposal is managed by suppliers, with procedures established during the contracting phase. Close collaboration with suppliers is essential for ensuring proper end-of-life treatment in line with circular economy principles.</text>
+      <page_number>129</page_number>
+    </evidence>
+    <evidence>
+      <text>Drilling waste remains a major fraction of our total waste. In 2025, we have continued our efforts to reduce the amount of waste from oil- and water-based mud. Our contracts include systems that compensate for the use of the fluids, which provides suppliers, as owners of the fluids, with an economic incentive to reuse them.</text>
+      <page_number>129</page_number>
+    </evidence>
+    <evidence>
+      <text>We are also exploring opportunities to insert drill cuttings back into the loop, for instance through use in cement, which in turn reduces the amount sent to landfill (see 2025 case “Repurposing drilling chemicals” to the right). Our efforts to minimise drilling waste are planned to continue in the long term.</text>
+      <page_number>129</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, we initiated the Integrated Waste Management Project to ensure a coherent approach to waste management across our activities. In 2025, the project progressed towards launch and implementation through three strategic workstreams: developing innovative solutions to address treatment and storage capacity challenges, fostering stronger industry collaboration, and reducing waste at source.</text>
+      <page_number>129</page_number>
+    </evidence>
+    <evidence>
+      <text>To further strengthen our efforts on waste management, Equinor is also part of the Offshore Norway Working Group, which is dedicated to optimizing waste handling across the NCS and foster collaboration to achieve this.</text>
+      <page_number>129</page_number>
+    </evidence>
+    <evidence>
+      <text>For oil-based drilling fluids we facilitate the reuse of the base oil and upcycle the remaining materials—primarily consisting of drill cuttings— into ingredients for our cement chemicals. This approach not only helps reduce our reliance on virgin chemicals but also minimizes drill cuttings sent to landfill through facilitating the use of it in cement. Although still in its early stages and limited in scale, it holds potential for growth.</text>
+      <page_number>129</page_number>
+    </evidence>
+    <evidence>
+      <text>Our chemicals data includes chemicals used for production and drilling activities offshore, and all chemicals used at our onshore facilities. The majority of our chemicals use is in production and drilling operations. Production and processing chemicals are essential for separation, corrosion control and flow assurance to maintain efficiency and safety, whereas drilling fluids are used to stabilise the wellbore, control pressure, and facilitate the removal of cuttings.</text>
+      <page_number>130</page_number>
+    </evidence>
+    <evidence>
+      <text>Chemicals vary in degree of recyclability. For 2025, we estimate that 24% of our chemicals are secondary materials, mainly due to the high circularity of drilling fluids under our supplier loan agreements. Since we only have data on volumes sent for reuse, we assume that the recycled content entering our system is equal to the recycling rate of the outgoing flow. This estimate is based on currently available data. For chemicals for which we lack reliable data, we have assumed 0% recycled content. We also have in place regeneration processes for a variety of chemicals, however this recycling is not reflected in the rate of secondary materials in resource inflows since it occurs during our use, not upon entering our system.</text>
+      <page_number>130</page_number>
+    </evidence>
+    <evidence>
+      <text>Our 2025 reporting highlights the most significant resource outflows as determined by our double materiality assessment, which are waste from our operations. We have identified drilling waste and contaminated water as the two largest waste streams. Drilling waste consists of both solid and liquid fractions, including drill cuttings and oil or water emulsions, while produced water is oil-contaminated water from the production process. The remaining percentages covers all other waste, such as categories like blasting sand, chemical waste and process waste with oil.</text>
+      <page_number>131</page_number>
+    </evidence>
+    <evidence>
+      <text>Risk factors that could lead to impacts on health, safety and the environment include human performance, operational failures, detrimental substances, subsurface conditions (including conditions related to hydraulic fracturing), technical integrity failures, vessel collisions, natural disasters, adverse weather or climatic conditions, physical effects of climate change (see sections 3.1, 3.2, 3.3, 3.4, 5.3), epidemics or pandemics, breach of human rights, structural and organisational changes and other occurrences.</text>
+      <page_number>291</page_number>
+    </evidence>
+    <evidence>
+      <text>These risk factors could result in disruptions of our operations and could, among other things, lead to blowouts, structural collapses, loss of containment of hydrocarbons or other hazardous materials, fires, explosions and water contamination that cause harm to people, loss of life or environmental damage. All modes of transportation of hydrocarbons are susceptible to a loss of containment of hydrocarbons and other hazardous materials and represent a significant risk to people and the environment.</text>
+      <page_number>291</page_number>
+    </evidence>
+    <evidence>
+      <text>Equinor also has been and could in the future be subject to civil and/or criminal liability and the possibility of incurring substantial costs, including cost related to remediation if any such health, safety or environmental risk materialises.</text>
+      <page_number>291</page_number>
+    </evidence>
+    <evidence>
+      <text>It is not possible to guarantee that the management system or other policies and procedures will be able to identify or mitigate all aspects of health, safety and environmental risks or that all activities will be carried out in accordance with these systems.</text>
+      <page_number>291</page_number>
+    </evidence>
+    <evidence>
+      <text>Sulphur oxides (SOx emissions) – SOX released from power generation and heat production flaring and process.</text>
+      <page_number>319</page_number>
+    </evidence>
+    <evidence>
+      <text>Produced water – Water that is brought to the surface during operations that extracts hydrocarbons from oil and gas reservoirs.</text>
+      <page_number>319</page_number>
+    </evidence>
+    <evidence>
+      <text>Regular discharges of oil in water to sea – Oil in regulated or controlled discharges to the sea from Equinor operated activities. This includes produced water, process water, displacement water, ballast water, jetting water, drainage water and water discharged from treatment plants.</text>
+      <page_number>319</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>E2 pollution - reported numbers from some of our international and partner-operated assets are derived from estimates.</evidence_text>
+      <page_number>84</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4021362364292145</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>All parter-operated assets have reported CO2 and CH4 data, and together with public information about the asset (type of installation, type of production, age, etc ), the reported CO2 emissions have been used as basis to estimate energy consumption and pollution to air if this was not reported by the asset.</evidence_text>
+      <page_number>84</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37960347533226013</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Pollution to water and waste have been estimated by using historical data where available or by using production volumes as a proxy and compare and adjust with available information from relevant and comparable own or partner operated assets.</evidence_text>
+      <page_number>84</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47009149193763733</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>Our Environmental Policy describes our approach to the environment and nature. It applies across Equinor-operated assets and Equinor-controlled companies for all activities and phases of the capital value process. The Policy sets out how we seek to avoid, minimise, and mitigate potential direct negative impacts from our business activities and to support coordinated efforts that benefit nature in line with relevant international conventions and agreements, including the Paris Agreement and the Kunming–Montreal Global Biodiversity Framework. It also explains how we integrate environmental due diligence within our governance, risk and performance frameworks. Where potential impacts extend beyond Equinor-operated assets and Equinor-controlled companies, the Policy indicates how we aim to influence, engage and collaborate with relevant actors. For climate-related matters, the policy includes identifying actual and potential impacts, risks and opportunities related to greenhouse gases and other emissions to air as part of our due diligence approach.</evidence_text>
+      <page_number>89</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45465022325515747</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>E2 Pollution: Pollution of air and water. Material impact, risk or opportunity: Planned emissions to air and water (Negative actual impact), Major accidental pollution to air and water (Negative potential impact).</evidence_text>
+      <page_number>96</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5867793560028076</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>Our oil and gas activities carry inherent environmental risks of pollution across our value chain, from operational emissions to air and discharges to water. Pollution in our value chain is mainly related to production or processing at our assets, while in the downstream, it is linked to waste handling and consumption of products.</evidence_text>
+      <page_number>119</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4722132682800293</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>Non-GHG emissions to air include air pollutants such as CO, SOx, NOx, PCB, nmVOC, particulate matter and metals. Discharges to water primarily consist of produced and process water, drainage water, drilling fluids and cuttings. These emissions and discharges may affect local air quality and contribute to the contamination of biota and sediments in the marine environment.</evidence_text>
+      <page_number>119</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4181446433067322</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>We continuously monitor and evaluate our performance, commit to comply with relevant regulations and strive to improve. Our governance, risk and performance frameworks intend to systematically manage environmental risk factors, prioritising to avoid or minimise negative impacts and focus on continuous improvement.</evidence_text>
+      <page_number>119</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40764302015304565</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>Oil and gas activities pose a potential risk of major accidents that may have significant impact on nature. Major accidental pollution to air may degrade air quality, damage ecosystems, or impact wildlife and flora via contamination. Major accidental pollution to water, such as an oil spill, may contaminate shorelines and damage natural habitats, leading to loss of flora and fauna and a consequent decline in biodiversity.</evidence_text>
+      <page_number>119</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4730161428451538</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>Depending on the substances involved (e.g. light or heavy hydrocarbons) a pollution accident may result in major environmental impact with long term pollution. Managing these risks is embedded in our business lifecycle, from evaluating business opportunities to delivering products and decommissioning.</evidence_text>
+      <page_number>119</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5486325025558472</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>We monitor our suppliers’ compliance through verifications, contractual requirements and environmental management. Should a major accidental pollution occur, established emergency response measures enable immediate action and efforts will be made to restore affected areas.</evidence_text>
+      <page_number>119</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42685091495513916</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>Pollution control is an integrated part of our maintenance programs, management of technical integrity and process optimisation across all our operations. To reduce the risk of leakage and spills, equipment is evaluated and tagged based on its health, safety &amp; environment criticality. Maintenance activities are prioritised accordingly.</evidence_text>
+      <page_number>120</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43141376972198486</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>We have both technical (e.g. valves, tanks, pumps.) and non-technical (e.g. organisational, procedural) barrier management systems in place to support risk reduction.</evidence_text>
+      <page_number>120</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3310319781303406</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>We are continuously working to improve early detection of any signs of leakages from our infrastructure, and have now qualified the use of underwater drones to collect subsea leak detection data. Monitoring of our emissions and discharges helps ensure minimal environmental impact from our operations, with any deviations promptly addressed.</evidence_text>
+      <page_number>120</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3059227466583252</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>In 2025, measurements indicated a 3% reduction in NOx emissions and a 6% reduction in SOx emissions compared to the levels recorded in 2024 for our offshore assets.</evidence_text>
+      <page_number>120</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30468884110450745</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>We regularly monitor environmental compliance performance through indicators and verify through internal audits, verifications and inspections. Scope and interval of internal inspections and verifications are risk-based.</evidence_text>
+      <page_number>120</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3776984214782715</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>In addition, several internal networks are in place to ensure effective environmental management in our operations by integrating standards, developing best practices and work processes, and facilitate experience sharing across units.</evidence_text>
+      <page_number>120</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3168293237686157</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>Continuous improvement regarding chemical optimisation and substitution of hazardous chemicals have been strategic priorities over several years and are embedded in our chemical management process.</evidence_text>
+      <page_number>120</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3618601858615875</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>We hold yearly meetings with our chemical suppliers to discuss key topics such as substituting hazardous chemicals, testing and qualifying new alternatives, and upgrading equipment and processes to reduce chemical usage and discharges. This collaboration is essential to achieve our ambition to either substitute or significantly reduce the discharge of environmentally hazardous chemicals.</evidence_text>
+      <page_number>120</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3320997953414917</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>Guided by our Environmental Policy, to prevent major oil spill accidents, we continuously work to improve our oil spill preparedness and response efforts. Environmental risk- and oil spill preparedness analyses and oil spill response plans are regularly updated based on best available methodologies, risk models and business activity.</evidence_text>
+      <page_number>120</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39140042662620544</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>We are engaged in several research and development projects related to environmental risk and oil spill preparedness. We have supported experimental studies in SINTEF, independent research organization, showing effect of subsea dispersant injection also at shallower depths relevant for the Norwegian continental shelf. These studies are finalised and a module in Oil Spill Contingency and Response (OSCAR) is now available to realistically model subsea dispersant injection.</evidence_text>
+      <page_number>120</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3435514271259308</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>Review of environmental aspects is conducted according to our internal guidelines. The management is responsible for identification and implementation of relevant actions to mitigate and handle the identified environmental aspects, impacts and risks. We track the effectiveness of our policies and actions related to emissions to air and discharge to sea through close follow up of performance related to permit limits.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4908396005630493</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>We maintain a specific target for the frequency of oil spills and gas leakages across all Equinor operated assets, established through engagement with internal stakeholders and with reference to industry standards. This target reflects our commitment to identifying and managing both technical and non-technical barriers.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3423231840133667</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>Frequency of oil spills and gas leakages Unit 2025 2024 2023 Instances per month Number 0.58 0.58 0.83</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3142077326774597</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>Methodologies: The target includes incidents classified as red or yellow following Equinor’s risk matrix (e.g. &gt;0.1 kg/sec or brief leakages &gt;1kg). The target is an ongoing objective, without a specified baseline year or value. Performance against the target is evaluated in the management information system (MIS) across relevant management levels to ensure that necessary actions are implemented and support progress.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3906916379928589</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>Our discharges to sea and emissions to air are carefully monitored, quantified and reported in accordance with national regulatory requirements. Measurements and calculations are carried out using industry standard methods, when available.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3846847116947174</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>Accounting for emissions to air and discharges to sea is governed through Equinor’s management system.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39311814308166504</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>Data from a wide range of source systems are systematically imported into our corporate environmental accounting tool and is subject to multi-level quality assurance. This process provides traceability, secures data quality and supports accurate performance management. The scope of data collected covers a broad span of our activities, including drilling, production, transport, and other operational processes, to support consistent accounting and performance management.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3616711497306824</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>Annually reported environmental data for our Norwegian assets, including emissions and discharges, are made publicly available by the Norwegian Environmental Agency on www.norskeutslipp.no. Environmental monitoring results are also made publicly available in national environmental data platforms where applicable.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38482505083084106</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Selected environmental data is subject to external verification in addition to the one conducted by the assurance provider for the sustainability statement. Analyses for discharges to sea and environmental monitoring are performed by accredited or independent third-party laboratories.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3849124610424042</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>Environmental data reported through national schemes for Norwegian assets are subject to additional external quality assurance. For our operated assets, emissions to air and discharges to sea that exceed the Annex II thresholds of the European Pollutant Release and Transfer Register (E-PRTR) are presented in the tables below. Amounts represent the total quantity of each pollutant above the reporting threshold for each asset.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4077627658843994</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>Reported SOx emissions have increased compared with 2024. This increase is attributed to 2.5 months of turnaround activities at the Mongstad facility. However, our offshore assets show an overall decreasing trend in SOx emissions. The 6% reduction for offshore assets is linked to the transfer of operatorship for the Peregrino field in November 2025.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.330089271068573</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>Compared with 2024, reported emissions of HFCs to air from our operated assets have increased. The increase is primarily attributable to accidental releases occurring at Gullfaks and turnaround activities at the Mongstad facility. These events have contributed significantly to the overall yearly emission level. Follow-up activities and corrective actions have been initiated in accordance with relevant operational and environmental management requirements.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3485565185546875</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>In 2025, an increase in the reported discharges to sea of Benzene (as BTEX), Phenols and PAH is observed compared with 2024. This increase is primarily attributable to changes in calculation methodology and improved data quality and collection. This ensures more accurate and conservative estimates of discharges. Consequently, the change does not reflect an actual decline in environmental performance, but rather a methodological adjustment that ensures more precise reporting in accordance with current requirements and quality standards.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40247711539268494</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>In November 2025, Equinor Refining Norway AS (“Equinor Mongstad”) was charged with violations of the Pollution Control Act. The case concerns historical emissions and discharges that the company itself has uncovered, investigated, and improved. The proposed penalty from Økokrim is a fine of NOK 220 million and a confiscation claim of NOK 500 million. Equinor has contested the penalty notice from Økokrim and intends to litigate this matter.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37892693281173706</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>On December 31, 2024 approximately 77 m3 crude oil was unintentionally discharged from the Njord A platform due to failure in the produced water treatment system. Equinor's internal investigation has been completed and confirms that the incident could not have developed into a major incident. There is no documented oil-damaged wildlife or other environmental damage following the spill. The mapping and collection of oil clumps has been completed for 2025 and Equinor plans to undertake inspection and verification activities in 2026. The investigation highlights several areas for improvement to strengthen accident prevention and oil spill preparedness. Key findings cover the cause of the spill, preparedness and response, and will be followed up as learning points through mitigating actions. Two research and development initiatives to be followed up are improvement of oil drift modelling of waxy oils, and fate of stranded waxy oils.</evidence_text>
+      <page_number>121</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3697175979614258</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>Pollutants emitted to air: Benzene (Kg/year) 2025 Operational control: 7,973, Financial control: 6,607. 2024 Operational control: 7,514, Financial control: 376.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.356555700302124</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>Pollutants emitted to air: Carbon monoxide (CO) (Kg/year) 2025 Operational control: 1,879,275, Financial control: 2,424,552. 2024 Operational control: 1,727,252, Financial control: 2,994,753.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3643646836280823</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>Pollutants emitted to air: Hydro-fluorocarbons (HFCs) (Kg/year) 2025 Operational control: 1,031, Financial control: 796. 2024 Operational control: 214, Financial control: 52.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38163629174232483</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>Pollutants emitted to air: Nickel and compounds (Kg/year) 2025 Operational control: 51, Financial control: 51. 2024 Operational control: —, Financial control: —.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4107242226600647</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>50</evidence_index>
+      <evidence_text>Pollutants emitted to air: Nitrogen oxides (NOx/NO2) (Kg/year) 2025 Operational control: 27,094,096, Financial control: 15,766,798. 2024 Operational control: 28,760,543, Financial control: 18,461,758.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3475528955459595</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>51</evidence_index>
+      <evidence_text>Pollutants emitted to air: Non-methane volatile organic compounds (nmVOC) (Kg/year) 2025 Operational control: 24,328,589, Financial control: 16,633,773. 2024 Operational control: 24,282,556, Financial control: 17,590,041.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3675037622451782</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>Pollutants emitted to air: Particulate matter (PM10) (Kg/year) 2025 Operational control: 71,746, Financial control: 79,220. 2024 Operational control: 83,100, Financial control: 115,856.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3976232409477234</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>Pollutants emitted to air: PCDD + PCDF (dioxins + furans) (Kg/year) 2025 Operational control: 0.0250, Financial control: 0.0092. 2024 Operational control: 0.0206, Financial control: 0.0206.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37866920232772827</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>Pollutants emitted to air: Polychlorinated biphenyls (PCBs) (Kg/year) 2025 Operational control: —, Financial control: —. 2024 Operational control: 0.1174, Financial control: 0.1174.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3907858729362488</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>55</evidence_index>
+      <evidence_text>Pollutants emitted to air: Zinc and compounds (as Zn) (Kg/year) 2025 Operational control: 432, Financial control: 432. 2024 Operational control: 434, Financial control: 434.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37995052337646484</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>Pollutants emitted to air: Sulphur oxides (SOx/SO2) (Kg/year) 2025 Operational control: 1,524,984, Financial control: 1,316,353. 2024 Operational control: 1,006,704, Financial control: 717,372.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3552623391151428</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>57</evidence_index>
+      <evidence_text>Pollutants discharged to water: Arsenic and compounds (as As) (Kg/year) 2025 Operational control: 512, Financial control: 195. 2024 Operational control: 526, Financial control: 192.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4177541732788086</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>58</evidence_index>
+      <evidence_text>Pollutants discharged to water: Benzene (as BTEX) (Kg/year) 2025 Operational control: 1,246,077, Financial control: 532,778. 2024 Operational control: 509,248, Financial control: 230,933.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38035285472869873</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>59</evidence_index>
+      <evidence_text>Pollutants discharged to water: Benzen (Kg/year) 2025 Operational control: 621,244, Financial control: 257,492. 2024 Operational control: —, Financial control: —.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4019680619239807</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>60</evidence_index>
+      <evidence_text>Pollutants discharged to water: Toluene (Kg/year) 2025 Operational control: 412,707, Financial control: 176,458. 2024 Operational control: —, Financial control: —.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3748917579650879</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>61</evidence_index>
+      <evidence_text>Pollutants discharged to water: Ethyl benzene (Kg/year) 2025 Operational control: 32,942, Financial control: 13,566. 2024 Operational control: —, Financial control: —.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3871399760246277</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>62</evidence_index>
+      <evidence_text>Pollutants discharged to water: Xylene (Kg/year) 2025 Operational control: 177,448, Financial control: 73,911. 2024 Operational control: —, Financial control: —.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4076698124408722</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>63</evidence_index>
+      <evidence_text>Pollutants discharged to water: Benzo (g,h,i) pyrelene (Kg/year) 2025 Operational control: 3, Financial control: 1. 2024 Operational control: —, Financial control: —.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4213283061981201</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>64</evidence_index>
+      <evidence_text>Pollutants discharged to water: Cadmium and compounds (as Cd) (Kg/year) 2025 Operational control: —, Financial control: 22. 2024 Operational control: —, Financial control: 11.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43683862686157227</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>65</evidence_index>
+      <evidence_text>Pollutants discharged to water: Chromium and compounds (as Cr) (Kg/year) 2025 Operational control: 59, Financial control: 38. 2024 Operational control: 81, Financial control: 41.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4045766592025757</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>66</evidence_index>
+      <evidence_text>Pollutants discharged to water: Copper and compounds (as Cu) (Kg/year) 2025 Operational control: —, Financial control: 22. 2024 Operational control: —, Financial control: 25.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41886967420578003</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>67</evidence_index>
+      <evidence_text>Pollutants discharged to water: Cyanides (as total CN) (Kg/year) 2025 Operational control: 61, Financial control: 61. 2024 Operational control: 64, Financial control: 64.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41992801427841187</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>68</evidence_index>
+      <evidence_text>Pollutants discharged to water: Lead and compounds (as Pb) (Kg/year) 2025 Operational control: —, Financial control: —. 2024 Operational control: 28, Financial control: 17.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44979584217071533</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>69</evidence_index>
+      <evidence_text>Pollutants discharged to water: Mercury and compounds (as Hg) (Kg/year) 2025 Operational control: —, Financial control: —. 2024 Operational control: —, Financial control: 0.412.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44559282064437866</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>70</evidence_index>
+      <evidence_text>Pollutants discharged to water: Naphthalene (Kg/year) 2025 Operational control: 28,652, Financial control: 12,847. 2024 Operational control: 26,900, Financial control: 17,132.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4198604226112366</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>71</evidence_index>
+      <evidence_text>Pollutants discharged to water: Nickel and compounds (as Ni) (Kg/year) 2025 Operational control: 121, Financial control: 75. 2024 Operational control: 36, Financial control: 36.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43168115615844727</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>72</evidence_index>
+      <evidence_text>Pollutants discharged to water: Phenols (Kg/year) 2025 Operational control: 244,477, Financial control: 108,716. 2024 Operational control: 111,170, Financial control: 54,273.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41095131635665894</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>73</evidence_index>
+      <evidence_text>Pollutants discharged to water: Polycyclic aromatic hydrocarbons (PAHs) (Kg/year) 2025 Operational control: 68,520, Financial control: 29,402. 2024 Operational control: 10, Financial control: 176.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4202997386455536</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>74</evidence_index>
+      <evidence_text>Pollutants discharged to water: Nitrogen (Kg/year) 2025 Operational control: 57,710, Financial control: 57,710. 2024 Operational control: 51,083, Financial control: 51,083.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39837193489074707</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>75</evidence_index>
+      <evidence_text>Pollutants discharged to water: Organic carbon (TOC) (Kg/year) 2025 Operational control: 64,121, Financial control: 64,121. 2024 Operational control: 73,583, Financial control: 73,583.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40890204906463623</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>76</evidence_index>
+      <evidence_text>Pollutants discharged to water: Phosphorus (Kg/year) 2025 Operational control: 8,028, Financial control: 8,028. 2024 Operational control: 8,474, Financial control: 8,474.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3805875778198242</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>77</evidence_index>
+      <evidence_text>Pollutants discharged to water: Zinc and compounds (as Zn) (Kg/year) 2025 Operational control: 535, Financial control: 567. 2024 Operational control: 396, Financial control: 172.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41565436124801636</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>78</evidence_index>
+      <evidence_text>Methodologies: The reported amounts of pollutants to sea are based on measurements from 2025, except for assets in countries where measurement of pollutants to water are not mandatory. For these assets, in Brazil and US, estimates are reported. For partner-operated assets, pollution are reported based on equity share and information provided by the operator. The scope of the consolidation includes all assets in Equinor’s financial reporting that are operated by Equinor. If assets consist of multiple facilities, these facilities are grouped according to regulation in the environmental permit issued by the national regulator. Pollutant contributions of partner-operated assets with less than 1.5% of Equinor’s production volume are excluded. There is a change in the assets included in operational control boundaries from 2025 related to Technical Service Provider arrangements, see section BP-2 for details.</evidence_text>
+      <page_number>122</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43394380807876587</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>79</evidence_index>
+      <evidence_text>Material impact: Wastewater and drilling waste. In line with the principle of maintaining resource value, a key objective of the circular economy is also reducing waste. Our activities generate substantial volumes of waste, with wastewater and drilling waste being the two primary waste streams. We strive to minimise waste generation, and continuously seek new ways to reduce waste volumes at the source and maximise the reuse and recycling of materials.</evidence_text>
+      <page_number>128</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40359246730804443</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>80</evidence_index>
+      <evidence_text>Our waste procedure focuses on proper storage, handling, labelling, and declaration. We adopt a risk-based approach that prioritises waste reduction through avoidance and minimisation, while exploring opportunities for reuse, recycling and value creation. Each installation must have a waste handling plan compliant with national legislation. Waste disposal is managed by suppliers, with procedures established during the contracting phase. Close collaboration with suppliers is essential for ensuring proper end-of-life treatment in line with circular economy principles.</evidence_text>
+      <page_number>129</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.366680771112442</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>81</evidence_index>
+      <evidence_text>Drilling waste remains a major fraction of our total waste. In 2025, we have continued our efforts to reduce the amount of waste from oil- and water-based mud. Our contracts include systems that compensate for the use of the fluids, which provides suppliers, as owners of the fluids, with an economic incentive to reuse them.</evidence_text>
+      <page_number>129</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31690478324890137</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>82</evidence_index>
+      <evidence_text>We are also exploring opportunities to insert drill cuttings back into the loop, for instance through use in cement, which in turn reduces the amount sent to landfill (see 2025 case “Repurposing drilling chemicals” to the right). Our efforts to minimise drilling waste are planned to continue in the long term.</evidence_text>
+      <page_number>129</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3333888649940491</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>83</evidence_index>
+      <evidence_text>In 2024, we initiated the Integrated Waste Management Project to ensure a coherent approach to waste management across our activities. In 2025, the project progressed towards launch and implementation through three strategic workstreams: developing innovative solutions to address treatment and storage capacity challenges, fostering stronger industry collaboration, and reducing waste at source.</evidence_text>
+      <page_number>129</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3299064040184021</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>87</evidence_index>
+      <evidence_text>Chemicals vary in degree of recyclability. For 2025, we estimate that 24% of our chemicals are secondary materials, mainly due to the high circularity of drilling fluids under our supplier loan agreements. Since we only have data on volumes sent for reuse, we assume that the recycled content entering our system is equal to the recycling rate of the outgoing flow. This estimate is based on currently available data. For chemicals for which we lack reliable data, we have assumed 0% recycled content. We also have in place regeneration processes for a variety of chemicals, however this recycling is not reflected in the rate of secondary materials in resource inflows since it occurs during our use, not upon entering our system.</evidence_text>
+      <page_number>130</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3604447841644287</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>88</evidence_index>
+      <evidence_text>Our 2025 reporting highlights the most significant resource outflows as determined by our double materiality assessment, which are waste from our operations. We have identified drilling waste and contaminated water as the two largest waste streams. Drilling waste consists of both solid and liquid fractions, including drill cuttings and oil or water emulsions, while produced water is oil-contaminated water from the production process. The remaining percentages covers all other waste, such as categories like blasting sand, chemical waste and process waste with oil.</evidence_text>
+      <page_number>131</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45986154675483704</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>89</evidence_index>
+      <evidence_text>Risk factors that could lead to impacts on health, safety and the environment include human performance, operational failures, detrimental substances, subsurface conditions (including conditions related to hydraulic fracturing), technical integrity failures, vessel collisions, natural disasters, adverse weather or climatic conditions, physical effects of climate change (see sections 3.1, 3.2, 3.3, 3.4, 5.3), epidemics or pandemics, breach of human rights, structural and organisational changes and other occurrences.</evidence_text>
+      <page_number>291</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.49844545125961304</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>90</evidence_index>
+      <evidence_text>These risk factors could result in disruptions of our operations and could, among other things, lead to blowouts, structural collapses, loss of containment of hydrocarbons or other hazardous materials, fires, explosions and water contamination that cause harm to people, loss of life or environmental damage. All modes of transportation of hydrocarbons are susceptible to a loss of containment of hydrocarbons and other hazardous materials and represent a significant risk to people and the environment.</evidence_text>
+      <page_number>291</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40784895420074463</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>91</evidence_index>
+      <evidence_text>Equinor also has been and could in the future be subject to civil and/or criminal liability and the possibility of incurring substantial costs, including cost related to remediation if any such health, safety or environmental risk materialises.</evidence_text>
+      <page_number>291</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4190905690193176</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>92</evidence_index>
+      <evidence_text>It is not possible to guarantee that the management system or other policies and procedures will be able to identify or mitigate all aspects of health, safety and environmental risks or that all activities will be carried out in accordance with these systems.</evidence_text>
+      <page_number>291</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3829846978187561</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>93</evidence_index>
+      <evidence_text>Sulphur oxides (SOx emissions) – SOX released from power generation and heat production flaring and process.</evidence_text>
+      <page_number>319</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3197069764137268</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>95</evidence_index>
+      <evidence_text>Regular discharges of oil in water to sea – Oil in regulated or controlled discharges to the sea from Equinor operated activities. This includes produced water, process water, displacement water, ballast water, jetting water, drainage water and water discharged from treatment plants.</evidence_text>
+      <page_number>319</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34261977672576904</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>96</total_evidences>
+    <evidences_with_matches>82</evidences_with_matches>
+    <total_matches_found>82</total_matches_found>
+    <coverage_rate>0.8541666666666666</coverage_rate>
+    <avg_matches_per_evidence>0.8541666666666666</avg_matches_per_evidence>
+    <processing_time>13.17006230354309</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

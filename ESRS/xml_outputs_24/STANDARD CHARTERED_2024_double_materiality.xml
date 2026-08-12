@@ -1,0 +1,2240 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="STANDARD CHARTERED" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>environmental-reporting-criteria-2024.pdf</file_name>
+  <processing_time>87.65945434570312</processing_time>
+  <impact_materiality>
+    <success>True</success>
+    <evidences>
+      <total>47</total>
+      <processing_time>69.38956546783447</processing_time>
+      <evidence>
+        <text>This document sets out the principles and methodology used to report the greenhouse gas (GHG) emissions of Standard Chartered PLC and its subsidiaries (the Group) within the Group's Annual Report (Reporting Criteria).</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Our reporting methodology is based upon the WRI &amp; WBCSD Greenhouse Gas Protocol (GHG Protocol) Corporate Accounting and Reporting Standard (revised edition) and the Corporate Value Chain (Scope 3) Accounting and Reporting Standard¹.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Reported information is relevant to both external and internal stakeholders.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>All known material sources of greenhouse gas (GHG) emissions within the Group's boundary, based on the GHG Protocol, are reported and accounted for. Any exclusions are disclosed and justified.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>A consistent methodology is used to calculate GHG emissions across our reporting period and between separate years³.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>All relevant decisions and assumptions made in the course of reporting are clearly disclosed. Sources of data are identified.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Reported GHG emissions are as close to the actual total as reasonably practicable. Despite our best efforts, supply chain emissions calculations are evolving and remain heavily dependent on supplier-provided information.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>As part of our continuous improvement process, we continue to work with our suppliers on data quality and our own internal stakeholders to continually improve and enhance our GHG emissions reporting accuracy.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>As underlying data evolves, we will refine our methodology to improve accuracy and align to evolving industry standards.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>The reporting periods for our supply chain emissions vary depending on the data available. Please refer to Reporting Period section for further detail.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>For Scope 3 upstream supplier5 emissions estimations we follow the full calendar year reporting cycle based on supplier spend given the data points used for calculations (i.e., supplier emission reports, etc.). It is noted that there is a one-year lag on data obtained for supplier emissions.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>For Scope 3 financed emissions there is a one-to two-year lag on data used. This is a result of time taken for our clients to report their own financial and carbon emission information.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group has set its inventory boundary using the control approach.6 The Group defines control by the operational criterion; requiring emissions to be reported from sources where the Group has full authority to introduce and implement its own operating policies.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions arising from the operation of assets in which the Group owns an interest but has no control are excluded. In some cases, this is divergent from the Group's financial reporting but consistent with international carbon reporting practice, enabling comparison to peers.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>We refine our data collection and reporting methods (including our reporting boundaries) where necessary to improve data accuracy and transparency.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group defines and aims to achieve net zero in line with the International Organization for Standardization's (ISO) International Workshop Agreement (IWA) 42 as a condition in which human-caused residual greenhouse gas emissions are balanced by human-led removals over a specified period and within specified boundaries whereby residual emissions are those greenhouse gas emissions that remain after taking all possible actions to implement emissions reductions.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions are categorised as arising from both direct and indirect sources, in line with the categories set out in ISO 16064-1.7 These are equivalent to the emission sources legally required to be reported by listed companies in the UK from 2013. In accordance with the GHG Protocol, emission sources are classified as Scope 1, Scope 2 and Scope 3.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>We have extended our reporting boundary to include our leased vehicle fleet emissions in 2024, and fugitive emissions since 2023.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>All data centre facilities with conditioning systems and hardware remaining under the operational control of the Group are included in the reporting. This does not include energy used at outsourced data centre facilities which are captured under Scope 3.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>These are multiplied by the appropriate emissions factor of the relevant country to calculate carbon dioxide equivalent emissions.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3 emissions occur in the value chain of the Group, including both upstream and downstream emissions but are from sources not controlled by the Group. These include emissions from Purchased goods and services, Capital goods, Upstream transportation and distribution, Waste generated in operations, Business travel, Employee commuting, Downstream leased assets, and Investing and financing.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Other categories of scope 3 emissions are not applicable to the Group due to the nature of our operations.9 GHG emissions associated with these categories are not deemed as relevant and/or material</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>As well as accounting in absolute terms, the Group uses a range of intensity ratios to report emissions relative to a normalising denominator, enabling performance to be tracked over time on a ‘like-for-like' basis. Reported ratios for GHG emissions currently include ‘Total Scope 1, Scope 2 tonnes CO2e/$million operating income.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>To calculate the emissions from data centres, each data centre co-location provider will supply the Group with a consumption of electricity by the data centre in a final value of kWh. This is multiplied by the applicable emissions factor based on the country in which the data centre is located.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>For data centres where energy usage cannot be acquired, the Group will estimate usage based on the collected IT equipment power requirement data from data centres, using the Data Centre Infrastructure Management (DCIM) tool.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Waste produced and disposed of by either landfill or recycling has been measured on a sample of sites across the regions in which the Group operates, and results have been extrapolated to the rest of the Group.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Business air travel data is collected as person kilometres travelled by seating class, by employees of the Group. Data is drawn from country operations that have processes in place to gather accurate employee air travel data from travel management companies.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Commuting emissions were calculated from the number of journeys per week, return distance (miles) and mode of transport¹¹ (rail, car, etc.). Working from home emissions were calculated using the methodology of days per week, type of heating or cooling and fuel used as well as green/normal tariff.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions were applied using results from the Group's 2022 commuter survey – where 85% of respondents used brown electricity and 15% green tariff / solar panels; 48% of respondents used gas for heating, 18% used electricity for heating, and 35% used electricity for cooling.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions factors were used for electricity for each country. Factors for gas and travel modes were not available for each country, so those for UK were used.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions from other potential Scope 3 sources such as electricity transmission and distribution line losses are not currently accounted for on the basis that they cannot be calculated with an acceptable level of reliability or consistency.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Furthermore, emissions related to suppliers that fall within Scope 3 (other than air travel and outsourced data centres) are estimated with the support of an independent climate consultancy.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>To calculate Scope 1 and 2 emissions, data is collected from all properties occupied by the Group12. This data is used to calculate the emissions classified as “measured” within the GHG Inventory.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Warehouses, empty land, car parks, residential, ATMs, sub-let office space and unoccupied business continuity management (BCM) sites are excluded from this data.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Where full data set is not available for our properties, we extrapolate based on the representative data.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>For business air travel an extrapolation is made for countries who do not use the corporate travel agency and therefore primary data cannot be collected.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>An employee survey was sent out to a sample of employees to collect the required data to calculate the emissions produced from employee commuting and working from home. The outcomes of this survey were extrapolated to all 81,145 employees in order to scale up to total emissions across the Group.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>For a small number of downstream leased-out corporate real estate properties, the Energy Use Intensity (EUI) value could not be measured. In this instance the regions average EUI was used as a proxy to calculate the emissions from that property.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>We obtained independent limited assurance on the Group's Scope 1 and 2 GHG emissions and Scope 3 data centres GHG Emissions by Global Documentation Ltd. We also obtained independent verification of the Group's Scope 3 emissions associated with business travel (air travel) from EcoAct.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>GHG conversion factors provided by DESNZ are used to convert direct and indirect energy data to tCO2e.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>To reduce our Scope 1 and Scope 2 GHG emissions the Group uses (in order of preference) clean power purchase agreements, renewable power from utility companies and Energy Attribute Certificates (EACs).</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>For Scope 3 upstream supplier emissions we use a hybrid methodology, using either vendor-specific data or spend-based emissions factors. This methodology aligns to the requirements of GHG Protocol, the most widely adopted standard used by corporations for the calculation of GHG emissions.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>These emissions factors are derived from the Comprehensive Environmental Data Archive (CEDA), an environmentally extended input-output (EEIO) database published by Watershed.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>The information included in this document may have been prepared using models, methodologies and data which are subject to certain limitations. These limitations include: the limited availability of reliable data, data gaps, and the nascent nature of the methodologies and technologies underpinning this data; the limited standardisation of data (given, amongst other things, limited international coordination on data and methodology standards); and future uncertainty (due, amongst other things, to changing projections relating to technological development and global and regional laws, regulations and policies, and the current inability to make use of strong historical data);</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>There are several factors which could cause the Group's actual results and its plans and objectives to differ materially from those expressed or implied in forward-looking statements. The factors include (but are not limited to): changes in global, political, economic, business, competitive and market forces or conditions, or in future exchange and interest rates; changes in environmental, geopolitical, social or physical risks; legal, regulatory and policy developments, including regulatory measures addressing climate change and broader sustainability-related issues;</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>the data contained in this document reflects available information and estimates at the relevant time;</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>further development of reporting, standards or other principles could impact the information included in this document or any metrics, data and targets included in this document (it being noted that ESG reporting and standards are subject to rapid change and development);</text>
+        <page_number>12</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>This document sets out the principles and methodology used to report the greenhouse gas (GHG) emissions of Standard Chartered PLC and its subsidiaries (the Group) within the Group's Annual Report (Reporting Criteria).</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4516955614089966</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3926534652709961</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34839171171188354</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>Our reporting methodology is based upon the WRI &amp; WBCSD Greenhouse Gas Protocol (GHG Protocol) Corporate Accounting and Reporting Standard (revised edition) and the Corporate Value Chain (Scope 3) Accounting and Reporting Standard¹.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.44638654589653015</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4115261435508728</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.403445303440094</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>Reported information is relevant to both external and internal stakeholders.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3695340156555176</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34561222791671753</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3224029839038849</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>All known material sources of greenhouse gas (GHG) emissions within the Group's boundary, based on the GHG Protocol, are reported and accounted for. Any exclusions are disclosed and justified.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4427106976509094</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3914327323436737</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3910892903804779</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>4</evidence_index>
+        <evidence_text>A consistent methodology is used to calculate GHG emissions across our reporting period and between separate years³.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39987051486968994</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3408772051334381</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31038856506347656</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>All relevant decisions and assumptions made in the course of reporting are clearly disclosed. Sources of data are identified.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39990124106407166</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3968484401702881</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35868674516677856</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>6</evidence_index>
+        <evidence_text>Reported GHG emissions are as close to the actual total as reasonably practicable. Despite our best efforts, supply chain emissions calculations are evolving and remain heavily dependent on supplier-provided information.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3204363286495209</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31256523728370667</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3040603697299957</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>As part of our continuous improvement process, we continue to work with our suppliers on data quality and our own internal stakeholders to continually improve and enhance our GHG emissions reporting accuracy.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3470766544342041</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34472739696502686</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3300650715827942</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>The reporting periods for our supply chain emissions vary depending on the data available. Please refer to Reporting Period section for further detail.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36098241806030273</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3366425037384033</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3339936137199402</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>For Scope 3 upstream supplier5 emissions estimations we follow the full calendar year reporting cycle based on supplier spend given the data points used for calculations (i.e., supplier emission reports, etc.). It is noted that there is a one-year lag on data obtained for supplier emissions.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37444546818733215</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3569629192352295</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3427564799785614</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>11</evidence_index>
+        <evidence_text>For Scope 3 financed emissions there is a one-to two-year lag on data used. This is a result of time taken for our clients to report their own financial and carbon emission information.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31224918365478516</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3078095018863678</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>The Group has set its inventory boundary using the control approach.6 The Group defines control by the operational criterion; requiring emissions to be reported from sources where the Group has full authority to introduce and implement its own operating policies.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33890044689178467</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.338653564453125</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33411043882369995</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>Emissions arising from the operation of assets in which the Group owns an interest but has no control are excluded. In some cases, this is divergent from the Group's financial reporting but consistent with international carbon reporting practice, enabling comparison to peers.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37043100595474243</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3414578437805176</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3238118290901184</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>We refine our data collection and reporting methods (including our reporting boundaries) where necessary to improve data accuracy and transparency.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34033679962158203</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33958733081817627</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3353723883628845</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>The Group defines and aims to achieve net zero in line with the International Organization for Standardization's (ISO) International Workshop Agreement (IWA) 42 as a condition in which human-caused residual greenhouse gas emissions are balanced by human-led removals over a specified period and within specified boundaries whereby residual emissions are those greenhouse gas emissions that remain after taking all possible actions to implement emissions reductions.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37007373571395874</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33705684542655945</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33147963881492615</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>16</evidence_index>
+        <evidence_text>Emissions are categorised as arising from both direct and indirect sources, in line with the categories set out in ISO 16064-1.7 These are equivalent to the emission sources legally required to be reported by listed companies in the UK from 2013. In accordance with the GHG Protocol, emission sources are classified as Scope 1, Scope 2 and Scope 3.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37992268800735474</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35986262559890747</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3498300015926361</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>All data centre facilities with conditioning systems and hardware remaining under the operational control of the Group are included in the reporting. This does not include energy used at outsourced data centre facilities which are captured under Scope 3.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3664933741092682</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33055707812309265</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3087739050388336</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>These are multiplied by the appropriate emissions factor of the relevant country to calculate carbon dioxide equivalent emissions.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3284478485584259</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30034810304641724</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>Scope 3 emissions occur in the value chain of the Group, including both upstream and downstream emissions but are from sources not controlled by the Group. These include emissions from Purchased goods and services, Capital goods, Upstream transportation and distribution, Waste generated in operations, Business travel, Employee commuting, Downstream leased assets, and Investing and financing.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3677852153778076</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3643035888671875</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3602597117424011</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>Other categories of scope 3 emissions are not applicable to the Group due to the nature of our operations.9 GHG emissions associated with these categories are not deemed as relevant and/or material</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3835299015045166</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3709576725959778</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3555237352848053</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>As well as accounting in absolute terms, the Group uses a range of intensity ratios to report emissions relative to a normalising denominator, enabling performance to be tracked over time on a ‘like-for-like' basis. Reported ratios for GHG emissions currently include ‘Total Scope 1, Scope 2 tonnes CO2e/$million operating income.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3744933605194092</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3167758584022522</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30916282534599304</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>For data centres where energy usage cannot be acquired, the Group will estimate usage based on the collected IT equipment power requirement data from data centres, using the Data Centre Infrastructure Management (DCIM) tool.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33178630471229553</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>Waste produced and disposed of by either landfill or recycling has been measured on a sample of sites across the regions in which the Group operates, and results have been extrapolated to the rest of the Group.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4036022424697876</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38147857785224915</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3632219135761261</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>Emissions from other potential Scope 3 sources such as electricity transmission and distribution line losses are not currently accounted for on the basis that they cannot be calculated with an acceptable level of reliability or consistency.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3290179967880249</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32750266790390015</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3191859722137451</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>Furthermore, emissions related to suppliers that fall within Scope 3 (other than air travel and outsourced data centres) are estimated with the support of an independent climate consultancy.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4394843280315399</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.408491313457489</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37294167280197144</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>To calculate Scope 1 and 2 emissions, data is collected from all properties occupied by the Group12. This data is used to calculate the emissions classified as “measured” within the GHG Inventory.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3433826267719269</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3399501144886017</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32699042558670044</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>We obtained independent limited assurance on the Group's Scope 1 and 2 GHG emissions and Scope 3 data centres GHG Emissions by Global Documentation Ltd. We also obtained independent verification of the Group's Scope 3 emissions associated with business travel (air travel) from EcoAct.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38961130380630493</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3469300866127014</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.323538213968277</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>GHG conversion factors provided by DESNZ are used to convert direct and indirect energy data to tCO2e.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3033660054206848</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>To reduce our Scope 1 and Scope 2 GHG emissions the Group uses (in order of preference) clean power purchase agreements, renewable power from utility companies and Energy Attribute Certificates (EACs).</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38260501623153687</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3528750240802765</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35012125968933105</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>For Scope 3 upstream supplier emissions we use a hybrid methodology, using either vendor-specific data or spend-based emissions factors. This methodology aligns to the requirements of GHG Protocol, the most widely adopted standard used by corporations for the calculation of GHG emissions.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.370119571685791</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3575930595397949</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35031402111053467</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>These emissions factors are derived from the Comprehensive Environmental Data Archive (CEDA), an environmentally extended input-output (EEIO) database published by Watershed.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38103216886520386</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36387717723846436</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35899922251701355</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>The information included in this document may have been prepared using models, methodologies and data which are subject to certain limitations. These limitations include: the limited availability of reliable data, data gaps, and the nascent nature of the methodologies and technologies underpinning this data; the limited standardisation of data (given, amongst other things, limited international coordination on data and methodology standards); and future uncertainty (due, amongst other things, to changing projections relating to technological development and global and regional laws, regulations and policies, and the current inability to make use of strong historical data);</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3747794032096863</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3720269501209259</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35204243659973145</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>There are several factors which could cause the Group's actual results and its plans and objectives to differ materially from those expressed or implied in forward-looking statements. The factors include (but are not limited to): changes in global, political, economic, business, competitive and market forces or conditions, or in future exchange and interest rates; changes in environmental, geopolitical, social or physical risks; legal, regulatory and policy developments, including regulatory measures addressing climate change and broader sustainability-related issues;</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3966408967971802</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39441153407096863</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35430294275283813</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>45</evidence_index>
+        <evidence_text>the data contained in this document reflects available information and estimates at the relevant time;</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3023117780685425</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>46</evidence_index>
+        <evidence_text>further development of reporting, standards or other principles could impact the information included in this document or any metrics, data and targets included in this document (it being noted that ESG reporting and standards are subject to rapid change and development);</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4226580262184143</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39161667227745056</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3802637457847595</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>47</total_evidences>
+      <evidences_with_matches>35</evidences_with_matches>
+      <total_matches_found>97</total_matches_found>
+      <coverage_rate>0.7446808510638298</coverage_rate>
+      <avg_matches_per_evidence>2.0638297872340425</avg_matches_per_evidence>
+      <processing_time>6.3716089725494385</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>73</total>
+      <processing_time>64.97133612632751</processing_time>
+      <evidence>
+        <text>This document sets out the principles and methodology used to report the greenhouse gas (GHG) emissions of Standard Chartered PLC and its subsidiaries (the Group) within the Group's Annual Report (Reporting Criteria).</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Our reporting methodology is based upon the WRI &amp; WBCSD Greenhouse Gas Protocol (GHG Protocol) Corporate Accounting and Reporting Standard (revised edition) and the Corporate Value Chain (Scope 3) Accounting and Reporting Standard¹.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>As part of our continuous improvement process, we continue to work with our suppliers on data quality and our own internal stakeholders to continually improve and enhance our GHG emissions reporting accuracy.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>As underlying data evolves, we will refine our methodology to improve accuracy and align to evolving industry standards.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>For Scope 3 financed emissions there is a one-to two-year lag on data used. This is a result of time taken for our clients to report their own financial and carbon emission information.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group has set its inventory boundary using the control approach.6 The Group defines control by the operational criterion; requiring emissions to be reported from sources where the Group has full authority to introduce and implement its own operating policies.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>We have extended our reporting boundary to include our leased vehicle fleet emissions in 2024, and fugitive emissions since 2023.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>All data centre facilities with conditioning systems and hardware remaining under the operational control of the Group are included in the reporting. This does not include energy used at outsourced data centre facilities which are captured under Scope 3.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>To calculate the emissions from data centres, each data centre co-location provider will supply the Group with a consumption of electricity by the data centre in a final value of kWh. This is multiplied by the applicable emissions factor based on the country in which the data centre is located.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>For data centres where energy usage cannot be acquired, the Group will estimate usage based on the collected IT equipment power requirement data from data centres, using the Data Centre Infrastructure Management (DCIM) tool.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Waste produced and disposed of by either landfill or recycling has been measured on a sample of sites across the regions in which the Group operates, and results have been extrapolated to the rest of the Group.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Business air travel data is collected as person kilometres travelled by seating class, by employees of the Group. Data is drawn from country operations that have processes in place to gather accurate employee air travel data from travel management companies.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Assumptions were applied using results from the Group's 2022 commuter survey – where 85% of respondents used brown electricity and 15% green tariff / solar panels; 48% of respondents used gas for heating, 18% used electricity for heating, and 35% used electricity for cooling.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions from other potential Scope 3 sources such as electricity transmission and distribution line losses are not currently accounted for on the basis that they cannot be calculated with an acceptable level of reliability or consistency.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Furthermore, emissions related to suppliers that fall within Scope 3 (other than air travel and outsourced data centres) are estimated with the support of an independent climate consultancy.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Where full data set is not available for our properties, we extrapolate based on the representative data.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>An employee survey was sent out to a sample of employees to collect the required data to calculate the emissions produced from employee commuting and working from home. The outcomes of this survey were extrapolated to all 81,145 employees in order to scale up to total emissions across the Group.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>For a small number of downstream leased-out corporate real estate properties, the Energy Use Intensity (EUI) value could not be measured. In this instance the regions average EUI was used as a proxy to calculate the emissions from that property.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>For Scope 3 upstream supplier emissions we use a hybrid methodology, using either vendor-specific data or spend-based emissions factors. This methodology aligns to the requirements of GHG Protocol, the most widely adopted standard used by corporations for the calculation of GHG emissions.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>The information included in this document may have been prepared using models, methodologies and data which are subject to certain limitations. These limitations include: the limited availability of reliable data, data gaps, and the nascent nature of the methodologies and technologies underpinning this data; the limited standardisation of data (given, amongst other things, limited international coordination on data and methodology standards); and future uncertainty (due, amongst other things, to changing projections relating to technological development and global and regional laws, regulations and policies, and the current inability to make use of strong historical data);</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>the data contained in this document reflects available information and estimates at the relevant time;</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>This document excludes the Group's methodology used to calculate and report the Group's Scope 3 – Category 15 Financed and Facilitated emissions. This is disclosed within the Group's Net Zero methodological white paper The journey continues 2024 (Net Zero Methodological White Paper).</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>We report on all emission sources required under the Companies Act 2006 (Strategic Report and Directors' Reports) Regulations, using the International Energy Agency's (IEA) GHG conversion factors and the Department for Energy Security and Net Zero (DESNZ) conversion factors.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Completeness: All known material sources of greenhouse gas (GHG) emissions within the Group's boundary, based on the GHG Protocol, are reported and accounted for. Any exclusions are disclosed and justified.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Should industry standards evolve and additional sources of GHG emissions be identified in the future, we will refine our methodology accordingly.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Transparency: All relevant decisions and assumptions made in the course of reporting are clearly disclosed. Sources of data are identified.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Accuracy: Reported GHG emissions are as close to the actual total as reasonably practicable. Despite our best efforts, supply chain emissions calculations are evolving and remain heavily dependent on supplier-provided information.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>These scope 3 categories are reported on a one to two-year lag with emissions reported in 2024 based on the availability of third-party data and client data.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>For Scope 3 upstream supplier5 emissions estimations we follow the full calendar year reporting cycle based on supplier spend given the data points used for calculations (i.e., supplier emission reports, etc.).</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>It is noted that there is a one-year lag on data obtained for supplier emissions. This is a result of necessary time taken for our suppliers to calculate and report their own carbon emission information.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions arising from the operation of assets in which the Group owns an interest but has no control are excluded.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>In some cases, this is divergent from the Group's financial reporting but consistent with international carbon reporting practice, enabling comparison to peers.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions are categorised as arising from both direct and indirect sources, in line with the categories set out in ISO 16064-1.7 These are equivalent to the emission sources legally required to be reported by listed companies in the UK from 2013.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>In accordance with the GHG Protocol, emission sources are classified as Scope 1, Scope 2 and Scope 3.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Energy generated off-site in the form of purchased electricity, heat, steam or cooling is collected as kilowatt hours (kWh) consumed using meters or where metering is not available, collated from vendor's invoices. These are multiplied by the appropriate emissions factor of the relevant country to calculate carbon dioxide equivalent emissions.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3 emissions occur in the value chain of the Group, including both upstream and downstream emissions but are from sources not controlled by the Group.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>These include emissions from Purchased goods and services, Capital goods, Upstream transportation and distribution, Waste generated in operations, Business travel, Employee commuting, Downstream leased assets, and Investing and financing.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>More detail on the Group's financed emissions methodology are included in the Annual Report 2024, and in the Net Zero Methodological White Paper - sc.com/sustainabilitylibrary.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Other categories of scope 3 emissions are not applicable to the Group due to the nature of our operations.9</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>As well as accounting in absolute terms, the Group uses a range of intensity ratios to report emissions relative to a normalising denominator, enabling performance to be tracked over time on a ‘like-for-like' basis.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Reported ratios for GHG emissions currently include ‘Total Scope 1, Scope 2 tonnes CO2e/$million operating income.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>This includes upstream emissions from the production of products purchased or acquired by the Group including both tangible products and services including Capital goods and Upstream transportation and distribution and Business travel (miscellaneous other than air travel).</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>To calculate the emissions associated with the disposal of waste, we have measured the volume of general waste generated by the Group in kilograms and multiplied this by the UK Government DESNZ emissions factor for landfill waste.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>Commuting emissions were calculated from the number of journeys per week, return distance (miles) and mode of transport¹¹ (rail, car, etc.).</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Working from home emissions were calculated using the methodology of days per week, type of heating or cooling and fuel used as well as green/normal tariff.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Downstream leased assets consist of corporate real estate leased by the Group. Emissions produced by our corporate real estate portfolio is estimated by measuring the floor area let by the Group including any unoccupied space.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>This is then multiplied by an appropriate energy use intensity (EUI) value per square meter which is then multiplied by the applicable IEA emissions factor based on the country in which the property is located.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>When calculating the emissions produced from the disposal of waste created from our operations, we were not able to source data from all of our facilities. Due to this the reported emissions from waste disposal were calculated by extrapolating the average waste per facility from measured facilities to those where no data was available.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>For business air travel an extrapolation is made for countries who do not use the corporate travel agency and therefore primary data cannot be collected. For the reporting year 2024, we collected person kilometers travelled by seating class data for 92.4% of our total air travel. For the remaining 7.6% this data was extrapolated on an average head count basis in order to calculate the emissions where data was not available.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>We obtained independent limited assurance on the Group's Scope 1 and 2 GHG emissions and Scope 3 data centres GHG Emissions by Global Documentation Ltd.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>We also obtained independent verification of the Group's Scope 3 emissions associated with business travel (air travel) from EcoAct.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>These verifications were conducted in accordance with the ISO 14064-3 Greenhouse gases standard and are also available at sc.com/sustainabilitylibrary.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>GHG conversion factors provided by DESNZ are used to convert direct and indirect energy data to tCO2e. Emissions from direct sources (i.e., fuel combusted on-site) are calculated using a single set of fuel conversion factors in tCO2e terms.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions from indirect sources (i.e., grid electricity) are calculated using country specific conversion factors, wherever published by the IEA.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>A zero-carbon conversion factor is applied to renewable energy generated from on-site sources under the operational control of the Group.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>To reduce our Scope 1 and Scope 2 GHG emissions the Group uses (in order of preference) clean power purchase agreements, renewable power from utility companies and Energy Attribute Certificates (EACs).13</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>We have purchased and retired carbon credits to mitigate our residual operational Scope 1 and 2 emissions for 2024 and Scope 3 emissions associated with air travel and outsourced on-premise data centres.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Purchase of electricity from off-site renewable sources is only considered zero carbon if an abatement instrument from those sources is “retired” by the Group, or where we have a robust audit trail to demonstrate carbon emissions savings have not been double counted by any other organisation, compliance or voluntary system.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Spend based emissions factors, on a CO2e/USD basis, have been applied across suppliers for transactions dated in 2023.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>These emissions factors are derived from the Comprehensive Environmental Data Archive (CEDA), an environmentally extended input-output (EEIO) database published by Watershed. For the 2023 reporting year, the emission factors were taken from CEDA Global (version 6) to ensure the most up-to-date emissions data is reflected in the calculation.14</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>The financial information does not constitute financial statements prepared in accordance with International Financial Reporting Standards ('IFRSs') and should be read in conjunction with the Annual Report and Accounts 2024, and other reports and financial information published by Standard Chartered PLC.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>The information included in this document may contain 'forward-looking statements' based upon current expectations or beliefs as well as statements formulated with assumptions about future events.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Forward-looking statements include, without limitation, projections, estimates, commitments, plans, approaches, ambitions and targets (including, without limitation, ESG commitments, ambitions and targets).</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>By their very nature, forward-looking statements are subject to known and unknown risks and uncertainties and other factors that could cause actual results, and the Group's plans and objectives, to differ materially from those expressed or implied in the forward-looking statements.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>There are several factors which could cause the Group's actual results and its plans and objectives to differ materially from those expressed or implied in forward-looking statements.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>The factors include (but are not limited to): changes in global, political, economic, business, competitive and market forces or conditions, or in future exchange and interest rates; changes in environmental, geopolitical, social or physical risks; legal, regulatory and policy developments, including regulatory measures addressing climate change and broader sustainability-related issues; the development of standards and interpretations, including evolving requirements and practices in ESG reporting; the ability of the Group, together with governments and other stakeholders to measure, manage, and mitigate the impacts of climate change and broader sustainability-related issues effectively; risks arising out of health crises and pandemics; risks of cyber-attacks, data, information or security breaches or technology failures involving the Group; changes in tax rates or policy; future business combinations or dispositions; and other factors specific to the Group, including those identified in this the Annual Report and financial statements of the Group.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Please refer to the Annual Report and financial statements of the Group for a discussion of certain of the risks and factors that could adversely impact the Group's actual results, and cause its plans and objectives, to differ materially from those expressed or implied in any forward-looking statements.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>any opinions and estimates should be regarded as indicative, preliminary and for illustrative purposes only. Expected and actual outcomes may differ from those set out in this document (as explained in the &quot;Forward-looking statements&quot; section above);</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>some of the related information appearing in this document may have been obtained from public and other sources and, while the Group believes such information to be reliable, it has not been independently verified by the Group and no representation or warranty is made by the Group as to its quality, completeness, accuracy, fitness for a particular purpose or noninfringement of such information;</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>for the purposes of the information included in this document, a number of key judgements and assumptions have been made. It is possible that the assumptions drawn, and the judgement exercised may subsequently turn out to be inaccurate.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>whilst the Group bears primary responsibility for the information included in this document, it does not accept responsibility for the external input provided by any third parties for the purposes of developing the information included in this document;</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>further development of reporting, standards or other principles could impact the information included in this document or any metrics, data and targets included in this document (it being noted that ESG reporting and standards are subject to rapid change and development); and</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>while all reasonable care has been taken in preparing the information included in this document, neither the Group nor any of its affiliates, directors, officers, employees or agents make any representation or warranty as to its quality, accuracy or completeness, and they accept no responsibility or liability for the contents of this information, including any errors of fact, omission or opinion expressed.</text>
+        <page_number>12</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>This document sets out the principles and methodology used to report the greenhouse gas (GHG) emissions of Standard Chartered PLC and its subsidiaries (the Group) within the Group's Annual Report (Reporting Criteria).</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33153778314590454</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>Our reporting methodology is based upon the WRI &amp; WBCSD Greenhouse Gas Protocol (GHG Protocol) Corporate Accounting and Reporting Standard (revised edition) and the Corporate Value Chain (Scope 3) Accounting and Reporting Standard¹.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35538625717163086</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3083198368549347</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3083198368549347</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>As part of our continuous improvement process, we continue to work with our suppliers on data quality and our own internal stakeholders to continually improve and enhance our GHG emissions reporting accuracy.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3237312436103821</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>The Group has set its inventory boundary using the control approach.6 The Group defines control by the operational criterion; requiring emissions to be reported from sources where the Group has full authority to introduce and implement its own operating policies.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3386378288269043</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>Waste produced and disposed of by either landfill or recycling has been measured on a sample of sites across the regions in which the Group operates, and results have been extrapolated to the rest of the Group.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33803442120552063</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>14</evidence_index>
+        <evidence_text>Furthermore, emissions related to suppliers that fall within Scope 3 (other than air travel and outsourced data centres) are estimated with the support of an independent climate consultancy.</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3140418529510498</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30312079191207886</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30312079191207886</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>For Scope 3 upstream supplier emissions we use a hybrid methodology, using either vendor-specific data or spend-based emissions factors. This methodology aligns to the requirements of GHG Protocol, the most widely adopted standard used by corporations for the calculation of GHG emissions.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3296811282634735</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>The information included in this document may have been prepared using models, methodologies and data which are subject to certain limitations. These limitations include: the limited availability of reliable data, data gaps, and the nascent nature of the methodologies and technologies underpinning this data; the limited standardisation of data (given, amongst other things, limited international coordination on data and methodology standards); and future uncertainty (due, amongst other things, to changing projections relating to technological development and global and regional laws, regulations and policies, and the current inability to make use of strong historical data);</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3689156770706177</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3689156770706177</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3689156770706177</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>This document excludes the Group's methodology used to calculate and report the Group's Scope 3 – Category 15 Financed and Facilitated emissions. This is disclosed within the Group's Net Zero methodological white paper The journey continues 2024 (Net Zero Methodological White Paper).</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3621216416358948</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>Completeness: All known material sources of greenhouse gas (GHG) emissions within the Group's boundary, based on the GHG Protocol, are reported and accounted for. Any exclusions are disclosed and justified.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35268932580947876</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>Should industry standards evolve and additional sources of GHG emissions be identified in the future, we will refine our methodology accordingly.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3126940131187439</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>Transparency: All relevant decisions and assumptions made in the course of reporting are clearly disclosed. Sources of data are identified.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41518616676330566</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3781472444534302</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3781472444534302</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>These scope 3 categories are reported on a one to two-year lag with emissions reported in 2024 based on the availability of third-party data and client data.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32635238766670227</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>For Scope 3 upstream supplier5 emissions estimations we follow the full calendar year reporting cycle based on supplier spend given the data points used for calculations (i.e., supplier emission reports, etc.).</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3006665110588074</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>Emissions are categorised as arising from both direct and indirect sources, in line with the categories set out in ISO 16064-1.7 These are equivalent to the emission sources legally required to be reported by listed companies in the UK from 2013.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3336416780948639</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>These include emissions from Purchased goods and services, Capital goods, Upstream transportation and distribution, Waste generated in operations, Business travel, Employee commuting, Downstream leased assets, and Investing and financing.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35005542635917664</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35005542635917664</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35005542635917664</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>More detail on the Group's financed emissions methodology are included in the Annual Report 2024, and in the Net Zero Methodological White Paper - sc.com/sustainabilitylibrary.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33785533905029297</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>This includes upstream emissions from the production of products purchased or acquired by the Group including both tangible products and services including Capital goods and Upstream transportation and distribution and Business travel (miscellaneous other than air travel).</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34884631633758545</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34884631633758545</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.34884631633758545</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>We obtained independent limited assurance on the Group's Scope 1 and 2 GHG emissions and Scope 3 data centres GHG Emissions by Global Documentation Ltd.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3185296058654785</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>51</evidence_index>
+        <evidence_text>These verifications were conducted in accordance with the ISO 14064-3 Greenhouse gases standard and are also available at sc.com/sustainabilitylibrary.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33884477615356445</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>56</evidence_index>
+        <evidence_text>We have purchased and retired carbon credits to mitigate our residual operational Scope 1 and 2 emissions for 2024 and Scope 3 emissions associated with air travel and outsourced on-premise data centres.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3039548993110657</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>59</evidence_index>
+        <evidence_text>These emissions factors are derived from the Comprehensive Environmental Data Archive (CEDA), an environmentally extended input-output (EEIO) database published by Watershed. For the 2023 reporting year, the emission factors were taken from CEDA Global (version 6) to ensure the most up-to-date emissions data is reflected in the calculation.14</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30327707529067993</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>61</evidence_index>
+        <evidence_text>The information included in this document may contain 'forward-looking statements' based upon current expectations or beliefs as well as statements formulated with assumptions about future events.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3130468726158142</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>62</evidence_index>
+        <evidence_text>Forward-looking statements include, without limitation, projections, estimates, commitments, plans, approaches, ambitions and targets (including, without limitation, ESG commitments, ambitions and targets).</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3422819972038269</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3422819972038269</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3422819972038269</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>63</evidence_index>
+        <evidence_text>By their very nature, forward-looking statements are subject to known and unknown risks and uncertainties and other factors that could cause actual results, and the Group's plans and objectives, to differ materially from those expressed or implied in the forward-looking statements.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36643821001052856</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36643821001052856</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36643821001052856</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>64</evidence_index>
+        <evidence_text>There are several factors which could cause the Group's actual results and its plans and objectives to differ materially from those expressed or implied in forward-looking statements.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33934110403060913</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33934110403060913</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33934110403060913</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>65</evidence_index>
+        <evidence_text>The factors include (but are not limited to): changes in global, political, economic, business, competitive and market forces or conditions, or in future exchange and interest rates; changes in environmental, geopolitical, social or physical risks; legal, regulatory and policy developments, including regulatory measures addressing climate change and broader sustainability-related issues; the development of standards and interpretations, including evolving requirements and practices in ESG reporting; the ability of the Group, together with governments and other stakeholders to measure, manage, and mitigate the impacts of climate change and broader sustainability-related issues effectively; risks arising out of health crises and pandemics; risks of cyber-attacks, data, information or security breaches or technology failures involving the Group; changes in tax rates or policy; future business combinations or dispositions; and other factors specific to the Group, including those identified in this the Annual Report and financial statements of the Group.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.46673884987831116</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.46673884987831116</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.46673884987831116</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>66</evidence_index>
+        <evidence_text>Please refer to the Annual Report and financial statements of the Group for a discussion of certain of the risks and factors that could adversely impact the Group's actual results, and cause its plans and objectives, to differ materially from those expressed or implied in any forward-looking statements.</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39554762840270996</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.39554762840270996</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.39554762840270996</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>67</evidence_index>
+        <evidence_text>any opinions and estimates should be regarded as indicative, preliminary and for illustrative purposes only. Expected and actual outcomes may differ from those set out in this document (as explained in the &quot;Forward-looking statements&quot; section above);</evidence_text>
+        <page_number>11</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3589667081832886</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.35210731625556946</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.35210731625556946</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>69</evidence_index>
+        <evidence_text>for the purposes of the information included in this document, a number of key judgements and assumptions have been made. It is possible that the assumptions drawn, and the judgement exercised may subsequently turn out to be inaccurate.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34491291642189026</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33532026410102844</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33532026410102844</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>71</evidence_index>
+        <evidence_text>further development of reporting, standards or other principles could impact the information included in this document or any metrics, data and targets included in this document (it being noted that ESG reporting and standards are subject to rapid change and development); and</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3721836805343628</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36394214630126953</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36394214630126953</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>73</total_evidences>
+      <evidences_with_matches>31</evidences_with_matches>
+      <total_matches_found>59</total_matches_found>
+      <coverage_rate>0.4246575342465753</coverage_rate>
+      <avg_matches_per_evidence>0.8082191780821918</avg_matches_per_evidence>
+      <processing_time>10.011915922164917</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

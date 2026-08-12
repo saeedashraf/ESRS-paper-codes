@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="IBERDROLA" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>OTC_IBDSF_2024.pdf</file_name>
+  <processing_time>234.0327925682068</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>231.56815361976624</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>222.9847447872162</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

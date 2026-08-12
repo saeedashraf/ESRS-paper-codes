@@ -1,0 +1,454 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ITALGAS" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>Italgas-Sustainability-KPIs-Report-2024.pdf</file_name>
+  <processing_time>39.066086292266846</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>56</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>In particular, in order to enhance transparency regarding additional sustainability indicators, this document provides a specific focus on ESG information regarding NOx emissions, water consumption, Lost-Time Injury Frequency Rate, training hours on digitization topics, sustainable supply chain, GHG Emissions Scope 1 (including a split between methane fugitive emissions and energy-consumption-based emissions), and related methodologies used to calculate the indicators.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>NOx emissions (Main reference standard: GRI 305-7)</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Water withdrawal, water discharge and water consumption (Main reference standard: GRI 303-3, GRI 303-4, GRI 303-5)</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>GHG Emissions Scope 1 (including a split between methane fugitive emissions and energy-consumption-based emissions)</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Main reference standard: GRI 305-7 Nitrogen oxides (NOx), sulfur oxides (SOx), and other significant air emissions.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Direct NOx emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>metric tonnes</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>12.8</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Data coverage</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>% Consolidated revenues</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>100%</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>CALCULATION METHODOLOGY</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>1. Fleet Emissions: NOx emissions from the Group's vehicle fleet are calculated using a bottom-up approach, based on kilometers traveled (directly recorded in the specific monitoring and reporting system¹) and technology-specific emission factors.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Vehicles are categorized according to: i. Fuel Type: Diesel, Petrol, Bi-fuel (Petrol + Methane)</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>ii. Euro Emission Standard: Euro 4 through Euro 6 (distinct emission factor per standard)</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>For bi-fuel vehicles, a weighted average emission factor is applied, reflecting typical operating conditions across both fuel modes.</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Formula: NOx Fleet Emissions (g) = ∑ (km traveled × emission factor per fuel and Euro category²)</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>2. Industrial Use of Natural Gas: Emissions associated with industrial use of natural gas (e.g., pre-heating at IPRMs and other facilities) are calculated by applying a dedicated NOx emission factor to total gas volumes consumed (calculated from direct measurements).</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Formula: NOx Industrial Emissions (g) = Gas Consumption (TJ) × Industrial NOx Emission Factor³ (g/TJ)</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>3. Civil Use of Natural Gas: For civil (non-industrial) use, such as HVAC systems in buildings, emissions are calculated by applying a a separate emission factor in order to reflect domestic combustion conditions (total gas volumes consumed are calculated from direct measurements).</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Formula: NOx Civil Emissions (g) = Gas Consumption (TJ) × Civil NOx Emission Factor3 (g/TJ)</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Water Consumption</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Main reference standard: GRI 303-3 Water withdrawal; GRI 303-4 Water discharge; GRI 303-5 Water consumption</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>A. Water withdrawal (excluding saltwater+)</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Units</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Million m³</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>FY 2024</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>0.07074</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>B. Water discharge (excluding saltwater)</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Total net fresh water consumption (A-B)</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>0.00</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>The Group companies' environmental analyses, prepared in accordance with standard UNI EN ISO 14001, have indicated that the use of water resources is not a significant environmental aspect.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Nevertheless, the HSEQ Policy provides for the safeguarding and rational use of resources, and therefore the Group remains committed to minimizing water consumption.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Freshwater is withdrawn from the public aqueduct and used primarily for hygiene and sanitary purposes in changing rooms and offices, as well as for the fire-fighting system.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>As regards civil drains, most of the wastewater generated is of domestic origin and is discharged into the sewage system without prior treatment, in compliance with local regulations.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>The Group's production processes do not involve the use of water for industrial purposes, except for limited quantities used to top up gas preheating systems located within pressure reduction cabins connected to the high-pressure gas network, to vaporize Medea's LPG during its transition phase as it exits the storage tanks, and in some firefighting systems.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>These processes do not generate industrial wastewater.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Water withdrawals are regularly monitored through monthly water meter readings5.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>When readings are unavailable, estimates are based on data from previous months.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Since no water consumption occurrs within the Group's activities, discharges are assumed to be equal to withdrawals.</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>GHG emissions Scope 1</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Fugitive emissions</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>tCO2eq</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>100,800</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy-consumption-based emissions</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>17,970</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Total scope 1 emissions</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>118,770</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions considered in the item &quot;Fugitive emissions&quot; include fugitive, venting, pneumatic and unburned emissions.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>More specifically, pneumatic and unburned emissions are zero.</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>Fugitive emissions calcutation is based on the implementation of advanced and innovative tools for</text>
+      <page_number>11</page_number>
+    </evidence>
+    <evidence>
+      <text>...high-precision leak detection, such as Picarro's Cavity Ring-Down Spectroscopy system.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>&quot;Energy-consumption-based emissions” include emissions from the Group's vehicle fleet (based on kilometers travelled as already described under paragrafh &quot;NOX Emissions&quot;) and emission from industrial and civil use of Natural gas (based on total gas volumes consumed as already described under paragrafh &quot;NOX Emissions&quot;).</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>For the calculation of those Scope 1 emissions, the latest available factors from ISPRA and DEFRA sources were used.</text>
+      <page_number>12</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for soil contamination risk assessments and remediation plans.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for compliance records for environmental permits and non-compliance incidents, beyond general compliance with local regulations for wastewater.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>In particular, in order to enhance transparency regarding additional sustainability indicators, this document provides a specific focus on ESG information regarding NOx emissions, water consumption, Lost-Time Injury Frequency Rate, training hours on digitization topics, sustainable supply chain, GHG Emissions Scope 1 (including a split between methane fugitive emissions and energy-consumption-based emissions), and related methodologies used to calculate the indicators.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44573476910591125</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>NOx emissions (Main reference standard: GRI 305-7)</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34465891122817993</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>Water withdrawal, water discharge and water consumption (Main reference standard: GRI 303-3, GRI 303-4, GRI 303-5)</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3609578609466553</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Main reference standard: GRI 305-7 Nitrogen oxides (NOx), sulfur oxides (SOx), and other significant air emissions.</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38294774293899536</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Direct NOx emissions</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32116103172302246</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>1. Fleet Emissions: NOx emissions from the Group's vehicle fleet are calculated using a bottom-up approach, based on kilometers traveled (directly recorded in the specific monitoring and reporting system¹) and technology-specific emission factors.</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3101312816143036</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>Main reference standard: GRI 303-3 Water withdrawal; GRI 303-4 Water discharge; GRI 303-5 Water consumption</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37211719155311584</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>31</evidence_index>
+      <evidence_text>The Group companies' environmental analyses, prepared in accordance with standard UNI EN ISO 14001, have indicated that the use of water resources is not a significant environmental aspect.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36325955390930176</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>Since no water consumption occurrs within the Group's activities, discharges are assumed to be equal to withdrawals.</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30932098627090454</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>46</evidence_index>
+      <evidence_text>Total scope 1 emissions</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3250959515571594</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>48</evidence_index>
+      <evidence_text>Emissions considered in the item &quot;Fugitive emissions&quot; include fugitive, venting, pneumatic and unburned emissions.</evidence_text>
+      <page_number>11</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34271150827407837</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>For the calculation of those Scope 1 emissions, the latest available factors from ISPRA and DEFRA sources were used.</evidence_text>
+      <page_number>12</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30453217029571533</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>54</evidence_index>
+      <evidence_text>No relevant evidence found in the document for soil contamination risk assessments and remediation plans.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41146063804626465</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>55</evidence_index>
+      <evidence_text>No relevant evidence found in the document for compliance records for environmental permits and non-compliance incidents, beyond general compliance with local regulations for wastewater.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40920254588127136</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>56</total_evidences>
+    <evidences_with_matches>14</evidences_with_matches>
+    <total_matches_found>14</total_matches_found>
+    <coverage_rate>0.25</coverage_rate>
+    <avg_matches_per_evidence>0.25</avg_matches_per_evidence>
+    <processing_time>7.074075698852539</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

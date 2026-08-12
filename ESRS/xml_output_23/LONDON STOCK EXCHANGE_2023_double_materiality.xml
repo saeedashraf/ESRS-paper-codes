@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="LONDON STOCK EXCHANGE" year="2023" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>LONDON_STOCK_EXCHANGE_sustainability_2023.pdf</file_name>
+  <processing_time>2.425354480743408</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>0.5454628467559814</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>0.6460933685302734</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

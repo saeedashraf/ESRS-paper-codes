@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="BAKKAFROST" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>bakkafrost-integrated-annual-report-2024_v4.pdf</file_name>
+  <processing_time>285.98544931411743</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>283.2872996330261</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>219.21071767807007</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

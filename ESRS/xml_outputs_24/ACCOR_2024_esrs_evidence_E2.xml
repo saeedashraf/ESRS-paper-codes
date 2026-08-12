@@ -1,0 +1,532 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ACCOR" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>Accor_GRI_Report_2024.pdf</file_name>
+  <processing_time>34.721186876297</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>38</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>303-1 Interactions with water as a shared resource</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Preserving water resources</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>303-2 Management of water discharge-related impacts</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Water, energy and greenhouse gas emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>CDP Water 2023</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>303-3 Water withdrawal</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>303-4 Water discharge</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>303-5 Water consumption</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>3-3 Management of material topics</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>305-1 Direct (Scope 1) GHG emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Accor's carbon footprint - Scope 1 - Direct emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>CDP Climate 2023</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>305-2 Energy indirect (Scope 2) GHG emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Accor's carbon footprint - Scope 2 - Energy-related indirect emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>305-3 Other indirect (Scope 3) GHG emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Accor's carbon footprint - Scope 3 - Indirect emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>305-4 GHG emissions intensity</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Climate: contributing to planetary carbon neutrality by 2050</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>305-5 Reduction of GHG emissions</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Accor's carbon trajectory from 2019 to 2023 for the SBTi scope</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>Accor's carbon footprint</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>306-1 Waste generation and significant waste-related impacts</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Reducing waste at source and favoring the circular economy</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>306-2 Management of significant waste-related impacts</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>306-3 Waste generated</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Results - Breakdown of operating waste products and recovery by category</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>306-4 Waste diverted from disposal</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>306-5 Waste directed to disposal</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>308-1 New suppliers that were screened using environmental criteria</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Responsible procurement chain</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Responsible Procurement Charter</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>Ethics and CSR Charter</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>308-2 Negative environmental impacts in the supply chain and actions taken</text>
+      <page_number>5</page_number>
+    </evidence>
+    <evidence>
+      <text>413-2 Operations with significant actual and potential negative impacts on local communities</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>Solidarity and support for local communities</text>
+      <page_number>6</page_number>
+    </evidence>
+    <evidence>
+      <text>2-27 Compliance with laws and regulations</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Group Risks</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>Notes to the consolidated financial statements</text>
+      <page_number>3</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>303-1 Interactions with water as a shared resource</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3201025128364563</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>303-2 Management of water discharge-related impacts</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45989251136779785</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>Water, energy and greenhouse gas emissions</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33808958530426025</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>303-4 Water discharge</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.337218701839447</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>3-3 Management of material topics</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4585372805595398</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>305-1 Direct (Scope 1) GHG emissions</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33146098256111145</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>Accor's carbon footprint - Scope 1 - Direct emissions</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3152158856391907</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>CDP Climate 2023</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32114988565444946</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>305-2 Energy indirect (Scope 2) GHG emissions</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30575406551361084</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>Accor's carbon footprint - Scope 2 - Energy-related indirect emissions</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3090783953666687</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>305-3 Other indirect (Scope 3) GHG emissions</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3705514669418335</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>Accor's carbon footprint - Scope 3 - Indirect emissions</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33819639682769775</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Accor's carbon trajectory from 2019 to 2023 for the SBTi scope</evidence_text>
+      <page_number>4</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35725128650665283</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>306-1 Waste generation and significant waste-related impacts</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4750337600708008</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>306-2 Management of significant waste-related impacts</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.500972330570221</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>24</evidence_index>
+      <evidence_text>306-3 Waste generated</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3725717067718506</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>Results - Breakdown of operating waste products and recovery by category</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38594886660575867</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>26</evidence_index>
+      <evidence_text>306-4 Waste diverted from disposal</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3636184334754944</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>27</evidence_index>
+      <evidence_text>306-5 Waste directed to disposal</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3908689022064209</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>28</evidence_index>
+      <evidence_text>308-1 New suppliers that were screened using environmental criteria</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3603489398956299</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>308-2 Negative environmental impacts in the supply chain and actions taken</evidence_text>
+      <page_number>5</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.530609667301178</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>413-2 Operations with significant actual and potential negative impacts on local communities</evidence_text>
+      <page_number>6</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5203677415847778</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>Group Risks</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30449748039245605</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>Notes to the consolidated financial statements</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39831846952438354</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>38</total_evidences>
+    <evidences_with_matches>24</evidences_with_matches>
+    <total_matches_found>24</total_matches_found>
+    <coverage_rate>0.631578947368421</coverage_rate>
+    <avg_matches_per_evidence>0.631578947368421</avg_matches_per_evidence>
+    <processing_time>5.430969476699829</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

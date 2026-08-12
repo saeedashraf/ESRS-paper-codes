@@ -1,0 +1,1969 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="TATE  LYLE" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>ehs-reporting-criteria-2024-annual-report-final.pdf</file_name>
+  <processing_time>99.69556856155396</processing_time>
+  <impact_materiality>
+    <success>True</success>
+    <evidences>
+      <total>49</total>
+      <processing_time>79.64991974830627</processing_time>
+      <evidence>
+        <text>The data reported is meaningful and consistent with the definitions, scope and boundaries stated in these Reporting Criteria.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Environmental performance data is reported from Tate &amp; Lyle-owned and joint-venture manufacturing sites where Tate &amp; Lyle has operational control or responsibility for environmental compliance.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Excluded include: Stand-alone offices and R&amp;D centers which together generate less than 1% of Tate &amp; Lyle's total Scope 1 and Scope 2 greenhouse gas (GHG) emissions.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Purchased services, capital goods, well-to-wheel emissions for US based transportation under Scope 3 categories 4, 6, 7 and 9 which together generate less than 2% of Tate &amp; Lyle's total Scope 3 GHG emissions.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Safety performance data is reported from all Tate &amp; Lyle-owned and joint-venture facilities for all Tate &amp; Lyle employees, regardless of the duration of employment, and contractors.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>The scope of all environmental data is defined in the Reporting Boundaries section above.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>SCOPE: Tate &amp; Lyle-controlled manufacturing sites per the Reporting Boundaries section above.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>Greenhouse Gases (GHG), Scope 3 DEFINITION: The GHG emissions arising from Tate &amp; Lyle's value chain, which include carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFC), perfluorocarbons (PFC), sulfur hexafluoride (SF6) and nitrogen trifluoride (NF3) as applicable.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>SCOPE: Following a screening exercise of all 15 Scope 3 categories, the following were deemed to be relevant for Tate &amp; Lyle and 2019 emissions estimated.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>PURCHASED GOODS AND SERVICES (Category 1): Embodied carbon associated with goods and services purchased by Tate &amp; Lyle.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>UPSTREAM TRANSPORTATION (Category 4): Emissions from the transport of materials to Tate &amp; Lyle facilities.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>DOWNSTREAM TRANSPORTATION (Category 9): Emissions from the transportation and distribution of goods from Tate &amp; Lyle facilities to customers.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>EXCLUDED CATEGORIES The following Scope 3 categories were assessed and deemed not relevant sources for Tate &amp; Lyle: Upstream Leased Assets (Category 8), Use of Sold Products (Category 11), Downstream Leased Assets (Category 13) and Franchises (Category 14).</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>SCOPE: All full-time, part-time, and contracted employees per the Reporting Boundaries.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Where more accurate, specific energy values of fuel sources are known, these are calculated at the site-level prior to entry into Benchmark and these calculations are provided as supporting evidence within Benchmark.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>METHOD: Safety data is recorded in Benchmark by incident and reported at the facility, organization, and business levels.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>AT CORN WET MILLING MANUFACTURINGSITES: The weight of corn input before cleaning as part of the production process ALL OTHER MANUFACTURING SITES (I.E. NON-CORN WET MILLING SITES): The weight of product exiting the manufacturing process and shipped to customers. Data is derived from site-level process control software and accounting systems.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>This document sets out the scope, principles, and methodologies used in reporting environment, health, &amp; safety (EH&amp;S) metrics in the Environment, Health &amp; Safety section of Tate &amp; Lyle's 2024 Annual Report.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>The use of any significant assumptions we make regarding our measurement and calculation methods are stated.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>METHOD: Invoiced fuel, steam and electricity usage is entered into Benchmark, which converts reported units (e.g., m3, scf, kg, short tons, litres, kWh, mmBtu, etc.) to GJ by applying the most appropriate and recent calorific conversion factors from the sources given and in accordance with the reporting guidance.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>LOCATION-BASED METHOD: a method to calculate Scope 2 emissions which reflects the average emissions intensity of grids on which energy consumption occurs over a defined time period (using mostly grid-average emission factor data).</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>MARKET-BASED METHOD: a method to calculate Scope 2 emissions which reflects emissions from electricity that companies have purposefully chosen (or their lack of choice).</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>METHOD: Benchmark converts reported fuel and energy quantities to tonnes CO2e by applying the most relevant emission factors available at the time of reporting from the sources below and in accordance with the calculation sources below.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>METHOD: Of the categories included in the Scope above, the largest proportion of emissions &gt;95% are attributed to the four Scope 3 categories listed below, hence further calculations were undertaken to refine these four emission estimates.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>PURCHASED GOODS AND SERVICES: Calculated by multiplying 2019 procurement data by appropriate emissions selected from the following: US-based corn through the Truterra partnership Stevia through a Life Cycle Analysis Ecolnvent v3.5 factors for all other materials</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>PROCESSING OF SOLD PRODUCTS: Estimated by determining the proportion of customer Scope 1 &amp; 2 emissions attributable to Tate &amp; Lyle. In absence of more specific data, it was assumed that this proportion aligns with the ratio of Tate &amp; Lyle's net sales to a particular customer, as it compares to the raw material portion of that customer's cost of goods sold (COGS.).</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>METHOD: Invoiced quantities of purchased water or calibrated meter readings for onsite water withdraws are used to calculate the water use intensity in Benchmark. Water use intensity is defined by AEI (Aggregate Efficiency Index) by calculating Static Intensity (SI) and Static Activity (SA) through the following formula:</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Environmental data is included in the external reporting scope after data has been measured for one full calendar year of operation under our ownership/control (i.e., environmental data from a manufacturing site purchased in March 2023 would be first reported in the 2025 Annual Report after a full calendar year of internal reporting &amp; data verification).</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>The Science Based Targets initiative approved target language (as of April 2024): Tate &amp; Lyle PLC commits to reduce absolute scope 1 and 2 GHG emissions 30% by 2030 from a 2019 base year.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>The Science Based Targets initiative approved target language (as of April 2024): Tate &amp; Lyle PLC also commits to reduce absolute scope 3 GHG emissions 15% over the same target period [by 2030 from a 2019 base year].</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Note: this methodology can be used to compare any two time periods. To compare two consecutive years Per-A = Year 1 and Per-B = Year 2. To compare current performance to a baseline year Per-A = Baseline Year and Per-B = Current Year.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Any specific, material exclusions are stated and explained.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>ANNUAL PERFORMANCE SCOPE &amp; PERFORMANCE MEASUREMENT METHODOLOGY The scope of annual performance measurements includes Scope 3 categories for which there has been statistically significant changes in GHG emissions due to initiatives, interventions, or emission factors.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>All EH&amp;S facility data referred to herein, except Scope 3 GHG emissions, is audited pursuant to internal procedure which requires internal EH&amp;S professionals to review performance data on a regular basis. All publicly reported environmental data is audited by Tate &amp; Lyle's internal audit team and third-party auditors annually with the exception of Scope 3 for which select categories are selected for audit.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: Primarily based on third party invoices or, in their absence, from calibrated meter readings associated with the consumption of: Natural gas, gasoline/petrol, gas/diesel oil, residual fuel oil, liquified petroleum gas (LPG), and biomass Onsite Combined Heat and Power (CHP) plants Purchased electricity – Where process and non-process energy uses are metered separately, only the process energy is reported; where process and non-process electricity uses are metered together, both are reported. Purchased steam Fuel for onsite mobile equipment</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>CONVERSION FACTOR SOURCES The International System of Units (SI) – Conversion Factors for General Use, U.S. Dept. of Commerce, Technology Administration, National Institute of Standards and Technology, 2006</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: Energy usage Contractual instruments for the sale and purchase of energy where available (i.e., renewable energy certificates)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>EMISSION FACTOR SOURCE Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, US EPA, revised 08 Feb 2019 The Netherlands: list of fuels and standard CO2 emission factors, Netherlands Enterprise Agency, 2020 U.S. Environmental Protection Agency Emissions and Generation Integrated Database (eGRID) International Energy Authority (IEA), January 2024 Greenhouse gas reporting: conversion factors 2023, UK Government, Department for Business, Energy &amp; Industrial Strategy, June 2024</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: GHG emissions have been calculated using activity data from Tate &amp; Lyle databases and emissions factors from the sources listed in the Method section below.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions from the other five Scope 3 categories were estimated by multiplying representative activity data by relevant conversion factors and, where required, were extrapolated to estimate the annual emissions for the baseline year (2019).</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>UPSTREAM AND DOWNSTREAM TRANSPORTATION AND DISTRIBUTION: Calculated by multiplying either the number of shipments or total weight of shipments and distance travelled for 2019 by appropriate conversion factors from the following: US EPA Emission Factors for Greenhouse Gas Inventories (Note: To align with rest of world reporting, an uplift based on BEIS emission factors was applied to kgCO2e calculations, to account for WTT in North American calculations.)</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>PURCHASED GOODS AND SERVICES: The following data was updated: Quantities of corn, stevia and tapioca starch purchased for 2023. Emission factors for corn from Truterra (independently verified through the Primient/Truterra partnership) Emission factors for stevia (life cycle analysis) Emissions factors through a combination of primary data sources and where unavailable, the use of Ecoinvent factors v3.8 for all other materials.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: Invoices for purchased water and calibrated meter readings for onsite water withdraws.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: Invoices from waste service providers or weighbridge records from the operations of Tate &amp; Lyle-controlled manufacturing sites, per the Reporting Boundaries.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: Internal Tate &amp; Lyle accounting systems</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Environmental, Health &amp; Safety related performance data is reported by calendar year (i.e., 01 January 2023 through 31 December 2023) to ensure compliance with regulatory reporting requirements.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>REPORTING METHODOLOGY SBTI Corporate Near-Term Criteria, Version 5.1, March 2024 Greenhouse Gas Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard, WRI / WBCSD, May 2013</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>REPORTING METHODOLOGY: Recording and Reporting Occupational Injuries and Illnesses, 29 CFR Part 1904, OSHA, February 2020</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>METHOD: Benchmark converts input waste quantities or volumes to metric tonnes and then conducts the beneficial use division</text>
+        <page_number>7</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>The data reported is meaningful and consistent with the definitions, scope and boundaries stated in these Reporting Criteria.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34988272190093994</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3091966211795807</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30431705713272095</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>1</evidence_index>
+        <evidence_text>Environmental performance data is reported from Tate &amp; Lyle-owned and joint-venture manufacturing sites where Tate &amp; Lyle has operational control or responsibility for environmental compliance.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34545138478279114</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31018581986427307</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>2</evidence_index>
+        <evidence_text>Excluded include: Stand-alone offices and R&amp;D centers which together generate less than 1% of Tate &amp; Lyle's total Scope 1 and Scope 2 greenhouse gas (GHG) emissions.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31679975986480713</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>3</evidence_index>
+        <evidence_text>Purchased services, capital goods, well-to-wheel emissions for US based transportation under Scope 3 categories 4, 6, 7 and 9 which together generate less than 2% of Tate &amp; Lyle's total Scope 3 GHG emissions.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3163303732872009</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>The scope of all environmental data is defined in the Reporting Boundaries section above.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3910604417324066</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3900972604751587</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3674166202545166</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>Greenhouse Gases (GHG), Scope 3 DEFINITION: The GHG emissions arising from Tate &amp; Lyle's value chain, which include carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFC), perfluorocarbons (PFC), sulfur hexafluoride (SF6) and nitrogen trifluoride (NF3) as applicable.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30869030952453613</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>8</evidence_index>
+        <evidence_text>SCOPE: Following a screening exercise of all 15 Scope 3 categories, the following were deemed to be relevant for Tate &amp; Lyle and 2019 emissions estimated.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.44975557923316956</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.44595688581466675</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4337539076805115</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>9</evidence_index>
+        <evidence_text>PURCHASED GOODS AND SERVICES (Category 1): Embodied carbon associated with goods and services purchased by Tate &amp; Lyle.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34691452980041504</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32583552598953247</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3245989680290222</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>UPSTREAM TRANSPORTATION (Category 4): Emissions from the transport of materials to Tate &amp; Lyle facilities.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32637882232666016</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30924302339553833</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3084460496902466</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>12</evidence_index>
+        <evidence_text>EXCLUDED CATEGORIES The following Scope 3 categories were assessed and deemed not relevant sources for Tate &amp; Lyle: Upstream Leased Assets (Category 8), Use of Sold Products (Category 11), Downstream Leased Assets (Category 13) and Franchises (Category 14).</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35925382375717163</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3276258707046509</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3203796148300171</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>METHOD: Safety data is recorded in Benchmark by incident and reported at the facility, organization, and business levels.</evidence_text>
+        <page_number>8</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3325352668762207</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3217756152153015</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3146189749240875</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>17</evidence_index>
+        <evidence_text>This document sets out the scope, principles, and methodologies used in reporting environment, health, &amp; safety (EH&amp;S) metrics in the Environment, Health &amp; Safety section of Tate &amp; Lyle's 2024 Annual Report.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4430308938026428</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4170764684677124</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.40391436219215393</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>The use of any significant assumptions we make regarding our measurement and calculation methods are stated.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36847013235092163</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30317234992980957</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>20</evidence_index>
+        <evidence_text>LOCATION-BASED METHOD: a method to calculate Scope 2 emissions which reflects the average emissions intensity of grids on which energy consumption occurs over a defined time period (using mostly grid-average emission factor data).</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3292072117328644</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3210306763648987</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3176089823246002</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>21</evidence_index>
+        <evidence_text>MARKET-BASED METHOD: a method to calculate Scope 2 emissions which reflects emissions from electricity that companies have purposefully chosen (or their lack of choice).</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3412376940250397</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.333858460187912</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3158203661441803</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>METHOD: Benchmark converts reported fuel and energy quantities to tonnes CO2e by applying the most relevant emission factors available at the time of reporting from the sources below and in accordance with the calculation sources below.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3026061952114105</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>METHOD: Of the categories included in the Scope above, the largest proportion of emissions &gt;95% are attributed to the four Scope 3 categories listed below, hence further calculations were undertaken to refine these four emission estimates.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3855375647544861</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3723739981651306</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37085649371147156</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>PURCHASED GOODS AND SERVICES: Calculated by multiplying 2019 procurement data by appropriate emissions selected from the following: US-based corn through the Truterra partnership Stevia through a Life Cycle Analysis Ecolnvent v3.5 factors for all other materials</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3968011736869812</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38453245162963867</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37795087695121765</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>PROCESSING OF SOLD PRODUCTS: Estimated by determining the proportion of customer Scope 1 &amp; 2 emissions attributable to Tate &amp; Lyle. In absence of more specific data, it was assumed that this proportion aligns with the ratio of Tate &amp; Lyle's net sales to a particular customer, as it compares to the raw material portion of that customer's cost of goods sold (COGS.).</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.340587854385376</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.34017443656921387</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33982422947883606</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>METHOD: Invoiced quantities of purchased water or calibrated meter readings for onsite water withdraws are used to calculate the water use intensity in Benchmark. Water use intensity is defined by AEI (Aggregate Efficiency Index) by calculating Static Intensity (SI) and Static Activity (SA) through the following formula:</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33233019709587097</similarity_score>
+            <label>E3-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>Environmental data is included in the external reporting scope after data has been measured for one full calendar year of operation under our ownership/control (i.e., environmental data from a manufacturing site purchased in March 2023 would be first reported in the 2025 Annual Report after a full calendar year of internal reporting &amp; data verification).</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4051797389984131</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3606777489185333</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3442467451095581</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>The Science Based Targets initiative approved target language (as of April 2024): Tate &amp; Lyle PLC commits to reduce absolute scope 1 and 2 GHG emissions 30% by 2030 from a 2019 base year.</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3178437054157257</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3164309859275818</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>The Science Based Targets initiative approved target language (as of April 2024): Tate &amp; Lyle PLC also commits to reduce absolute scope 3 GHG emissions 15% over the same target period [by 2030 from a 2019 base year].</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3232784867286682</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3077269494533539</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>Any specific, material exclusions are stated and explained.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3499557375907898</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30691713094711304</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3043287396430969</similarity_score>
+            <label>E4-ESRS-2-IRO-1</label>
+            <name>Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>ANNUAL PERFORMANCE SCOPE &amp; PERFORMANCE MEASUREMENT METHODOLOGY The scope of annual performance measurements includes Scope 3 categories for which there has been statistically significant changes in GHG emissions due to initiatives, interventions, or emission factors.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3778812885284424</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3370751738548279</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3299945294857025</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>All EH&amp;S facility data referred to herein, except Scope 3 GHG emissions, is audited pursuant to internal procedure which requires internal EH&amp;S professionals to review performance data on a regular basis. All publicly reported environmental data is audited by Tate &amp; Lyle's internal audit team and third-party auditors annually with the exception of Scope 3 for which select categories are selected for audit.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3785783648490906</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3485143482685089</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3405921459197998</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>36</evidence_index>
+        <evidence_text>DATA SOURCE: Energy usage Contractual instruments for the sale and purchase of energy where available (i.e., renewable energy certificates)</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31268310546875</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30377620458602905</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>37</evidence_index>
+        <evidence_text>EMISSION FACTOR SOURCE Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, US EPA, revised 08 Feb 2019 The Netherlands: list of fuels and standard CO2 emission factors, Netherlands Enterprise Agency, 2020 U.S. Environmental Protection Agency Emissions and Generation Integrated Database (eGRID) International Energy Authority (IEA), January 2024 Greenhouse gas reporting: conversion factors 2023, UK Government, Department for Business, Energy &amp; Industrial Strategy, June 2024</evidence_text>
+        <page_number>3</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3246196508407593</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3234444260597229</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>DATA SOURCE: GHG emissions have been calculated using activity data from Tate &amp; Lyle databases and emissions factors from the sources listed in the Method section below.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3299677073955536</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3264920115470886</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3026355504989624</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>39</evidence_index>
+        <evidence_text>Emissions from the other five Scope 3 categories were estimated by multiplying representative activity data by relevant conversion factors and, where required, were extrapolated to estimate the annual emissions for the baseline year (2019).</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3886010944843292</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37864595651626587</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3716007471084595</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>PURCHASED GOODS AND SERVICES: The following data was updated: Quantities of corn, stevia and tapioca starch purchased for 2023. Emission factors for corn from Truterra (independently verified through the Primient/Truterra partnership) Emission factors for stevia (life cycle analysis) Emissions factors through a combination of primary data sources and where unavailable, the use of Ecoinvent factors v3.8 for all other materials.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.326240599155426</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31579816341400146</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31225037574768066</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>DATA SOURCE: Invoices from waste service providers or weighbridge records from the operations of Tate &amp; Lyle-controlled manufacturing sites, per the Reporting Boundaries.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3082316517829895</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30045509338378906</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>45</evidence_index>
+        <evidence_text>Environmental, Health &amp; Safety related performance data is reported by calendar year (i.e., 01 January 2023 through 31 December 2023) to ensure compliance with regulatory reporting requirements.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38985884189605713</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3401465117931366</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30608412623405457</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>46</evidence_index>
+        <evidence_text>REPORTING METHODOLOGY SBTI Corporate Near-Term Criteria, Version 5.1, March 2024 Greenhouse Gas Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard, WRI / WBCSD, May 2013</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4756365120410919</similarity_score>
+            <label>ESRS-2-BP-1</label>
+            <name>General basis for preparation of the sustainability statement</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4685509502887726</similarity_score>
+            <label>E1-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material climate-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4250901937484741</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>METHOD: Benchmark converts input waste quantities or volumes to metric tonnes and then conducts the beneficial use division</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3693479299545288</similarity_score>
+            <label>E5-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3473186492919922</similarity_score>
+            <label>E2-ESRS-2-IRO-1</label>
+            <name>Description of the processes to identify and assess material pollution-related impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3386533856391907</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>impact_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>49</total_evidences>
+      <evidences_with_matches>35</evidences_with_matches>
+      <total_matches_found>88</total_matches_found>
+      <coverage_rate>0.7142857142857143</coverage_rate>
+      <avg_matches_per_evidence>1.7959183673469388</avg_matches_per_evidence>
+      <processing_time>7.3276472091674805</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>72</total>
+      <processing_time>78.02726292610168</processing_time>
+      <evidence>
+        <text>The data reported is meaningful and consistent with the definitions, scope and boundaries stated in these Reporting Criteria.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Environmental performance data is reported from Tate &amp; Lyle-owned and joint-venture manufacturing sites where Tate &amp; Lyle has operational control or responsibility for environmental compliance.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Excluded include: Stand-alone offices and R&amp;D centers which together generate less than 1% of Tate &amp; Lyle's total Scope 1 and Scope 2 greenhouse gas (GHG) emissions.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Purchased services, capital goods, well-to-wheel emissions for US based transportation under Scope 3 categories 4, 6, 7 and 9 which together generate less than 2% of Tate &amp; Lyle's total Scope 3 GHG emissions.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Safety performance data is reported from all Tate &amp; Lyle-owned and joint-venture facilities for all Tate &amp; Lyle employees, regardless of the duration of employment, and contractors.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>SCOPE: Following a screening exercise of all 15 Scope 3 categories, the following were deemed to be relevant for Tate &amp; Lyle and 2019 emissions estimated.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>PURCHASED GOODS AND SERVICES (Category 1): Embodied carbon associated with goods and services purchased by Tate &amp; Lyle.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>UPSTREAM TRANSPORTATION (Category 4): Emissions from the transport of materials to Tate &amp; Lyle facilities.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>DOWNSTREAM TRANSPORTATION (Category 9): Emissions from the transportation and distribution of goods from Tate &amp; Lyle facilities to customers.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Where more accurate, specific energy values of fuel sources are known, these are calculated at the site-level prior to entry into Benchmark and these calculations are provided as supporting evidence within Benchmark.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>The use of any significant assumptions we make regarding our measurement and calculation methods are stated.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>METHOD: Invoiced fuel, steam and electricity usage is entered into Benchmark, which converts reported units (e.g., m3, scf, kg, short tons, litres, kWh, mmBtu, etc.) to GJ by applying the most appropriate and recent calorific conversion factors from the sources given and in accordance with the reporting guidance.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>METHOD: Benchmark converts reported fuel and energy quantities to tonnes CO2e by applying the most relevant emission factors available at the time of reporting from the sources below and in accordance with the calculation sources below.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>PROCESSING OF SOLD PRODUCTS: Estimated by determining the proportion of customer Scope 1 &amp; 2 emissions attributable to Tate &amp; Lyle. In absence of more specific data, it was assumed that this proportion aligns with the ratio of Tate &amp; Lyle's net sales to a particular customer, as it compares to the raw material portion of that customer's cost of goods sold (COGS.).</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>METHOD: Invoiced quantities of purchased water or calibrated meter readings for onsite water withdraws are used to calculate the water use intensity in Benchmark. Water use intensity is defined by AEI (Aggregate Efficiency Index) by calculating Static Intensity (SI) and Static Activity (SA) through the following formula:</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Environmental data is included in the external reporting scope after data has been measured for one full calendar year of operation under our ownership/control (i.e., environmental data from a manufacturing site purchased in March 2023 would be first reported in the 2025 Annual Report after a full calendar year of internal reporting &amp; data verification).</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>The Science Based Targets initiative approved target language (as of April 2024): Tate &amp; Lyle PLC commits to reduce absolute scope 1 and 2 GHG emissions 30% by 2030 from a 2019 base year.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>The Science Based Targets initiative approved target language (as of April 2024): Tate &amp; Lyle PLC also commits to reduce absolute scope 3 GHG emissions 15% over the same target period [by 2030 from a 2019 base year].</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Note: this methodology can be used to compare any two time periods. To compare two consecutive years Per-A = Year 1 and Per-B = Year 2. To compare current performance to a baseline year Per-A = Baseline Year and Per-B = Current Year.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Any specific, material exclusions are stated and explained.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>CONVERSION FACTOR SOURCES The International System of Units (SI) – Conversion Factors for General Use, U.S. Dept. of Commerce, Technology Administration, National Institute of Standards and Technology, 2006</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: GHG emissions have been calculated using activity data from Tate &amp; Lyle databases and emissions factors from the sources listed in the Method section below.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Emissions from the other five Scope 3 categories were estimated by multiplying representative activity data by relevant conversion factors and, where required, were extrapolated to estimate the annual emissions for the baseline year (2019).</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: Invoices for purchased water and calibrated meter readings for onsite water withdraws.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: Invoices from waste service providers or weighbridge records from the operations of Tate &amp; Lyle-controlled manufacturing sites, per the Reporting Boundaries.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: Internal Tate &amp; Lyle accounting systems</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>Environmental, Health &amp; Safety related performance data is reported by calendar year (i.e., 01 January 2023 through 31 December 2023) to ensure compliance with regulatory reporting requirements.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>METHOD: Benchmark converts input waste quantities or volumes to metric tonnes and then conducts the beneficial use division</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>The following Scope 3 categories were audited for the 2024 Annual Report: purchased goods and services (category 1), waste generated in operations (category 5), business travel (category 6) and investments (category 15 – third party audit details provided by Primient).</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>DEFINITION: The GHG emissions arising from Tate &amp; Lyle's value chain, which include carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFC), perfluorocarbons (PFC), sulfur hexafluoride (SF6) and nitrogen trifluoride (NF3) as applicable.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>CAPTIAL GOODS: Embodied carbon associated with capital goods purchased by Tate &amp; Lyle.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>PROCESSING OF SOLD PRODUCTS (Category 10): Emissions from the processing of sold products by Tate &amp; Lyle's customers.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>INVESTMENTS (Category 15): Emissions from investments including joint ventures that do not meet the reporting criteria for reporting under Scope 1 and 2</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The following Scope 3 categories were assessed and deemed not relevant sources for Tate &amp; Lyle: Upstream Leased Assets (Category 8), Use of Sold Products (Category 11), Downstream Leased Assets (Category 13) and Franchises (Category 14).</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>INVESTMENTS: Calculated using Primient's 2019 Scope 1 and 2 emissions apportioned to Tate &amp; Lyle's investment in Primient. Tate &amp; Lyle now holds a 49.9% interest in Primient.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>WATER USE: The total amount of water brought onsite and withdrawn from a well/groundwater, municipality/public water source, and surface water/lake/river per the Scope below.</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, U.S. Environmental Protection Agency (EPA), revised 08 Feb 2019</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Recording and Reporting Occupational Injuries and Illnesses, 29 CFR Part 1904, OSHA, February 2020</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>BENEFICIAL USE: Waste from Tate &amp; Lyle-controlled manufacturing sites, per the Reporting Boundaries, that is disposed of in a way that provides a functional benefit, meets material specifications as applicable, and does not pose concerns to human health or the environment. Beneficial use of waste may be achieved through, but not limited to land application, recycling, composting, or recovery, including energy recovery.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>ENERGY RECOVERY: The conversion of waste materials into useable heat, electricity, or fuel through a variety of processes, including combustion, gasification, pyrolization, anaerobic digestion, and landfill gas (LFG) recovery. This process is often called waste-to-energy (WTE).</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>RECOVERY: Waste management method by which the value of waste is retained so that it can be used to substitute materials which would otherwise have been used to fulfill a particular function.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>RECYCLING: Waste management method wherein waste materials are reprocessed into products or materials to be used either for the same purpose for which they were intended or another purpose.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Consistent data scope and methodologies are used year-to-year and between our base year (2019) and subsequent years to provide accurate and transparent performance comparisons over time.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Step 3- Compare organization-level alternative scenario water values to actual water totals.</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>UNITS: Gigajoules (GJ)</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>UNITS: Tonnes carbon dioxide equivalent (CO2e)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>A tonne of carbon dioxide equivalent (CO2e) comprises one metric tonne of carbon dioxide or an amount of any other GHG with an equivalent global warming potential, calculated consistently with international carbon reporting practice.</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Of the categories included in the Scope above, the largest proportion of emissions &gt;95% are attributed to the four Scope 3 categories listed below, hence further calculations were undertaken to refine these four emission estimates.</text>
+        <page_number>5</page_number>
+      </evidence>
+      <evidence>
+        <text>WATER USE INTENSITY: Volume of water used (m3) divided by production (metric tonnes)</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>Step 4 - Compute the Organization-level AEI by taking the geometric average of SA and SI 4.a. AEI = √(SA * SI) 4.b. Percent Change = (1 - AEI) * 100%</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>UNITS: Waste beneficially used (metric tonnes) divided by total waste generated (metric tonnes)</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>DEFINITION: The number of work-related injuries and illness cases as defined by U.S. Occupational, Health and Safety Administration (OSHA) recordkeeping requirements multiplied by 200,000 and divided by the total hours worked in the calendar year.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>DEFINITION: The number of work-related injuries and illness cases as defined by U.S. OSHA recordkeeping requirements that resulted in restricted workdays and days away from work multiplied by 200,000 and divided by the total hours worked in the calendar year.</text>
+        <page_number>8</page_number>
+      </evidence>
+      <evidence>
+        <text>DEFINITION: The consumption of fuel, steam, and electricity.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>GREENHOUSE GASES: carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFC), perfluorocarbons (PFC), sulfur hexafluoride (SF6) and nitrogen trifluoride (NF3)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>WATER USE INTENSITY: m³ water used/ metric tonnes production</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>The Greenhouse Gas Protocol, a corporate Accounting and Reporting Standard, WBCSD/WRI, Revised 2015</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>GHG Protocol Scope 2 Guidance: An amendment to the GHG Protocol Corporate Standard, WBCSD/WRI, 2015</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>SBTI Corporate Near-term Criteria and Recommendations, Version 5.2, March 2024</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Greenhouse Gas Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard, WRI / WBCSD, May 2013</text>
+        <page_number>6</page_number>
+      </evidence>
+      <evidence>
+        <text>The reported data accurately reflects our performance and serves the general needs of the Report's users.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Information reported is transparent to enable the Report's users to have confidence in the integrity of the data and information we report.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Any material changes in data scope or measurement methodologies versus the previous reporting year, or the base year, are made clear.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>In the event, Tate &amp; Lyle acquires or divests manufacturing sites, research and develop (R&amp;D) centers and offices (collectively referred to as ‘facilities'), the 2019 baseline data will be updated to maintain or improve the accuracy and/or comparability of the data and performance trends.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Adjustments to the baseline due to acquisitions, divestitures or to correct for any variance identified in prior years' data will be disclosed in the Annual Report.</text>
+        <page_number>1</page_number>
+      </evidence>
+      <evidence>
+        <text>Since 2018, the system of record for EH&amp;S facility-related data is Benchmark Gensuite ('Benchmark'), which is web-based and commercially available.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>All EH&amp;S facility data referred to herein, except Scope 3 GHG emissions, is audited pursuant to internal procedure which requires internal EH&amp;S professionals to review performance data on a regular basis.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>All publicly reported environmental data is audited by Tate &amp; Lyle's internal audit team and third-party auditors annually with the exception of Scope 3 for which select categories are selected for audit.</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: Primarily based on third party invoices or, in their absence, from calibrated meter readings associated with the consumption of: Natural gas, gasoline/petrol, gas/diesel oil, liquified petroleum gas (LPG), and biomass Onsite Combined Heat and Power (CHP) plants Purchased electricity – Where process and non-process energy uses are metered separately, only the process energy is reported; where process and non-process electricity uses are metered together, both are reported. Purchased steam Fuel for onsite mobile equipment</text>
+        <page_number>2</page_number>
+      </evidence>
+      <evidence>
+        <text>DATA SOURCE: Energy usage, Contractual instruments for the sale and purchase of energy where available (i.e., renewable energy certificates)</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>EMISSION FACTOR SOURCE Mandatory Greenhouse Gas Reporting, 40 CFR Part 98, US EPA, revised 08 Feb 2019 The Netherlands: list of fuels and standard CO2 emission factors, Netherlands Enterprise Agency, 2020 U.S. Environmental Protection Agency Emissions and Generation Integrated Database (eGRID) International Energy Authority (IEA, January 2024 Greenhouse gas reporting: conversion factors 2023, UK Government, Department for Business, Energy &amp; Industrial Strategy, June 2024</text>
+        <page_number>3</page_number>
+      </evidence>
+      <evidence>
+        <text>Emission factors for corn from Truterra (independently verified through the Primient/Truterra partnership)</text>
+        <page_number>5</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>0</evidence_index>
+        <evidence_text>The data reported is meaningful and consistent with the definitions, scope and boundaries stated in these Reporting Criteria.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3008680045604706</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>5</evidence_index>
+        <evidence_text>SCOPE: Following a screening exercise of all 15 Scope 3 categories, the following were deemed to be relevant for Tate &amp; Lyle and 2019 emissions estimated.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4213942289352417</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3714258372783661</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3714258372783661</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>7</evidence_index>
+        <evidence_text>UPSTREAM TRANSPORTATION (Category 4): Emissions from the transport of materials to Tate &amp; Lyle facilities.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30924302339553833</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>10</evidence_index>
+        <evidence_text>The use of any significant assumptions we make regarding our measurement and calculation methods are stated.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30317234992980957</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>PROCESSING OF SOLD PRODUCTS: Estimated by determining the proportion of customer Scope 1 &amp; 2 emissions attributable to Tate &amp; Lyle. In absence of more specific data, it was assumed that this proportion aligns with the ratio of Tate &amp; Lyle's net sales to a particular customer, as it compares to the raw material portion of that customer's cost of goods sold (COGS.).</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.34056293964385986</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>15</evidence_index>
+        <evidence_text>Environmental data is included in the external reporting scope after data has been measured for one full calendar year of operation under our ownership/control (i.e., environmental data from a manufacturing site purchased in March 2023 would be first reported in the 2025 Annual Report after a full calendar year of internal reporting &amp; data verification).</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3245578408241272</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>19</evidence_index>
+        <evidence_text>Any specific, material exclusions are stated and explained.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3499557375907898</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>Emissions from the other five Scope 3 categories were estimated by multiplying representative activity data by relevant conversion factors and, where required, were extrapolated to estimate the annual emissions for the baseline year (2019).</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3318307399749756</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>27</evidence_index>
+        <evidence_text>METHOD: Benchmark converts input waste quantities or volumes to metric tonnes and then conducts the beneficial use division</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3386533856391907</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>28</evidence_index>
+        <evidence_text>The following Scope 3 categories were audited for the 2024 Annual Report: purchased goods and services (category 1), waste generated in operations (category 5), business travel (category 6) and investments (category 15 – third party audit details provided by Primient).</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38747820258140564</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3244631290435791</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3244631290435791</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>30</evidence_index>
+        <evidence_text>CAPTIAL GOODS: Embodied carbon associated with capital goods purchased by Tate &amp; Lyle.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32060906291007996</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32060906291007996</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32060906291007996</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>PROCESSING OF SOLD PRODUCTS (Category 10): Emissions from the processing of sold products by Tate &amp; Lyle's customers.</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3322887420654297</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>INVESTMENTS (Category 15): Emissions from investments including joint ventures that do not meet the reporting criteria for reporting under Scope 1 and 2</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3293641209602356</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>The following Scope 3 categories were assessed and deemed not relevant sources for Tate &amp; Lyle: Upstream Leased Assets (Category 8), Use of Sold Products (Category 11), Downstream Leased Assets (Category 13) and Franchises (Category 14).</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3381598889827728</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3095476031303406</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3095476031303406</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>38</evidence_index>
+        <evidence_text>BENEFICIAL USE: Waste from Tate &amp; Lyle-controlled manufacturing sites, per the Reporting Boundaries, that is disposed of in a way that provides a functional benefit, meets material specifications as applicable, and does not pose concerns to human health or the environment. Beneficial use of waste may be achieved through, but not limited to land application, recycling, composting, or recovery, including energy recovery.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3400694727897644</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>RECOVERY: Waste management method by which the value of waste is retained so that it can be used to substitute materials which would otherwise have been used to fulfill a particular function.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32406479120254517</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>41</evidence_index>
+        <evidence_text>RECYCLING: Waste management method wherein waste materials are reprocessed into products or materials to be used either for the same purpose for which they were intended or another purpose.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32158249616622925</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>Step 3- Compare organization-level alternative scenario water values to actual water totals.</evidence_text>
+        <page_number>7</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3792111277580261</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.318203866481781</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.318203866481781</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>Of the categories included in the Scope above, the largest proportion of emissions &gt;95% are attributed to the four Scope 3 categories listed below, hence further calculations were undertaken to refine these four emission estimates.</evidence_text>
+        <page_number>5</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.312394917011261</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>56</evidence_index>
+        <evidence_text>The Greenhouse Gas Protocol, a corporate Accounting and Reporting Standard, WBCSD/WRI, Revised 2015</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3415812849998474</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>57</evidence_index>
+        <evidence_text>GHG Protocol Scope 2 Guidance: An amendment to the GHG Protocol Corporate Standard, WBCSD/WRI, 2015</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3591417670249939</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>58</evidence_index>
+        <evidence_text>SBTI Corporate Near-term Criteria and Recommendations, Version 5.2, March 2024</evidence_text>
+        <page_number>4</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3177555203437805</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>59</evidence_index>
+        <evidence_text>Greenhouse Gas Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard, WRI / WBCSD, May 2013</evidence_text>
+        <page_number>6</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.39540398120880127</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36248642206192017</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36248642206192017</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>62</evidence_index>
+        <evidence_text>Any material changes in data scope or measurement methodologies versus the previous reporting year, or the base year, are made clear.</evidence_text>
+        <page_number>1</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3953421711921692</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>66</evidence_index>
+        <evidence_text>All EH&amp;S facility data referred to herein, except Scope 3 GHG emissions, is audited pursuant to internal procedure which requires internal EH&amp;S professionals to review performance data on a regular basis.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.326266348361969</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>67</evidence_index>
+        <evidence_text>All publicly reported environmental data is audited by Tate &amp; Lyle's internal audit team and third-party auditors annually with the exception of Scope 3 for which select categories are selected for audit.</evidence_text>
+        <page_number>2</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3193686008453369</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>72</total_evidences>
+      <evidences_with_matches>26</evidences_with_matches>
+      <total_matches_found>38</total_matches_found>
+      <coverage_rate>0.3611111111111111</coverage_rate>
+      <avg_matches_per_evidence>0.5277777777777778</avg_matches_per_evidence>
+      <processing_time>10.090892791748047</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

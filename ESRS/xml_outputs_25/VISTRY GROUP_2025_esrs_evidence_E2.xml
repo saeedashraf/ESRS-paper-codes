@@ -1,0 +1,311 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="VISTRY GROUP" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>company-policies-sustainability-2025-01-25.pdf</file_name>
+  <processing_time>31.651890754699707</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>24</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>We recognise that our operations and supply chain may have a negative impact on the environment, and we will minimise this.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We have systems in place that prevent pollution, enhance biodiversity, reduce waste, and promote efficient use of energy, water, and resources.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We have systems in place that prevent pollution</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We have systems in place that... promote efficient use of... water</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We have set emissions reduction targets covering Scopes 1, 2 and 3 that have been approved by the Science Based Targets Initiative.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We have set emissions reduction targets covering Scopes 1, 2 and 3</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>To achieve these targets we will implement a Carbon Action Plan and Net Zero Pathway.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>To achieve these targets we will implement a Carbon Action Plan</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>Our biggest source of greenhouse gas emissions is from the energy used in the homes we build.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We have developed our road map to deliver net zero carbon homes, benefitting from our experience of constructing homes with net zero carbon regulated emissions.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We have developed our road map to deliver net zero carbon homes</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>benefitting from our experience of constructing homes with net zero carbon regulated emissions.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We will also increase the use of off-site timber frame construction to reduce embodied carbon emissions.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>to reduce embodied carbon emissions.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>To safeguard nature, we will work towards ensuring biodiversity action plans are in place on all projects and maintain relationships with Conservation organisations.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>To safeguard nature, we will work towards ensuring biodiversity action plans are in place on all projects</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We monitor our environmental performance through data collection and benchmark participation.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>We monitor our environmental performance through data collection</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for specific monitoring and reporting of key air pollutants (SO₂, NOₓ, PM₂.₅/PM₁₀, VOCs) beyond general GHG emissions.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for specific disclosure of wastewater discharges and pollutant loadings to water bodies.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for specific soil contamination risk assessments and remediation plans.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for specific site-level action plans for spill prevention.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for the explicit use of Best Available Techniques (BAT) to limit industrial pollutants.</text>
+      <page_number>2</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for specific compliance records for environmental permits and non-compliance incidents.</text>
+      <page_number>2</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>We recognise that our operations and supply chain may have a negative impact on the environment, and we will minimise this.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4122564196586609</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>We have systems in place that prevent pollution, enhance biodiversity, reduce waste, and promote efficient use of energy, water, and resources.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3270379900932312</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>We have systems in place that prevent pollution</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34040138125419617</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>We have set emissions reduction targets covering Scopes 1, 2 and 3</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31603702902793884</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>to reduce embodied carbon emissions.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3136407434940338</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>We monitor our environmental performance through data collection and benchmark participation.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3344278037548065</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>We monitor our environmental performance through data collection</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3847736716270447</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>No relevant evidence found in the document for specific monitoring and reporting of key air pollutants (SO₂, NOₓ, PM₂.₅/PM₁₀, VOCs) beyond general GHG emissions.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37719595432281494</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>No relevant evidence found in the document for specific disclosure of wastewater discharges and pollutant loadings to water bodies.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4457344114780426</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>No relevant evidence found in the document for specific soil contamination risk assessments and remediation plans.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4193975329399109</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>21</evidence_index>
+      <evidence_text>No relevant evidence found in the document for specific site-level action plans for spill prevention.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4188303053379059</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>No relevant evidence found in the document for the explicit use of Best Available Techniques (BAT) to limit industrial pollutants.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3776388466358185</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>No relevant evidence found in the document for specific compliance records for environmental permits and non-compliance incidents.</evidence_text>
+      <page_number>2</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4439965784549713</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>24</total_evidences>
+    <evidences_with_matches>13</evidences_with_matches>
+    <total_matches_found>13</total_matches_found>
+    <coverage_rate>0.5416666666666666</coverage_rate>
+    <avg_matches_per_evidence>0.5416666666666666</avg_matches_per_evidence>
+    <processing_time>3.7041003704071045</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

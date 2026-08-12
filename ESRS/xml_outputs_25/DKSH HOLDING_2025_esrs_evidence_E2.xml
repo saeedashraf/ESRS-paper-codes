@@ -1,0 +1,47 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="DKSH HOLDING" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>DKSH_Annual_Report_2025.pdf</file_name>
+  <processing_time>42.099583864212036</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>3</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>We expanded the coverage of our markets certified under ISO 14001 (environmental management) and ISO 45001 (occupational health and safety)</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>We achieved a 65% reduction in CO2 emissions, improved results across major sustainability benchmarks, and were named an Industry Leader by ISS ESG.</text>
+      <page_number>4</page_number>
+    </evidence>
+    <evidence>
+      <text>No specific evidence found in this Annual Report for detailed E2 requirements (air, water, soil pollution monitoring, control, remediation, BAT, compliance records).</text>
+      <page_number>9</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>No specific evidence found in this Annual Report for detailed E2 requirements (air, water, soil pollution monitoring, control, remediation, BAT, compliance records).</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43243616819381714</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>3</total_evidences>
+    <evidences_with_matches>1</evidences_with_matches>
+    <total_matches_found>1</total_matches_found>
+    <coverage_rate>0.3333333333333333</coverage_rate>
+    <avg_matches_per_evidence>0.3333333333333333</avg_matches_per_evidence>
+    <processing_time>0.408538818359375</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

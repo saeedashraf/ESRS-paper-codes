@@ -1,0 +1,1650 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ADECCO" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>the-adecco-group-annual-report-2024.pdf</file_name>
+  <processing_time>210.56302618980408</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>195.37518048286438</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>True</success>
+    <evidences>
+      <total>90</total>
+      <processing_time>88.98002934455872</processing_time>
+      <evidence>
+        <text>The Group selectively protected sales and delivery capacity, positioning itself to capture growth opportunities and capitalise on the future market rebound.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>The achievement of General &amp; Administrative (G&amp;A) cost savings of EUR 174 million in 2024 versus the 2022 baseline, ahead of its original EUR 150 million target, enabled the Group to maintain robust margins.</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Revenues €23.1 bn</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Gross margin 19.4%</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>EBITA margin excluding one-offs1 3.1%</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Cash conversion2 109%</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>Net debt3 €2.5 bn</text>
+        <page_number>4</page_number>
+      </evidence>
+      <evidence>
+        <text>GDP+ Revenue CAGR 3-6% range</text>
+        <page_number>7</page_number>
+      </evidence>
+      <evidence>
+        <text>Looking ahead to 2025, the Group will continue to execute its Simplify-Execute-Grow plan – as it did in 2024 – to enable it to gain further market share and capture a future rebound in the talent and technology markets.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>This was based on a 40-50 percent payout ratio on adjusted EPS, with a commitment to hold the DPS at least in line with the prior year period (in CHF terms). This has been updated and will be based on a 40-50 percent payout ratio on adjusted EPS (in CHF terms), with no floor.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>In terms of capital allocation, the immediate priority is for the Group to delever, with a target of being at or below 1.5x Net Debt to EBITDA by the end of 2027, absent any major macroeconomic or geopolitical disruption.</text>
+        <page_number>10</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, we launched a multi-year IT and digital roadmap for the Group, which takes a dual-track approach. Firstly, we are upgrading our IT foundations while simplifying our technology landscape. This foundation will enable us to accelerate our investments in innovation and GenAI solutions in order to create a sustainable competitive advantage.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>Strategic partnerships with Microsoft, Salesforce and Bullhorn are supporting our goal of rapidly and efficiently building an AI-powered business. For example, we are presently rolling-out the Recruiter GenAI suite and expanding our Digital Delivery Engine. These will drive a transformative improvement in front-office productivity and customer experience, and position the Group as a market leader in leveraging AI to redefine service delivery in the recruitment industry.</text>
+        <page_number>11</page_number>
+      </evidence>
+      <evidence>
+        <text>The Adecco Group’s Future@Work strategy, introduced in 2020, was designed to position the Group to capture the opportunities of the future of work with the establishment of three Global Business Units (GBUs), each offering a distinct yet complementary value proposition to the Group’s customers.</text>
+        <page_number>12</page_number>
+      </evidence>
+      <evidence>
+        <text>It delivered savings across the three global business units, corporate, and the Group’s shared functions, including by shifting administrative tasks to offshore shared service centres for finance and HR, and by tightening procurement policies. In addition, a new organisational structure, with streamlined roles and a reduction in managerial layers, has been in place since mid-year. The Group delivered optimisation locally and portfolio actions to both support client service and generate additional savings, such as the incorporation of Hired into LHH Recruitment Solutions and the pivoting of General Assembly from B2C to B2B. These actions enabled the Group to achieve EUR 174 million of G&amp;A savings in real terms at the end of 2024, compared to the 2022 baseline, well ahead of the EUR 150 million target.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>Looking ahead, the Group will continue to manage its sales and delivery capacity with agility, to capture market share and accelerate into recovery.</text>
+        <page_number>13</page_number>
+      </evidence>
+      <evidence>
+        <text>AI is not just about efficiency – it is also a powerful tool for workforce development. By identifying skill gaps, AI helps businesses target upskilling and reskilling efforts, ensuring talent remains agile in a rapidly evolving job market. Business leaders increasingly recognise its potential, with the majority seeing GenAI as key to scaling development opportunities and preparing workers for technological change. At Adecco, AI and workforce resilience go hand in hand – when implemented responsibly, they drive both business success and long-term career growth.</text>
+        <page_number>15</page_number>
+      </evidence>
+      <evidence>
+        <text>Akkodis is well positioned to capitalise on new opportunities in 2025, driven by the ongoing demand for digital transformation from both a technological and a skills perspective. We aim to further strengthen industry diversification by launching and expanding services in new markets and leveraging our expertise across disciplines.</text>
+        <page_number>17</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, we focused on optimising operational effectiveness and stabilising performance, creating a strong foundation for our ongoing transformation and capacity for growth investments.</text>
+        <page_number>19</page_number>
+      </evidence>
+      <evidence>
+        <text>Our 167,000 Company-based colleagues, tech experts and bench associates are at the heart of our success and our impact – enabling organisations to succeed and people to thrive.</text>
+        <page_number>21</page_number>
+      </evidence>
+      <evidence>
+        <text>The Adecco Group’s capital allocation priorities are: 1. Fund organic growth at attractive returns 2. Provide attractive returns to shareholders, applying a 40-50% payout ratio on adjusted EPS 3. Exploit buy-and-build M&amp;A opportunities, where it accelerates the Group’s strategy 4. Return excess cash to shareholders.</text>
+        <page_number>36</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group pays close attention to balancing maturities and to achieving appropriate diversification of currencies, markets and types of financing instruments to optimise its financing cost structure.</text>
+        <page_number>37</page_number>
+      </evidence>
+      <evidence>
+        <text>Our risk management process is used to identify and mitigate our exposures and, where possible, to turn risks into business opportunities. By effectively managing our risks, we can maintain our resilience through periods such as that presented by the current challenging macroeconomic environment, and ensure we continue to create value for our stakeholders.</text>
+        <page_number>38</page_number>
+      </evidence>
+      <evidence>
+        <text>Key business risks: Geopolitical, social, and economic uncertainty... Artificial Intelligence (AI)...</text>
+        <page_number>38</page_number>
+      </evidence>
+      <evidence>
+        <text>The enterprise risk management assessment, including the action plan, is reported back to the Board of Directors.</text>
+        <page_number>38</page_number>
+      </evidence>
+      <evidence>
+        <text>We recognise our clients’ increased expectations as regards to digital solutions and responsible business conduct across their supply chains, and are intent on meeting their objectives through our integrated sustainability framework.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>Changes in regulatory, legal, and political environment: The HR solutions industry requires appropriate regulation... A changing political environment might lead to inappropriate or unbalanced regulation, potentially impacting our business model.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>Compliance with laws and regulations: The Adecco Group is exposed to various legal risks, including possible breaches of law in the areas of employment and discrimination, competition and bribery. The Group holds information on a large number of candidates and associates, bringing additional risks in the rapidly developing area of data privacy laws.</text>
+        <page_number>39</page_number>
+      </evidence>
+      <evidence>
+        <text>Data protection and cyber security: With increasing digitalisation, the ability to provide a data environment meeting the highest security and regulatory standards, such as GDPR, is critical. Any failure to do so, whether due to a lack of appropriate technology, controls or human error, could result in a loss of trust among our candidates, associates, employees, and clients, as well as financial penalties.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>Sustainability-related factors: The Group needs to identify, manage, and respond to sustainability-related risks and opportunities impacting its business and stakeholders, and live up to its public commitments such as towards the UN Global Compact. Demonstrating this ability strengthens the Group’s reputation, helps safeguard our licence to operate, drive profitable growth and deliver value for all our stakeholders.</text>
+        <page_number>40</page_number>
+      </evidence>
+      <evidence>
+        <text>To ensure the reliability of our reporting, this year we engaged PwC to provide limited independent assurance over selected strategic performance indicators.</text>
+        <page_number>42</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, we conducted the Group’s first comprehensive double materiality assessment, aligning with the requirements of the EU Corporate Sustainability Reporting Directive (CSRD) and the European Sustainability Reporting Standards (ESRS). This thorough exercise built on our efforts started in 2023 and examined actual and potential impacts, risks and opportunities across our value chain.</text>
+        <page_number>44</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial materiality considerations: we evaluated the potential magnitude of financial effects arising from risks and opportunities in the short-, medium- and long-term, as well as their likelihood.</text>
+        <page_number>44</page_number>
+      </evidence>
+      <evidence>
+        <text>Our double materiality assessment is more than just an exercise in compliance; its outcomes will serve as a strategic compass that will shape our sustainability agenda and disclosures in the years ahead.</text>
+        <page_number>45</page_number>
+      </evidence>
+      <evidence>
+        <text>Our unique strategy for connecting people to jobs has dramatically enhanced the search process, reducing time to placement by up to 65%.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>Failing to address secure employment risks significant repercussions for individuals, businesses and society at large. For individuals, the consequences include unemployment, underemployment and stagnation in personal and professional development. For our clients, talent shortages and skill gaps lead to reduced competitiveness and hindered innovation. Moreover, the rapid transformation of industries due to AI and automation poses unique risks to our Company, including the inability to meet client demands for emerging skill-sets, erosion of our competitive positioning in a fast-evolving job market, and reduced credibility as a leader in HR solutions.</text>
+        <page_number>46</page_number>
+      </evidence>
+      <evidence>
+        <text>Productivity gains: AI enhances efficiency, improving fill rates and reducing the time required to place candidates – enabling our candidates to gain livelihoods faster.</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>Cost-effectiveness: By lowering our cost to serve, we can reinvest in innovative solutions for candidates and clients.</text>
+        <page_number>48</page_number>
+      </evidence>
+      <evidence>
+        <text>Our Responsible AI Committee oversees the ethical design and deployment of AI systems across the organisation.</text>
+        <page_number>51</page_number>
+      </evidence>
+      <evidence>
+        <text>The Chair of the Responsible AI Committee regularly reports to the Governance and Nomination Committee of the Board of Directors.</text>
+        <page_number>51</page_number>
+      </evidence>
+      <evidence>
+        <text>Governance: Progress and challenges in the implementation of the data privacy programme are regularly reviewed and reported to the Board of Directors and its Audit Committee.</text>
+        <page_number>52</page_number>
+      </evidence>
+      <evidence>
+        <text>IT and information security programme: The Adecco Group has implemented a multi-year security programme. This is aimed at progressively enhancing our cybersecurity capabilities to remain aligned with evolving threats and the changing business and regulatory environment, thus providing peace of mind to our stakeholders. It builds on a comprehensive IT policy framework that establishes the mandatory requirements and processes for all business units, ensuring a consistent and robust approach to IT and information security across the Group. This framework is aligned with globally recognised standards, including ISO2700x and the National Institute of Standards and Technology Cybersecurity Framework (NIST CSF; a set of cybersecurity best practices and recommendations), and is supported by industry best practices.</text>
+        <page_number>52</page_number>
+      </evidence>
+      <evidence>
+        <text>Our global Integrity and Compliance Programme sets our ambition level and an overarching framework for our employees to comply with all applicable legislation and internal policies. Training courses on material issues create awareness among employees of the risks of non-compliance. In particular, the Adecco Group requires all employees to adhere to our Code of Conduct. Regular legal updates, as well as periodic audits of branches and local operations, are among our preventive measures. Any issue or concern can be reported confidentially through our publicly available ethics reporting channels.</text>
+        <page_number>53</page_number>
+      </evidence>
+      <evidence>
+        <text>Financial risk: Non-compliance with regulations like the German Supply Chain Due Diligence Act, the French Loi de la Vigilance or the UK Modern Slavery Act, as well as international standards, can result in fines or restricted market access.</text>
+        <page_number>54</page_number>
+      </evidence>
+      <evidence>
+        <text>Regulatory risk: Increasing legislation around supply chain transparency and supplier due diligence means that inaction could leave us vulnerable to legal repercussions.</text>
+        <page_number>54</page_number>
+      </evidence>
+      <evidence>
+        <text>Our robust tax governance is reinforced by oversight from the Board of Directors and the Audit Committee, which receive regular updates on tax matters. Additionally, our internal control processes and external assurance measures ensure compliance and accountability.</text>
+        <page_number>55</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2024, the Adecco Group’s total tax contributions amounted to EUR 6,052m, distributed as follows: Income taxes paid 155, Sales taxes paid 2,744, Employer payroll and social security taxes paid 3,153, Total taxes paid 6,052.</text>
+        <page_number>55</page_number>
+      </evidence>
+      <evidence>
+        <text>This section outlines our governance, strategy, risk management, and metrics and targets in compliance with the mandatory Swiss Ordinance on Climate Disclosures and based on the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD).</text>
+        <page_number>57</page_number>
+      </evidence>
+      <evidence>
+        <text>Climate-related topics are integrated into our existing sustainability governance structure. Our Board of Directors, supported by the Governance and Nomination Committee and the Audit Committee, provides strategic oversight of these matters, ensuring alignment with environmental objectives and non-financial reporting and monitoring progress towards our carbon emission reduction goals.</text>
+        <page_number>57</page_number>
+      </evidence>
+      <evidence>
+        <text>At the executive level, accountability for the assessment and management of environmental issues resides with the CEO and CFO. The CEO oversees the overall target setting, strategy implementation and performance against objectives, while the CFO oversees the Group’s overall non-financial reporting practices.</text>
+        <page_number>57</page_number>
+      </evidence>
+      <evidence>
+        <text>The Group assesses actual and potential impacts of risks and opportunities over short- (&lt;1 year), medium- (1-5 years) and long-term (&gt;5 years) time horizons.</text>
+        <page_number>58</page_number>
+      </evidence>
+      <evidence>
+        <text>Relevant risks currently considered for the Adecco Group include: Climate-related regulation at both national and international level can have an influence on both our own operations as well as those of our clients. In particular, it could have an impact on their skills and capacity needs as well as expectations of their suppliers as regards climate risk and performance management. The relevant Group functions monitor and report material regulatory and legal developments to leadership on a regular basis, including an outline of corresponding mitigation and action plans. Given increasing sustainability-related regulation, this risk category is considered increasingly important.</text>
+        <page_number>58</page_number>
+      </evidence>
+      <evidence>
+        <text>Technology is both a driver of climate change as well as an important part of the move towards a carbon-efficient economy. These changes could impact our clients’ business models and as a potential consequence their skills and capacity needs from us. For example, the automotive industry is undergoing drastic changes to its established business models and the talent and skills it requires due to the increasing switch to electric vehicle production. This may present a risk to our business in terms of the talent they recruit from us, but at the same time provides an opportunity to support them in this transition through the provision of up-skilling and re-skilling as well as outplacement services.</text>
+        <page_number>58</page_number>
+      </evidence>
+      <evidence>
+        <text>Reputation risk arises when a business does not live up to public commitments made in environmental stewardship or meet stakeholder expectations when it comes to responsible business conduct.</text>
+        <page_number>58</page_number>
+      </evidence>
+      <evidence>
+        <text>Through a robust analysis of physical risks, including both acute and chronic risks, across our business operations and value chain, we concluded that given the Group’s leading position in most major geographical markets, together with our diversified portfolio of solutions and clients, our exposure to physical risks is not currently deemed material. We do however continue to indirectly consider physical risks as an implicit part of our business continuity and crisis management processes. We may face a higher exposure on the business side if client facilities and their supply chains are affected by physical risks, with potential impacts on their talent needs or the talent we place with them.</text>
+        <page_number>58</page_number>
+      </evidence>
+      <evidence>
+        <text>Near-Term Target: We commit to reduce absolute Scope 1 and 2 greenhouse gas emissions by 51.7% by 2030 from a 2019 base year. We also commit to reduce absolute Scope 3 greenhouse gas emissions from employee commuting by 27.5% within the same time frame.</text>
+        <page_number>58</page_number>
+      </evidence>
+      <evidence>
+        <text>Long-Term Target: We commit to reduce absolute Scope 1, 2 and 3 greenhouse gas emissions by 90% by 2050 from a 2019 base year.</text>
+        <page_number>58</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 1 (Direct emissions) 40,426</text>
+        <page_number>59</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 2 (Indirect emissions, market-based) 28,910</text>
+        <page_number>59</page_number>
+      </evidence>
+      <evidence>
+        <text>Scope 3 Total 822,451</text>
+        <page_number>59</page_number>
+      </evidence>
+      <evidence>
+        <text>In 2025, we will continue our ambition to measure and incentivise our contributions to shared value creation beyond the day-to-day business through the incorporation of relevant metrics under our long-term incentive plan (LTIP). In selecting the KPIs, we have been mindful of the need to balance strategic relevance, materiality to our business and measurability.</text>
+        <page_number>61</page_number>
+      </evidence>
+      <evidence>
+        <text>The non-financial disclosures in this report have been prepared in accordance with Article 964a-c of the Swiss Code of Obligations and comply with the applicable Swiss legal requirements. The scope of reporting of our strategic non-financial KPIs is aligned to the scope of the Group’s consolidated financial statements.</text>
+        <page_number>62</page_number>
+      </evidence>
+      <evidence>
+        <text>The accuracy and completeness of the selected KPIs are subject to inherent limitations given their nature and methods for determining, calculating and estimating such data. In addition, the quantification of the selected KPIs is subject to inherent uncertainty because of incomplete scientific knowledge used to determine factors related to the selected KPIs and the values needed to combine e.g. emissions of different gases.</text>
+        <page_number>64</page_number>
+      </evidence>
+      <evidence>
+        <text>We conducted our engagement in accordance with the International Standard on Assurance Engagements (ISAE) 3000 (Revised) ‘Assurance engagements other than audits or reviews of historical financial information’ and the International Standard on Assurance Engagements 3410, Assurance Engagements on Greenhouse Gas Statements (‘ISAE 3410’), issued by the International Auditing and Assurance Standards Board.</text>
+        <page_number>65</page_number>
+      </evidence>
+      <evidence>
+        <text>We performed the following procedures, among others: Inquiries and detailed walkthroughs with relevant internal stakeholders for the selected KPIs of the Non-Financial Report 2024; Inspection of internal guidelines and relevant documents; Analytical procedures; Reperformance of relevant calculations (including the GHG emissions); Additional assurance procedures as deemed necessary (e.g., sample-based source tracing); and Local level procedures.</text>
+        <page_number>65</page_number>
+      </evidence>
+      <evidence>
+        <text>We believe that the evidence we have obtained is sufficient and appropriate to provide a basis for our conclusion.</text>
+        <page_number>65</page_number>
+      </evidence>
+      <evidence>
+        <text>The Company has a risk management process in place which is adequate for the size, complexity and risk profile of the Adecco Group and focuses on managing risks as well as identifying opportunities: refer to the Company Report, section ‘Risk management and principal risks’ and to Note 22 ‘Enterprise risk management’ to the consolidated financial statements of the Adecco Group. The process is embedded in the Company’s strategic and organisational context and covers the significant risks for the Company including financial, operational and strategic risks. The Board oversees management’s risk analysis and the key measures taken based on the findings of the risk review process;</text>
+        <page_number>84</page_number>
+      </evidence>
+      <evidence>
+        <text>The framework reflects the Company’s commitment to attract, motivate and retain talent in order to support the achievement of Future@Work Reloaded, an operational improvement plan to bring the Group to full potential. Future@Work Reloaded has three levers (Simplify, Execute, Grow) that further drive our financial performance through a firm commitment to deliver both growth and improved margins in order to provide attractive returns to our shareholders.</text>
+        <page_number>98</page_number>
+      </evidence>
+      <evidence>
+        <text>The KPIs used in the short-term and long-term incentive plans and their link to our strategic priorities are shown in more detail on pages 100, 102 and 108.</text>
+        <page_number>98</page_number>
+      </evidence>
+      <evidence>
+        <text>STIP incentivises management to achieve annual financial targets as well as strategic and functional goals over a time horizon of one year, and fosters collaboration between the three GBUs. KPI targets can be set at the Group or GBU level.</text>
+        <page_number>98</page_number>
+      </evidence>
+      <evidence>
+        <text>LTIP incentivises management to create long-term shareholder value and is based on KPIs set at the Group level.</text>
+        <page_number>98</page_number>
+      </evidence>
+      <evidence>
+        <text>A target level of performance is determined, generally aligned to annual budget, which constitutes a payout of 100% of the target STI value for that KPI; A minimum level of performance (‘threshold’) is determined, which constitutes a payout of 40% of the target STI value for that KPI. There is no payout for below threshold achievement; and A stretch target is set, the achievement of which triggers maximum payout at 150% (cap) of the target STI value for that KPI.</text>
+        <page_number>102</page_number>
+      </evidence>
+      <evidence>
+        <text>ROIC is the average of the annual ROIC outcomes for each year in the performance period, based on the actual audited financial results as of 31 December. The Committee reviews one-off adjustments that impact EBITA for reasonableness in determining the vesting level for ROIC.</text>
+        <page_number>104</page_number>
+      </evidence>
+      <evidence>
+        <text>The TSR calculation is based on a one-month average share price before the start and prior to the end of the overall three-year period. Achievement is measured by a third-party.</text>
+        <page_number>104</page_number>
+      </evidence>
+      <evidence>
+        <text>The purpose of the LTIP is to reward long-term value creation and to enhance alignment of the interests of EC members with those of shareholders. Under the LTIP, EC members receive annual grants of Adecco Group AG performance shares which vest after a three-year period, subject to performance conditions and continued employment. The performance period runs from 1 January of the year of grant through to 31 December three years later.</text>
+        <page_number>104</page_number>
+      </evidence>
+      <evidence>
+        <text>For 2025, the STIP scorecard has been further simplified. Financial KPIs were reviewed to ensure they continue to support and drive the execution of our Group strategy to deliver our ambitious growth targets, whilst also balancing our commitment to cash flow generation and cost management.</text>
+        <page_number>109</page_number>
+      </evidence>
+      <evidence>
+        <text>Sustainability KPIs: measures that support the delivery of our sustainability ambitions. In selecting these KPIs, we are mindful of the need to balance strategic relevance, materiality to our business and measurability. For 2025, we choose (a) reduction of our carbon footprint; (b) cyber security; and (c) and a human capital focused metric, each weighted 5%.</text>
+        <page_number>110</page_number>
+      </evidence>
+      <evidence>
+        <text>The Company’s Board of Directors, which is ultimately responsible for the risk management of the Company, has delegated its execution to Group management whilst maintaining oversight.</text>
+        <page_number>162</page_number>
+      </evidence>
+      <evidence>
+        <text>In the ordinary course of business, the Company is involved in various legal actions and claims, including those related to social security charges, other payroll-related charges, and various employment-related matters.</text>
+        <page_number>162</page_number>
+      </evidence>
+      <evidence>
+        <text>The financial market risk primarily relates to foreign currency exchange rates and interest rates and is further discussed in Note 14. These exposures are actively managed by the Company in accordance with written policies approved by the Board of Directors. The Company’s objective is to minimise, where deemed appropriate, fluctuations in earnings and cash flows associated with changes in foreign currency exchange rates and interest rates.</text>
+        <page_number>162</page_number>
+      </evidence>
+      <evidence>
+        <text>In our opinion, the consolidated financial statements (pages 117 to 161) present fairly, in all material respects, the financial position of the Company as of 31 December 2024, and the results of its operations and its cash flows for the year then ended in accordance with accounting principles generally accepted in the United States of America (US GAAP) and comply with Swiss law.</text>
+        <page_number>164</page_number>
+      </evidence>
+      <evidence>
+        <text>Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor’s report that includes our opinion. Reasonable assurance is a high level of assurance, but is not absolute assurance and therefore is not a guarantee that an audit conducted in accordance with US GAAS, Swiss law and SA-CH will always detect a material misstatement when it exists.</text>
+        <page_number>164</page_number>
+      </evidence>
+      <evidence>
+        <text>Identify and assess the risks of material misstatement of the financial statements, whether due to fraud or error, design and perform audit procedures responsive to those risks. Such procedures include examining, on a test basis, evidence regarding the amounts and disclosures in the consolidated financial statements.</text>
+        <page_number>164</page_number>
+      </evidence>
+      <evidence>
+        <text>Evaluate the appropriateness of accounting policies used and the reasonableness of significant accounting estimates made, as well as evaluate the overall presentation of the consolidated financial statements.</text>
+        <page_number>164</page_number>
+      </evidence>
+      <evidence>
+        <text>Assessment of the design of management’s process and internal controls related to the assessment of the recoverability of goodwill.</text>
+        <page_number>165</page_number>
+      </evidence>
+      <evidence>
+        <text>Testing of the process applied by management in estimating the fair value of the reporting units, including assessment of the technical correctness of the models.</text>
+        <page_number>165</page_number>
+      </evidence>
+      <evidence>
+        <text>Assessment of the reasonableness of the key revenue and profitability assumptions used by management, by comparing them to current and past experience, supporting evidence and relevant market and economic forecasts.</text>
+        <page_number>165</page_number>
+      </evidence>
+      <evidence>
+        <text>Assessment of the discount rates applied by management, by performing an independent calculation of the weighted average cost of capital for each reporting unit.</text>
+        <page_number>165</page_number>
+      </evidence>
+      <evidence>
+        <text>Review of sensitivity analyses around key assumptions to ascertain the effect of changes to those assumptions on the value in use estimates. In addition, we performed our own sensitivity analyses by changing various key assumptions to assess the implications on the excess of fair value over carrying value of the reporting units.</text>
+        <page_number>165</page_number>
+      </evidence>
+      <evidence>
+        <text>The Company uses non-US GAAP financial measures for management purposes. The principal non-US GAAP financial measures discussed herein are constant currency, organic growth, EBITA, EBITA excluding one-offs, conversion ratio, free cash flow, cash conversion, net debt, net debt to EBITA excluding one-offs, and dividend payout ratio, which are used in addition to, and in conjunction with, results presented in accordance with US GAAP.</text>
+        <page_number>181</page_number>
+      </evidence>
+    </evidences>
+    <guideline_matches>
+      <match>
+        <evidence_index>13</evidence_index>
+        <evidence_text>The Adecco Group’s Future@Work strategy, introduced in 2020, was designed to position the Group to capture the opportunities of the future of work with the establishment of three Global Business Units (GBUs), each offering a distinct yet complementary value proposition to the Group’s customers.</evidence_text>
+        <page_number>12</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30874818563461304</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30874818563461304</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30874818563461304</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>18</evidence_index>
+        <evidence_text>In 2024, we focused on optimising operational effectiveness and stabilising performance, creating a strong foundation for our ongoing transformation and capacity for growth investments.</evidence_text>
+        <page_number>19</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32739555835723877</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.32739555835723877</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.32739555835723877</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>22</evidence_index>
+        <evidence_text>Our risk management process is used to identify and mitigate our exposures and, where possible, to turn risks into business opportunities. By effectively managing our risks, we can maintain our resilience through periods such as that presented by the current challenging macroeconomic environment, and ensure we continue to create value for our stakeholders.</evidence_text>
+        <page_number>38</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5116946697235107</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5081297755241394</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5081297755241394</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>23</evidence_index>
+        <evidence_text>Key business risks: Geopolitical, social, and economic uncertainty... Artificial Intelligence (AI)...</evidence_text>
+        <page_number>38</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.49550071358680725</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.49550071358680725</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.49550071358680725</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>24</evidence_index>
+        <evidence_text>The enterprise risk management assessment, including the action plan, is reported back to the Board of Directors.</evidence_text>
+        <page_number>38</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4239015281200409</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38454294204711914</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38454294204711914</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>25</evidence_index>
+        <evidence_text>We recognise our clients’ increased expectations as regards to digital solutions and responsible business conduct across their supply chains, and are intent on meeting their objectives through our integrated sustainability framework.</evidence_text>
+        <page_number>39</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37444746494293213</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37444746494293213</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37444746494293213</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>26</evidence_index>
+        <evidence_text>Changes in regulatory, legal, and political environment: The HR solutions industry requires appropriate regulation... A changing political environment might lead to inappropriate or unbalanced regulation, potentially impacting our business model.</evidence_text>
+        <page_number>39</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4271220564842224</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4271220564842224</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4271220564842224</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>29</evidence_index>
+        <evidence_text>Sustainability-related factors: The Group needs to identify, manage, and respond to sustainability-related risks and opportunities impacting its business and stakeholders, and live up to its public commitments such as towards the UN Global Compact. Demonstrating this ability strengthens the Group’s reputation, helps safeguard our licence to operate, drive profitable growth and deliver value for all our stakeholders.</evidence_text>
+        <page_number>40</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4636535346508026</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4636535346508026</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4636535346508026</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>31</evidence_index>
+        <evidence_text>In 2024, we conducted the Group’s first comprehensive double materiality assessment, aligning with the requirements of the EU Corporate Sustainability Reporting Directive (CSRD) and the European Sustainability Reporting Standards (ESRS). This thorough exercise built on our efforts started in 2023 and examined actual and potential impacts, risks and opportunities across our value chain.</evidence_text>
+        <page_number>44</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5422219634056091</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.43640732765197754</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.43640732765197754</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>32</evidence_index>
+        <evidence_text>Financial materiality considerations: we evaluated the potential magnitude of financial effects arising from risks and opportunities in the short-, medium- and long-term, as well as their likelihood.</evidence_text>
+        <page_number>44</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5552661418914795</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5309544801712036</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5309544801712036</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>33</evidence_index>
+        <evidence_text>Our double materiality assessment is more than just an exercise in compliance; its outcomes will serve as a strategic compass that will shape our sustainability agenda and disclosures in the years ahead.</evidence_text>
+        <page_number>45</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.537343442440033</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4662328362464905</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4662328362464905</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>35</evidence_index>
+        <evidence_text>Failing to address secure employment risks significant repercussions for individuals, businesses and society at large. For individuals, the consequences include unemployment, underemployment and stagnation in personal and professional development. For our clients, talent shortages and skill gaps lead to reduced competitiveness and hindered innovation. Moreover, the rapid transformation of industries due to AI and automation poses unique risks to our Company, including the inability to meet client demands for emerging skill-sets, erosion of our competitive positioning in a fast-evolving job market, and reduced credibility as a leader in HR solutions.</evidence_text>
+        <page_number>46</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.42638808488845825</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.42638808488845825</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.42638808488845825</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>40</evidence_index>
+        <evidence_text>Governance: Progress and challenges in the implementation of the data privacy programme are regularly reviewed and reported to the Board of Directors and its Audit Committee.</evidence_text>
+        <page_number>52</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3008057177066803</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3008057177066803</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3008057177066803</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>42</evidence_index>
+        <evidence_text>Our global Integrity and Compliance Programme sets our ambition level and an overarching framework for our employees to comply with all applicable legislation and internal policies. Training courses on material issues create awareness among employees of the risks of non-compliance. In particular, the Adecco Group requires all employees to adhere to our Code of Conduct. Regular legal updates, as well as periodic audits of branches and local operations, are among our preventive measures. Any issue or concern can be reported confidentially through our publicly available ethics reporting channels.</evidence_text>
+        <page_number>53</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32203105092048645</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>43</evidence_index>
+        <evidence_text>Financial risk: Non-compliance with regulations like the German Supply Chain Due Diligence Act, the French Loi de la Vigilance or the UK Modern Slavery Act, as well as international standards, can result in fines or restricted market access.</evidence_text>
+        <page_number>54</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3875422477722168</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3875422477722168</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3875422477722168</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>44</evidence_index>
+        <evidence_text>Regulatory risk: Increasing legislation around supply chain transparency and supplier due diligence means that inaction could leave us vulnerable to legal repercussions.</evidence_text>
+        <page_number>54</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3760053217411041</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3760053217411041</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3760053217411041</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>47</evidence_index>
+        <evidence_text>This section outlines our governance, strategy, risk management, and metrics and targets in compliance with the mandatory Swiss Ordinance on Climate Disclosures and based on the recommendations of the Task Force on Climate-related Financial Disclosures (TCFD).</evidence_text>
+        <page_number>57</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36404943466186523</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36404943466186523</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36404943466186523</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>48</evidence_index>
+        <evidence_text>Climate-related topics are integrated into our existing sustainability governance structure. Our Board of Directors, supported by the Governance and Nomination Committee and the Audit Committee, provides strategic oversight of these matters, ensuring alignment with environmental objectives and non-financial reporting and monitoring progress towards our carbon emission reduction goals.</evidence_text>
+        <page_number>57</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.38501280546188354</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38501280546188354</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38501280546188354</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>49</evidence_index>
+        <evidence_text>At the executive level, accountability for the assessment and management of environmental issues resides with the CEO and CFO. The CEO oversees the overall target setting, strategy implementation and performance against objectives, while the CFO oversees the Group’s overall non-financial reporting practices.</evidence_text>
+        <page_number>57</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3811044991016388</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37671321630477905</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37671321630477905</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>50</evidence_index>
+        <evidence_text>The Group assesses actual and potential impacts of risks and opportunities over short- (&lt;1 year), medium- (1-5 years) and long-term (&gt;5 years) time horizons.</evidence_text>
+        <page_number>58</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5253323316574097</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5005295872688293</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5005295872688293</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>51</evidence_index>
+        <evidence_text>Relevant risks currently considered for the Adecco Group include: Climate-related regulation at both national and international level can have an influence on both our own operations as well as those of our clients. In particular, it could have an impact on their skills and capacity needs as well as expectations of their suppliers as regards climate risk and performance management. The relevant Group functions monitor and report material regulatory and legal developments to leadership on a regular basis, including an outline of corresponding mitigation and action plans. Given increasing sustainability-related regulation, this risk category is considered increasingly important.</evidence_text>
+        <page_number>58</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4581359028816223</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.4581359028816223</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.4581359028816223</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>52</evidence_index>
+        <evidence_text>Technology is both a driver of climate change as well as an important part of the move towards a carbon-efficient economy. These changes could impact our clients’ business models and as a potential consequence their skills and capacity needs from us. For example, the automotive industry is undergoing drastic changes to its established business models and the talent and skills it requires due to the increasing switch to electric vehicle production. This may present a risk to our business in terms of the talent they recruit from us, but at the same time provides an opportunity to support them in this transition through the provision of up-skilling and re-skilling as well as outplacement services.</evidence_text>
+        <page_number>58</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5190396308898926</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5190396308898926</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5190396308898926</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>53</evidence_index>
+        <evidence_text>Reputation risk arises when a business does not live up to public commitments made in environmental stewardship or meet stakeholder expectations when it comes to responsible business conduct.</evidence_text>
+        <page_number>58</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41118311882019043</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.41118311882019043</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.41118311882019043</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>54</evidence_index>
+        <evidence_text>Through a robust analysis of physical risks, including both acute and chronic risks, across our business operations and value chain, we concluded that given the Group’s leading position in most major geographical markets, together with our diversified portfolio of solutions and clients, our exposure to physical risks is not currently deemed material. We do however continue to indirectly consider physical risks as an implicit part of our business continuity and crisis management processes. We may face a higher exposure on the business side if client facilities and their supply chains are affected by physical risks, with potential impacts on their talent needs or the talent we place with them.</evidence_text>
+        <page_number>58</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.5159435272216797</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.5159435272216797</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.5159435272216797</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>58</evidence_index>
+        <evidence_text>Scope 2 (Indirect emissions, market-based) 28,910</evidence_text>
+        <page_number>59</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3039318323135376</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>60</evidence_index>
+        <evidence_text>In 2025, we will continue our ambition to measure and incentivise our contributions to shared value creation beyond the day-to-day business through the incorporation of relevant metrics under our long-term incentive plan (LTIP). In selecting the KPIs, we have been mindful of the need to balance strategic relevance, materiality to our business and measurability.</evidence_text>
+        <page_number>61</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3603143095970154</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3603143095970154</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3603143095970154</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>61</evidence_index>
+        <evidence_text>The non-financial disclosures in this report have been prepared in accordance with Article 964a-c of the Swiss Code of Obligations and comply with the applicable Swiss legal requirements. The scope of reporting of our strategic non-financial KPIs is aligned to the scope of the Group’s consolidated financial statements.</evidence_text>
+        <page_number>62</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.314975380897522</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.314975380897522</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.314975380897522</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>63</evidence_index>
+        <evidence_text>We conducted our engagement in accordance with the International Standard on Assurance Engagements (ISAE) 3000 (Revised) ‘Assurance engagements other than audits or reviews of historical financial information’ and the International Standard on Assurance Engagements 3410, Assurance Engagements on Greenhouse Gas Statements (‘ISAE 3410’), issued by the International Auditing and Assurance Standards Board.</evidence_text>
+        <page_number>65</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.32450878620147705</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>64</evidence_index>
+        <evidence_text>We performed the following procedures, among others: Inquiries and detailed walkthroughs with relevant internal stakeholders for the selected KPIs of the Non-Financial Report 2024; Inspection of internal guidelines and relevant documents; Analytical procedures; Reperformance of relevant calculations (including the GHG emissions); Additional assurance procedures as deemed necessary (e.g., sample-based source tracing); and Local level procedures.</evidence_text>
+        <page_number>65</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3873945474624634</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>66</evidence_index>
+        <evidence_text>The Company has a risk management process in place which is adequate for the size, complexity and risk profile of the Adecco Group and focuses on managing risks as well as identifying opportunities: refer to the Company Report, section ‘Risk management and principal risks’ and to Note 22 ‘Enterprise risk management’ to the consolidated financial statements of the Adecco Group. The process is embedded in the Company’s strategic and organisational context and covers the significant risks for the Company including financial, operational and strategic risks. The Board oversees management’s risk analysis and the key measures taken based on the findings of the risk review process;</evidence_text>
+        <page_number>84</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.43094199895858765</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3970932364463806</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3970932364463806</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>67</evidence_index>
+        <evidence_text>The framework reflects the Company’s commitment to attract, motivate and retain talent in order to support the achievement of Future@Work Reloaded, an operational improvement plan to bring the Group to full potential. Future@Work Reloaded has three levers (Simplify, Execute, Grow) that further drive our financial performance through a firm commitment to deliver both growth and improved margins in order to provide attractive returns to our shareholders.</evidence_text>
+        <page_number>98</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.31228959560394287</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.31228959560394287</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.31228959560394287</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>68</evidence_index>
+        <evidence_text>The KPIs used in the short-term and long-term incentive plans and their link to our strategic priorities are shown in more detail on pages 100, 102 and 108.</evidence_text>
+        <page_number>98</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.36352118849754333</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.36352118849754333</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.36352118849754333</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>69</evidence_index>
+        <evidence_text>STIP incentivises management to achieve annual financial targets as well as strategic and functional goals over a time horizon of one year, and fosters collaboration between the three GBUs. KPI targets can be set at the Group or GBU level.</evidence_text>
+        <page_number>98</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.33669325709342957</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.33669325709342957</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.33669325709342957</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>70</evidence_index>
+        <evidence_text>LTIP incentivises management to create long-term shareholder value and is based on KPIs set at the Group level.</evidence_text>
+        <page_number>98</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.30189257860183716</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.30189257860183716</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.30189257860183716</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>75</evidence_index>
+        <evidence_text>For 2025, the STIP scorecard has been further simplified. Financial KPIs were reviewed to ensure they continue to support and drive the execution of our Group strategy to deliver our ambitious growth targets, whilst also balancing our commitment to cash flow generation and cost management.</evidence_text>
+        <page_number>109</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3137415647506714</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3137415647506714</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3137415647506714</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>76</evidence_index>
+        <evidence_text>Sustainability KPIs: measures that support the delivery of our sustainability ambitions. In selecting these KPIs, we are mindful of the need to balance strategic relevance, materiality to our business and measurability. For 2025, we choose (a) reduction of our carbon footprint; (b) cyber security; and (c) and a human capital focused metric, each weighted 5%.</evidence_text>
+        <page_number>110</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40191376209259033</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.40191376209259033</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.40191376209259033</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>77</evidence_index>
+        <evidence_text>The Company’s Board of Directors, which is ultimately responsible for the risk management of the Company, has delegated its execution to Group management whilst maintaining oversight.</evidence_text>
+        <page_number>162</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3243531286716461</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3243531286716461</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3243531286716461</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>79</evidence_index>
+        <evidence_text>The financial market risk primarily relates to foreign currency exchange rates and interest rates and is further discussed in Note 14. These exposures are actively managed by the Company in accordance with written policies approved by the Board of Directors. The Company’s objective is to minimise, where deemed appropriate, fluctuations in earnings and cash flows associated with changes in foreign currency exchange rates and interest rates.</evidence_text>
+        <page_number>162</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3943603038787842</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3943603038787842</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3943603038787842</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>82</evidence_index>
+        <evidence_text>Identify and assess the risks of material misstatement of the financial statements, whether due to fraud or error, design and perform audit procedures responsive to those risks. Such procedures include examining, on a test basis, evidence regarding the amounts and disclosures in the consolidated financial statements.</evidence_text>
+        <page_number>164</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.4145656228065491</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>83</evidence_index>
+        <evidence_text>Evaluate the appropriateness of accounting policies used and the reasonableness of significant accounting estimates made, as well as evaluate the overall presentation of the consolidated financial statements.</evidence_text>
+        <page_number>164</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.35692840814590454</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>84</evidence_index>
+        <evidence_text>Assessment of the design of management’s process and internal controls related to the assessment of the recoverability of goodwill.</evidence_text>
+        <page_number>165</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.41235193610191345</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>85</evidence_index>
+        <evidence_text>Testing of the process applied by management in estimating the fair value of the reporting units, including assessment of the technical correctness of the models.</evidence_text>
+        <page_number>165</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.3988121747970581</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.3299242854118347</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.3299242854118347</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>86</evidence_index>
+        <evidence_text>Assessment of the reasonableness of the key revenue and profitability assumptions used by management, by comparing them to current and past experience, supporting evidence and relevant market and economic forecasts.</evidence_text>
+        <page_number>165</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.37717682123184204</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.37717682123184204</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.37717682123184204</similarity_score>
+            <label>E4-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+      <match>
+        <evidence_index>88</evidence_index>
+        <evidence_text>Review of sensitivity analyses around key assumptions to ascertain the effect of changes to those assumptions on the value in use estimates. In addition, we performed our own sensitivity analyses by changing various key assumptions to assess the implications on the excess of fair value over carrying value of the reporting units.</evidence_text>
+        <page_number>165</page_number>
+        <ranked_guidelines>
+          <guideline>
+            <rank>1</rank>
+            <similarity_score>0.40440696477890015</similarity_score>
+            <label>ESRS-2-IRO-1</label>
+            <name>Description of the process to identify and assess material impacts, risks and opportunities</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>2</rank>
+            <similarity_score>0.38244810700416565</similarity_score>
+            <label>SRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+          <guideline>
+            <rank>3</rank>
+            <similarity_score>0.38244810700416565</similarity_score>
+            <label>E1-ESRS-2-SBM-3</label>
+            <name>Material impacts, risks and opportunities and their interaction with strategy and business model</name>
+            <area_of_reporting>financial_materiality_analysis</area_of_reporting>
+            <data_type>WWF Foundation</data_type>
+          </guideline>
+        </ranked_guidelines>
+      </match>
+    </guideline_matches>
+    <matching_statistics>
+      <total_evidences>90</total_evidences>
+      <evidences_with_matches>44</evidences_with_matches>
+      <total_matches_found>118</total_matches_found>
+      <coverage_rate>0.4888888888888889</coverage_rate>
+      <avg_matches_per_evidence>1.3111111111111111</avg_matches_per_evidence>
+      <processing_time>12.681375980377197</processing_time>
+    </matching_statistics>
+    <matching_parameters>
+      <top_k>3</top_k>
+      <min_similarity>0.3</min_similarity>
+      <embedding_model>text-embedding-3-small</embedding_model>
+    </matching_parameters>
+  </financial_materiality>
+</sustainability_assessment>

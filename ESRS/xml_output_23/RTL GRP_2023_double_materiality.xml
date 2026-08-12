@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="RTL GRP" year="2023" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>RTL_GRP_sustainability_2023.pdf</file_name>
+  <processing_time>2.292940616607666</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>0.5522506237030029</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>0.5454146862030029</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

@@ -1,0 +1,824 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="NORDIC SEMICONDUCTOR" year="2024" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>Annual Report 2024.pdf</file_name>
+  <processing_time>54.44335103034973</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>51</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Air pollution is generated during the semiconductor manufacturing process, particularly through the emission of volatile organic compounds (VOCs) during wafer processing. The scale of air emissions is moderate, and our suppliers are actively working to reduce and control emissions by adopting new technologies. However, due to the inherent nature of semiconductor manufacturing, eliminating these emissions remains challenging.</text>
+      <page_number>56</page_number>
+    </evidence>
+    <evidence>
+      <text>Certain hazardous substances, such as NMP, PFAS, boron oxide, and lead oxide, are present in Nordic products. Toxic characteristics of these substances pose potential risks to health and the environment, including pollution and harm to living organisms. While the quantities of these substances in products are relatively small, their characteristics, such as bioaccumulation and persistence, can lead to significant long-term health and environmental consequences.</text>
+      <page_number>56</page_number>
+    </evidence>
+    <evidence>
+      <text>The use of fossil fuels in the downstream transportation of Nordic products generates harmful pollutants, including NOx, SO2, ozone, and particulate matter. While the company's products are relatively lightweight, they are primarily transported by air, which contributes to air pollution. The emissions are somewhat limited due to the lightweight nature of the products, but transportation remains a significant source of pollution in the value chain, both in the short and long term, due to ongoing reliance on fossil fuels. The transportation of Nordic products downstream is managed by our distributors and customers, over which Nordic has no direct control. This aspect of our business model requires strategic consideration of distribution partnerships and logistics optimization.</text>
+      <page_number>56</page_number>
+    </evidence>
+    <evidence>
+      <text>In its own operations, Nordic uses small amounts of laboratory chemicals, the majority of which are recycled. The small remaining amount does not produce significant pollutants that could impact air, water, or soil quality. While pollution presents minimal risk to the company’s direct operations, it is primarily associated with the activities at our manufacturing suppliers’ sites and downstream transportation.</text>
+      <page_number>56</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordic’s Environmental Impact Reduction policy addresses our identified material impacts. These include air emissions in the production process, hazardous substances in products, and air pollution from the transportation of products, as described under E2-ESRS 2 SBM-3 for each pollution-related material impact. The policy outlines the company’s commitment to environmental protection and pollution prevention and control.</text>
+      <page_number>89</page_number>
+    </evidence>
+    <evidence>
+      <text>The policy sets requirements for identifying, controlling, and monitoring pollution sources within Nordic’s operations, as well as adopting measures to prevent air, water, and soil pollution. The policy encourages waste reduction and promotes reuse and recycling. It aims to minimize the use of substances of concern and replace substances of very high concern by promoting the adoption of safer alternatives or technologies where technically and economically feasible. The policy mandates Nordic to ensure compliance with applicable requirements and customer commitments.</text>
+      <page_number>89</page_number>
+    </evidence>
+    <evidence>
+      <text>During 2024, Nordic has implemented several actions to address pollution-related impacts. We have strengthened our environmental questionnaire to better assess pollution of air, water, and soil, as well as the use of substances of concern and substances of very high concern in manufacturing operations.</text>
+      <page_number>90</page_number>
+    </evidence>
+    <evidence>
+      <text>This updated questionnaire has been systematically distributed to all our manufacturing suppliers. It enables us to evaluate the environmental impact of supplier operations and ensure they are adhering to the latest environmental standards.</text>
+      <page_number>90</page_number>
+    </evidence>
+    <evidence>
+      <text>To uphold our standards for the use of hazardous substances and pollution prevention, manufacturing suppliers are required to sign and adhere to a declaration confirming their compliance with the requirements outlined in the Hazardous Substances Specification for Suppliers. This specification outlines requirements for substances such as volatile organic compounds (VOC), ozone-depleting substances (ODC), and substances of very high concern (SVHC). The specification is regularly reviewed and updated to ensure alignment with applicable requirements.</text>
+      <page_number>90</page_number>
+    </evidence>
+    <evidence>
+      <text>PFAS-free material refers to substances that do not contain per- and polyfluoroalkyl substances. PFAS are banned in all materials used in Nordic products in accordance with customer-specific requirements.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>Our PFAS-free material qualification target covers all CSP products in Nordic's product portfolio. The target supports our efforts to ban PFAS use and minimize their potential release and accumulation in air, water, and soil. It aligns with our policy objectives for pollution prevention, as well as our overarching strategy to reduce and manage hazardous substances in our products and the manufacturing thereof.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>The target aligns with anticipated future regulations to restrict the use of PFAS and reinforces our commitment to ensuring compliance with evolving regulatory standards and customer requirements, as well as advancing our efforts to minimize environmental and health risks. The methodology for achieving this target involves identifying all existing CSP products containing PFAS and qualifying PFAS-free alternatives for the products. Collaboration with our manufacturing suppliers is key to ensuring the effective transition away from PFAS materials. Nordic is working in close collaboration with its manufacturing suppliers to drive progress towards the PFAS reduction target.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>A qualification program for PFAS-free material was started in 2023. Replacing PFAS with safer and more sustainable alternatives is progressively being incorporated into the production processes; by the end of 2025, we aim for 90% of our CSP products to be qualified as PFAS-free.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>We continuously test our products to ensure the absence of hazardous substances. Each of our products is tested for all restricted and banned substances. Material composition of Nordic products is confirmed through independent third-party testing. Material composition reports, and hazardous substance testing certificates for all products are available on the company website (https://docs.nordicsemi.com/).</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, we also continued our program for qualifying PFAS-free material. In recent years, Per- and polyfluoroalkyl substances (PFAS) have been subject to increasing regulatory restrictions worldwide. Due to their strong carbon-fluorine bonds, PFAS are extremely persistent in the environment and often called “forever chemicals.” PFAS are currently used in Nordic products delivered as CSP packages. In response to increasing concerns and restrictions, Nordic is qualifying PFAS free material for the existing and future CSP product portfolio.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>As a fabless semiconductor company, Nordic does not have direct control over air emissions generated in the manufacturing processes. While we have not set any targets for air emissions in the production process, we collaborate with the suppliers to ensure that they meet our pollution prevention standards and implement appropriate measures to control and reduce air emissions.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>Regarding air pollution generated in the transportation of Nordic's products, we have not established specific targets. These operations are managed by our distributors, and we do not have direct control over them. However, through the complete mapping of our distributor partners, we are able to track the effectiveness of our policy and actions related to air pollution.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>To address these risks, Nordic has integrated controls into its design and manufacturing processes to ensure adherence to environmental regulations and standards, such as RoHS, REACH, and the EU Persistent Organic Pollutants (POP) Regulation.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordic is dedicated to conducting its operations in a way that prioritizes the protection of human health, safeguards ecosystems, and actively advances environmental sustainability. Through the reinforcement of its environmental policy and focus on pollution prevention, the Group is committed to systematically identifying, assessing, and addressing pollution sources, as well as ensuring that its operations align with wider sustainability and environmental goals and related regulations.</text>
+      <page_number>91</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordic has identified substances of concern and very high concern based on the criteria outlined in Articles 57 and 59 (1) of the REACH Regulation, as well as the hazard classification specified in Part 3 of Annex VI of the CLP Regulation. The presence of these substances in Nordic products is identified through supplier disclosures. The metrics presented below for the substances have not been validated by external bodies other than our assurance provider.</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of concern: Carcinogenicity, categories 1 and 2: 1663.23 g</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of concern: Germ cell mutagenicity category 2: 993.90 g</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of concern: Reproductive toxicity category 1: 993.90 g</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of concern: Respiratory sensitization category 1: 993.90 g</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of concern: Skin sensitization category 1: 1645.47 g</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of concern: Chronic hazard to the aquatic environment categories 1 to 4: 8236.12 g</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of concern: Specific target organ toxicity - repeated exposure categories 1 and 2: 651.57 g</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of very high concern: Carcinogenicity categories 1 and 2: 16190.85 g</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of very high concern: Reproductive toxicity category 1: 16391.97 g</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of very high concern: Persistent, Bioaccumulative, and Toxic (PBT): 16190.85 g</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Substances of very high concern: Endocrine disruption for human health: 16190.85 g</text>
+      <page_number>92</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordic’s suppliers use significant amounts of fresh water for cooling and cleaning during the semiconductor manufacturing process. This high level of water consumption contributes to the depletion of freshwater resources, particularly in regions with water stress. While suppliers have implemented water treatment and recycling mechanisms, the overall demand for water remains substantial. The semiconductor industry consumes approximately 1 liter of water per chip produced, leading to significant water usage, especially in areas that rely on groundwater sources.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordic’s own water consumption is deemed not material due to the Group’s fabless structure and low water consumption volumes. The small remaining amount does not produce significant pollutants that could impact air, water, or soil quality. While pollution presents minimal risk to the company’s direct operations, it is primarily associated with the activities at our manufacturing suppliers’ sites and downstream transportation.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>In semiconductor manufacturing processes, water is a fundamental material necessary for surface cleaning, cooling, and mechanical operations such as dicing and sawing. With significant volumes of water used in these processes and the risk of water shortage and water pollution, it is important for Nordic to ensure suppliers have measures in place to manage their water consumption and wastewater treatment, as well as maintain contingency measures for potential shortage incidents. Our strategic response focuses on supplier engagement and risk management, demonstrating our business model's adaptability to water-related challenges in our manufacturing value chain.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordic’s Environmental Impact Reduction policy includes provisions for water, including all geographies in which we operate. The Chief Executive Officer is accountable for the implementation of the policy. The Environmental Impact Reduction policy adheres to internationally recognized standards such as ISO 14001 for environmental management.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Our Environmental Impact Reduction policy covers water consumption, reuse and recycling, wastewater treatment, and pollution prevention in our suppliers’ operations. The policy’s general objectives are to work proactively to reduce any negative impact on the environment and incur no loss of business or profitability due to incidents or issues related to disturbance to health or the environment.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>In line with our Environmental Impact Reduction policy, Nordic has focused in 2024 on monitoring water consumption in the value chain. Water consumption data are regularly reported by our subcontractors for our monitoring, assessment of risks, and contingency planning. Risk assessments are carried out using external resources such as WWF Water Risk Filter. The implementation of the action plan related to water resources does not require significant operational expenditures (OpEx) and/or capital expenditures (CapEx).</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>The main action in 2024 has been to establish systematic monitoring of water withdrawal, consumption, treatment, and discharge for our outsourced manufacturing. Most of Nordic’s outsourced production takes place in Southeast Asia, which is at medium physical water risk per WWF. This monitoring is expected to provide us with: ■ Reliable and quantifiable data about our outsourced production processes' water usage ■ Insight into suppliers’ potential water pollutants ■ Enhanced ability to identify and assess water-related risks, particularly in water-stressed regions ■ Better understanding of required contingency measures for facilities in medium to high-water-risk areas.</text>
+      <page_number>93</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordic is applying the transitional provisions as allowed under ESRS E3 for metrics related to our value chain water consumption. We have not yet set specific targets, as we are establishing baseline measurements and engaging with suppliers to develop appropriate metrics. While we develop these targets, we are tracking effectiveness through our supplier engagement process—in 2024, out of 13 companies approached, 11 replied, with 8 providing quantitative water consumption data. This 2024 data will serve as our baseline period. We aim to implement comprehensive targets by 2026, focusing on supplier engagement and water-related risk management, including supplier emergency response plans. We will work with Position Green in 2025 to develop these metrics and targets.</text>
+      <page_number>94</page_number>
+    </evidence>
+    <evidence>
+      <text>Our company will continue monitoring and assessing water usage throughout our value chain as we work towards setting these targets.</text>
+      <page_number>94</page_number>
+    </evidence>
+    <evidence>
+      <text>The improper disposal of electronic waste (e-waste) by end-users or customers may lead to hazardous chemical release into the air and contamination of soil and water sources, especially if hazardous substances are incinerated or disposed of in landfills.</text>
+      <page_number>95</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordic provides information on responsible waste handling through product data sheets. However, the company has limited control over how its products are disposed of at the end of their lifecycle.</text>
+      <page_number>95</page_number>
+    </evidence>
+    <evidence>
+      <text>As a fabless semiconductor company, it is important for Nordic to ensure that manufacturing suppliers handle waste from production responsibly. Effective waste management practices at suppliers' sites are essential for minimizing waste and addressing potential waste-related risks in the upstream value chain.</text>
+      <page_number>96</page_number>
+    </evidence>
+    <evidence>
+      <text>Nordic is continuously working with its manufacturing suppliers to minimize waste from production and ensure waste is sorted and recycled in accordance with local waste legislation.</text>
+      <page_number>96</page_number>
+    </evidence>
+    <evidence>
+      <text>In 2024, we have gathered production waste-related data to get a better understanding of waste generated in the outsourced production, as well as more insight into suppliers' waste handling process. This action was implemented in 2024 as part of our annual environmental survey with our manufacturing suppliers, using resources allocated through our Quality and Supply Chain departments.</text>
+      <page_number>96</page_number>
+    </evidence>
+    <evidence>
+      <text>We will continue this action in 2025 to ensure good waste management practices at suppliers' sites. Implementing this action does not require significant operational (OpEx) and/or capital (CapEx) expenditures.</text>
+      <page_number>96</page_number>
+    </evidence>
+    <evidence>
+      <text>In collaboration with assembly suppliers in our upstream value chain, Nordic initiated a plastic reduction program in 2021, aiming to conserve natural resources and reduce the use of virgin plastic material in device packing, thereby preventing waste generation by decreasing the reliance on virgin plastic resources. Within this program, assembly suppliers have gradually shifted to using recycled plastic component reels for packing Nordic's devices. The first reels made of recycled plastic were qualified and introduced for our devices in 2022. Since 2022, the plastic reduction program has been an ongoing activity in our operations, with the resources allocated from our Quality and Supply Chain departments. In 2024, we continued the program with our assembly suppliers to further increase the use of recycled plastic in packaging. This action does not require significant operational (OpEx) and/or capital (CapEx) expenditures.</text>
+      <page_number>96</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste management at our manufacturing suppliers' sites is material; however, due to it being out of our direct control, we have not set any targets for this material impact. By regularly monitoring and analyzing waste data collected from our suppliers, we can track the effectiveness of our policy and action in this area, using 2024 as a baseline year.</text>
+      <page_number>96</page_number>
+    </evidence>
+    <evidence>
+      <text>Aligned with our Environmental Impact Reduction policy and commitment to reducing reliance on virgin plastic resources, we focus on using recycled plastic for device packaging (see Recycled plastic material for Nordic products packing as described in E5-2 above). To evaluate progress in recycled plastic usage, we monitor the share of containers made from recycled plastic, as well as the total volume of recycled plastic used in their production, with 2021 as the baseline year.</text>
+      <page_number>96</page_number>
+    </evidence>
+    <evidence>
+      <text>The assessment identified impact materialities focused on environmental aspects (energy, pollution in the value chain, substances of concern, water, resource inflows/outflows, and waste), social elements (working conditions for our own workforce and value chain, equal treatment and opportunities for value chain), and governance (protection of whistleblowers). Double material topics emerged around climate change mitigation, equal treatment and opportunities for our own workforce, information-related impacts for consumers, corporate culture, and cybersecurity, while financially material aspects concentrated on climate change adaptation and corruption and bribery.</text>
+      <page_number>53</page_number>
+    </evidence>
+    <evidence>
+      <text>In our upstream value chain, addressing environmental and social impacts drives enhanced supplier assessment and engagement, particularly around renewable energy adoption, water management, and labor rights. We are strengthening our supplier due diligence processes and collaboration frameworks to support these efforts.</text>
+      <page_number>53</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Air pollution is generated during the semiconductor manufacturing process, particularly through the emission of volatile organic compounds (VOCs) during wafer processing. The scale of air emissions is moderate, and our suppliers are actively working to reduce and control emissions by adopting new technologies. However, due to the inherent nature of semiconductor manufacturing, eliminating these emissions remains challenging.</evidence_text>
+      <page_number>56</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3119485378265381</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Certain hazardous substances, such as NMP, PFAS, boron oxide, and lead oxide, are present in Nordic products. Toxic characteristics of these substances pose potential risks to health and the environment, including pollution and harm to living organisms. While the quantities of these substances in products are relatively small, their characteristics, such as bioaccumulation and persistence, can lead to significant long-term health and environmental consequences.</evidence_text>
+      <page_number>56</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.46222057938575745</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>The use of fossil fuels in the downstream transportation of Nordic products generates harmful pollutants, including NOx, SO2, ozone, and particulate matter. While the company's products are relatively lightweight, they are primarily transported by air, which contributes to air pollution. The emissions are somewhat limited due to the lightweight nature of the products, but transportation remains a significant source of pollution in the value chain, both in the short and long term, due to ongoing reliance on fossil fuels. The transportation of Nordic products downstream is managed by our distributors and customers, over which Nordic has no direct control. This aspect of our business model requires strategic consideration of distribution partnerships and logistics optimization.</evidence_text>
+      <page_number>56</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34219980239868164</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>In its own operations, Nordic uses small amounts of laboratory chemicals, the majority of which are recycled. The small remaining amount does not produce significant pollutants that could impact air, water, or soil quality. While pollution presents minimal risk to the company’s direct operations, it is primarily associated with the activities at our manufacturing suppliers’ sites and downstream transportation.</evidence_text>
+      <page_number>56</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3777129352092743</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Nordic’s Environmental Impact Reduction policy addresses our identified material impacts. These include air emissions in the production process, hazardous substances in products, and air pollution from the transportation of products, as described under E2-ESRS 2 SBM-3 for each pollution-related material impact. The policy outlines the company’s commitment to environmental protection and pollution prevention and control.</evidence_text>
+      <page_number>89</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5019172430038452</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>The policy sets requirements for identifying, controlling, and monitoring pollution sources within Nordic’s operations, as well as adopting measures to prevent air, water, and soil pollution. The policy encourages waste reduction and promotes reuse and recycling. It aims to minimize the use of substances of concern and replace substances of very high concern by promoting the adoption of safer alternatives or technologies where technically and economically feasible. The policy mandates Nordic to ensure compliance with applicable requirements and customer commitments.</evidence_text>
+      <page_number>89</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4487752318382263</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>During 2024, Nordic has implemented several actions to address pollution-related impacts. We have strengthened our environmental questionnaire to better assess pollution of air, water, and soil, as well as the use of substances of concern and substances of very high concern in manufacturing operations.</evidence_text>
+      <page_number>90</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45585766434669495</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>This updated questionnaire has been systematically distributed to all our manufacturing suppliers. It enables us to evaluate the environmental impact of supplier operations and ensure they are adhering to the latest environmental standards.</evidence_text>
+      <page_number>90</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3461362421512604</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>To uphold our standards for the use of hazardous substances and pollution prevention, manufacturing suppliers are required to sign and adhere to a declaration confirming their compliance with the requirements outlined in the Hazardous Substances Specification for Suppliers. This specification outlines requirements for substances such as volatile organic compounds (VOC), ozone-depleting substances (ODC), and substances of very high concern (SVHC). The specification is regularly reviewed and updated to ensure alignment with applicable requirements.</evidence_text>
+      <page_number>90</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3643973171710968</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>PFAS-free material refers to substances that do not contain per- and polyfluoroalkyl substances. PFAS are banned in all materials used in Nordic products in accordance with customer-specific requirements.</evidence_text>
+      <page_number>91</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3767540156841278</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>Our PFAS-free material qualification target covers all CSP products in Nordic's product portfolio. The target supports our efforts to ban PFAS use and minimize their potential release and accumulation in air, water, and soil. It aligns with our policy objectives for pollution prevention, as well as our overarching strategy to reduce and manage hazardous substances in our products and the manufacturing thereof.</evidence_text>
+      <page_number>91</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.39439499378204346</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>11</evidence_index>
+      <evidence_text>The target aligns with anticipated future regulations to restrict the use of PFAS and reinforces our commitment to ensuring compliance with evolving regulatory standards and customer requirements, as well as advancing our efforts to minimize environmental and health risks. The methodology for achieving this target involves identifying all existing CSP products containing PFAS and qualifying PFAS-free alternatives for the products. Collaboration with our manufacturing suppliers is key to ensuring the effective transition away from PFAS materials. Nordic is working in close collaboration with its manufacturing suppliers to drive progress towards the PFAS reduction target.</evidence_text>
+      <page_number>91</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3453569710254669</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>A qualification program for PFAS-free material was started in 2023. Replacing PFAS with safer and more sustainable alternatives is progressively being incorporated into the production processes; by the end of 2025, we aim for 90% of our CSP products to be qualified as PFAS-free.</evidence_text>
+      <page_number>91</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35145264863967896</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>We continuously test our products to ensure the absence of hazardous substances. Each of our products is tested for all restricted and banned substances. Material composition of Nordic products is confirmed through independent third-party testing. Material composition reports, and hazardous substance testing certificates for all products are available on the company website (https://docs.nordicsemi.com/).</evidence_text>
+      <page_number>91</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30941957235336304</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>In 2024, we also continued our program for qualifying PFAS-free material. In recent years, Per- and polyfluoroalkyl substances (PFAS) have been subject to increasing regulatory restrictions worldwide. Due to their strong carbon-fluorine bonds, PFAS are extremely persistent in the environment and often called “forever chemicals.” PFAS are currently used in Nordic products delivered as CSP packages. In response to increasing concerns and restrictions, Nordic is qualifying PFAS free material for the existing and future CSP product portfolio.</evidence_text>
+      <page_number>91</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37045469880104065</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>As a fabless semiconductor company, Nordic does not have direct control over air emissions generated in the manufacturing processes. While we have not set any targets for air emissions in the production process, we collaborate with the suppliers to ensure that they meet our pollution prevention standards and implement appropriate measures to control and reduce air emissions.</evidence_text>
+      <page_number>91</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3146846294403076</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>Regarding air pollution generated in the transportation of Nordic's products, we have not established specific targets. These operations are managed by our distributors, and we do not have direct control over them. However, through the complete mapping of our distributor partners, we are able to track the effectiveness of our policy and actions related to air pollution.</evidence_text>
+      <page_number>91</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3311941623687744</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>To address these risks, Nordic has integrated controls into its design and manufacturing processes to ensure adherence to environmental regulations and standards, such as RoHS, REACH, and the EU Persistent Organic Pollutants (POP) Regulation.</evidence_text>
+      <page_number>91</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3449386954307556</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>Nordic is dedicated to conducting its operations in a way that prioritizes the protection of human health, safeguards ecosystems, and actively advances environmental sustainability. Through the reinforcement of its environmental policy and focus on pollution prevention, the Group is committed to systematically identifying, assessing, and addressing pollution sources, as well as ensuring that its operations align with wider sustainability and environmental goals and related regulations.</evidence_text>
+      <page_number>91</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36644983291625977</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Nordic has identified substances of concern and very high concern based on the criteria outlined in Articles 57 and 59 (1) of the REACH Regulation, as well as the hazard classification specified in Part 3 of Annex VI of the CLP Regulation. The presence of these substances in Nordic products is identified through supplier disclosures. The metrics presented below for the substances have not been validated by external bodies other than our assurance provider.</evidence_text>
+      <page_number>92</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37649354338645935</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>Substances of concern: Reproductive toxicity category 1: 993.90 g</evidence_text>
+      <page_number>92</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.30954402685165405</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>Substances of concern: Respiratory sensitization category 1: 993.90 g</evidence_text>
+      <page_number>92</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.31125450134277344</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>25</evidence_index>
+      <evidence_text>Substances of concern: Chronic hazard to the aquatic environment categories 1 to 4: 8236.12 g</evidence_text>
+      <page_number>92</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4177791476249695</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>29</evidence_index>
+      <evidence_text>Substances of very high concern: Persistent, Bioaccumulative, and Toxic (PBT): 16190.85 g</evidence_text>
+      <page_number>92</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34478384256362915</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>30</evidence_index>
+      <evidence_text>Substances of very high concern: Endocrine disruption for human health: 16190.85 g</evidence_text>
+      <page_number>92</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32163602113723755</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>32</evidence_index>
+      <evidence_text>Nordic’s own water consumption is deemed not material due to the Group’s fabless structure and low water consumption volumes. The small remaining amount does not produce significant pollutants that could impact air, water, or soil quality. While pollution presents minimal risk to the company’s direct operations, it is primarily associated with the activities at our manufacturing suppliers’ sites and downstream transportation.</evidence_text>
+      <page_number>93</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41030997037887573</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>33</evidence_index>
+      <evidence_text>In semiconductor manufacturing processes, water is a fundamental material necessary for surface cleaning, cooling, and mechanical operations such as dicing and sawing. With significant volumes of water used in these processes and the risk of water shortage and water pollution, it is important for Nordic to ensure suppliers have measures in place to manage their water consumption and wastewater treatment, as well as maintain contingency measures for potential shortage incidents. Our strategic response focuses on supplier engagement and risk management, demonstrating our business model's adaptability to water-related challenges in our manufacturing value chain.</evidence_text>
+      <page_number>93</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32864731550216675</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>34</evidence_index>
+      <evidence_text>Nordic’s Environmental Impact Reduction policy includes provisions for water, including all geographies in which we operate. The Chief Executive Officer is accountable for the implementation of the policy. The Environmental Impact Reduction policy adheres to internationally recognized standards such as ISO 14001 for environmental management.</evidence_text>
+      <page_number>93</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37544018030166626</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>35</evidence_index>
+      <evidence_text>Our Environmental Impact Reduction policy covers water consumption, reuse and recycling, wastewater treatment, and pollution prevention in our suppliers’ operations. The policy’s general objectives are to work proactively to reduce any negative impact on the environment and incur no loss of business or profitability due to incidents or issues related to disturbance to health or the environment.</evidence_text>
+      <page_number>93</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.46479061245918274</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>36</evidence_index>
+      <evidence_text>In line with our Environmental Impact Reduction policy, Nordic has focused in 2024 on monitoring water consumption in the value chain. Water consumption data are regularly reported by our subcontractors for our monitoring, assessment of risks, and contingency planning. Risk assessments are carried out using external resources such as WWF Water Risk Filter. The implementation of the action plan related to water resources does not require significant operational expenditures (OpEx) and/or capital expenditures (CapEx).</evidence_text>
+      <page_number>93</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3991662263870239</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>The main action in 2024 has been to establish systematic monitoring of water withdrawal, consumption, treatment, and discharge for our outsourced manufacturing. Most of Nordic’s outsourced production takes place in Southeast Asia, which is at medium physical water risk per WWF. This monitoring is expected to provide us with: ■ Reliable and quantifiable data about our outsourced production processes' water usage ■ Insight into suppliers’ potential water pollutants ■ Enhanced ability to identify and assess water-related risks, particularly in water-stressed regions ■ Better understanding of required contingency measures for facilities in medium to high-water-risk areas.</evidence_text>
+      <page_number>93</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.35506778955459595</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>Nordic is applying the transitional provisions as allowed under ESRS E3 for metrics related to our value chain water consumption. We have not yet set specific targets, as we are establishing baseline measurements and engaging with suppliers to develop appropriate metrics. While we develop these targets, we are tracking effectiveness through our supplier engagement process—in 2024, out of 13 companies approached, 11 replied, with 8 providing quantitative water consumption data. This 2024 data will serve as our baseline period. We aim to implement comprehensive targets by 2026, focusing on supplier engagement and water-related risk management, including supplier emergency response plans. We will work with Position Green in 2025 to develop these metrics and targets.</evidence_text>
+      <page_number>94</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3282095789909363</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>40</evidence_index>
+      <evidence_text>The improper disposal of electronic waste (e-waste) by end-users or customers may lead to hazardous chemical release into the air and contamination of soil and water sources, especially if hazardous substances are incinerated or disposed of in landfills.</evidence_text>
+      <page_number>95</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4017690420150757</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>41</evidence_index>
+      <evidence_text>Nordic provides information on responsible waste handling through product data sheets. However, the company has limited control over how its products are disposed of at the end of their lifecycle.</evidence_text>
+      <page_number>95</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3297332525253296</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>42</evidence_index>
+      <evidence_text>As a fabless semiconductor company, it is important for Nordic to ensure that manufacturing suppliers handle waste from production responsibly. Effective waste management practices at suppliers' sites are essential for minimizing waste and addressing potential waste-related risks in the upstream value chain.</evidence_text>
+      <page_number>96</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3275637924671173</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>44</evidence_index>
+      <evidence_text>In 2024, we have gathered production waste-related data to get a better understanding of waste generated in the outsourced production, as well as more insight into suppliers' waste handling process. This action was implemented in 2024 as part of our annual environmental survey with our manufacturing suppliers, using resources allocated through our Quality and Supply Chain departments.</evidence_text>
+      <page_number>96</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3453281819820404</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>45</evidence_index>
+      <evidence_text>We will continue this action in 2025 to ensure good waste management practices at suppliers' sites. Implementing this action does not require significant operational (OpEx) and/or capital (CapEx) expenditures.</evidence_text>
+      <page_number>96</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38070738315582275</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>47</evidence_index>
+      <evidence_text>Waste management at our manufacturing suppliers' sites is material; however, due to it being out of our direct control, we have not set any targets for this material impact. By regularly monitoring and analyzing waste data collected from our suppliers, we can track the effectiveness of our policy and action in this area, using 2024 as a baseline year.</evidence_text>
+      <page_number>96</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.424941748380661</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>The assessment identified impact materialities focused on environmental aspects (energy, pollution in the value chain, substances of concern, water, resource inflows/outflows, and waste), social elements (working conditions for our own workforce and value chain, equal treatment and opportunities for value chain), and governance (protection of whistleblowers). Double material topics emerged around climate change mitigation, equal treatment and opportunities for our own workforce, information-related impacts for consumers, corporate culture, and cybersecurity, while financially material aspects concentrated on climate change adaptation and corruption and bribery.</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.58963942527771</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>50</evidence_index>
+      <evidence_text>In our upstream value chain, addressing environmental and social impacts drives enhanced supplier assessment and engagement, particularly around renewable energy adoption, water management, and labor rights. We are strengthening our supplier due diligence processes and collaboration frameworks to support these efforts.</evidence_text>
+      <page_number>53</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3924238085746765</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>51</total_evidences>
+    <evidences_with_matches>40</evidences_with_matches>
+    <total_matches_found>40</total_matches_found>
+    <coverage_rate>0.7843137254901961</coverage_rate>
+    <avg_matches_per_evidence>0.7843137254901961</avg_matches_per_evidence>
+    <processing_time>7.53393292427063</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

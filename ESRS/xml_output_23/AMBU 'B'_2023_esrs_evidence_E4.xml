@@ -1,0 +1,284 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="AMBU 'B'" year="2023" endpoint="esrs_evidence" standard_code="E4">
+  <success>True</success>
+  <file_name>Ambu-annual-report-2023-24-1.pdf</file_name>
+  <processing_time>44.33969759941101</processing_time>
+  <standard_code>E4</standard_code>
+  <total_preliminary_evidences>21</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Ambu is committed to only using animal testing where no non-animal alternatives are available, or when regulatory bodies, such as the FDA, do not accept the non-animal alternatives.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>When animal testing is required, we follow all applicable laws and regulations, as well as the Triple R’s Principle.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>This means that we will 'Replace, Reduce and Refine' animal studies used for biocompatibility testing, without compromising patient safety and regulatory requirements whenever possible.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>Ambu aims to replace animal trials with in-vitro studies or chemical characterisation tests, which in 2023/24 accounted for 75% of a total of - 41 studies, of which 10 or 25% were animal trials.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>These trials involved 117 animals, of which 85% were rodents (mice, rats, guinea pigs) and 15% were other animals (rabbits, dogs, pigs).</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>The number of animals used has increased, compared to the previous year, due to increased R&amp;D activities.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>During the development phase, two animal tests were run, with a total of five live pigs, testing specific performance parameters.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>Our approach to animal testing: Replace: Use an alternative to animal testing whenever possible.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>Our approach to animal testing: Reduce: Minimise the number of tested animals, while still obtaining scientifically valid results.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>Our approach to animal testing: Refine: Evolve experimental procedures to minimise the stress, suffering or discomfort of animals.</text>
+      <page_number>75</page_number>
+    </evidence>
+    <evidence>
+      <text>Global Animal Testing &amp; Clinical Trials Policy: The policy provides guidance on the ethical aspects of animal testing and clinical trials in relation to research activities and development of Ambu products.</text>
+      <page_number>45</page_number>
+    </evidence>
+    <evidence>
+      <text>Governance: Governed through Ambu's Quality Policy and the Global Quality Management Review Committee, as well as Ambu’s Ethics Committee and Ambu's Global Animal Testing &amp; Clinical Trials policy</text>
+      <page_number>73</page_number>
+    </evidence>
+    <evidence>
+      <text>As we did not have any eligible activities within the EU Taxonomy, we have not performed any alignment assessment.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>While we found no eligible activities for revenue, OPEX and CAPEX, we identified contributions to climate change adaptation and mitigation that are detailed in our environmental disclosures, see p. 51→-p. 52→.</text>
+      <page_number>46</page_number>
+    </evidence>
+    <evidence>
+      <text>Protection of biodiversity: N/L</text>
+      <page_number>47</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for biodiversity impact assessments and mapping of high-value conservation areas.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for targets and progress on habitat restoration or reforestation projects.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for policies to avoid operations in protected or Ramsar sites.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for monitoring of indicator species and invasive species management.</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for valuation of ecosystem services (e.g., pollination, carbon sequestration).</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for collaboration with NGOs and indigenous groups on conservation programmes.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>This means that we will 'Replace, Reduce and Refine' animal studies used for biocompatibility testing, without compromising patient safety and regulatory requirements whenever possible.</evidence_text>
+      <page_number>75</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3558904826641083</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>Ambu aims to replace animal trials with in-vitro studies or chemical characterisation tests, which in 2023/24 accounted for 75% of a total of - 41 studies, of which 10 or 25% were animal trials.</evidence_text>
+      <page_number>75</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32910341024398804</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>The number of animals used has increased, compared to the previous year, due to increased R&amp;D activities.</evidence_text>
+      <page_number>75</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3100864589214325</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>As we did not have any eligible activities within the EU Taxonomy, we have not performed any alignment assessment.</evidence_text>
+      <page_number>46</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3253183960914612</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>While we found no eligible activities for revenue, OPEX and CAPEX, we identified contributions to climate change adaptation and mitigation that are detailed in our environmental disclosures, see p. 51→-p. 52→.</evidence_text>
+      <page_number>46</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.49479812383651733</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>14</evidence_index>
+      <evidence_text>Protection of biodiversity: N/L</evidence_text>
+      <page_number>47</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4163282513618469</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>15</evidence_index>
+      <evidence_text>No relevant evidence found in the document for biodiversity impact assessments and mapping of high-value conservation areas.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5016393661499023</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>16</evidence_index>
+      <evidence_text>No relevant evidence found in the document for targets and progress on habitat restoration or reforestation projects.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4170137643814087</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>17</evidence_index>
+      <evidence_text>No relevant evidence found in the document for policies to avoid operations in protected or Ramsar sites.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3793330788612366</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>18</evidence_index>
+      <evidence_text>No relevant evidence found in the document for monitoring of indicator species and invasive species management.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38153496384620667</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>No relevant evidence found in the document for valuation of ecosystem services (e.g., pollination, carbon sequestration).</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40195393562316895</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>20</evidence_index>
+      <evidence_text>No relevant evidence found in the document for collaboration with NGOs and indigenous groups on conservation programmes.</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3898068964481354</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from biodiversity- and ecosystem-related impacts and dependencies</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>21</total_evidences>
+    <evidences_with_matches>12</evidences_with_matches>
+    <total_matches_found>12</total_matches_found>
+    <coverage_rate>0.5714285714285714</coverage_rate>
+    <avg_matches_per_evidence>0.5714285714285714</avg_matches_per_evidence>
+    <processing_time>2.932642936706543</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

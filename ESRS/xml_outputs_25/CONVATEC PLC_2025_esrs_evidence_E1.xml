@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="CONVATEC PLC" year="2025" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>convatec-2025-annual-results-transcript.pdf</file_name>
+  <processing_time>12.075034618377686</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>1</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>No relevant evidence found in the document.</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches/>
+  <matching_statistics>
+    <total_evidences>1</total_evidences>
+    <evidences_with_matches>0</evidences_with_matches>
+    <total_matches_found>0</total_matches_found>
+    <coverage_rate>0.0</coverage_rate>
+    <avg_matches_per_evidence>0.0</avg_matches_per_evidence>
+    <processing_time>0.18117618560791016</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

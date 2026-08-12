@@ -1,0 +1,58 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="SCOUT24" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>Scout24_Annual_Report_2025_EN.pdf</file_name>
+  <processing_time>139.89019441604614</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>2</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>The environmental standards E2, E3, E4 and E5 are not material for Scout24. Due to the digital business model, there are no business activities or company sites that are associated with emissions or discharges into the air, water or soil. Scout24 does not use land or operate any sites or projects in spaces deemed worthy of special protection under environmental regulations, does not emit any hazardous or toxic substances, does not work with animals and is not dependent on plants or animals as a resource. Water is withdrawn solely for the purpose of drinking water supply and wastewater disposal at the office sites. Scout24 occasionally purchases server services upstream that may have an impact on the water topic. However, as these are not data centres operated by the Company itself, Scout24’s ability to sustainably influence this matter is classified as low. No products or services are offered downstream or are a consequence of Scout24’s activities that could have a corresponding impact. Consequently, no consultations have been carried out or corresponding remedial measures formulated in relation to such matters.</text>
+      <page_number>66</page_number>
+    </evidence>
+    <evidence>
+      <text>The environmental standards E2, E3, E4 and E5 are not material for Scout24. Due to the digital business model, there are no business activities or company sites that are associated with emissions or discharges into the air, water or soil. Scout24 does not use land or operate any sites or projects in spaces deemed worthy of special protection under environmental regulations, does not emit any hazardous or toxic substances, does not work with animals and is not dependent on plants or animals as a resource. Water is withdrawn solely for the purpose of drinking water supply and wastewater disposal at the office sites. Scout24 occasionally purchases server services upstream that may have an impact on the water topic. However, as these are not data centres operated by the Company itself, Scout224’s ability to sustainably influence this matter is classified as low. No products or services are offered downstream or are a consequence of Scout24’s activities that could have a corresponding impact. Consequently, no consultations have been carried out or corresponding remedial measures formulated in relation to such matters.</text>
+      <page_number>66</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>The environmental standards E2, E3, E4 and E5 are not material for Scout24. Due to the digital business model, there are no business activities or company sites that are associated with emissions or discharges into the air, water or soil. Scout24 does not use land or operate any sites or projects in spaces deemed worthy of special protection under environmental regulations, does not emit any hazardous or toxic substances, does not work with animals and is not dependent on plants or animals as a resource. Water is withdrawn solely for the purpose of drinking water supply and wastewater disposal at the office sites. Scout24 occasionally purchases server services upstream that may have an impact on the water topic. However, as these are not data centres operated by the Company itself, Scout24’s ability to sustainably influence this matter is classified as low. No products or services are offered downstream or are a consequence of Scout24’s activities that could have a corresponding impact. Consequently, no consultations have been carried out or corresponding remedial measures formulated in relation to such matters.</evidence_text>
+      <page_number>66</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3592528700828552</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>The environmental standards E2, E3, E4 and E5 are not material for Scout24. Due to the digital business model, there are no business activities or company sites that are associated with emissions or discharges into the air, water or soil. Scout24 does not use land or operate any sites or projects in spaces deemed worthy of special protection under environmental regulations, does not emit any hazardous or toxic substances, does not work with animals and is not dependent on plants or animals as a resource. Water is withdrawn solely for the purpose of drinking water supply and wastewater disposal at the office sites. Scout24 occasionally purchases server services upstream that may have an impact on the water topic. However, as these are not data centres operated by the Company itself, Scout224’s ability to sustainably influence this matter is classified as low. No products or services are offered downstream or are a consequence of Scout24’s activities that could have a corresponding impact. Consequently, no consultations have been carried out or corresponding remedial measures formulated in relation to such matters.</evidence_text>
+      <page_number>66</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.36057013273239136</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>2</total_evidences>
+    <evidences_with_matches>2</evidences_with_matches>
+    <total_matches_found>2</total_matches_found>
+    <coverage_rate>1.0</coverage_rate>
+    <avg_matches_per_evidence>1.0</avg_matches_per_evidence>
+    <processing_time>0.41210126876831055</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

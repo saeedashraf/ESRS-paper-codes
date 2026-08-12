@@ -1,0 +1,59 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="UMICORE" year="2025" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>umicore-sa-group-csr-highlights-2025-07-14.pdf</file_name>
+  <processing_time>21.018933057785034</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>2</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Carbon disclosure project (CDP) respondent</text>
+      <page_number>1</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>Carbon disclosure project (CDP) respondent</evidence_text>
+      <page_number>1</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5280317664146423</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5215722322463989</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.45819705724716187</similarity_score>
+          <label>E1-1</label>
+          <name>Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies</name>
+          <area_of_reporting>Governance</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>2</total_evidences>
+    <evidences_with_matches>1</evidences_with_matches>
+    <total_matches_found>3</total_matches_found>
+    <coverage_rate>0.5</coverage_rate>
+    <avg_matches_per_evidence>1.5</avg_matches_per_evidence>
+    <processing_time>0.4453160762786865</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

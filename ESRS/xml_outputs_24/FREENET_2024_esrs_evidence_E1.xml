@@ -1,0 +1,230 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="FREENET" year="2024" endpoint="esrs_evidence" standard_code="E1">
+  <success>True</success>
+  <file_name>freenet-gb-2024-en-web.pdf</file_name>
+  <processing_time>191.27797174453735</processing_time>
+  <standard_code>E1</standard_code>
+  <total_preliminary_evidences>6</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>The Supervisory Board also discussed the transition plan for climate change mitigation and the company’s climate targets in relation to Scope 1 and Scope 2 emissions.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Sustainability is an integral part of freenet’s corporate strategy. The sustainability strategy (also known as the ESG strategy) comprises five fields of action on which the company’s sustainable behaviour is based: 1. Climate 2. Circular economy 3. Customer 4. Employees 5. Governance</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>As a company, freenet is aware of its environmental responsibility. Accordingly, the company supports the Paris Climate Agreement in the field of action climate and intends to align its business processes with the 1.5-degree target in future. In this regard, freenet formulated a transition plan for climate change mitigation in 2024, which envisages a reduction of more than 60% in Scope 1 and Scope 2 emissions from 2022 to 2030.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>By updating its carbon footprint, freenet continues to set the necessary framework to identify levers and actions that contribute to the reduction of GHG emissions and thus to the mitigation of climate change. In this context, the use of renewable energies and the gradual electrification of the vehicle fleet are the most important levers for decarbonis ing our own business activities.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>Most of the GHG emissions associated with freenet’s business model can be attributed to the upstream and downstream value chain (Scope 3). Here, too, freenet intends to exert influence within the scope of its own possibilities in order to make a contribution to mitigating climate change.</text>
+      <page_number>23</page_number>
+    </evidence>
+    <evidence>
+      <text>freenet assumes environmental and social responsibility and takes this into account with long-term decisions in the sense of sustainable management.</text>
+      <page_number>22</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>The Supervisory Board also discussed the transition plan for climate change mitigation and the company’s climate targets in relation to Scope 1 and Scope 2 emissions.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5706830024719238</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5187442898750305</similarity_score>
+          <label>E1-35</label>
+          <name>Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.49149182438850403</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Sustainability is an integral part of freenet’s corporate strategy. The sustainability strategy (also known as the ESG strategy) comprises five fields of action on which the company’s sustainable behaviour is based: 1. Climate 2. Circular economy 3. Customer 4. Employees 5. Governance</evidence_text>
+      <page_number>23</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4680827260017395</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3907261788845062</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.3892054855823517</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>As a company, freenet is aware of its environmental responsibility. Accordingly, the company supports the Paris Climate Agreement in the field of action climate and intends to align its business processes with the 1.5-degree target in future. In this regard, freenet formulated a transition plan for climate change mitigation in 2024, which envisages a reduction of more than 60% in Scope 1 and Scope 2 emissions from 2022 to 2030.</evidence_text>
+      <page_number>23</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.45086905360221863</similarity_score>
+          <label>E1-4</label>
+          <name>Disclosure of transition plan  for climate change mitigation</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4409489631652832</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4404265284538269</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>By updating its carbon footprint, freenet continues to set the necessary framework to identify levers and actions that contribute to the reduction of GHG emissions and thus to the mitigation of climate change. In this context, the use of renewable energies and the gradual electrification of the vehicle fleet are the most important levers for decarbonis ing our own business activities.</evidence_text>
+      <page_number>23</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.48062312602996826</similarity_score>
+          <label>E1-6</label>
+          <name>Disclosure of decarbonisation levers and key action</name>
+          <area_of_reporting>Transition</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.4571332037448883</similarity_score>
+          <label>E1-46</label>
+          <name>Decarbonisation lever type</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.4249783754348755</similarity_score>
+          <label>E1-50</label>
+          <name>Net revenue from activities in high climate impact sectors</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>monetary</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Most of the GHG emissions associated with freenet’s business model can be attributed to the upstream and downstream value chain (Scope 3). Here, too, freenet intends to exert influence within the scope of its own possibilities in order to make a contribution to mitigating climate change.</evidence_text>
+      <page_number>23</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.5280095934867859</similarity_score>
+          <label>E1-54</label>
+          <name>Gross market-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.5038617849349976</similarity_score>
+          <label>E1-53</label>
+          <name>Gross location-based Scope 2 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.5021927952766418</similarity_score>
+          <label>E1-52</label>
+          <name>Gross Scope 1 greenhouse gas emissions</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>Table/GhgEmissions</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>freenet assumes environmental and social responsibility and takes this into account with long-term decisions in the sense of sustainable management.</evidence_text>
+      <page_number>22</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.40254056453704834</similarity_score>
+          <label>E1-43</label>
+          <name>Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P]</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>MDR-P</data_type>
+        </guideline>
+        <guideline>
+          <rank>2</rank>
+          <similarity_score>0.3659808933734894</similarity_score>
+          <label>E1-44</label>
+          <name>Sustainability matters addressed by policy for climate change</name>
+          <area_of_reporting>Targets</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+        <guideline>
+          <rank>3</rank>
+          <similarity_score>0.35920000076293945</similarity_score>
+          <label>E1-40</label>
+          <name>Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified</name>
+          <area_of_reporting>Impact-Risk-Opportunity</area_of_reporting>
+          <data_type>semi-narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>6</total_evidences>
+    <evidences_with_matches>6</evidences_with_matches>
+    <total_matches_found>18</total_matches_found>
+    <coverage_rate>1.0</coverage_rate>
+    <avg_matches_per_evidence>3.0</avg_matches_per_evidence>
+    <processing_time>1.0583457946777344</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

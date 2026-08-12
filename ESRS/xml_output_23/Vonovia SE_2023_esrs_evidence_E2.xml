@@ -1,0 +1,793 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="Vonovia SE" year="2023" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>Vonovia_SE_sustainability_2023.pdf</file_name>
+  <processing_time>55.30145835876465</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>77</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>Total portfolio + business operations location-based t CO₂e: 1,742,702 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which issues portfolio t CO₂e: 1,637,500 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which emissions from business operations t CO₂e: 105,202 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Total portfolio + business operations market-based t CO₂e: 1,670,346 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which issues portfolio t CO₂e: 1,570,723 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which emissions from business operations t CO₂e: 99,623 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Emissions portfolio per rental space kg CO₂e/m²: 30.0 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Portfolio emissions per € million Rental segment revenue t CO₂e/in € million: 327 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Total emissions per € million Total segment revenue (location-based) t CO₂e/in € million: 338 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Total issues per € million Total segment revenue (market-based) t CO₂e/in € million: 324 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Total portfolio + business operations Scope 1+2 t CO₂e: 835,122 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which emissions portfolio t CO₂e: 808,374 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which emissions from business operations t CO₂e: 26,748 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Total portfolio + business operations Scope 1 (Direct Emissions) t CO₂e: 508,284 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Combustion processes of stationary plants t CO₂e: 487,711 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which heat natural gas (ME) %: 93.2 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which heat fuel oil (ME) %: 5.8 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which heat coal (ME) %: 0.9 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which biomass (ME) %: 0.1 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Combustion processes of business operations t CO₂e: 20,573 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which mobile plants %: 94.2 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>of which stationary plants %: 5.8 (2023)</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>Total portfolio + business operations Scope 2 (Indirect Emissions from Energy Purchases) location-based t CO₂e: 393,615 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Total portfolio + business operations Scope 2 (Indirect Emissions from Energy Purchases) market-based t CO₂e: 321,259 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy supply location-based Scope 2 Portfolio t CO₂e: 387,440 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>of which district heating (ME) %: 88.0 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>of which heat electricity (ME) %: 3.0 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>of which electricity (common areas) %: 8.9 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy supply market-based Scope 2 Portfolio t CO₂e: 320,663 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>of which district heating (ME) %: 94.2 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>of which heat electricity (ME) %: 3.7 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>of which electricity (common areas) %: 2.1 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy supply location-based Scope 2 Business Operations t CO₂e: 6,175 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>of which electricity %: 69.5 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>of which district heating %: 30.5 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Energy supply market-based Scope 2 Business Operations t CO₂e: 596 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>of which electricity %: 100.0 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Total portfolio + business operations Scope 3 (Other Indirect Emissions) t CO₂e: 840,804 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>3.2 Emissions from capital goods t CO₂e: 72,361 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>3.3 Fuel and energy-related emissions (not Scope 1+2) t CO₂e: 210,026 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Portfolio t CO₂e: 204,800 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Business operations t CO₂e: 5,226 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>3.6 Business trips t CO₂e: 867 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>3.13. Downstream leased assets t CO₂e: 557,549 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Downstream leased assets WEG t CO₂e: 52,275 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>Household electricity t CO₂e: 505,274 (2023)</text>
+      <page_number>8</page_number>
+    </evidence>
+    <evidence>
+      <text>This greenhouse gas balance (GHG balance) was prepared on the basis of the standards of the Greenhouse Gas Protocol (GHG Protocol Corporate Standard and Corporate Value Chain (Scope 3) Standard, the internationally recognized standards for calculating greenhouse gas emissions.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>GHG emissions were calculated in carbon dioxide equivalents (CO₂e), the standardized unit to measure the relative contributions to the greenhouse effect of the greenhouse gases CO2, CH4, N2O, SF6, HFCs and PFCs regulated by the Kyoto Protocol.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>The calculation of GHG emissions in the portfolio is conducted according to the financial control approach. Emissions produced as a result of portfolio operations over which Vonovia has full control are disclosed under Scope 1 and Scope 2 emissions.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 1 - Direct emissions: GHG emissions from stationary combustion for heating and warm water, as well as mobile combustion (vehicles owned by the company).</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 2 - Indirect emissions from energy purchases: GHG emissions from the generation of (general) electricity, local and district heating for heating and warm water.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>To calculate the emissions from the combustion of fossil fuels and location-based emissions in Scopes 1, 2 and 3.3, the CO₂e factors from version 5.1 of the GEMIS (Global Emission Model for Integrated Systems) database were used.</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3 - Indirect emissions in the upstream and downstream value chain (where these are identified as material and can be calculated):</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Scope 3.3 Fuel and energy-related emissions (not Scope 1+2): GHG emissions from the upstream chain of energy sources not reported as Scope 1 or Scope 2 emissions (e.g., for the extraction and transportation of fuels or the production and transportation of electricity and district heating) - both for the wholly owned real estate portfolio and for apartments managed on behalf of third parties (their Scope 1 and 2 emissions are reported as Scope 3.13 emissions).</text>
+      <page_number>9</page_number>
+    </evidence>
+    <evidence>
+      <text>Average emissions gCO2e/km: 236 (2023)</text>
+      <page_number>13</page_number>
+    </evidence>
+    <evidence>
+      <text>Waste volume t: 371,485 (2023)</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>of which residual waste %: 40.0 (2023)</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>of which waste paper %: 14.3 (2023)</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>of which recycling %: 18.3 (2023)</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>of which organic waste %: 27.5 (2023)</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Recycling ratio %: 60.0 (2023)</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Total volume of commercial municipal waste t: 835.5 (2023)</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>of which recycled commercial municipal waste %: 40.4 (2023)</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>of which residual commercial municipal waste %: 59.6 (2023)</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Other waste t: 12.4 (2023)</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Other waste includes bulky waste, wood, iron and steel.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>Calculation of recycling rate via share of waste generation in tons. The recycling rate takes into account not only the volume of recycled waste but also the reusability of waste paper and organic waste.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>During the reporting period, the inspections did not reveal any violations of regulations and/or voluntary codes concerning health and safety aspects that were not immediately remedied.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Vonovia has established standard processes for handling defects discovered as a result of inspections, which require prompt handling.</text>
+      <page_number>30</page_number>
+    </evidence>
+    <evidence>
+      <text>Number of suppliers that have not met the following criteria: environmental criteria number: 0 (2023)</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>Number of suppliers that have been found non-compliant with the following criteria and measurements have been agreed upon or the business partnership has been terminated: environmental criteria number: 0 (2023)</text>
+      <page_number>31</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for monitoring and reporting of key air pollutants (SO₂, NOₓ, PM₂.₅/PM₁₀, VOCs) beyond GHG emissions.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for disclosure of wastewater discharges and pollutant loadings to water bodies.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for soil contamination risk assessments and remediation plans.</text>
+      <page_number>16</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for site-level action plans for emission reduction and spill prevention.</text>
+      <page_number>3</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for the use of Best Available Techniques (BAT) to limit industrial pollutants.</text>
+      <page_number>7</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document for compliance records for environmental permits and non-compliance incidents specific to pollution.</text>
+      <page_number>30</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>of which issues portfolio t CO₂e: 1,637,500 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3259778916835785</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>of which emissions from business operations t CO₂e: 105,202 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33554667234420776</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>Total portfolio + business operations market-based t CO₂e: 1,670,346 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3001360297203064</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>of which issues portfolio t CO₂e: 1,570,723 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3204023241996765</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>of which emissions from business operations t CO₂e: 99,623 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32637450098991394</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>Portfolio emissions per € million Rental segment revenue t CO₂e/in € million: 327 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.314786434173584</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>8</evidence_index>
+      <evidence_text>Total emissions per € million Total segment revenue (location-based) t CO₂e/in € million: 338 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3297422230243683</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>9</evidence_index>
+      <evidence_text>Total issues per € million Total segment revenue (market-based) t CO₂e/in € million: 324 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3339233994483948</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>10</evidence_index>
+      <evidence_text>Total portfolio + business operations Scope 1+2 t CO₂e: 835,122 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32798105478286743</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>12</evidence_index>
+      <evidence_text>of which emissions from business operations t CO₂e: 26,748 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3308289349079132</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>13</evidence_index>
+      <evidence_text>Total portfolio + business operations Scope 1 (Direct Emissions) t CO₂e: 508,284 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3470395505428314</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>19</evidence_index>
+      <evidence_text>Combustion processes of business operations t CO₂e: 20,573 (2023)</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3095487654209137</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>22</evidence_index>
+      <evidence_text>Total portfolio + business operations Scope 2 (Indirect Emissions from Energy Purchases) location-based t CO₂e: 393,615 (2023)</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32365405559539795</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>23</evidence_index>
+      <evidence_text>Total portfolio + business operations Scope 2 (Indirect Emissions from Energy Purchases) market-based t CO₂e: 321,259 (2023)</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3226652145385742</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>37</evidence_index>
+      <evidence_text>Total portfolio + business operations Scope 3 (Other Indirect Emissions) t CO₂e: 840,804 (2023)</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.33639442920684814</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>38</evidence_index>
+      <evidence_text>3.2 Emissions from capital goods t CO₂e: 72,361 (2023)</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32009297609329224</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>39</evidence_index>
+      <evidence_text>3.3 Fuel and energy-related emissions (not Scope 1+2) t CO₂e: 210,026 (2023)</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3380386233329773</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>43</evidence_index>
+      <evidence_text>3.13. Downstream leased assets t CO₂e: 557,549 (2023)</evidence_text>
+      <page_number>8</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34941965341567993</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>49</evidence_index>
+      <evidence_text>Scope 1 - Direct emissions: GHG emissions from stationary combustion for heating and warm water, as well as mobile combustion (vehicles owned by the company).</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3649708032608032</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>52</evidence_index>
+      <evidence_text>Scope 3 - Indirect emissions in the upstream and downstream value chain (where these are identified as material and can be calculated):</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.48629826307296753</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>53</evidence_index>
+      <evidence_text>Scope 3.3 Fuel and energy-related emissions (not Scope 1+2): GHG emissions from the upstream chain of energy sources not reported as Scope 1 or Scope 2 emissions (e.g., for the extraction and transportation of fuels or the production and transportation of electricity and district heating) - both for the wholly owned real estate portfolio and for apartments managed on behalf of third parties (their Scope 1 and 2 emissions are reported as Scope 3.13 emissions).</evidence_text>
+      <page_number>9</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3653232753276825</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>56</evidence_index>
+      <evidence_text>of which residual waste %: 40.0 (2023)</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3093729019165039</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>64</evidence_index>
+      <evidence_text>Other waste t: 12.4 (2023)</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32179465889930725</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>69</evidence_index>
+      <evidence_text>Number of suppliers that have not met the following criteria: environmental criteria number: 0 (2023)</evidence_text>
+      <page_number>31</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3406255543231964</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>70</evidence_index>
+      <evidence_text>Number of suppliers that have been found non-compliant with the following criteria and measurements have been agreed upon or the business partnership has been terminated: environmental criteria number: 0 (2023)</evidence_text>
+      <page_number>31</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.38795825839042664</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>71</evidence_index>
+      <evidence_text>No relevant evidence found in the document for monitoring and reporting of key air pollutants (SO₂, NOₓ, PM₂.₅/PM₁₀, VOCs) beyond GHG emissions.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3845857083797455</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>72</evidence_index>
+      <evidence_text>No relevant evidence found in the document for disclosure of wastewater discharges and pollutant loadings to water bodies.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4440057575702667</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>73</evidence_index>
+      <evidence_text>No relevant evidence found in the document for soil contamination risk assessments and remediation plans.</evidence_text>
+      <page_number>16</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.41146063804626465</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>74</evidence_index>
+      <evidence_text>No relevant evidence found in the document for site-level action plans for emission reduction and spill prevention.</evidence_text>
+      <page_number>3</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4255541265010834</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>75</evidence_index>
+      <evidence_text>No relevant evidence found in the document for the use of Best Available Techniques (BAT) to limit industrial pollutants.</evidence_text>
+      <page_number>7</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.37898191809654236</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>76</evidence_index>
+      <evidence_text>No relevant evidence found in the document for compliance records for environmental permits and non-compliance incidents specific to pollution.</evidence_text>
+      <page_number>30</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.47440868616104126</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>77</total_evidences>
+    <evidences_with_matches>31</evidences_with_matches>
+    <total_matches_found>31</total_matches_found>
+    <coverage_rate>0.4025974025974026</coverage_rate>
+    <avg_matches_per_evidence>0.4025974025974026</avg_matches_per_evidence>
+    <processing_time>12.441034317016602</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

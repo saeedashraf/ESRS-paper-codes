@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="DASSAULT AVIATION" year="2024" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>2024-Annual-Report.pdf</file_name>
+  <processing_time>224.21034955978394</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>202.59318900108337</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>221.99619460105896</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

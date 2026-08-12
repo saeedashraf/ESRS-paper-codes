@@ -1,0 +1,176 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="CTS EVENTIM" year="2025" endpoint="esrs_evidence" standard_code="E2">
+  <success>True</success>
+  <file_name>DE0005470306-JA-2025-EQ-E-00.pdf</file_name>
+  <processing_time>35.834463357925415</processing_time>
+  <standard_code>E2</standard_code>
+  <total_preliminary_evidences>9</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>In line with the requirements of the ESRS, the three environmental topics E2, E3 and E4 were subjected to a separate site-level analysis before being identified as not material. This analysis was based on the geocoordinates of the physical locations (office buildings, venues and festival sites). As part of the geodata-based site analysis, the location of these sites was examined with regard to protected areas (E2 and E4) and water stress (E3).</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>Pollution (E2) and Biodiversity (E4): The site analysis showed that none of the Company’s permanent sites – which primarily consist of office buildings and its own venues – are located within protected areas according to the categorisation used by the International Union for Conservation of Nature and Natural Resources (IUCN). A small number of the event spaces used temporarily for festivals are located in protected areas in the IUCN category V. These are protected areas that are heavily influenced by interaction with people (e.g. parks) and are therefore also viewed as non-critical. Accordingly, no material points of interaction were identified with regard to soil pollution, pollution of living organisms and food resources, or biodiversity and ecosystems. Furthermore, an analysis of the Company’s own operations and its value chain did not reveal any known significant dependencies on biodiversity and/or ecosystems that extend beyond the general level of dependency of all economic activities on biodiversity and/or ecosystems.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>The topic [Pollution (E2)] was therefore classified as not material.</text>
+      <page_number>97</page_number>
+    </evidence>
+    <evidence>
+      <text>ESRS E2‑4, 28 Amount of each pollutant listed in Annex II of the EPRTR Regulation (European Pollutant Release and Transfer Register) emitted to air, water, and soil x Not material</text>
+      <page_number>101</page_number>
+    </evidence>
+    <evidence>
+      <text>Proportion of total turnover: Environmental Objectives PPC Taxonomy-Aligned per Objective 0% Taxonomy-Eligible per Objective 0%</text>
+      <page_number>179</page_number>
+    </evidence>
+    <evidence>
+      <text>Proportion of total CapEx: Environmental Objectives PPC Taxonomy-Aligned per Objective 0% Taxonomy-Eligible per Objective 0%</text>
+      <page_number>179</page_number>
+    </evidence>
+    <evidence>
+      <text>Proportion of total OpEx: Environmental Objectives PPC Taxonomy-Aligned per Objective 0% Taxonomy-Eligible per Objective 0%</text>
+      <page_number>179</page_number>
+    </evidence>
+    <evidence>
+      <text>Furthermore, individual Group entities take additional action to reduce environmental impacts, especially in connection with emissions from operational buildings. For example, the Italian ticketing company TicketOne implemented a comprehensive environmental management system in 2025 that has been certified in accordance with the international ISO 14001:2015 standard.</text>
+      <page_number>114</page_number>
+    </evidence>
+    <evidence>
+      <text>No relevant evidence found in the document</text>
+      <page_number>1</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>In line with the requirements of the ESRS, the three environmental topics E2, E3 and E4 were subjected to a separate site-level analysis before being identified as not material. This analysis was based on the geocoordinates of the physical locations (office buildings, venues and festival sites). As part of the geodata-based site analysis, the location of these sites was examined with regard to protected areas (E2 and E4) and water stress (E3).</evidence_text>
+      <page_number>97</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.43306320905685425</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>1</evidence_index>
+      <evidence_text>Pollution (E2) and Biodiversity (E4): The site analysis showed that none of the Company’s permanent sites – which primarily consist of office buildings and its own venues – are located within protected areas according to the categorisation used by the International Union for Conservation of Nature and Natural Resources (IUCN). A small number of the event spaces used temporarily for festivals are located in protected areas in the IUCN category V. These are protected areas that are heavily influenced by interaction with people (e.g. parks) and are therefore also viewed as non-critical. Accordingly, no material points of interaction were identified with regard to soil pollution, pollution of living organisms and food resources, or biodiversity and ecosystems. Furthermore, an analysis of the Company’s own operations and its value chain did not reveal any known significant dependencies on biodiversity and/or ecosystems that extend beyond the general level of dependency of all economic activities on biodiversity and/or ecosystems.</evidence_text>
+      <page_number>97</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.4593093693256378</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>2</evidence_index>
+      <evidence_text>The topic [Pollution (E2)] was therefore classified as not material.</evidence_text>
+      <page_number>97</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.49183523654937744</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>3</evidence_index>
+      <evidence_text>ESRS E2‑4, 28 Amount of each pollutant listed in Annex II of the EPRTR Regulation (European Pollutant Release and Transfer Register) emitted to air, water, and soil x Not material</evidence_text>
+      <page_number>101</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.42775237560272217</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>4</evidence_index>
+      <evidence_text>Proportion of total turnover: Environmental Objectives PPC Taxonomy-Aligned per Objective 0% Taxonomy-Eligible per Objective 0%</evidence_text>
+      <page_number>179</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.3466969132423401</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>5</evidence_index>
+      <evidence_text>Proportion of total CapEx: Environmental Objectives PPC Taxonomy-Aligned per Objective 0% Taxonomy-Eligible per Objective 0%</evidence_text>
+      <page_number>179</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34853023290634155</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>6</evidence_index>
+      <evidence_text>Proportion of total OpEx: Environmental Objectives PPC Taxonomy-Aligned per Objective 0% Taxonomy-Eligible per Objective 0%</evidence_text>
+      <page_number>179</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.34001344442367554</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+    <match>
+      <evidence_index>7</evidence_index>
+      <evidence_text>Furthermore, individual Group entities take additional action to reduce environmental impacts, especially in connection with emissions from operational buildings. For example, the Italian ticketing company TicketOne implemented a comprehensive environmental management system in 2025 that has been certified in accordance with the international ISO 14001:2015 standard.</evidence_text>
+      <page_number>114</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.32642409205436707</similarity_score>
+          <label/>
+          <name>Description of material incidents and deposits whereby pollution had negative impacts on environment and (or) is expected to have negative effects on financial cash flows, financial position and financial performance</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>9</total_evidences>
+    <evidences_with_matches>8</evidences_with_matches>
+    <total_matches_found>8</total_matches_found>
+    <coverage_rate>0.8888888888888888</coverage_rate>
+    <avg_matches_per_evidence>0.8888888888888888</avg_matches_per_evidence>
+    <processing_time>1.1947762966156006</processing_time>
+  </matching_statistics>
+</sustainability_assessment>

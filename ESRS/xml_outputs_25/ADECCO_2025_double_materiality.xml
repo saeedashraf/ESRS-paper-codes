@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="ADECCO" year="2025" endpoint="double_materiality">
+  <success>True</success>
+  <file_name>Adecco Group AG 12 09 2025 CORPORATE 13 54 final submitted Core.pdf</file_name>
+  <processing_time>274.6176702976227</processing_time>
+  <impact_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>272.178200006485</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </impact_materiality>
+  <financial_materiality>
+    <success>False</success>
+    <evidences>
+      <total>0</total>
+      <processing_time>272.7981107234955</processing_time>
+    </evidences>
+    <guideline_matches/>
+    <matching_statistics/>
+    <matching_parameters/>
+  </financial_materiality>
+</sustainability_assessment>

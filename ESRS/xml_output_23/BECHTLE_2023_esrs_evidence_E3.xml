@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<sustainability_assessment company="BECHTLE" year="2023" endpoint="esrs_evidence" standard_code="E3">
+  <success>True</success>
+  <file_name>23363.sar.en.2023.pdf</file_name>
+  <processing_time>24.44175887107849</processing_time>
+  <standard_code>E3</standard_code>
+  <total_preliminary_evidences>1</total_preliminary_evidences>
+  <preliminary_evidences>
+    <evidence>
+      <text>No relevant evidence found in the document for E3: Water consumption, protection of aquatic ecosystems, and marine resource management.</text>
+      <page_number>12</page_number>
+    </evidence>
+  </preliminary_evidences>
+  <guideline_matches>
+    <match>
+      <evidence_index>0</evidence_index>
+      <evidence_text>No relevant evidence found in the document for E3: Water consumption, protection of aquatic ecosystems, and marine resource management.</evidence_text>
+      <page_number>12</page_number>
+      <ranked_guidelines>
+        <guideline>
+          <rank>1</rank>
+          <similarity_score>0.44333571195602417</similarity_score>
+          <label/>
+          <name>Disclosure of critical assumptions used in estimates of financial effects of material risks and opportunities arising from water and marine resources-related impacts</name>
+          <area_of_reporting>Metrics</area_of_reporting>
+          <data_type>narrative</data_type>
+        </guideline>
+      </ranked_guidelines>
+    </match>
+  </guideline_matches>
+  <matching_statistics>
+    <total_evidences>1</total_evidences>
+    <evidences_with_matches>1</evidences_with_matches>
+    <total_matches_found>1</total_matches_found>
+    <coverage_rate>1.0</coverage_rate>
+    <avg_matches_per_evidence>1.0</avg_matches_per_evidence>
+    <processing_time>0.12931489944458008</processing_time>
+  </matching_statistics>
+</sustainability_assessment>
