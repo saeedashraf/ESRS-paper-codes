@@ -1,0 +1,122 @@
+{
+ "All": {
+  "companies": 231,
+  "passages": 43122,
+  "passage_weighted": {
+   "C2N-positive": 0.1630026436621678,
+   "C2N-negative": 0.02388571958629006,
+   "N2C-risk": 0.04767867909651686,
+   "N2C-opportunity": 0.012128379945271555,
+   "neutral/procedural": 0.7533045777097537
+  },
+  "company_weighted": {
+   "C2N-positive": 0.16919923219491853,
+   "C2N-negative": 0.023059261435615448,
+   "N2C-risk": 0.04922893935206318,
+   "N2C-opportunity": 0.012609099754230958,
+   "neutral/procedural": 0.7459034672631724
+  },
+  "pos_neg_ratio": 6.824271844660194,
+  "ratio_ci": [
+   5.721784776902887,
+   8.132675438596491
+  ],
+  "pos_neg_ratio_excl_neutral_share": null
+ },
+ "Dual": {
+  "companies": 199,
+  "passages": 37035,
+  "passage_weighted": {
+   "C2N-positive": 0.16767922235722965,
+   "C2N-negative": 0.022573241528284056,
+   "N2C-risk": 0.04695558255704064,
+   "N2C-opportunity": 0.013149723234777913,
+   "neutral/procedural": 0.7496422303226677
+  },
+  "company_weighted": {
+   "C2N-positive": 0.1751853374093611,
+   "C2N-negative": 0.02225571439811396,
+   "N2C-risk": 0.04935744372042534,
+   "N2C-opportunity": 0.013741394917864861,
+   "neutral/procedural": 0.7394601095542347
+  },
+  "pos_neg_ratio": 7.42822966507177,
+  "ratio_ci": [
+   6.216804979253112,
+   8.934871099050204
+  ],
+  "pos_neg_ratio_excl_neutral_share": null
+ },
+ "ESRS-only": {
+  "companies": 32,
+  "passages": 6087,
+  "passage_weighted": {
+   "C2N-positive": 0.13454903893543618,
+   "C2N-negative": 0.03187120091999343,
+   "N2C-risk": 0.05207819944143256,
+   "N2C-opportunity": 0.005914243469689502,
+   "neutral/procedural": 0.7755873172334483
+  },
+  "company_weighted": {
+   "C2N-positive": 0.13197314039260374,
+   "C2N-negative": 0.028056319575077808,
+   "N2C-risk": 0.04842980281131102,
+   "N2C-opportunity": 0.005567639205382652,
+   "neutral/procedural": 0.7859730980156249
+  },
+  "pos_neg_ratio": 4.221649484536083,
+  "ratio_ci": [
+   2.4766081871345027,
+   6.898089171974522
+  ],
+  "pos_neg_ratio_excl_neutral_share": null
+ },
+ "EU/EEA (pre-mandate)": {
+  "companies": 152,
+  "passages": 28580,
+  "passage_weighted": {
+   "C2N-positive": 0.16168649405178445,
+   "C2N-negative": 0.025612316305108466,
+   "N2C-risk": 0.04727081875437369,
+   "N2C-opportunity": 0.010776766969909026,
+   "neutral/procedural": 0.7546536039188243
+  },
+  "company_weighted": {
+   "C2N-positive": 0.17043444033868382,
+   "C2N-negative": 0.024527814874568055,
+   "N2C-risk": 0.047345072977673194,
+   "N2C-opportunity": 0.011033397262746042,
+   "neutral/procedural": 0.7466592745463291
+  },
+  "pos_neg_ratio": 6.312841530054645,
+  "ratio_ci": [
+   5.1419423692636075,
+   7.917383820998279
+  ],
+  "pos_neg_ratio_excl_neutral_share": null
+ },
+ "Outside scope": {
+  "companies": 79,
+  "passages": 14542,
+  "passage_weighted": {
+   "C2N-positive": 0.165589327465273,
+   "C2N-negative": 0.020492366937147573,
+   "N2C-risk": 0.0484802640627149,
+   "N2C-opportunity": 0.014784761380827946,
+   "neutral/procedural": 0.7506532801540365
+  },
+  "company_weighted": {
+   "C2N-positive": 0.16682262918412974,
+   "C2N-negative": 0.020233690261934497,
+   "N2C-risk": 0.05285359364202872,
+   "N2C-opportunity": 0.015640831130252594,
+   "neutral/procedural": 0.7444492557816546
+  },
+  "pos_neg_ratio": 8.080536912751677,
+  "ratio_ci": [
+   6.082621082621083,
+   10.91633466135458
+  ],
+  "pos_neg_ratio_excl_neutral_share": null
+ }
+}

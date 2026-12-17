@@ -1,0 +1,802 @@
+company_id,company,year,raw_sector,sector,country,avg,pages,q1,q2,q3,q4,q5,q6,q7,q8,q9,q10,q11,q12,q13,q14
+A.P.MOLLER-MAERSK B,A.P. Moller - Maersk,2023,Shipping and Logistics,Industrials,Denmark,0.6714,65,0.8,0.4,0.75,0.7,0.75,0.75,0.4,0.7,0.6,0.8,0.8,0.4,0.85,0.7
+AALBERTS INDUSTRIES,Aalberts N.V.,2023,Industrial Technology and Building Technology,Information Technology,Netherlands,0.6464,148,0.4,0.4,0.5,0.8,0.85,0.85,0.5,0.75,0.45,0.85,0.8,0.5,0.65,0.75
+ABB,ABB Ltd,2023,Industrial Automation and Robotics,Industrials,Switzerland,0.65,152,0.85,0.4,0.75,0.95,0.85,0.85,0.2,0.8,0.75,0.5,0.8,0.4,0.4,0.6
+ABERDEEN ASSET MANAGEMENT,abrdn plc,2023,Investment and Asset Management,Financials,United Kingdom,0.5821000000000001,112,0.8,0.5,0.4,0.5,0.75,0.8,0.5,0.5,0.6,0.75,0.85,0.4,0.5,0.3
+ACCOR,Accor,2023,Hospitality,Consumer Goods,France,0.5357,70,0.5,0.4,0.4,0.5,0.75,0.5,0.4,0.5,0.5,0.7,0.6,0.5,0.5,0.75
+ACKERMANS  VAN HAAREN,Ackermans & van Haaren,2023,Investment,Financials,Belgium,0.4321,36,0.5,0.4,0.1,0.45,0.7,0.4,0.2,0.5,0.5,0.6,0.5,0.2,0.4,0.6
+ACS,American Chemical Society,2023,Chemistry,Other,Spain,0.0786,10,0.1,0.1,0.1,0.1,0.2,0.0,0.1,0.0,0.1,0.1,0.0,0.1,0.0,0.1
+ADIDAS,adidas,2023,Apparel and Footwear,Consumer Goods,Germany,0.6820999999999999,321,0.5,0.8,0.75,0.7,0.75,0.75,0.4,0.8,0.75,0.8,0.8,0.3,0.6,0.85
+ADMIRAL GRP,Admiral Group plc,2023,Insurance,Financials,United Kingdom,0.4571,38,0.85,0.5,0.5,0.4,0.45,0.4,0.2,0.5,0.5,0.6,0.6,0.4,0.2,0.3
+ADP,ADP Consulting,2023,Engineering,Financials,Unresolved,0.27140000000000003,18,0.2,0.4,0.4,0.1,0.4,0.4,0.2,0.2,0.2,0.5,0.2,0.2,0.2,0.2
+AEGON,Aegon,2023,Financial Services,Financials,Netherlands,0.6536,461,0.75,0.2,0.65,0.75,0.85,0.85,0.2,0.75,0.75,0.85,0.75,0.5,0.5,0.8
+AENA,N.A.,2023,N.A.,Industrials,Unresolved,0.6786,407,0.85,0.4,0.4,0.75,0.75,0.85,0.4,0.95,0.85,0.8,0.6,0.5,0.55,0.85
+AGEAS,Grupo Ageas Portugal,2023,Insurance,Financials,Belgium,0.5679,140,0.8,0.4,0.5,0.7,0.7,0.75,0.2,0.75,0.5,0.8,0.75,0.4,0.4,0.3
+AHOLD,Ahold Delhaize,2023,Retail,Consumer Goods,Netherlands,0.6357,339,0.6,0.5,0.85,0.8,0.8,0.8,0.2,0.55,0.8,0.75,0.75,0.4,0.55,0.55
+AIR FRANCE-KLM,Air France-KLM,2023,Air Transport,Industrials,France,0.525,486,0.85,0.4,0.3,0.4,0.75,0.7,0.1,0.7,0.5,0.6,0.8,0.3,0.45,0.5
+AIR LIQUIDE,Air Liquide,2023,"Gases, Technologies and Services for Industry and Health",Other,France,0.525,48,0.5,0.5,0.4,0.3,0.75,0.4,0.3,0.5,0.85,0.75,0.6,0.5,0.5,0.5
+AIRBUS GROUP SE,Airbus,2023,Aerospace,Industrials,France,0.55,440,0.5,0.2,0.75,0.7,0.8,0.85,0.4,0.5,0.75,0.6,0.45,0.4,0.5,0.3
+AKZO NOBEL,AkzoNobel,2023,Chemicals,Materials & Chemicals,Netherlands,0.3607,25,0.2,0.2,0.2,0.4,0.5,0.3,0.2,0.65,0.7,0.3,0.5,0.2,0.4,0.3
+ALFA LAVAL,Alfa Laval AB,2023,Industrial Equipment,Industrials,Sweden,0.5464,192,0.5,0.4,0.6,0.5,0.75,0.4,0.4,0.55,0.85,0.55,0.4,0.4,0.5,0.85
+ALLIANZ,Allianz Group,2023,Financial Services,Financials,Germany,0.675,158,0.85,0.2,0.6,0.85,0.85,0.85,0.5,0.7,0.5,0.85,0.85,0.4,0.6,0.85
+ALSTOM,Alstom,2023,Transportation,Industrials,Unresolved,0.4143,19,0.7,0.1,0.2,0.2,0.7,0.5,0.4,0.2,0.6,0.45,0.1,0.5,0.4,0.75
+AMADEUS IT HLDG,Amadeus,2023,Travel,Information Technology,Spain,0.7286,223,0.75,0.85,0.6,0.7,0.75,0.75,0.5,0.85,0.75,0.85,0.85,0.4,0.7,0.9
+AMS AG,ams OSRAM,2023,Semiconductors,Information Technology,Austria,0.6464,74,0.85,0.85,0.65,0.5,0.8,0.75,0.3,0.5,0.75,0.85,0.6,0.4,0.4,0.85
+ANDRITZ,ANDRITZ,2023,Engineering,Industrials,Unresolved,0.3679,66,0.3,0.2,0.2,0.3,0.45,0.4,0.2,0.4,0.2,0.5,0.2,0.5,0.5,0.8
+ANHEUSER-BUSCH INBEV,AB InBev,2023,Beverage,Consumer Goods,Belgium,0.2571,26,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.4,0.4,0.2,0.1,0.4,0.5
+ARCELORMITTAL,ArcelorMittal,2023,Steel and Mining,Materials & Chemicals,Luxembourg,0.7286,89,0.85,0.85,0.75,0.65,0.75,0.85,0.5,0.85,0.8,0.85,0.85,0.5,0.65,0.5
+ARKEMA,Arkema,2023,Chemicals,Materials & Chemicals,France,0.5821000000000001,35,0.6,0.5,0.5,0.5,0.8,0.65,0.5,0.6,0.5,0.85,0.4,0.4,0.5,0.85
+ARM,Arm Limited,2023,Semiconductor Industry,Industrials,United Kingdom,0.5357,56,0.85,0.8,0.3,0.4,0.65,0.4,0.1,0.65,0.7,0.6,0.85,0.4,0.4,0.4
+ASM INTERNATIONAL,ASM,2023,Semiconductor Equipment,Industrials,Unresolved,0.65,281,0.6,0.5,0.6,0.8,0.75,0.85,0.4,0.85,0.8,0.85,0.65,0.5,0.4,0.55
+ASML HLDG,ASML Holding NV,2023,Semiconductor Equipment,Industrials,Netherlands,0.6214,354,0.85,0.4,0.6,0.5,0.75,0.65,0.4,0.7,0.75,0.75,0.75,0.5,0.5,0.6
+ASSA ABLOY,ASSA ABLOY,2023,Security and Access Solutions,Industrials,Unresolved,0.5893,60,0.65,0.85,0.4,0.5,0.75,0.85,0.3,0.4,0.5,0.8,0.6,0.4,0.5,0.75
+ASSOCIATED BRITISH FOODS,Associated British Foods plc,2023,Food and Ingredients,Agriculture & Food,United Kingdom,0.6429,124,0.85,0.8,0.75,0.5,0.8,0.85,0.5,0.5,0.5,0.75,0.8,0.7,0.2,0.5
+ASTRAZENECA,AstraZeneca,2023,Pharmaceutical,Healthcare & Pharma,United Kingdom,0.6536,40,0.75,0.4,0.4,0.6,0.85,0.7,0.4,0.7,0.75,0.85,0.5,0.6,0.8,0.85
+ATLAS COPCO A,Atlas Copco Group,2023,Industrial Equipment and Technology,Information Technology,Sweden,0.6643000000000001,154,0.5,0.5,0.7,0.85,0.85,0.85,0.4,0.75,0.7,0.75,0.75,0.5,0.5,0.7
+AVIVA,Aviva plc,2023,Insurance,Financials,United Kingdom,0.6,22,0.4,0.5,0.4,0.85,0.85,0.75,0.3,0.5,0.6,0.85,0.6,0.55,0.5,0.75
+AXA,AXA XL,2023,Insurance and Reinsurance,Financials,France,0.6321,53,0.6,0.5,0.4,0.7,0.75,0.55,0.2,0.75,0.7,0.85,0.7,0.65,0.75,0.75
+AZIMUT HLDG,Azimut Holding S.p.A.,2023,Financial Services,Financials,Italy,0.5321,115,0.6,0.6,0.4,0.4,0.7,0.65,0.2,0.7,0.5,0.7,0.8,0.4,0.4,0.4
+BAE SYSTEMS,BAE Systems,2023,Defense,Industrials,United Kingdom,0.5,53,0.1,0.2,0.2,0.85,0.8,0.85,0.6,0.75,0.5,0.3,0.75,0.5,0.3,0.3
+BALFOUR BEATTY,Balfour Beatty,2023,Construction and Infrastructure,Industrials,United Kingdom,0.2643,32,0.1,0.1,0.1,0.2,0.3,0.3,0.5,0.3,0.2,0.3,0.2,0.5,0.2,0.4
+BANK OF IRELAND,Bank of Ireland,2023,Banking and Financial Services,Financials,Ireland,0.6714,78,0.85,0.55,0.2,0.85,0.85,0.85,0.2,0.7,0.75,0.85,0.85,0.5,0.8,0.6
+BANKINTER,Bankinter,2023,Financial Services,Financials,Unresolved,0.6893,220,0.8,0.5,0.7,0.75,0.85,0.85,0.4,0.85,0.7,0.75,0.85,0.2,0.65,0.8
+BARCLAYS,Barclays PLC,2023,Financial Services,Financials,United Kingdom,0.5107,19,0.5,0.2,0.2,0.5,0.7,0.5,0.2,0.7,0.4,0.75,0.6,0.5,0.6,0.8
+BARRATT DEVELOPMENTS,Barratt Developments PLC,2023,Construction,Industrials,United Kingdom,0.7321,125,0.6,0.85,0.7,0.75,0.85,0.85,0.5,0.7,0.75,0.85,0.85,0.55,0.6,0.85
+BAYER,Bayer,2023,Life Science,Healthcare & Pharma,Germany,0.6929000000000001,174,0.75,0.85,0.85,0.85,0.85,0.85,0.5,0.8,0.5,0.75,0.45,0.4,0.5,0.8
+BCO BILBAO VIZCAYA ARGENTARIA,BBVA México,2023,Banking,Financials,Spain,0.4571,210,0.75,0.3,0.4,0.3,0.6,0.5,0.2,0.5,0.4,0.5,0.85,0.2,0.4,0.5
+BCO SABADELL,Banco Sabadell,2023,Banking,Financials,Spain,0.6786,247,0.85,0.5,0.7,0.7,0.85,0.85,0.2,0.55,0.55,0.85,0.85,0.65,0.6,0.8
+BCO SANTANDER,Santander US,2023,Financial Services,Financials,Spain,0.5714,103,0.75,0.4,0.3,0.65,0.75,0.75,0.2,0.75,0.4,0.8,0.85,0.5,0.4,0.5
+BEAZLEY,Beazley,2023,N.A.,Financials,Unresolved,0.4107,21,0.3,0.5,0.2,0.5,0.6,0.5,0.1,0.5,0.4,0.55,0.4,0.4,0.4,0.4
+BERKELEY GRP HLDG,Berkeley Group,2023,Real Estate/Construction,Industrials,Unresolved,0.5929,35,0.6,0.4,0.4,0.5,0.75,0.6,0.4,0.85,0.5,0.85,0.5,0.5,0.75,0.7
+BHP BILLITON,BHP,2023,Mining,Materials & Chemicals,Unresolved,0.7356999999999999,252,0.85,0.7,0.85,0.85,0.85,0.85,0.1,0.85,0.7,0.85,0.85,0.4,0.85,0.75
+BILLERUD,Billerud,2023,"Pulp, Paper, and Packaging",Materials & Chemicals,Sweden,0.6143,17,0.75,0.75,0.3,0.75,0.85,0.85,0.2,0.7,0.65,0.85,0.3,0.4,0.75,0.5
+BMW,BMW Group,2023,Automotive,Industrials,Germany,0.6857,339,0.7,0.85,0.75,0.75,0.85,0.85,0.5,0.55,0.8,0.75,0.75,0.5,0.5,0.5
+BOUYGUES,Bouygues,2023,"Construction, Telecoms, Media, Energy, Transport, Utilities",Energy,France,0.4643,36,0.4,0.5,0.5,0.4,0.6,0.65,0.1,0.5,0.5,0.7,0.5,0.2,0.55,0.4
+BP,BP p.l.c.,2023,Oil and Gas,Energy,United Kingdom,0.6286,67,0.75,0.5,0.8,0.5,0.85,0.75,0.5,0.6,0.5,0.8,0.5,0.4,0.8,0.55
+BRENNTAG,Brenntag,2023,Chemical Distribution,Materials & Chemicals,Germany,0.4571,84,0.2,0.2,0.4,0.5,0.5,0.6,0.5,0.6,0.5,0.7,0.5,0.4,0.3,0.5
+BRITISH AMERICAN TOBACCO,British American Tobacco Bangladesh Company Limited,2023,Tobacco,Consumer Goods,United Kingdom,0.5107,50,0.4,0.4,0.3,0.4,0.75,0.5,0.5,0.4,0.5,0.75,0.4,0.5,0.5,0.85
+BRITISH LAND COMPANY,British Land,2023,Real Estate,Real Estate,United Kingdom,0.4679,101,0.2,0.2,0.2,0.4,0.75,0.5,0.2,0.5,0.5,0.7,0.4,0.75,0.5,0.75
+BUNZL,Bunzl plc,2023,Distribution and Outsourcing,Business Services,United Kingdom,0.6679,19,0.7,0.75,0.4,0.85,0.85,0.85,0.45,0.7,0.8,0.85,0.6,0.4,0.4,0.75
+BUREAU VERITAS,Bureau Veritas,2023,"Testing, Inspection, and Certification (TIC)",Industrials,France,0.5929,500,0.85,0.5,0.5,0.65,0.75,0.8,0.3,0.7,0.6,0.75,0.7,0.3,0.4,0.5
+CAIXABANK,CaixaBank,2023,Banking,Financials,Spain,0.6607,100,0.85,0.85,0.5,0.6,0.75,0.7,0.3,0.8,0.7,0.8,0.85,0.4,0.5,0.65
+CAP GEMINI,Capgemini Italia,2023,Digital and Business Transformation,Information Technology,Italy,0.4893,108,0.4,0.5,0.5,0.4,0.85,0.4,0.2,0.5,0.55,0.75,0.4,0.4,0.4,0.6
+CARLSBERG B,Carlsberg Group,2023,Beverage,Consumer Goods,Denmark,0.6393,165,0.6,0.5,0.6,0.75,0.75,0.85,0.4,0.7,0.85,0.7,0.75,0.4,0.5,0.6
+CARREFOUR,Carrefour Group,2023,Retail,Consumer Goods,France,0.675,65,0.65,0.7,0.3,0.85,0.85,0.85,0.4,0.85,0.7,0.85,0.85,0.5,0.5,0.6
+CELLNEX TELECOM,Cellnex,2023,Telecommunications Infrastructure,Telecom & Media,Spain,0.5357,20,0.6,0.6,0.3,0.5,0.7,0.6,0.1,0.5,0.6,0.75,0.4,0.5,0.5,0.85
+CENTRICA,Centrica plc,2023,"Energy, Services and Solutions",Energy,United Kingdom,0.6714,18,0.95,0.5,0.45,0.85,0.85,0.85,0.5,0.75,0.75,0.75,0.5,0.5,0.4,0.8
+CHRISTIAN DIOR,Christian Dior,2023,Luxury Goods,Consumer Goods,France,0.7679,336,0.8,0.5,0.6,0.85,0.85,0.85,0.4,0.85,0.85,0.85,0.85,0.85,0.8,0.85
+CIE FINANCIERE RICHEMONT,Compagnie Financière Richemont SA,2023,Luxury Goods,Consumer Goods,Switzerland,0.3143,2,0.2,0.5,0.2,0.2,0.4,0.2,0.1,0.4,0.4,0.4,0.3,0.4,0.2,0.5
+CLARIANT,Clariant International Ltd,2023,Chemicals,Materials & Chemicals,Switzerland,0.6786,276,0.75,0.8,0.85,0.8,0.8,0.85,0.2,0.7,0.5,0.85,0.8,0.5,0.6,0.5
+CNH Industrial NV,CNH Industrial N.V.,2023,N.A.,Industrials,Unresolved,0.6393,139,0.75,0.3,0.6,0.6,0.75,0.7,0.2,0.75,0.75,0.85,0.8,0.5,0.55,0.85
+COCA-COLA HBC,Coca-Cola HBC Romania,2023,Beverage,Consumer Goods,Romania,0.4929,136,0.3,0.2,0.45,0.5,0.75,0.6,0.2,0.6,0.65,0.75,0.6,0.4,0.4,0.5
+COFINIMMO,Cofinimmo,2023,Real Estate,Real Estate,Belgium,0.5821000000000001,42,0.5,0.4,0.3,0.6,0.85,0.85,0.1,0.7,0.5,0.85,0.85,0.4,0.5,0.75
+COLOPLAST B,Coloplast A/S,2023,Healthcare,Healthcare & Pharma,Denmark,0.4536,149,0.4,0.5,0.4,0.5,0.65,0.4,0.3,0.65,0.4,0.5,0.65,0.4,0.2,0.4
+COMMERZBANK,N.A.,2023,Banking,Financials,Germany,0.7071,144,0.85,0.85,0.4,0.75,0.85,0.75,0.2,0.75,0.85,0.85,0.85,0.6,0.6,0.75
+COMPASS GRP,Compass Group PLC,2023,Food Services,Agriculture & Food,United Kingdom,0.6321,19,0.4,0.5,0.6,0.6,0.75,0.6,0.5,0.75,0.85,0.85,0.8,0.4,0.5,0.75
+CONTINENTAL,Continental AG,2023,"Automotive, Tires, and ContiTech",Industrials,Germany,0.55,136,0.5,0.5,0.45,0.2,0.75,0.5,0.5,0.7,0.85,0.85,0.8,0.3,0.2,0.6
+CREDIT AGRICOLE,Crédit Agricole S.A.,2023,Financial Services,Financials,France,0.5143,79,0.6,0.4,0.3,0.5,0.85,0.75,0.1,0.5,0.4,0.6,0.7,0.4,0.4,0.7
+CREDIT SUISSE GRP,UBS,2023,Financial Services,Financials,Switzerland,0.7286,170,0.75,0.85,0.6,0.7,0.75,0.75,0.5,0.8,0.75,0.85,0.85,0.7,0.85,0.5
+CRH,CRH,2023,Building Materials,Materials & Chemicals,Ireland,0.6893,104,0.75,0.6,0.55,0.65,0.75,0.65,0.4,0.85,0.85,0.8,0.85,0.4,0.85,0.7
+CRODA INTERNATIONAL,Croda International Plc,2023,Chemical Industry,Materials & Chemicals,United Kingdom,0.6607,29,0.75,0.4,0.6,0.75,0.75,0.6,0.5,0.75,0.75,0.8,0.6,0.5,0.65,0.85
+DAIMLER,Mercedes-Benz Group,2023,Automotive,Industrials,Germany,0.6286,258,0.75,0.85,0.85,0.6,0.6,0.75,0.4,0.7,0.8,0.85,0.85,0.2,0.4,0.2
+DANONE,Danone,2023,Food and Beverage,Agriculture & Food,France,0.5179,33,0.5,0.2,0.4,0.4,0.75,0.7,0.2,0.5,0.7,0.75,0.4,0.4,0.5,0.85
+DANSKE BANK,Danske Bank Group,2023,Banking,Financials,Denmark,0.5607,288,0.8,0.4,0.75,0.4,0.75,0.65,0.1,0.7,0.4,0.75,0.85,0.2,0.3,0.8
+DASSAULT AVIATION,Dassault Aviation,2023,Aerospace and Defense,Industrials,France,0.475,284,0.3,0.5,0.4,0.5,0.7,0.45,0.4,0.5,0.5,0.5,0.6,0.4,0.4,0.5
+DEMANT,Demant,2023,Hearing Healthcare,Healthcare & Pharma,Denmark,0.4107,67,0.5,0.5,0.2,0.2,0.5,0.5,0.2,0.4,0.4,0.5,0.4,0.3,0.4,0.75
+DERWENT LONDON,Derwent London plc,2023,Real Estate,Real Estate,United Kingdom,0.5214,66,0.5,0.2,0.3,0.5,0.75,0.75,0.5,0.4,0.4,0.8,0.2,0.5,0.65,0.85
+DEUTSCHE BANK,Deutsche Bank,2023,Financial Services,Financials,Germany,0.6607,295,0.85,0.85,0.65,0.65,0.7,0.75,0.2,0.8,0.6,0.8,0.8,0.6,0.5,0.5
+DEUTSCHE BOERSE,Deutsche Börse AG,2023,Financial Services,Financials,Germany,0.2571,14,0.3,0.2,0.4,0.2,0.3,0.2,0.1,0.4,0.4,0.3,0.2,0.3,0.1,0.2
+DEUTSCHE POST,DHL Group,2023,Logistics,Industrials,Germany,0.5321,100,0.6,0.6,0.5,0.6,0.65,0.7,0.4,0.4,0.5,0.5,0.5,0.4,0.4,0.7
+DEUTSCHE TELEKOM,Deutsche Telekom AG,2023,Telecommunications,Telecom & Media,Germany,0.7714,213,0.75,0.85,0.7,0.85,0.85,0.85,0.5,0.95,0.75,0.85,0.85,0.5,0.7,0.85
+DIAGEO,Diageo plc,2023,Alcoholic Beverages,Consumer Goods,United Kingdom,0.7429000000000001,121,0.85,0.85,0.6,0.85,0.85,0.85,0.6,0.5,0.8,0.85,0.7,0.65,0.75,0.7
+DKSH HOLDING,DKSH Holding Ltd.,2023,N.A.,Financials,Switzerland,0.6820999999999999,90,0.85,0.85,0.6,0.8,0.75,0.85,0.5,0.85,0.75,0.85,0.85,0.2,0.55,0.3
+DNB,DNB Group,2023,Financial Services,Financials,Norway,0.675,272,0.75,0.5,0.85,0.65,0.85,0.75,0.1,0.75,0.8,0.85,0.85,0.5,0.75,0.5
+DRAX GRP,Drax Group plc,2023,Power Generation,Energy,United Kingdom,0.2429,17,0.2,0.1,0.1,0.2,0.3,0.1,0.2,0.2,0.2,0.4,0.2,0.5,0.4,0.3
+DS SMITH,DS Smith,2023,Containers & Packaging,Materials & Chemicals,United Kingdom,0.5679,75,0.75,0.4,0.6,0.3,0.75,0.6,0.5,0.55,0.6,0.75,0.4,0.5,0.6,0.65
+DUFRY GRP,Dufry,2023,Travel Retail,Consumer Goods,Unresolved,0.35359999999999997,11,0.65,0.7,0.4,0.2,0.4,0.4,0.2,0.2,0.4,0.3,0.5,0.2,0.2,0.2
+EDENRED,Edenred,2023,Corporate Services,Business Services,France,0.4107,50,0.5,0.4,0.2,0.4,0.45,0.3,0.2,0.5,0.2,0.6,0.4,0.4,0.5,0.7
+EDP ENERGIAS DE PORTUGAL,EDP,2023,Electric Utility,Other,Portugal,0.35,13,0.2,0.1,0.1,0.3,0.7,0.5,0.1,0.2,0.1,0.65,0.1,0.6,0.5,0.75
+EIFFAGE,Eiffage,2023,Public Works and Concessions,Industrials,France,0.6286,39,0.75,0.85,0.4,0.5,0.75,0.65,0.2,0.7,0.7,0.85,0.85,0.4,0.6,0.6
+ELECTROLUX B,Electrolux Group,2023,N.A.,Consumer Goods,Unresolved,0.6071,98,0.5,0.85,0.7,0.5,0.75,0.5,0.5,0.7,0.75,0.8,0.85,0.5,0.4,0.2
+ELISA CORPORATION,Elisa,2023,Telecommunications,Telecom & Media,Finland,0.6143,225,0.5,0.5,0.5,0.85,0.85,0.85,0.2,0.85,0.2,0.85,0.85,0.5,0.5,0.6
+ELIS,Elis,2023,N.A.,Business Services,France,0.675,124,0.85,0.2,0.6,0.85,0.75,0.85,0.4,0.85,0.7,0.85,0.75,0.4,0.55,0.85
+EMS-CHEMIE HLDG,EMS-CHEMIE HOLDING AG,2023,High Performance Polymers and Specialty Chemicals,Materials & Chemicals,Switzerland,0.5964,34,0.75,0.85,0.4,0.6,0.85,0.7,0.2,0.6,0.5,0.85,0.75,0.4,0.4,0.5
+ENAGAS,N.A.,2023,N.A.,Other,Unresolved,0.7036,316,0.85,0.5,0.75,0.8,0.85,0.85,0.2,0.75,0.75,0.85,0.85,0.3,0.85,0.7
+ENEL,Enel Group,2023,Electric Utilities,Utilities,Italy,0.775,499,0.8,0.65,0.85,0.85,0.85,0.85,0.5,0.85,0.85,0.8,0.75,0.65,0.85,0.75
+ENGIE,ENGIE,2023,Energy,Energy,Unresolved,0.7106999999999999,107,0.75,0.85,0.75,0.6,0.85,0.8,0.4,0.65,0.7,0.85,0.85,0.4,0.75,0.75
+ENI,Eni,2023,Oil & Gas,Energy,Italy,0.6036,42,0.4,0.2,0.65,0.5,0.7,0.7,0.5,0.8,0.7,0.85,0.5,0.75,0.7,0.5
+ERICSSON LM B,Ericsson,2023,Telecommunications,Telecom & Media,Sweden,0.7214,55,0.75,0.6,0.75,0.7,0.85,0.75,0.6,0.85,0.8,0.85,0.75,0.5,0.5,0.85
+ERSTE GROUP BANK,Erste Group Bank AG,2023,Banking,Financials,Austria,0.65,172,0.85,0.85,0.5,0.6,0.85,0.5,0.4,0.5,0.75,0.75,0.55,0.4,0.75,0.85
+ESSILOR INTERNATIONAL,EssilorLuxottica,2023,Optical and Eyewear,Healthcare & Pharma,France,0.675,82,0.85,0.6,0.75,0.85,0.85,0.85,0.4,0.5,0.6,0.85,0.85,0.4,0.5,0.6
+EURAZEO,Eurazeo,2023,Private Equity and Venture Capital,Financials,France,0.6,43,0.75,0.5,0.3,0.5,0.8,0.65,0.2,0.7,0.75,0.85,0.85,0.4,0.55,0.6
+EUROFINS SCIENTIFIC,Eurofins Scientific SE,2023,"Laboratory, Research and Advisory Services",Other,Luxembourg,0.6,58,0.7,0.75,0.2,0.85,0.85,0.85,0.2,0.75,0.6,0.8,0.85,0.4,0.3,0.3
+EURONEXT,Italmobiliare Group,2023,Investment Holding,Financials,Netherlands,0.5536,163,0.4,0.5,0.3,0.7,0.85,0.8,0.5,0.55,0.45,0.7,0.85,0.2,0.2,0.75
+EVONIK INDUSTRIES,Evonik,2023,Chemical Industry,Materials & Chemicals,Germany,0.675,172,0.75,0.5,0.6,0.85,0.85,0.75,0.5,0.65,0.55,0.7,0.85,0.45,0.75,0.7
+EXOR,Exor,2023,Holding Company,Financials,Netherlands,0.4357,50,0.2,0.1,0.4,0.3,0.75,0.5,0.5,0.5,0.4,0.75,0.4,0.2,0.5,0.6
+EXPERIAN,Experian plc,2023,Financial Services,Financials,United Kingdom,0.2357,17,0.2,0.1,0.1,0.1,0.3,0.2,0.1,0.1,0.2,0.3,0.1,0.5,0.4,0.6
+FERROVIAL,Ferrovial,2023,"Infrastructure (Toll Roads, Airports, Energy and Construction)",Energy,Spain,0.3643,1,0.5,0.6,0.3,0.3,0.4,0.4,0.2,0.4,0.3,0.4,0.4,0.3,0.2,0.4
+FLUGHAFEN ZURICH,Zurich Airport Ltd.,2023,Aviation and Transportation,Industrials,Switzerland,0.5428999999999999,231,0.5,0.6,0.45,0.5,0.75,0.5,0.3,0.7,0.6,0.85,0.7,0.2,0.55,0.4
+GALENICA,Galenica Ltd.,2023,Healthcare,Healthcare & Pharma,Switzerland,0.3179,65,0.2,0.1,0.3,0.1,0.5,0.3,0.2,0.2,0.4,0.6,0.2,0.3,0.45,0.6
+GALP ENERGIA,Galp,2023,Energy,Energy,Portugal,0.7143,29,0.85,0.6,0.4,0.85,0.85,0.85,0.7,0.75,0.75,0.85,0.85,0.4,0.8,0.5
+GAMESA,Games Workshop Group PLC,2023,Design and manufacture of miniature figures and games,Other,United Kingdom,0.5821000000000001,83,0.5,0.4,0.2,0.7,0.85,0.85,0.1,0.75,0.6,0.85,0.75,0.4,0.6,0.6
+GEA GRP,GEA,2023,N.A.,Other,Germany,0.7356999999999999,176,0.85,0.95,0.4,0.85,0.85,0.85,0.5,0.75,0.75,0.85,0.85,0.5,0.6,0.75
+GECINA,Gecina,2023,Real Estate,Real Estate,France,0.4607,52,0.5,0.5,0.2,0.5,0.75,0.55,0.4,0.3,0.3,0.7,0.5,0.5,0.2,0.55
+GEORG FISCHER,Georg Fischer,2023,Industrial Manufacturing,Industrials,Switzerland,0.5857,84,0.85,0.65,0.85,0.5,0.7,0.4,0.2,0.5,0.8,0.75,0.3,0.6,0.5,0.6
+GERRESHEIMER,Gerresheimer AG,2023,N.A.,Other,Germany,0.6143,59,0.5,0.75,0.4,0.5,0.7,0.6,0.4,0.7,0.75,0.85,0.8,0.4,0.4,0.85
+GIVAUDAN,Givaudan,2023,Flavour & Fragrance Industry,Materials & Chemicals,Switzerland,0.7536,247,0.6,0.8,0.7,0.85,0.85,0.75,0.75,0.85,0.85,0.85,0.85,0.5,0.6,0.75
+GJENSIDIGE FORSIKRING,Gjensidige,2023,Insurance,Financials,Norway,0.7143,385,0.85,0.85,0.6,0.75,0.85,0.85,0.2,0.95,0.65,0.85,0.85,0.4,0.5,0.85
+GLAXOSMITHKLINE,GSK plc,2023,"Healthcare, Pharmaceuticals",Healthcare & Pharma,United Kingdom,0.6357,62,0.3,0.3,0.6,0.7,0.85,0.75,0.4,0.75,0.75,0.85,0.5,0.55,0.75,0.85
+GLENCORE PLC,Glencore plc,2023,Natural Resources,Materials & Chemicals,Switzerland,0.7679,80,0.75,0.6,0.85,0.75,0.85,0.65,0.75,0.85,0.8,0.85,0.85,0.65,0.85,0.7
+GRAFTON GRP,Grafton Group plc,2023,Building materials industry,Materials & Chemicals,United Kingdom,0.7071,288,0.85,0.75,0.4,0.85,0.85,0.85,0.5,0.75,0.5,0.85,0.8,0.6,0.5,0.85
+GRP SOCIETE GENERALE,Societe Generale,2023,Financial Services,Financials,France,0.4143,37,0.4,0.5,0.4,0.3,0.5,0.45,0.2,0.5,0.4,0.45,0.7,0.3,0.2,0.5
+HALMA,Halma plc,2023,"Safety, Environmental, and Healthcare",Healthcare & Pharma,Unresolved,0.6214,16,0.75,0.85,0.3,0.7,0.75,0.75,0.2,0.75,0.6,0.75,0.75,0.4,0.4,0.75
+HANNOVER RUECK,Hannover Rück SE,2023,Insurance,Financials,Germany,0.12140000000000001,54,0.4,0.1,0.0,0.1,0.3,0.2,0.0,0.1,0.0,0.1,0.2,0.1,0.0,0.1
+HARGREAVES LANSDOWN,Hargreaves Lansdown,2023,Financial Services,Financials,United Kingdom,0.5036,192,0.8,0.4,0.2,0.4,0.8,0.75,0.1,0.5,0.2,0.75,0.75,0.2,0.6,0.6
+HEINEKEN HLDG,Heineken N.V.,2023,Brewing,Consumer Goods,Netherlands,0.7429000000000001,215,0.85,0.5,0.8,0.8,0.85,0.85,0.5,0.75,0.75,0.85,0.85,0.6,0.6,0.85
+HEINEKEN,Heineken N.V.,2023,Brewing,Consumer Goods,Netherlands,0.7429000000000001,215,0.85,0.5,0.85,0.75,0.85,0.85,0.5,0.75,0.8,0.85,0.85,0.65,0.6,0.75
+HELVETIA HLDG,Helvetia Group,2023,Insurance,Financials,Switzerland,0.6286,107,0.75,0.85,0.5,0.65,0.85,0.85,0.2,0.7,0.6,0.75,0.8,0.4,0.4,0.5
+HENKEL PREF,Henkel AG & Co. KGaA,2023,Consumer Goods,Consumer Goods,Germany,0.6036,172,0.4,0.4,0.75,0.5,0.75,0.75,0.2,0.75,0.75,0.7,0.65,0.4,0.6,0.85
+HENNES  MAURITZ B,H & M Hennes & Mauritz AB,2023,Fashion and Design,Consumer Goods,Sweden,0.7286,74,0.85,0.85,0.4,0.85,0.85,0.85,0.5,0.75,0.75,0.95,0.8,0.5,0.5,0.8
+HEXPOL 'B',Hexagon AB,2023,Technology and Industrial Solutions,Information Technology,Sweden,0.47859999999999997,148,0.85,0.2,0.4,0.5,0.85,0.5,0.2,0.5,0.45,0.45,0.4,0.2,0.4,0.8
+HIKMA PHARMACEUTICALS,Hikma,2023,Pharmaceuticals,Healthcare & Pharma,Unresolved,0.39640000000000003,55,0.4,0.2,0.4,0.3,0.4,0.4,0.5,0.4,0.2,0.6,0.2,0.4,0.4,0.75
+HISCOX,Hiscox Ltd,2023,Insurance,Financials,Unresolved,0.6786,67,0.85,0.85,0.4,0.85,0.85,0.85,0.3,0.85,0.6,0.85,0.85,0.5,0.4,0.5
+HOWDEN JOINERY GRP,Howden Joinery Group Plc,2023,Manufacturing,Industrials,United Kingdom,0.6429,14,0.75,0.6,0.2,0.85,0.85,0.8,0.45,0.85,0.75,0.75,0.85,0.4,0.4,0.5
+HUGO BOSS,HUGO BOSS,2023,Fashion and Lifestyle,Consumer Goods,Germany,0.625,108,0.5,0.5,0.7,0.7,0.7,0.6,0.5,0.55,0.8,0.75,0.7,0.4,0.6,0.75
+HUHTAMAKI,Huhtamaki,2023,N.A.,Materials & Chemicals,Finland,0.7214,212,0.75,0.6,0.8,0.75,0.75,0.85,0.4,0.75,0.85,0.85,0.8,0.5,0.75,0.7
+HUSQVARNA B,Husqvarna Group,2023,Manufacturing,Industrials,Unresolved,0.6143,139,0.75,0.85,0.3,0.4,0.75,0.75,0.5,0.75,0.6,0.7,0.85,0.4,0.4,0.6
+IAG,International Consolidated Airlines Group (IAG),2023,Airlines,Industrials,Spain,0.65,109,0.85,0.85,0.4,0.7,0.85,0.85,0.4,0.85,0.4,0.85,0.85,0.4,0.55,0.3
+IBERDROLA,Iberdrola,2023,Energy,Energy,Spain,0.7679,379,0.85,0.85,0.85,0.7,0.85,0.85,0.5,0.75,0.7,0.85,0.85,0.6,0.85,0.7
+IMPERIAL BRANDS,Imperial Brands,2023,Tobacco,Consumer Goods,United Kingdom,0.5893,37,0.7,0.3,0.6,0.5,0.85,0.65,0.5,0.65,0.75,0.7,0.4,0.4,0.4,0.85
+INCHCAPE,Inchcape plc,2023,Automotive,Industrials,United Kingdom,0.4036,63,0.5,0.2,0.4,0.5,0.5,0.3,0.4,0.7,0.65,0.4,0.2,0.2,0.2,0.5
+INDIVIOR,Indivior,2023,Pharmaceuticals,Healthcare & Pharma,Unresolved,0.3393,26,0.4,0.1,0.2,0.3,0.4,0.3,0.3,0.4,0.45,0.6,0.3,0.3,0.4,0.3
+INDUSTRIVARDEN A,Industrivärden,2023,Financial Services,Financials,Sweden,0.5714,15,0.75,0.2,0.5,0.4,0.7,0.75,0.2,0.7,0.6,0.85,0.6,0.4,0.5,0.85
+INFINEON TECHNOLOGIES,Infineon,2023,Semiconductors,Information Technology,Germany,0.5571,78,0.2,0.4,0.6,0.6,0.75,0.6,0.3,0.5,0.75,0.8,0.5,0.45,0.5,0.85
+INFORMA,Informa PLC,2023,Business Information and Events,Business Services,Unresolved,0.4929,56,0.3,0.5,0.4,0.5,0.65,0.5,0.2,0.5,0.7,0.6,0.5,0.4,0.4,0.75
+ING GRP,ING Group,2023,Financial Services,Financials,Netherlands,0.7179000000000001,114,0.85,0.85,0.6,0.85,0.85,0.85,0.2,0.95,0.7,0.85,0.85,0.5,0.4,0.75
+INTERCONTINENTAL HOTELS GRP,IHG Hotels & Resorts,2023,Hospitality,Consumer Goods,United Kingdom,0.5929,65,0.8,0.5,0.65,0.5,0.75,0.75,0.4,0.6,0.8,0.75,0.6,0.4,0.6,0.2
+INTERMEDIATE CAPITAL GRP,Intermediate Capital Group plc,2023,Asset Management,Financials,United Kingdom,0.65,76,0.8,0.6,0.4,0.5,0.75,0.75,0.5,0.75,0.65,0.85,0.8,0.65,0.7,0.4
+INTERTEK GRP,Intertek Group plc,2023,N.A.,Business Services,Unresolved,0.5607,111,0.5,0.6,0.75,0.3,0.75,0.5,0.2,0.6,0.6,0.6,0.75,0.5,0.45,0.75
+INTESA SANPAOLO,Intesa Sanpaolo,2023,Banking,Financials,Italy,0.7071,145,0.75,0.65,0.5,0.6,0.85,0.75,0.4,0.85,0.75,0.85,0.85,0.75,0.75,0.6
+INVESTEC,Investec,2023,Financial Services,Financials,United Kingdom,0.7179000000000001,135,0.9,0.85,0.6,0.6,0.85,0.75,0.2,0.8,0.75,0.85,0.85,0.7,0.7,0.65
+ISS AS,ISS A/S,2023,Facility Services,Business Services,Denmark,0.6286,71,0.85,0.85,0.4,0.65,0.8,0.75,0.1,0.7,0.5,0.85,0.7,0.4,0.4,0.85
+ITV,ITV,2023,Media and Broadcasting,Telecom & Media,Unresolved,0.39640000000000003,70,0.4,0.5,0.2,0.3,0.6,0.4,0.2,0.4,0.5,0.45,0.4,0.4,0.4,0.4
+JOHNSON MATTHEY,Johnson Matthey,2023,Chemicals,Materials & Chemicals,United Kingdom,0.7464,236,0.85,0.85,0.6,0.85,0.85,0.85,0.5,0.85,0.5,0.95,0.85,0.5,0.6,0.85
+JULIUS BAER GRP,Julius Baer Group,2023,Wealth Management,Financials,Switzerland,0.7036,95,0.85,0.6,0.5,0.8,0.85,0.85,0.4,0.8,0.6,0.85,0.85,0.65,0.5,0.75
+JYSKE BANK,Jyske Bank,2023,Financial Services,Financials,Denmark,0.525,254,0.75,0.4,0.5,0.5,0.6,0.6,0.3,0.55,0.65,0.5,0.85,0.3,0.45,0.4
+K + S,K+S Aktiengesellschaft,2023,Mining and Chemicals,Materials & Chemicals,Germany,0.5321,271,0.6,0.6,0.6,0.5,0.65,0.5,0.3,0.5,0.5,0.7,0.75,0.2,0.4,0.65
+KBC GRP,KBC Group,2023,Financial Services,Financials,Belgium,0.6964,161,0.85,0.85,0.6,0.8,0.85,0.75,0.4,0.75,0.65,0.8,0.85,0.4,0.6,0.6
+KERRY GRP,Kerry Group,2023,Food and Beverage,Agriculture & Food,Ireland,0.7214,275,0.85,0.85,0.5,0.85,0.85,0.85,0.5,0.7,0.6,0.85,0.85,0.6,0.4,0.85
+KINGFISHER,Kingfisher,2023,Retail - Consumer Discretionary,Consumer Goods,United Kingdom,0.6607,72,0.75,0.85,0.6,0.6,0.7,0.7,0.5,0.75,0.7,0.6,0.85,0.4,0.4,0.85
+KINGSPAN GRP,Kingspan Group plc,2023,Construction and Building Materials,Industrials,Ireland,0.5786,86,0.6,0.4,0.2,0.7,0.75,0.8,0.2,0.85,0.6,0.75,0.6,0.5,0.4,0.75
+KINNEVIK,Kinnevik AB,2023,Investment,Financials,Sweden,0.5786,128,0.75,0.5,0.4,0.6,0.75,0.85,0.1,0.8,0.7,0.5,0.85,0.4,0.4,0.5
+KION GROUP,KION GROUP AG,2023,Industrial Machinery & Goods,Industrials,Germany,0.6143,106,0.5,0.5,0.45,0.5,0.75,0.6,0.5,0.75,0.85,0.6,0.85,0.5,0.5,0.75
+KLEPIERRE,Klépierre,2023,Shopping Centers,Other,France,0.225,8,0.1,0.1,0.2,0.2,0.45,0.3,0.2,0.1,0.2,0.3,0.1,0.2,0.2,0.5
+KPN,KPN,2023,Telecommunications,Telecom & Media,Netherlands,0.5679,265,0.6,0.2,0.5,0.6,0.85,0.85,0.5,0.55,0.7,0.5,0.5,0.4,0.4,0.8
+KUEHNE  NAGEL,Kuehne + Nagel International AG,2023,Logistics,Industrials,Switzerland,0.25,136,0.4,0.5,0.1,0.2,0.3,0.4,0.3,0.2,0.1,0.2,0.6,0.1,0.0,0.1
+LAND SECURITIES,Land Securities Group PLC,2023,Real Estate,Real Estate,United Kingdom,0.5893,58,0.5,0.4,0.2,0.6,0.85,0.75,0.5,0.5,0.5,0.85,0.6,0.65,0.6,0.75
+LANXESS,LANXESS,2023,Chemicals,Materials & Chemicals,Unresolved,0.5929,62,0.6,0.6,0.5,0.45,0.75,0.5,0.5,0.6,0.6,0.75,0.5,0.6,0.6,0.75
+LEG IMMOBILIEN,LEG Immobilien SE,2023,Real Estate,Real Estate,Germany,0.3643,29,0.5,0.5,0.4,0.3,0.5,0.4,0.2,0.2,0.3,0.4,0.1,0.4,0.4,0.5
+LEGAL  GENERAL GRP,Legal & General Group Plc,2023,Financial Services,Financials,Unresolved,0.4893,73,0.5,0.5,0.6,0.4,0.75,0.5,0.4,0.5,0.7,0.5,0.4,0.4,0.3,0.4
+LEGRAND,Legrand,2023,Electrical and Digital Building Infrastructures,Industrials,France,0.4179,36,0.6,0.5,0.2,0.4,0.6,0.4,0.1,0.4,0.4,0.4,0.65,0.5,0.2,0.5
+LINDE,Linde,2023,Industrial Gases and Engineering,Industrials,Germany,0.6036,128,0.75,0.85,0.7,0.3,0.7,0.5,0.2,0.6,0.5,0.85,0.65,0.5,0.6,0.75
+LLOYDS BANKING GRP,Lloyds Banking Group,2023,Financial Services,Financials,United Kingdom,0.7106999999999999,178,0.85,0.5,0.75,0.85,0.85,0.85,0.3,0.85,0.85,0.85,0.75,0.4,0.7,0.6
+LOGITECH INTERNATIONAL,Logitech International S.A.,2023,Technology,Information Technology,Switzerland,0.5821000000000001,236,0.85,0.5,0.4,0.5,0.7,0.5,0.5,0.7,0.65,0.75,0.5,0.5,0.6,0.5
+LOREAL,L'Oréal,2023,Beauty,Consumer Goods,France,0.475,21,0.2,0.2,0.4,0.5,0.75,0.4,0.4,0.5,0.6,0.75,0.2,0.4,0.5,0.85
+LUFTHANSA,Deutsche Lufthansa AG,2023,Aviation,Industrials,Germany,0.39640000000000003,32,0.2,0.2,0.4,0.2,0.6,0.5,0.2,0.4,0.4,0.4,0.3,0.5,0.4,0.85
+LVMH MOET HENNESSY,Maison Hennessy,2023,Beverage/Alcohol,Consumer Goods,France,0.4643,48,0.4,0.5,0.45,0.4,0.5,0.4,0.2,0.4,0.6,0.6,0.3,0.4,0.6,0.75
+LafargeHolcim,Holcim,2023,N.A.,Other,Switzerland,0.7214,440,0.75,0.5,0.8,0.85,0.85,0.85,0.5,0.8,0.7,0.85,0.85,0.6,0.6,0.6
+M&G,M&G plc,2023,Financial Services,Financials,United Kingdom,0.6214,74,0.85,0.6,0.45,0.5,0.75,0.85,0.2,0.75,0.7,0.75,0.85,0.5,0.45,0.5
+MAN GRP,MAN Truck & Bus SE,2023,Automotive,Industrials,Unresolved,0.6107,85,0.6,0.5,0.5,0.5,0.75,0.7,0.5,0.85,0.85,0.85,0.6,0.2,0.4,0.75
+MARKS  SPENCER GRP,Marks and Spencer Group plc,2023,N.A.,Other,Unresolved,0.6071,71,0.85,0.75,0.7,0.3,0.8,0.5,0.5,0.5,0.75,0.8,0.5,0.4,0.55,0.6
+MELROSE INDUSTRIES,Melrose Industries PLC,2023,Aerospace and Defence,Industrials,United Kingdom,0.675,70,0.75,0.5,0.3,0.85,0.85,0.85,0.5,0.65,0.7,0.7,0.85,0.7,0.4,0.85
+MERCK,"Merck & Co., Inc.",2023,Pharmaceuticals,Healthcare & Pharma,Unresolved,0.5893,149,0.5,0.2,0.7,0.6,0.75,0.7,0.4,0.7,0.85,0.5,0.55,0.5,0.55,0.75
+MERLIN PROPERTIES SOCIMI,Silicius,2023,Real Estate,Real Estate,Spain,0.5,71,0.5,0.2,0.2,0.5,0.65,0.7,0.6,0.7,0.5,0.75,0.6,0.4,0.4,0.3
+MICHELIN,Michelin,2023,N.A.,Industrials,France,0.2,50,0.1,0.1,0.3,0.2,0.3,0.3,0.1,0.1,0.2,0.4,0.2,0.1,0.2,0.2
+MONDI,Mondi Group,2023,Containers & Packaging,Materials & Chemicals,United Kingdom,0.7106999999999999,107,0.85,0.8,0.85,0.7,0.75,0.7,0.4,0.85,0.7,0.85,0.5,0.4,0.8,0.8
+MTU AERO ENGINES,MTU Aero Engines AG,2023,Aerospace,Industrials,Germany,0.5286,154,0.75,0.4,0.4,0.4,0.45,0.5,0.4,0.7,0.75,0.6,0.75,0.4,0.4,0.5
+MUENCHENER RUECK,Munich Reinsurance Company,2023,Insurance,Financials,Germany,0.5857,331,0.5,0.85,0.65,0.7,0.7,0.85,0.2,0.45,0.45,0.6,0.75,0.5,0.6,0.4
+NATIONAL GRID,National Grid plc,2023,Utilities,Utilities,United Kingdom,0.6286,61,0.5,0.4,0.4,0.65,0.85,0.85,0.5,0.55,0.85,0.85,0.5,0.5,0.8,0.6
+NEL,Nel ASA,2023,Renewable Energy,Utilities,Norway,0.5857,165,0.5,0.5,0.45,0.75,0.75,0.85,0.1,0.5,0.8,0.75,0.6,0.5,0.6,0.55
+NESTE,Neste,2023,Oil & Gas Refining and Marketing,Energy,Finland,0.6570999999999999,94,0.75,0.2,0.85,0.65,0.85,0.75,0.5,0.8,0.65,0.85,0.6,0.3,0.7,0.75
+NESTLE,Nestlé,2023,Food and Beverage,Agriculture & Food,Switzerland,0.6929000000000001,89,0.85,0.5,0.85,0.75,0.85,0.85,0.5,0.75,0.75,0.8,0.5,0.4,0.6,0.75
+NEXT,NEXT Plc,2023,"Fashion, Homeware, and Beauty",Consumer Goods,United Kingdom,0.6357,37,0.75,0.5,0.7,0.75,0.8,0.8,0.5,0.5,0.65,0.7,0.6,0.5,0.4,0.75
+NIBE INDUSTRIER B,NIBE Industrier AB,2023,Sustainable energy solutions,Energy,Sweden,0.5679,196,0.5,0.5,0.6,0.85,0.85,0.85,0.5,0.5,0.4,0.7,0.6,0.3,0.3,0.5
+NN GROUP,"NN, Inc.",2023,Manufacturing,Industrials,Netherlands,0.45,32,0.5,0.6,0.5,0.3,0.6,0.4,0.3,0.5,0.5,0.6,0.4,0.2,0.3,0.6
+NOKIA,Nokia,2023,Information and Communication Technology (ICT),Information Technology,Finland,0.6820999999999999,128,0.85,0.85,0.7,0.5,0.75,0.7,0.5,0.6,0.8,0.75,0.75,0.5,0.5,0.8
+NORDEA BANK,Nordea,2023,Financial Services,Financials,Finland,0.7106999999999999,24,0.85,0.7,0.6,0.75,0.85,0.7,0.5,0.75,0.75,0.8,0.85,0.5,0.6,0.75
+NORSK HYDRO,Hydro,2023,N.A.,Materials & Chemicals,Norway,0.8107,273,0.85,0.85,0.85,0.85,0.85,0.85,0.6,0.85,0.85,0.85,0.8,0.6,0.85,0.85
+NOVARTIS,Novartis,2023,Pharmaceuticals,Healthcare & Pharma,Switzerland,0.75,101,0.85,0.5,0.6,0.7,0.85,0.85,0.8,0.75,0.75,0.85,0.75,0.65,0.75,0.85
+NOVO NORDISK B,Novo Nordisk,2023,Pharmaceutical,Healthcare & Pharma,Denmark,0.6179,112,0.75,0.5,0.4,0.75,0.75,0.7,0.4,0.6,0.5,0.8,0.7,0.4,0.7,0.7
+NOVOZYMES,Novo Holdings A/S,2023,Investment,Financials,Denmark,0.5393,30,0.6,0.5,0.2,0.4,0.75,0.65,0.2,0.6,0.6,0.75,0.65,0.5,0.4,0.75
+OCADO,Ocado Retail,2023,Retail,Consumer Goods,United Kingdom,0.4929,46,0.4,0.5,0.4,0.4,0.7,0.6,0.4,0.4,0.5,0.75,0.2,0.5,0.4,0.75
+OCI,OCI N.V.,2023,Chemical Manufacturing,Industrials,Unresolved,0.6393,333,0.85,0.5,0.5,0.7,0.85,0.85,0.4,0.65,0.7,0.75,0.8,0.3,0.6,0.5
+OMV,OMV,2023,Oil and Gas,Energy,Austria,0.6714,226,0.5,0.5,0.85,0.7,0.75,0.75,0.5,0.85,0.85,0.85,0.85,0.45,0.5,0.5
+ORION B,Orion Corporation,2023,Pharmaceuticals,Healthcare & Pharma,Finland,0.6929000000000001,91,0.6,0.85,0.7,0.75,0.75,0.6,0.4,0.75,0.75,0.85,0.75,0.5,0.65,0.8
+ORKLA,Orkla,2023,N.A.,Other,Unresolved,0.7356999999999999,323,0.8,0.6,0.75,0.85,0.85,0.85,0.2,0.85,0.75,0.85,0.85,0.6,0.75,0.75
+PANDORA,N.A.,2023,N.A.,Consumer Goods,Denmark,0.4571,116,0.4,0.4,0.2,0.4,0.75,0.5,0.2,0.3,0.4,0.6,0.8,0.2,0.4,0.85
+PARTNERS GRP HLDG,Partners Group,2023,Private Markets,Financials,Switzerland,0.6214,82,0.6,0.6,0.6,0.75,0.85,0.85,0.2,0.75,0.7,0.75,0.85,0.3,0.4,0.5
+PEARSON,Pearson plc,2023,Learning,Business Services,United Kingdom,0.5857,252,0.85,0.4,0.3,0.85,0.75,0.85,0.2,0.5,0.75,0.85,0.7,0.5,0.4,0.3
+PENNON GRP,Pennon Group plc,2023,Water,Other,United Kingdom,0.4607,18,0.2,0.3,0.4,0.5,0.5,0.65,0.2,0.3,0.3,0.75,0.4,0.6,0.6,0.75
+PERNOD RICARD,Martell Mumm Perrier-Jouët,2023,Beverage,Consumer Goods,France,0.4357,38,0.2,0.2,0.2,0.5,0.75,0.6,0.2,0.7,0.4,0.75,0.2,0.4,0.5,0.5
+PERSIMMON,Persimmon Plc,2023,Homebuilding,Other,United Kingdom,0.6429,200,0.6,0.6,0.5,0.85,0.85,0.85,0.4,0.5,0.5,0.85,0.75,0.5,0.5,0.75
+PHILIPS,Philips,2023,Healthcare Technology,Healthcare & Pharma,Unresolved,0.2786,3,0.2,0.1,0.1,0.2,0.5,0.5,0.1,0.2,0.2,0.3,0.2,0.4,0.4,0.5
+PHOENIX GROUP HDG,PHOENIX group,2023,"Pharmaceutical wholesale, pharmacy retail, and healthcare logistics",Consumer Goods,Germany,0.4464,32,0.4,0.75,0.6,0.3,0.5,0.2,0.2,0.7,0.7,0.45,0.65,0.2,0.1,0.5
+PORSCHE PREF,Porsche AG,2023,Automotive,Industrials,Germany,0.6464,239,0.5,0.4,0.75,0.85,0.85,0.85,0.5,0.5,0.75,0.95,0.75,0.4,0.5,0.5
+PRUDENTIAL,Prudential plc,2023,Insurance,Financials,United Kingdom,0.7429000000000001,101,0.95,0.85,0.4,0.85,0.85,0.85,0.2,0.85,0.7,0.85,0.85,0.75,0.6,0.85
+PRYSMIAN,Prysmian S.p.A.,2023,"Manufacturing and Production; Sales, Marketing or Distribution",Industrials,Italy,0.5679,207,0.5,0.3,0.6,0.75,0.7,0.75,0.3,0.7,0.6,0.75,0.6,0.4,0.5,0.5
+PUBLICIS GRP,Publicis Groupe S.A.,2023,Communication Services,Other,France,0.4464,420,0.4,0.4,0.3,0.5,0.65,0.75,0.2,0.5,0.5,0.55,0.4,0.2,0.4,0.5
+QIAGEN,QIAGEN N.V.,2023,Life Sciences,Healthcare & Pharma,Netherlands,0.7106999999999999,105,0.75,0.8,0.5,0.65,0.85,0.75,0.4,0.75,0.85,0.95,0.8,0.5,0.6,0.8
+QINETIQ GRP,QinetiQ Group plc,2023,Defense and Security,Industrials,United Kingdom,0.6857,121,0.85,0.85,0.4,0.85,0.85,0.85,0.1,0.8,0.6,0.85,0.85,0.5,0.5,0.75
+RANDSTAD,Randstad,2023,Staffing and Recruitment,Other,Netherlands,0.2464,125,0.2,0.1,0.1,0.1,0.45,0.2,0.0,0.3,0.2,0.6,0.1,0.4,0.4,0.3
+RECKITT BENCKISER GRP,Reckitt,2023,Household and Personal Care Products,Consumer Goods,United Kingdom,0.725,97,0.75,0.5,0.75,0.75,0.75,0.85,0.85,0.8,0.85,0.85,0.85,0.5,0.6,0.5
+RECORDATI,Recordati Group,2023,Pharmaceuticals,Healthcare & Pharma,Unresolved,0.5714,104,0.75,0.4,0.3,0.5,0.75,0.6,0.6,0.75,0.6,0.95,0.75,0.2,0.2,0.65
+RED ELECTRICA CORPORATION,Redeia,2023,Electricity Transmission,Other,Unresolved,0.6643000000000001,513,0.4,0.6,0.75,0.85,0.75,0.85,0.2,0.75,0.7,0.85,0.75,0.5,0.85,0.5
+RENAULT,Renault Group,2023,Automotive,Industrials,France,0.475,45,0.5,0.4,0.5,0.3,0.5,0.4,0.2,0.5,0.4,0.6,0.5,0.5,0.5,0.85
+RENTOKIL INITIAL,Rentokil Initial plc,2023,Professional & Commercial Services,Business Services,United Kingdom,0.4714,74,0.85,0.5,0.3,0.3,0.4,0.3,0.4,0.5,0.55,0.6,0.7,0.2,0.4,0.6
+REPSOL,Repsol,2023,Energy,Energy,Spain,0.7429000000000001,242,0.85,0.6,0.85,0.85,0.85,0.85,0.5,0.75,0.75,0.85,0.85,0.5,0.85,0.5
+REXEL,Rexel,2023,Electrical Supplies Distribution,Industrials,France,0.4429,21,0.5,0.5,0.1,0.2,0.65,0.5,0.2,0.2,0.4,0.4,0.5,0.6,0.7,0.75
+RHEINMETALL,Rheinmetall AG,2023,Security technology and mobility,Information Technology,Germany,0.5536,138,0.75,0.2,0.65,0.5,0.75,0.75,0.2,0.6,0.7,0.85,0.5,0.4,0.4,0.5
+RIGHTMOVE GRP,Rightmove plc,2023,Real Estate,Real Estate,United Kingdom,0.6071,172,0.85,0.85,0.4,0.75,0.85,0.85,0.2,0.65,0.4,0.7,0.85,0.3,0.2,0.65
+RIO TINTO,Rio Tinto Iron and Titanium Quebec Operations,2023,Mining and Metallurgical,Materials & Chemicals,United Kingdom,0.3214,22,0.2,0.2,0.5,0.2,0.2,0.2,0.4,0.45,0.1,0.5,0.2,0.4,0.45,0.5
+ROCHE HLDG P,Roche Diagnostics International AG,2023,Healthcare/Diagnostics,Healthcare & Pharma,Switzerland,0.3357,21,0.2,0.2,0.1,0.2,0.4,0.3,0.2,0.4,0.5,0.6,0.2,0.4,0.5,0.5
+ROLLS ROYCE HLDG,Rolls-Royce Holdings plc,2023,Aerospace and Defense,Industrials,United Kingdom,0.15710000000000002,1,0.1,0.0,0.0,0.1,0.2,0.1,0.4,0.2,0.2,0.1,0.2,0.4,0.1,0.1
+ROYAL DUTCH SHELL A,Shell plc,2023,Energy,Energy,Unresolved,0.6536,98,0.6,0.75,0.85,0.6,0.75,0.7,0.4,0.7,0.6,0.85,0.6,0.4,0.6,0.75
+RUBIS,Rubis Terminal Infra,2023,Oil & Gas,Energy,France,0.4679,75,0.4,0.3,0.4,0.4,0.75,0.5,0.4,0.5,0.5,0.75,0.45,0.2,0.5,0.5
+RYANAIR,Ryanair,2023,Aviation,Industrials,Ireland,0.65,65,0.85,0.85,0.2,0.85,0.85,0.85,0.1,0.85,0.5,0.85,0.85,0.6,0.4,0.5
+SAFRAN,Safran,2023,Aerospace,Industrials,France,0.5357,35,0.6,0.7,0.4,0.5,0.75,0.7,0.4,0.6,0.7,0.6,0.65,0.4,0.1,0.4
+SAGE GRP,Sage Group plc,2023,Software and IT Services,Information Technology,Unresolved,0.6071,50,0.75,0.5,0.3,0.6,0.75,0.6,0.2,0.7,0.85,0.7,0.85,0.5,0.4,0.8
+SAINSBURY J,J Sainsbury plc,2023,Retail,Consumer Goods,United Kingdom,0.6393,39,0.75,0.2,0.55,0.65,0.75,0.55,0.6,0.75,0.8,0.85,0.5,0.4,0.85,0.75
+SAINT GOBAIN,Saint-Gobain,2023,Construction and Building Materials,Industrials,France,0.4643,72,0.2,0.2,0.5,0.4,0.75,0.7,0.2,0.5,0.7,0.65,0.2,0.4,0.6,0.5
+SAMPO,Sampo plc,2023,N.A.,Other,Finland,0.6,145,0.85,0.5,0.7,0.5,0.75,0.75,0.2,0.55,0.75,0.75,0.85,0.4,0.3,0.55
+SANDVIK,Sandvik,2023,Mining and Construction,Industrials,Sweden,0.6929000000000001,168,0.85,0.85,0.6,0.7,0.75,0.8,0.2,0.75,0.75,0.85,0.85,0.4,0.5,0.85
+SANOFI,Sanofi,2023,Pharmaceuticals,Healthcare & Pharma,France,0.7536,115,0.75,0.85,0.65,0.8,0.85,0.85,0.5,0.95,0.7,0.85,0.85,0.5,0.85,0.6
+SAP,SAP SE,2023,Enterprise Software,Information Technology,Germany,0.6321,324,0.75,0.8,0.6,0.2,0.75,0.6,0.2,0.8,0.75,0.75,0.75,0.4,0.75,0.75
+SCHINDLER P,Schindler Pension Fund,2023,Financial Services,Financials,Switzerland,0.4214,10,0.4,0.2,0.1,0.4,0.65,0.4,0.45,0.45,0.4,0.75,0.4,0.4,0.4,0.5
+SCHNEIDER ELECTRIC,Schneider Electric,2023,Electrical and Electronic Equipment,Industrials,France,0.7857,259,0.8,0.85,0.75,0.85,0.85,0.85,0.6,0.85,0.8,0.85,0.85,0.6,0.85,0.65
+SCHRODERS,Schroders plc,2023,Asset Management,Financials,United Kingdom,0.5893,25,0.5,0.5,0.7,0.6,0.75,0.65,0.2,0.75,0.7,0.75,0.75,0.4,0.5,0.5
+SCOR,SCOR,2023,Reinsurance and Insurance,Financials,Unresolved,0.7429000000000001,70,0.85,0.85,0.65,0.85,0.85,0.85,0.5,0.75,0.7,0.8,0.85,0.5,0.7,0.7
+SCOTTISH  SOUTHERN ENERGY,SSE plc,2023,Renewable Electricity Generation,Other,United Kingdom,0.65,50,0.75,0.5,0.5,0.6,0.85,0.75,0.2,0.75,0.55,0.85,0.7,0.5,0.85,0.75
+SEB,SEB,2023,Financial Services,Financials,Sweden,0.3357,2,0.3,0.2,0.0,0.2,0.6,0.5,0.2,0.2,0.1,0.4,0.2,0.5,0.5,0.8
+SECURITAS B,Securitas,2023,Security,Business Services,Unresolved,0.3464,156,0.4,0.2,0.6,0.3,0.4,0.3,0.1,0.2,0.4,0.4,0.75,0.2,0.1,0.5
+SES,Grupo Logístico Sesé SL,2023,Logistics,Industrials,Spain,0.5214,134,0.5,0.5,0.65,0.4,0.5,0.5,0.2,0.7,0.5,0.85,0.8,0.4,0.4,0.4
+SEVERN TRENT,Severn Trent Plc,2023,Utilities,Utilities,United Kingdom,0.6607,48,0.75,0.5,0.5,0.6,0.75,0.75,0.2,0.7,0.75,0.85,0.75,0.5,0.85,0.8
+SGS,SGS SA,2023,"Testing, Inspection and Certification",Business Services,Switzerland,0.6857,207,0.85,0.85,0.7,0.85,0.85,0.85,0.2,0.6,0.4,0.85,0.85,0.5,0.5,0.75
+SIEMENS,Siemens AG,2023,Technology,Information Technology,Germany,0.7929,158,0.85,0.8,0.85,0.85,0.85,0.9,0.5,0.85,0.8,0.85,0.85,0.6,0.7,0.85
+SKANSKA B,Skanska AB,2023,Construction and Development,Industrials,Sweden,0.6536,226,0.8,0.6,0.3,0.6,0.8,0.85,0.4,0.6,0.6,0.75,0.85,0.4,0.85,0.75
+SMITH  NEPHEW,Smith+Nephew,2023,Healthcare,Healthcare & Pharma,United Kingdom,0.6536,62,0.95,0.85,0.5,0.7,0.85,0.7,0.4,0.65,0.5,0.7,0.85,0.4,0.4,0.7
+SMITHS GRP,Smiths Group PLC,2023,Engineering,Other,Unresolved,0.5893,15,0.5,0.5,0.3,0.6,0.85,0.5,0.2,0.7,0.6,0.65,0.8,0.7,0.5,0.85
+SMURFIT KAPPA GRP,Smurfit Kappa,2023,Containers & Packaging,Materials & Chemicals,Unresolved,0.5857,150,0.75,0.2,0.5,0.7,0.75,0.6,0.45,0.8,0.7,0.6,0.5,0.2,0.7,0.75
+SNAM RETE GAS,Snam,2023,Energy Infrastructure,Energy,Italy,0.6820999999999999,29,0.75,0.85,0.3,0.7,0.75,0.75,0.2,0.85,0.7,0.85,0.85,0.5,0.75,0.75
+SODEXO,Sodexo,2023,Sustainable food and facilities management services,Agriculture & Food,France,0.5857,31,0.5,0.5,0.75,0.5,0.7,0.65,0.5,0.5,0.5,0.75,0.5,0.5,0.6,0.75
+SPECTRIS,Spectris,2023,Electrical equipment,Other,United Kingdom,0.4464,77,0.7,0.3,0.2,0.5,0.65,0.85,0.5,0.2,0.6,0.2,0.75,0.4,0.2,0.2
+SPIRAX-SARCO,Spirax Group,2023,Industrial Machinery & Goods,Industrials,Unresolved,0.7179000000000001,38,0.85,0.5,0.55,0.85,0.85,0.85,0.75,0.85,0.5,0.85,0.85,0.6,0.5,0.7
+STANDARD CHARTERED,Standard Chartered,2023,Banking,Financials,United Kingdom,0.27140000000000003,68,0.1,0.2,0.1,0.5,0.6,0.6,0.1,0.2,0.2,0.4,0.2,0.1,0.3,0.2
+STATOIL,Equinor,2023,Energy,Energy,Norway,0.7179000000000001,314,0.7,0.85,0.75,0.75,0.85,0.85,0.4,0.75,0.65,0.85,0.85,0.6,0.6,0.6
+STORA ENSO R,Stora Enso Oyj,2023,"Renewable products in packaging, biomaterials, and wooden construction",Industrials,Finland,0.5821000000000001,10,0.7,0.5,0.2,0.3,0.75,0.65,0.5,0.5,0.5,0.75,0.6,0.5,0.85,0.85
+SUBSEA7,Subsea 7 S.A.,2023,Oil & Gas Services,Energy,Unresolved,0.5571,40,0.85,0.75,0.75,0.5,0.75,0.7,0.2,0.4,0.8,0.7,0.2,0.2,0.4,0.6
+SVENSKA CELLULOSA B,Svenska Cellulosa Aktiebolaget SCA,2023,Forestry and Paper Products,Agriculture & Food,Sweden,0.75,194,0.6,0.85,0.8,0.85,0.85,0.85,0.4,0.75,0.85,0.85,0.75,0.4,0.85,0.85
+SWATCH BEARER,The Swatch Group Ltd,2023,"Watches, Jewelry, and Electronic Systems",Consumer Goods,Switzerland,0.2571,104,0.3,0.2,0.2,0.2,0.5,0.3,0.1,0.2,0.2,0.4,0.1,0.2,0.2,0.5
+SWISS LIFE HLDG,Swiss Life,2023,Financial Services,Financials,Switzerland,0.35,115,0.2,0.2,0.45,0.2,0.4,0.75,0.2,0.2,0.5,0.5,0.2,0.4,0.4,0.3
+SWISS PRIME SITE,Swiss Prime Site,2023,Real Estate,Real Estate,Switzerland,0.6071,105,0.85,0.5,0.4,0.8,0.85,0.85,0.2,0.75,0.65,0.75,0.85,0.2,0.45,0.4
+SWISS REINSURANCE COMPANY,Swiss Re,2023,Reinsurance,Financials,Switzerland,0.5857,135,0.85,0.3,0.5,0.7,0.75,0.85,0.3,0.55,0.6,0.7,0.75,0.4,0.2,0.75
+SWISSCOM,Swisscom Ltd,2023,ICT (Information and Communication Technology),Information Technology,Switzerland,0.6536,93,0.75,0.5,0.2,0.85,0.75,0.85,0.4,0.75,0.85,0.8,0.8,0.4,0.45,0.8
+SYMRISE,Symrise AG,2023,Flavors and Fragrances,Materials & Chemicals,Germany,0.7143,118,0.5,0.85,0.6,0.85,0.85,0.75,0.5,0.75,0.85,0.75,0.85,0.4,0.75,0.75
+SYNGENTA,Syngenta,2023,Agriculture,Agriculture & Food,Switzerland,0.5071,62,0.4,0.2,0.8,0.3,0.7,0.4,0.5,0.5,0.75,0.75,0.3,0.4,0.5,0.6
+TATE  LYLE,Tate & Lyle PLC,2023,Food and Beverage,Agriculture & Food,Unresolved,0.3036,22,0.2,0.2,0.3,0.2,0.45,0.3,0.2,0.5,0.5,0.4,0.2,0.2,0.4,0.2
+TAYLOR WIMPEY,Taylor Wimpey plc,2023,Homebuilding,Other,United Kingdom,0.7643000000000001,50,0.85,0.85,0.65,0.7,0.75,0.75,0.55,0.85,0.85,0.85,0.85,0.65,0.8,0.75
+TECHNIP,Technip Energies,2023,Energy,Energy,France,0.6714,128,0.8,0.75,0.85,0.6,0.75,0.85,0.2,0.75,0.5,0.85,0.85,0.4,0.5,0.75
+TELE2 B,Tele2,2023,Telecommunications,Telecom & Media,Sweden,0.5786,163,0.6,0.5,0.5,0.7,0.7,0.75,0.1,0.65,0.8,0.6,0.75,0.4,0.4,0.65
+TELECOM ITALIA,Telecom Italia S.p.A. (TIM S.p.A.),2023,Telecommunications,Telecom & Media,Italy,0.6786,230,0.85,0.5,0.65,0.75,0.8,0.8,0.4,0.7,0.85,0.85,0.85,0.5,0.5,0.5
+TELEFONICA DEUTSCHLAND,Telefónica Deutschland Holding AG,2023,Telecommunications,Telecom & Media,Germany,0.6107,67,0.5,0.85,0.75,0.5,0.7,0.6,0.2,0.95,0.9,0.85,0.85,0.2,0.2,0.5
+TELEFONICA,Telefónica,2023,Telecommunications,Telecom & Media,Unresolved,0.4893,52,0.6,0.5,0.6,0.3,0.55,0.5,0.4,0.5,0.6,0.6,0.3,0.5,0.4,0.5
+TELENOR,Telenor,2023,Telecommunications,Telecom & Media,Norway,0.5536,225,0.5,0.4,0.65,0.4,0.75,0.85,0.5,0.4,0.8,0.45,0.75,0.5,0.4,0.4
+TELEPERFORMANCE,Teleperformance Italia,2023,N.A.,Other,France,0.47859999999999997,90,0.5,0.6,0.6,0.3,0.55,0.4,0.4,0.5,0.55,0.5,0.6,0.4,0.4,0.4
+TELIASONERA,Telia Company,2023,Telecommunications,Telecom & Media,Sweden,0.7286,271,0.85,0.95,0.75,0.85,0.85,0.85,0.3,0.75,0.75,0.85,0.85,0.5,0.4,0.7
+TEMENOS GRP,Temenos AG,2023,Software and IT Services,Information Technology,Switzerland,0.6536,109,0.75,0.5,0.4,0.6,0.85,0.75,0.5,0.7,0.65,0.85,0.65,0.6,0.5,0.85
+TERNA,TERNA ENERGY,2023,Energy,Energy,Unresolved,0.525,79,0.5,0.2,0.4,0.65,0.7,0.65,0.4,0.75,0.75,0.6,0.4,0.4,0.5,0.45
+THALES,Thales,2023,Technology,Information Technology,France,0.45,60,0.5,0.2,0.4,0.2,0.5,0.5,0.2,0.55,0.4,0.7,0.5,0.5,0.6,0.55
+THYSSENKRUPP,thyssenkrupp,2023,Industrial and Technology,Information Technology,Germany,0.5107,340,0.5,0.2,0.65,0.5,0.75,0.5,0.2,0.6,0.6,0.7,0.8,0.2,0.4,0.55
+TOPDANMARK,Topdanmark A/S,2023,Insurance,Financials,Denmark,0.5143,119,0.5,0.6,0.3,0.5,0.65,0.65,0.1,0.5,0.3,0.75,0.85,0.45,0.3,0.75
+TOTAL,TotalEnergies,2023,Energy,Energy,France,0.6643000000000001,109,0.8,0.6,0.85,0.45,0.7,0.7,0.4,0.75,0.5,0.85,0.85,0.3,0.8,0.75
+TRAVIS PERKINS,Travis Perkins plc,2023,Construction Materials Distribution,Industrials,United Kingdom,0.7679,34,0.85,0.85,0.5,0.85,0.85,0.9,0.5,0.85,0.85,0.85,0.85,0.6,0.6,0.85
+TRELLEBORG B,Trelleborg AB,2023,Industrial Solutions and Sealing Solutions,Industrials,Sweden,0.6321,144,0.95,0.7,0.6,0.75,0.6,0.85,0.2,0.6,0.5,0.7,0.75,0.4,0.5,0.75
+TRYG,Tryg A/S,2023,Insurance,Financials,Denmark,0.6464,190,0.85,0.45,0.65,0.75,0.85,0.75,0.2,0.85,0.8,0.85,0.65,0.4,0.5,0.5
+TUI,TUI Group,2023,Tourism,Other,Germany,0.5607,22,0.8,0.85,0.6,0.3,0.75,0.5,0.2,0.4,0.5,0.75,0.5,0.4,0.55,0.75
+UBISOFT ENTERTAINEMENT,Ubisoft Entertainment SA,2023,Video Game Industry,Other,France,0.48210000000000003,364,0.75,0.4,0.2,0.5,0.5,0.5,0.5,0.65,0.75,0.75,0.55,0.2,0.2,0.3
+UBS GROUP,UBS,2023,Financial Services,Financials,Switzerland,0.7429000000000001,170,0.75,0.85,0.7,0.7,0.85,0.75,0.5,0.8,0.75,0.85,0.85,0.7,0.85,0.5
+UCB,UCB,2023,Pharmaceuticals,Healthcare & Pharma,Belgium,0.5857,322,0.85,0.5,0.6,0.6,0.65,0.6,0.4,0.75,0.85,0.5,0.85,0.4,0.55,0.1
+UMICORE,Umicore,2023,N.A.,Other,Belgium,0.6820999999999999,338,0.6,0.6,0.6,0.85,0.8,0.85,0.0,0.85,0.75,0.85,0.85,0.5,0.85,0.6
+UNIBAIL-RODAMCO,Unibail-Rodamco-Westfield N.V.,2023,Real Estate,Real Estate,Netherlands,0.4429,141,0.4,0.7,0.2,0.5,0.75,0.65,0.2,0.6,0.4,0.45,0.75,0.2,0.2,0.2
+UNICREDIT,UniCredit,2023,N.A.,Financials,Italy,0.7143,302,0.65,0.6,0.4,0.85,0.85,0.85,0.55,0.75,0.7,0.85,0.85,0.7,0.8,0.6
+UNILEVER NV,Unilever plc,2023,Consumer Goods,Consumer Goods,United Kingdom,0.6393,371,0.85,0.4,0.4,0.6,0.75,0.85,0.1,0.8,0.7,0.85,0.8,0.4,0.85,0.6
+UNITED UTILITIES GRP,United Utilities Group PLC,2023,Water Utilities,Utilities,United Kingdom,0.7179000000000001,55,0.6,0.85,0.5,0.8,0.85,0.85,0.2,0.95,0.7,0.85,0.85,0.5,0.7,0.85
+UPM KYMMENE,UPM,2023,Forestry,Agriculture & Food,Unresolved,0.5143,80,0.4,0.2,0.5,0.5,0.65,0.6,0.8,0.75,0.6,0.7,0.4,0.3,0.4,0.4
+VALEO,Valeo,2023,Automotive,Industrials,France,0.39289999999999997,39,0.4,0.1,0.1,0.2,0.7,0.6,0.4,0.2,0.2,0.6,0.1,0.6,0.5,0.8
+VEOLIA ENVIRONNEMENT,Veolia,2023,Environmental Services,Other,France,0.3393,21,0.2,0.2,0.4,0.2,0.4,0.4,0.2,0.4,0.4,0.55,0.2,0.4,0.4,0.4
+VESTAS WIND SYSTEMS,Vestas Wind Systems A/S,2023,Wind Energy,Energy,Denmark,0.5821000000000001,74,0.4,0.2,0.85,0.5,0.85,0.65,0.4,0.75,0.85,0.7,0.5,0.4,0.6,0.5
+VINCI,VINCI,2023,Construction and Energy,Energy,France,0.2321,15,0.1,0.1,0.1,0.3,0.65,0.3,0.5,0.0,0.1,0.5,0.0,0.1,0.1,0.4
+VISCOFAN,"VISCOFAN, S.A.",2023,N.A.,Other,Spain,0.6607,363,0.85,0.85,0.5,0.85,0.85,0.85,0.2,0.8,0.6,0.75,0.85,0.4,0.4,0.5
+VOESTALPINE,voestalpine High Performance Metals Italia S.p.A.,2023,Steel and Technology,Information Technology,Italy,0.3607,29,0.2,0.2,0.0,0.4,0.7,0.5,0.2,0.4,0.5,0.65,0.2,0.2,0.4,0.5
+VOLKSWAGEN PREF,Volkswagen Group,2023,Automotive,Industrials,Germany,0.6607,135,0.5,0.7,0.65,0.65,0.85,0.85,0.5,0.6,0.75,0.75,0.85,0.5,0.6,0.5
+VOLVO B,AB Volvo,2023,Transport and Infrastructure Solutions,Industrials,Sweden,0.6643000000000001,232,0.8,0.3,0.85,0.75,0.75,0.85,0.5,0.8,0.85,0.8,0.7,0.4,0.45,0.5
+Vonovia SE,Vonovia SE,2023,Private residential real estate,Real Estate,Germany,0.2929,34,0.2,0.1,0.2,0.2,0.4,0.4,0.2,0.3,0.2,0.3,0.2,0.5,0.5,0.4
+WARTSILA,Wärtsilä,2023,N.A.,Other,Finland,0.6071,239,0.5,0.6,0.6,0.85,0.85,0.85,0.3,0.6,0.7,0.7,0.75,0.4,0.4,0.4
+WEIR GRP,The Weir Group PLC,2023,Mining Technology,Information Technology,United Kingdom,0.7,239,0.85,0.85,0.5,0.85,0.85,0.85,0.2,0.85,0.7,0.85,0.85,0.5,0.4,0.7
+WHITBREAD,Whitbread PLC,2023,Hospitality,Consumer Goods,Unresolved,0.6,59,0.8,0.6,0.6,0.6,0.7,0.8,0.2,0.7,0.65,0.75,0.5,0.5,0.5,0.5
+WPP,WPP,2023,Advertising and Marketing,Other,United Kingdom,0.5464,54,0.85,0.85,0.6,0.3,0.5,0.3,0.6,0.55,0.75,0.7,0.65,0.4,0.2,0.4
+YARA,Yara International ASA,2023,N.A.,Other,Unresolved,0.7,354,0.75,0.5,0.75,0.7,0.85,0.85,0.4,0.75,0.85,0.85,0.85,0.5,0.6,0.6
+ZALANDO,Zalando SE,2023,E-commerce and Fashion,Other,Germany,0.47859999999999997,71,0.6,0.3,0.5,0.2,0.75,0.4,0.5,0.6,0.75,0.6,0.4,0.2,0.4,0.5
+ZURICH INSURANCE GROUP,Zurich Insurance Group,2023,Insurance,Financials,Switzerland,0.8036,105,0.95,0.85,0.75,0.85,0.85,0.85,0.8,0.85,0.85,0.85,0.85,0.5,0.6,0.85
+A.P.MOLLER-MAERSK B,A.P. Moller - Maersk,2024,Logistics and Shipping,Industrials,Denmark,0.6964,204,0.85,0.6,0.75,0.6,0.85,0.75,0.6,0.85,0.85,0.8,0.75,0.5,0.7,0.3
+AALBERTS INDUSTRIES,Aalberts N.V.,2024,N.A.,Industrials,Netherlands,0.6321,193,0.6,0.85,0.5,0.4,0.75,0.7,0.5,0.75,0.85,0.65,0.75,0.4,0.65,0.5
+ABB,ABB Ltd,2024,Electrical & Electronic Equipment,Industrials,Switzerland,0.6929000000000001,130,0.8,0.7,0.5,0.85,0.85,0.85,0.5,0.85,0.7,0.85,0.85,0.4,0.5,0.5
+ABERDEEN ASSET MANAGEMENT,abrdn plc,2024,Financial Services,Financials,United Kingdom,0.7356999999999999,106,0.85,0.85,0.75,0.75,0.85,0.75,0.5,0.7,0.85,0.85,0.8,0.6,0.6,0.6
+ACCOR,Accor,2024,Hospitality,Consumer Goods,France,0.4607,40,0.5,0.2,0.5,0.4,0.7,0.6,0.1,0.4,0.4,0.75,0.4,0.5,0.4,0.6
+ACKERMANS  VAN HAAREN,Ackermans & van Haaren,2024,"Independent, diversified group",Financials,Belgium,0.55,55,0.65,0.5,0.4,0.6,0.85,0.65,0.3,0.7,0.6,0.65,0.65,0.4,0.3,0.45
+ACS,"ACS, Actividades de Construcción y Servicios, S.A.",2024,Construction and Services,Industrials,Spain,0.7679,252,0.8,0.65,0.75,0.75,0.85,0.9,0.3,0.95,0.85,0.85,0.85,0.6,0.85,0.8
+ADECCO,Adecco Group,2024,Human Resources/Staffing,Business Services,Switzerland,0.6429,188,0.85,0.85,0.7,0.8,0.75,0.7,0.2,0.75,0.7,0.85,0.75,0.5,0.2,0.4
+ADIDAS,adidas,2024,Apparel and Footwear,Consumer Goods,Germany,0.7536,218,0.85,0.75,0.8,0.85,0.85,0.85,0.7,0.75,0.7,0.85,0.75,0.4,0.85,0.6
+ADMIRAL GRP,Admiral Group plc,2024,Insurance,Financials,United Kingdom,0.5036,43,0.85,0.8,0.5,0.5,0.7,0.5,0.1,0.5,0.5,0.6,0.3,0.5,0.4,0.3
+ADP,"AdP - Águas de Portugal, S.G.P.S., S.A.",2024,Water Sector,Other,Portugal,0.5571,185,0.4,0.4,0.4,0.4,0.75,0.75,0.4,0.75,0.45,0.7,0.75,0.4,0.5,0.75
+AEGON,Aegon Ltd.,2024,Financial Services,Financials,Netherlands,0.6393,459,0.85,0.5,0.2,0.75,0.7,0.85,0.2,0.85,0.5,0.85,0.85,0.5,0.5,0.85
+AENA,N.A.,2024,N.A.,Industrials,Spain,0.6607,302,0.4,0.5,0.75,0.85,0.75,0.8,0.4,0.85,0.7,0.7,0.85,0.5,0.7,0.5
+AGEAS,Grupo Ageas Portugal,2024,Insurance and Investment,Financials,Belgium,0.6321,125,0.75,0.85,0.5,0.5,0.75,0.75,0.2,0.7,0.5,0.85,0.8,0.4,0.6,0.7
+AHOLD,Ahold Delhaize,2024,Retail,Consumer Goods,Netherlands,0.7857,124,0.8,0.75,0.75,0.85,0.85,0.85,0.7,0.85,0.75,0.85,0.85,0.7,0.85,0.6
+AIR FRANCE-KLM,Air France-KLM,2024,Air transport,Industrials,France,0.6929000000000001,530,0.85,0.85,0.7,0.75,0.85,0.85,0.4,0.85,0.8,0.85,0.85,0.5,0.4,0.2
+AIR LIQUIDE,Air Liquide,2024,Industrial Gases,Industrials,France,0.6964,57,0.85,0.85,0.6,0.6,0.8,0.75,0.5,0.75,0.6,0.85,0.85,0.4,0.6,0.75
+AIRBUS GROUP SE,Airbus,2024,Aerospace,Industrials,France,0.3071,13,0.1,0.1,0.2,0.3,0.6,0.3,0.2,0.2,0.3,0.4,0.1,0.3,0.4,0.8
+AKZO NOBEL,AkzoNobel,2024,Paints and Coatings,Materials & Chemicals,Netherlands,0.7,225,0.85,0.85,0.85,0.8,0.85,0.85,0.5,0.7,0.7,0.85,0.5,0.5,0.3,0.7
+ALFA LAVAL,Alfa Laval AB,2024,"Heat transfer, centrifugal separation, and fluid handling",Industrials,Sweden,0.48210000000000003,81,0.5,0.2,0.4,0.6,0.75,0.65,0.2,0.4,0.5,0.4,0.3,0.6,0.4,0.85
+ALLIANZ,Allianz,2024,Insurance and Asset Management,Financials,Germany,0.4714,28,0.4,0.4,0.6,0.4,0.85,0.75,0.2,0.4,0.5,0.5,0.4,0.2,0.4,0.6
+ALSTOM,Alstom,2024,Transportation,Industrials,Italy,0.3071,24,0.1,0.1,0.2,0.2,0.6,0.4,0.3,0.2,0.4,0.45,0.2,0.2,0.4,0.55
+AMADEUS IT HLDG,Amadeus IT Group SA,2024,Information Technology,Information Technology,Spain,0.6929000000000001,207,0.85,0.6,0.5,0.85,0.75,0.85,0.2,0.8,0.75,0.7,0.85,0.5,0.65,0.85
+AMS AG,ams OSRAM,2024,Technology/Manufacturing,Information Technology,Austria,0.39640000000000003,13,0.3,0.2,0.2,0.3,0.45,0.4,0.5,0.6,0.5,0.4,0.4,0.5,0.5,0.3
+ANDRITZ,ANDRITZ,2024,N.A.,Industrials,Austria,0.6107,184,0.75,0.4,0.5,0.85,0.75,0.8,0.6,0.7,0.65,0.65,0.6,0.4,0.5,0.4
+ANHEUSER-BUSCH INBEV,Anheuser-Busch InBev,2024,Beverage,Consumer Goods,Belgium,0.6214,230,0.5,0.5,0.75,0.85,0.85,0.85,0.2,0.55,0.5,0.65,0.5,0.6,0.65,0.75
+ANTOFAGASTA,Antofagasta Minerals S.A.,2024,Mining,Materials & Chemicals,Unresolved,0.6536,99,0.6,0.7,0.85,0.65,0.85,0.75,0.5,0.7,0.5,0.95,0.65,0.4,0.45,0.6
+ARCELORMITTAL,ArcelorMittal,2024,Steel and Mining,Materials & Chemicals,Luxembourg,0.6429,81,0.4,0.5,0.85,0.3,0.85,0.75,0.6,0.85,0.85,0.85,0.5,0.4,0.85,0.45
+ARKEMA,Arkema,2024,Chemicals,Materials & Chemicals,France,0.5,43,0.5,0.2,0.2,0.4,0.75,0.6,0.2,0.65,0.7,0.75,0.2,0.5,0.5,0.85
+ARM,Arm,2024,Technology,Information Technology,United Kingdom,0.4143,67,0.6,0.2,0.4,0.5,0.5,0.5,0.1,0.4,0.6,0.6,0.4,0.2,0.4,0.4
+ASM INTERNATIONAL,ASM International N.V.,2024,Semiconductor Equipment,Industrials,Netherlands,0.7356999999999999,217,0.75,0.75,0.6,0.75,0.85,0.85,0.4,0.85,0.8,0.85,0.85,0.6,0.8,0.6
+ASML HLDG,ASML,2024,Semiconductor,Industrials,Netherlands,0.7536,415,0.85,0.85,0.8,0.85,0.85,0.85,0.45,0.85,0.85,0.85,0.85,0.7,0.45,0.5
+ASSA ABLOY,ASSA ABLOY,2024,Construction,Industrials,Unresolved,0.4321,41,0.2,0.1,0.2,0.5,0.6,0.4,0.3,0.5,0.6,0.45,0.4,0.5,0.45,0.85
+ASSICURAZIONI GENERALI,Assicurazioni Generali S.p.A.,2024,Insurance,Financials,Italy,0.6393,59,0.6,0.75,0.2,0.75,0.75,0.85,0.2,0.8,0.5,0.85,0.85,0.6,0.5,0.75
+ASSOCIATED BRITISH FOODS,Associated British Foods plc,2024,Food and Retail,Agriculture & Food,United Kingdom,0.6893,112,0.75,0.85,0.45,0.85,0.85,0.85,0.4,0.75,0.75,0.85,0.8,0.4,0.6,0.5
+ASTRAZENECA,AstraZeneca,2024,Pharmaceuticals,Healthcare & Pharma,United Kingdom,0.3786,25,0.2,0.2,0.2,0.5,0.5,0.4,0.2,0.4,0.5,0.55,0.2,0.4,0.4,0.65
+AVIVA,Aviva plc,2024,Insurance,Financials,United Kingdom,0.45,11,0.4,0.3,0.6,0.5,0.7,0.6,0.2,0.2,0.5,0.75,0.2,0.3,0.3,0.75
+AXA,AXA XL,2024,Insurance and Reinsurance,Financials,France,0.6071,59,0.75,0.4,0.4,0.6,0.75,0.75,0.4,0.7,0.5,0.85,0.75,0.4,0.5,0.75
+BAE SYSTEMS,BAE Systems plc,2024,N.A.,Industrials,United Kingdom,0.325,109,0.5,0.2,0.55,0.3,0.3,0.3,0.2,0.3,0.3,0.4,0.3,0.2,0.4,0.3
+BALOISE,Baloise Group,2024,N.A.,Financials,Switzerland,0.6536,118,0.95,0.5,0.5,0.75,0.75,0.85,0.5,0.7,0.65,0.8,0.85,0.4,0.5,0.45
+BANK OF IRELAND,New Ireland Assurance Company plc,2024,Wealth & Insurance,Financials,Ireland,0.39640000000000003,25,0.4,0.4,0.3,0.2,0.4,0.4,0.2,0.5,0.5,0.75,0.6,0.3,0.2,0.4
+BANKINTER,Bankinter Group,2024,Financial Services,Financials,Spain,0.6820999999999999,239,0.85,0.85,0.6,0.7,0.75,0.85,0.2,0.75,0.7,0.85,0.85,0.5,0.5,0.6
+BARRATT DEVELOPMENTS,Barratt Developments PLC,2024,Construction and Real Estate,Industrials,United Kingdom,0.7071,224,0.85,0.85,0.6,0.85,0.85,0.85,0.2,0.85,0.6,0.85,0.85,0.5,0.4,0.8
+BARRY CALLEBAUT,Barry Callebaut AG,2024,N.A.,Agriculture & Food,Switzerland,0.6179,91,0.8,0.3,0.5,0.85,0.85,0.85,0.4,0.7,0.6,0.7,0.85,0.4,0.2,0.65
+BASF,BASF SE,2024,Chemical,Materials & Chemicals,Germany,0.75,477,0.85,0.6,0.85,0.85,0.8,0.85,0.5,0.85,0.8,0.85,0.85,0.5,0.85,0.5
+BAYER,Bayer AG,2024,Healthcare and Agriculture,Agriculture & Food,Germany,0.5464,12,0.5,0.6,0.4,0.4,0.75,0.7,0.4,0.2,0.5,0.65,0.4,0.65,0.65,0.85
+BCO BILBAO VIZCAYA ARGENTARIA,BBVA,2024,Banking,Financials,Spain,0.7643000000000001,698,0.85,0.6,0.65,0.85,0.85,0.85,0.4,0.85,0.85,0.85,0.85,0.6,0.8,0.85
+BCO SANTANDER,Santander,2024,Financial Services,Financials,Spain,0.7,211,0.75,0.6,0.7,0.85,0.75,0.85,0.5,0.75,0.6,0.7,0.85,0.65,0.75,0.5
+BEAZLEY,Beazley plc,2024,Insurance and Reinsurance,Financials,United Kingdom,0.7356999999999999,267,0.85,0.85,0.5,0.85,0.85,0.85,0.4,0.85,0.75,0.85,0.85,0.5,0.75,0.6
+BEIERSDORF,Beiersdorf AG,2024,N.A.,Consumer Goods,Germany,0.6893,355,0.85,0.2,0.75,0.75,0.75,0.85,0.5,0.7,0.85,0.75,0.8,0.7,0.6,0.6
+BELLWAY,Bellway Homes Limited,2024,Real Estate and Construction,Industrials,United Kingdom,0.6464,168,0.85,0.6,0.4,0.6,0.85,0.75,0.5,0.85,0.75,0.75,0.85,0.4,0.4,0.5
+BHP BILLITON,BHP Group Limited,2024,Mining,Materials & Chemicals,Unresolved,0.7570999999999999,254,0.8,0.75,0.85,0.65,0.85,0.85,0.5,0.85,0.7,0.85,0.85,0.6,0.75,0.75
+BILLERUD,Billerud,2024,Packaging and Materials,Materials & Chemicals,Sweden,0.7036,215,0.85,0.2,0.75,0.85,0.85,0.85,0.4,0.85,0.75,0.85,0.75,0.5,0.65,0.75
+BMW,BMW Group,2024,Automotive,Industrials,Germany,0.7214,432,0.85,0.6,0.85,0.95,0.85,0.85,0.5,0.75,0.75,0.85,0.65,0.4,0.55,0.7
+BNP PARIBAS,BNP Paribas,2024,Financial Services,Financials,France,0.48210000000000003,43,0.5,0.2,0.3,0.5,0.75,0.6,0.2,0.5,0.5,0.7,0.5,0.4,0.6,0.5
+BOLIDEN,Boliden,2024,Metals and Mining,Materials & Chemicals,Sweden,0.7820999999999999,192,0.75,0.5,0.8,0.85,0.85,0.85,0.75,0.85,0.85,0.95,0.85,0.65,0.75,0.7
+BOLLORE,Bolloré Group,2024,Oil logistics and Industry,Industrials,France,0.65,102,0.8,0.5,0.4,0.85,0.75,0.8,0.5,0.85,0.75,0.75,0.85,0.5,0.4,0.4
+BP,BP p.l.c.,2024,Oil and Gas,Energy,United Kingdom,0.5821000000000001,53,0.6,0.5,0.8,0.2,0.85,0.7,0.1,0.75,0.5,0.85,0.4,0.4,0.7,0.8
+BRENNTAG,Brenntag SE,2024,Chemical Distribution,Materials & Chemicals,Germany,0.6036,72,0.4,0.4,0.5,0.75,0.85,0.85,0.2,0.8,0.7,0.75,0.6,0.5,0.3,0.85
+BRITISH AMERICAN TOBACCO,BAT,2024,Tobacco,Consumer Goods,United Kingdom,0.4964,80,0.5,0.2,0.5,0.5,0.45,0.3,0.6,0.5,0.4,0.75,0.5,0.2,0.8,0.75
+BRITISH LAND COMPANY,British Land,2024,Real Estate,Real Estate,United Kingdom,0.5107,112,0.4,0.4,0.2,0.5,0.7,0.7,0.2,0.6,0.5,0.75,0.4,0.4,0.6,0.8
+BRITVIC,Britvic,2024,Soft Drinks,Consumer Goods,United Kingdom,0.35359999999999997,3,0.1,0.1,0.0,0.3,0.65,0.4,0.2,0.2,0.3,0.55,0.2,0.6,0.6,0.75
+BT GRP,BT Group plc,2024,Telecommunications,Telecom & Media,United Kingdom,0.4964,23,0.5,0.6,0.4,0.5,0.6,0.5,0.1,0.55,0.5,0.85,0.5,0.2,0.4,0.75
+BUNZL,BUNZL,2024,Distribution and Outsourcing,Business Services,United Kingdom,0.6643000000000001,23,0.85,0.2,0.5,0.85,0.85,0.85,0.7,0.8,0.8,0.8,0.7,0.5,0.2,0.7
+BUREAU VERITAS,Bureau Veritas,2024,"Testing, Inspection, and Certification (TIC)",Industrials,France,0.6036,528,0.85,0.4,0.2,0.6,0.75,0.85,0.2,0.7,0.75,0.7,0.75,0.4,0.5,0.8
+CAIXABANK,CaixaBank,2024,Financial Services,Financials,Spain,0.6464,102,0.85,0.6,0.5,0.7,0.75,0.7,0.2,0.85,0.8,0.85,0.85,0.4,0.5,0.5
+CAP GEMINI,Capgemini,2024,Consulting and Technology Services,Information Technology,France,0.35710000000000003,108,0.2,0.2,0.2,0.3,0.55,0.45,0.2,0.4,0.5,0.5,0.3,0.4,0.4,0.4
+CARLSBERG B,Carlsberg Group,2024,Beverage,Consumer Goods,Denmark,0.725,207,0.95,0.5,0.75,0.75,0.85,0.85,0.5,0.85,0.75,0.85,0.85,0.4,0.6,0.7
+CARREFOUR,Carrefour,2024,Retail,Consumer Goods,France,0.6820999999999999,199,0.7,0.2,0.75,0.85,0.75,0.75,0.5,0.85,0.65,0.85,0.75,0.5,0.85,0.6
+CASTELLUM,Castellum,2024,Real Estate,Real Estate,Sweden,0.7606999999999999,175,0.75,0.85,0.5,0.75,0.85,0.85,0.6,0.9,0.8,0.85,0.85,0.6,0.65,0.85
+CELLNEX TELECOM,"Cellnex Telecom, S.A.",2024,Telecommunications,Telecom & Media,Unresolved,0.4143,6,0.5,0.6,0.5,0.4,0.5,0.4,0.2,0.4,0.4,0.6,0.6,0.2,0.2,0.3
+CENTRICA,Centrica,2024,Energy,Energy,United Kingdom,0.4714,46,0.75,0.6,0.4,0.2,0.65,0.2,0.2,0.2,0.5,0.5,0.6,0.4,0.6,0.8
+CHRISTIAN DIOR,Christian Dior,2024,Luxury Goods,Consumer Goods,France,0.7893000000000001,436,0.85,0.6,0.75,0.85,0.85,0.9,0.6,0.85,0.85,0.85,0.8,0.6,0.85,0.85
+CIE FINANCIERE RICHEMONT,Compagnie Financière Richemont SA,2024,Luxury Goods,Consumer Goods,Switzerland,0.7356999999999999,92,0.8,0.85,0.65,0.7,0.8,0.8,0.5,0.85,0.85,0.85,0.85,0.3,0.8,0.7
+CLARIANT,Clariant Ltd,2024,Chemicals,Materials & Chemicals,Switzerland,0.6820999999999999,330,0.85,0.85,0.7,0.75,0.75,0.75,0.3,0.55,0.7,0.85,0.7,0.4,0.6,0.8
+CLOSE BROTHERS GRP,Close Brothers Group plc,2024,Financial Services,Financials,United Kingdom,0.6964,22,0.85,0.85,0.2,0.85,0.85,0.75,0.3,0.85,0.75,0.8,0.85,0.5,0.6,0.75
+CNH Industrial NV,CNH Industrial N.V.,2024,Agriculture and Construction,Agriculture & Food,Netherlands,0.6714,140,0.7,0.5,0.6,0.5,0.8,0.7,0.4,0.75,0.75,0.85,0.75,0.6,0.65,0.85
+COCA-COLA HBC,Coca-Cola HBC,2024,Beverage Industry,Consumer Goods,Switzerland,0.7893000000000001,132,0.85,0.85,0.85,0.8,0.75,0.85,0.4,0.85,0.85,0.85,0.85,0.6,0.85,0.85
+COFINIMMO,Cofinimmo,2024,Real Estate,Real Estate,Belgium,0.6321,331,0.5,0.75,0.2,0.5,0.85,0.8,0.5,0.75,0.7,0.85,0.85,0.4,0.6,0.6
+COLOPLAST B,Coloplast A/S,2024,Healthcare,Healthcare & Pharma,Denmark,0.6143,177,0.5,0.5,0.6,0.85,0.8,0.6,0.5,0.65,0.6,0.75,0.8,0.4,0.3,0.75
+COMMERZBANK,Commerzbank,2024,Banking,Financials,Germany,0.6143,258,0.85,0.6,0.5,0.7,0.75,0.85,0.2,0.7,0.4,0.65,0.85,0.5,0.55,0.5
+COMPASS GRP,Compass Group PLC,2024,Food and Support Services,Agriculture & Food,United Kingdom,0.575,42,0.5,0.5,0.6,0.4,0.75,0.5,0.45,0.6,0.85,0.75,0.75,0.4,0.5,0.5
+CONTINENTAL,Continental AG,2024,Automotive,Industrials,Germany,0.5964,340,0.5,0.5,0.55,0.7,0.75,0.85,0.4,0.75,0.7,0.75,0.75,0.45,0.4,0.3
+CREDIT AGRICOLE,Crédito Agrícola Group,2024,Financial,Financials,France,0.5679,194,0.4,0.3,0.4,0.8,0.75,0.85,0.4,0.7,0.6,0.6,0.85,0.5,0.4,0.4
+CREDIT SUISSE GRP,UBS Group AG,2024,Financial Services,Financials,Switzerland,0.7071,130,0.75,0.95,0.4,0.85,0.8,0.85,0.3,0.75,0.75,0.85,0.85,0.7,0.6,0.5
+CRH,CRH,2024,Construction and Building Materials,Industrials,Ireland,0.6464,112,0.5,0.5,0.55,0.7,0.7,0.65,0.4,0.75,0.8,0.85,0.65,0.5,0.75,0.75
+CRODA INTERNATIONAL,Croda International Plc,2024,Life Sciences and Industrial Specialties,Industrials,United Kingdom,0.5893,25,0.8,0.5,0.6,0.45,0.75,0.6,0.4,0.55,0.6,0.75,0.4,0.5,0.6,0.75
+DAIMLER,Daimler Truck,2024,Automotive,Industrials,Germany,0.6286,305,0.6,0.5,0.6,0.75,0.75,0.85,0.65,0.8,0.75,0.65,0.5,0.6,0.4,0.4
+DANONE,Danone,2024,Food and Beverage,Agriculture & Food,France,0.5428999999999999,31,0.5,0.2,0.2,0.5,0.75,0.6,0.5,0.4,0.65,0.75,0.4,0.6,0.7,0.85
+DANSKE BANK,Danske Bank A/S,2024,Financial Services,Financials,Denmark,0.6820999999999999,82,0.75,0.6,0.5,0.85,0.85,0.75,0.2,0.7,0.85,0.85,0.85,0.55,0.6,0.65
+DASSAULT AVIATION,Dassault Aviation,2024,Aerospace,Industrials,France,0.5393,311,0.5,0.4,0.45,0.7,0.75,0.5,0.2,0.85,0.65,0.55,0.7,0.4,0.5,0.4
+DAVIDE CAMPARI,Davide Campari-Milano N.V.,2024,Spirits,Consumer Goods,Italy,0.5607,547,0.6,0.4,0.45,0.6,0.65,0.85,0.4,0.7,0.75,0.7,0.6,0.2,0.4,0.55
+DCC,DCC plc,2024,Oil and Gas,Energy,Ireland,0.525,51,0.4,0.2,0.4,0.85,0.85,0.85,0.2,0.85,0.4,0.5,0.75,0.4,0.4,0.3
+DEMANT,Demant,2024,Hearing Healthcare,Healthcare & Pharma,Denmark,0.6143,208,0.75,0.4,0.4,0.85,0.75,0.85,0.2,0.85,0.7,0.75,0.7,0.4,0.7,0.3
+DERWENT LONDON,Derwent London plc,2024,Real Estate,Real Estate,United Kingdom,0.35710000000000003,45,0.2,0.1,0.1,0.2,0.6,0.2,0.5,0.2,0.3,0.5,0.2,0.6,0.5,0.8
+DEUTSCHE BANK,Deutsche Bank,2024,Financial Services,Financials,Germany,0.27140000000000003,19,0.1,0.1,0.0,0.2,0.4,0.45,0.1,0.1,0.2,0.3,0.2,0.5,0.4,0.75
+DEUTSCHE BOERSE,Deutsche Börse,2024,Financial Services,Financials,Germany,0.6179,369,0.95,0.2,0.45,0.85,0.75,0.8,0.2,0.75,0.65,0.75,0.8,0.5,0.4,0.6
+DEUTSCHE POST,Deutsche Post AG,2024,Logistics,Industrials,Germany,0.5179,103,0.7,0.2,0.6,0.4,0.7,0.7,0.4,0.5,0.5,0.5,0.4,0.5,0.4,0.75
+DIAGEO,Diageo,2024,Consumer Products,Consumer Goods,United Kingdom,0.6536,124,0.75,0.5,0.3,0.8,0.85,0.85,0.5,0.6,0.75,0.75,0.6,0.6,0.7,0.6
+DIRECT LINE INSURANCE GROUP,Direct Line Group,2024,Insurance,Financials,United Kingdom,0.5536,14,0.5,0.4,0.2,0.5,0.75,0.65,0.5,0.5,0.75,0.75,0.5,0.4,0.5,0.85
+DKSH HOLDING,DKSH Holding Ltd.,2024,Market Expansion Services,Business Services,Switzerland,0.6607,114,0.5,0.85,0.6,0.75,0.8,0.85,0.5,0.8,0.5,0.85,0.85,0.5,0.4,0.5
+DNB,DNB Bank ASA,2024,Financial Services,Financials,Norway,0.6679,358,0.85,0.85,0.5,0.85,0.85,0.75,0.2,0.85,0.75,0.75,0.85,0.5,0.5,0.3
+DRAX GRP,Drax Group plc,2024,Energy,Energy,United Kingdom,0.7429000000000001,285,0.85,0.85,0.7,0.75,0.75,0.85,0.6,0.75,0.7,0.85,0.85,0.5,0.85,0.55
+DS SMITH,DS Smith,2024,Packaging,Materials & Chemicals,United Kingdom,0.7179000000000001,76,0.8,0.6,0.65,0.7,0.75,0.75,0.4,0.85,0.85,0.85,0.65,0.6,0.85,0.75
+DUFRY GRP,Avolta,2024,Travel retail and F&B industry,Consumer Goods,Switzerland,0.575,63,0.3,0.5,0.5,0.5,0.75,0.7,0.5,0.7,0.6,0.8,0.6,0.4,0.6,0.6
+EDENRED,Edenred,2024,Digital services and solutions,Information Technology,France,0.4286,50,0.5,0.5,0.2,0.4,0.5,0.5,0.2,0.5,0.4,0.5,0.6,0.2,0.4,0.6
+EDP ENERGIAS DE PORTUGAL,EDP,2024,Electricity and Energy,Energy,Portugal,0.275,12,0.2,0.1,0.1,0.1,0.6,0.3,0.2,0.1,0.1,0.3,0.1,0.6,0.3,0.75
+EIFFAGE,Eiffage,2024,N.A.,Industrials,France,0.6321,44,0.85,0.5,0.2,0.6,0.85,0.7,0.4,0.85,0.7,0.8,0.8,0.5,0.5,0.6
+ELECTROLUX B,Electrolux Group,2024,Home Appliances,Consumer Goods,Sweden,0.7393000000000001,60,0.85,0.85,0.75,0.75,0.8,0.75,0.45,0.75,0.75,0.85,0.85,0.6,0.5,0.85
+ELEKTA B,N.A.,2024,N.A.,Healthcare & Pharma,Sweden,0.3179,129,0.5,0.4,0.2,0.2,0.2,0.2,0.2,0.2,0.5,0.3,0.4,0.2,0.2,0.75
+ELISA CORPORATION,Elisa Corporation,2024,Telecommunications,Telecom & Media,Finland,0.6321,204,0.85,0.2,0.6,0.85,0.85,0.75,0.3,0.75,0.75,0.65,0.7,0.4,0.5,0.7
+ELIS,Elis,2024,N.A.,Business Services,France,0.7679,144,0.85,0.85,0.6,0.85,0.85,0.85,0.6,0.85,0.75,0.8,0.85,0.6,0.6,0.85
+EMS-CHEMIE HLDG,EMS-CHEMIE HOLDING AG,2024,High Performance Polymers and Specialty Chemicals,Materials & Chemicals,Switzerland,0.5929,37,0.75,0.85,0.3,0.6,0.85,0.75,0.2,0.5,0.5,0.75,0.6,0.4,0.4,0.85
+ENAGAS,N.A.,2024,Energy,Energy,Spain,0.7393000000000001,358,0.85,0.6,0.85,0.85,0.85,0.85,0.4,0.8,0.75,0.85,0.85,0.4,0.8,0.65
+ENDESA,"ENDESA, S.A.",2024,Energy,Energy,Spain,0.6857,60,0.45,0.5,0.45,0.7,0.75,0.85,0.4,0.8,0.85,0.85,0.85,0.6,0.85,0.7
+ENEL,Enel,2024,Energy,Energy,Italy,0.2643,43,0.2,0.2,0.3,0.2,0.3,0.6,0.1,0.3,0.1,0.6,0.2,0.2,0.2,0.2
+ENI,Eni,2024,Energy,Energy,Italy,0.3821,8,0.2,0.2,0.4,0.3,0.75,0.4,0.3,0.2,0.4,0.5,0.4,0.5,0.3,0.5
+ERICSSON LM B,Ericsson,2024,Telecommunications,Telecom & Media,Sweden,0.7143,65,0.85,0.85,0.75,0.85,0.85,0.75,0.4,0.85,0.75,0.7,0.7,0.5,0.4,0.8
+ERSTE GROUP BANK,Erste Group,2024,Banking and Financial Services,Financials,Austria,0.6071,214,0.85,0.75,0.5,0.85,0.7,0.85,0.5,0.7,0.65,0.5,0.55,0.4,0.4,0.3
+ESSILOR INTERNATIONAL,EssilorLuxottica,2024,Optical and Eyewear,Healthcare & Pharma,France,0.6607,154,0.85,0.5,0.5,0.85,0.85,0.85,0.5,0.85,0.6,0.85,0.75,0.4,0.4,0.5
+EURAZEO,Eurazeo,2024,Investment Management,Financials,France,0.7143,52,0.75,0.5,0.6,0.85,0.85,0.75,0.4,0.85,0.7,0.85,0.85,0.6,0.6,0.85
+EURONEXT,Euronext,2024,Finance,Financials,Netherlands,0.6286,71,0.85,0.85,0.4,0.7,0.65,0.65,0.3,0.85,0.65,0.85,0.85,0.4,0.4,0.4
+EXOR,Exor N.V.,2024,Investment Holding,Financials,Netherlands,0.6036,64,0.85,0.2,0.5,0.85,0.85,0.85,0.3,0.7,0.7,0.75,0.6,0.4,0.4,0.5
+EXPERIAN,Experian plc,2024,Professional and Commercial Services,Business Services,United Kingdom,0.3321,21,0.3,0.2,0.1,0.2,0.75,0.3,0.2,0.2,0.3,0.3,0.3,0.5,0.5,0.5
+FERROVIAL,Ferrovial,2024,Infrastructure and Construction,Industrials,Spain,0.8179000000000001,459,0.85,0.85,0.85,0.85,0.85,0.85,0.6,0.85,0.85,0.85,0.85,0.75,0.85,0.75
+FLUGHAFEN ZURICH,Zurich Airport Ltd.,2024,Transport and Infrastructure,Industrials,Switzerland,0.575,242,0.75,0.75,0.6,0.5,0.8,0.85,0.2,0.5,0.3,0.85,0.75,0.2,0.5,0.5
+FREENET,freenet AG,2024,Telecommunications,Telecom & Media,Germany,0.6393,247,0.95,0.6,0.7,0.7,0.7,0.85,0.5,0.75,0.6,0.6,0.8,0.3,0.4,0.5
+FRESENIUS MEDICAL CARE,Fresenius Medical Care,2024,Healthcare,Healthcare & Pharma,Germany,0.6643000000000001,108,0.8,0.6,0.6,0.6,0.8,0.85,0.5,0.75,0.75,0.85,0.85,0.3,0.55,0.5
+FRESENIUS,Helios Kliniken GmbH,2024,Healthcare,Healthcare & Pharma,Germany,0.4143,46,0.5,0.2,0.7,0.2,0.5,0.3,0.1,0.4,0.5,0.5,0.4,0.5,0.4,0.6
+GALENICA,Galenica Ltd.,2024,N.A.,Other,Switzerland,0.47859999999999997,96,0.85,0.75,0.4,0.2,0.7,0.4,0.2,0.4,0.5,0.8,0.2,0.2,0.4,0.7
+GAMESA,Games Workshop Group PLC,2024,Manufacturing and Retail of Miniature Figures and Games,Consumer Goods,United Kingdom,0.6820999999999999,93,0.7,0.85,0.2,0.85,0.75,0.85,0.5,0.7,0.6,0.85,0.85,0.4,0.65,0.8
+GEA GRP,GEA Group,2024,N.A.,Industrials,Germany,0.6570999999999999,73,0.6,0.4,0.2,0.7,0.75,0.75,0.5,0.8,0.7,0.85,0.8,0.6,0.8,0.75
+GECINA,Gecina,2024,Real Estate,Real Estate,France,0.4214,56,0.5,0.2,0.4,0.2,0.75,0.5,0.5,0.5,0.2,0.55,0.4,0.5,0.4,0.3
+GEORG FISCHER,GF,2024,N.A.,Industrials,Switzerland,0.6857,108,0.85,0.5,0.75,0.75,0.85,0.85,0.1,0.75,0.75,0.7,0.75,0.5,0.65,0.85
+GERRESHEIMER,Gerresheimer AG,2024,"Pharmaceutical, Biotech, and Cosmetic Industry",Healthcare & Pharma,Germany,0.6321,62,0.5,0.85,0.45,0.5,0.65,0.5,0.4,0.7,0.75,0.85,0.85,0.7,0.4,0.75
+GETINGE B,Getinge,2024,Healthcare and Life Sciences,Healthcare & Pharma,Sweden,0.4107,8,0.0,0.1,0.0,0.3,0.6,0.6,0.2,0.4,0.6,0.75,0.2,0.6,0.65,0.75
+GIVAUDAN,Givaudan,2024,N.A.,Materials & Chemicals,Switzerland,0.7714,218,0.7,0.65,0.75,0.7,0.85,0.85,0.75,0.85,0.85,0.85,0.85,0.6,0.8,0.75
+GJENSIDIGE FORSIKRING,Gjensidige,2024,Insurance,Financials,Norway,0.7143,318,0.8,0.5,0.75,0.85,0.8,0.85,0.4,0.9,0.85,0.85,0.85,0.5,0.4,0.7
+GLAXOSMITHKLINE,GSK Stockmann,2024,Legal,Healthcare & Pharma,United Kingdom,0.2,20,0.2,0.2,0.1,0.2,0.3,0.2,0.2,0.2,0.1,0.4,0.2,0.1,0.2,0.2
+GLENCORE PLC,Glencore plc,2024,Natural Resources,Materials & Chemicals,Switzerland,0.7321,70,0.75,0.6,0.85,0.7,0.75,0.7,0.5,0.75,0.85,0.85,0.85,0.6,0.85,0.65
+GN STORE NORD,LANXESS,2024,Chemical Industry,Materials & Chemicals,Germany,0.6964,140,0.8,0.6,0.6,0.7,0.7,0.85,0.5,0.8,0.75,0.75,0.75,0.5,0.65,0.8
+GRAFTON GRP,Grafton Group plc,2024,Building Materials Distribution and Retail,Consumer Goods,United Kingdom,0.5964,28,0.75,0.3,0.3,0.8,0.8,0.8,0.45,0.5,0.8,0.85,0.5,0.4,0.4,0.7
+GRP SOCIETE GENERALE,Societe Generale,2024,Banking and Financial Services,Financials,France,0.5428999999999999,68,0.6,0.5,0.4,0.5,0.75,0.65,0.1,0.75,0.5,0.75,0.85,0.4,0.45,0.4
+HANNOVER RUECK,Hannover Re,2024,Reinsurance,Financials,Germany,0.6964,210,0.85,0.85,0.4,0.85,0.85,0.85,0.0,0.85,0.85,0.85,0.85,0.5,0.45,0.75
+HARGREAVES LANSDOWN,Hargreaves Lansdown,2024,Financial Services,Financials,United Kingdom,0.5393,185,0.5,0.4,0.2,0.4,0.85,0.75,0.1,0.5,0.4,0.85,0.8,0.5,0.5,0.8
+HEINEKEN HLDG,Heineken Holding N.V.,2024,Beverage,Consumer Goods,Netherlands,0.6679,132,0.75,0.85,0.85,0.75,0.85,0.7,0.3,0.85,0.85,0.75,0.85,0.4,0.3,0.3
+HEINEKEN,Heineken N.V.,2024,Beverage,Consumer Goods,Netherlands,0.7536,305,0.85,0.85,0.75,0.75,0.85,0.85,0.5,0.85,0.85,0.8,0.75,0.2,0.85,0.85
+HELVETIA HLDG,Helvetia Holding AG,2024,Insurance,Financials,Switzerland,0.5857,187,0.5,0.2,0.3,0.85,0.85,0.85,0.2,0.85,0.8,0.45,0.85,0.5,0.5,0.5
+HENKEL PREF,Henkel AG & Co. KGaA,2024,Adhesive Technologies and Consumer Brands,Other,Germany,0.6464,320,0.85,0.85,0.75,0.6,0.65,0.6,0.45,0.65,0.85,0.75,0.5,0.3,0.75,0.5
+HENNES  MAURITZ B,H&M Group,2024,Fashion and Design,Consumer Goods,Sweden,0.6357,85,0.5,0.4,0.65,0.85,0.85,0.85,0.5,0.8,0.7,0.8,0.6,0.3,0.6,0.5
+HIKMA PHARMACEUTICALS,Hikma,2024,Pharmaceuticals,Healthcare & Pharma,Unresolved,0.4893,53,0.5,0.4,0.2,0.5,0.7,0.4,0.2,0.75,0.8,0.6,0.4,0.5,0.4,0.5
+HOWDEN JOINERY GRP,Howden Joinery Group Plc,2024,Manufacturing,Industrials,United Kingdom,0.6929000000000001,14,0.65,0.75,0.2,0.85,0.85,0.85,0.75,0.75,0.5,0.85,0.85,0.6,0.4,0.85
+HUGO BOSS,HUGO BOSS AG,2024,Fashion and Apparel,Consumer Goods,Germany,0.7106999999999999,341,0.6,0.95,0.7,0.7,0.75,0.75,0.5,0.75,0.7,0.85,0.85,0.4,0.8,0.65
+HUHTAMAKI,Huhtamaki,2024,Packaging,Materials & Chemicals,Finland,0.6820999999999999,204,0.85,0.5,0.6,0.75,0.75,0.85,0.2,0.85,0.7,0.75,0.85,0.65,0.55,0.7
+IAG,International Consolidated Airlines Group (IAG),2024,Aviation,Industrials,Spain,0.6893,72,0.85,0.6,0.6,0.85,0.75,0.85,0.5,0.95,0.8,0.75,0.75,0.4,0.4,0.6
+IBERDROLA,Iberdrola,2024,Energy,Energy,Spain,0.7179000000000001,411,0.75,0.75,0.85,0.75,0.75,0.85,0.4,0.85,0.7,0.85,0.75,0.2,0.85,0.75
+IG GRP HLDG,IG Group Holdings plc,2024,Financial Services,Financials,United Kingdom,0.55,184,0.75,0.6,0.2,0.6,0.7,0.75,0.5,0.6,0.5,0.7,0.5,0.4,0.4,0.5
+IMI,"Integrated Micro-Electronics, Inc.",2024,Electronics Manufacturing,Industrials,Unresolved,0.575,26,0.5,0.85,0.2,0.5,0.75,0.75,0.1,0.65,0.5,0.75,0.85,0.4,0.5,0.75
+IMPERIAL BRANDS,Imperial Brands PLC,2024,Tobacco,Consumer Goods,United Kingdom,0.75,31,0.85,0.85,0.3,0.85,0.85,0.85,0.5,0.85,0.75,0.95,0.85,0.6,0.6,0.85
+INCHCAPE,Inchcape plc,2024,Automotive Distribution,Industrials,United Kingdom,0.39289999999999997,70,0.5,0.4,0.4,0.2,0.4,0.4,0.5,0.3,0.4,0.6,0.4,0.4,0.4,0.2
+INDIVIOR,Indivior,2024,Pharmaceuticals,Healthcare & Pharma,Unresolved,0.55,41,0.5,0.6,0.4,0.5,0.75,0.65,0.4,0.5,0.5,0.7,0.8,0.4,0.5,0.5
+INDUSTRIVARDEN A,Industrivärden,2024,Financial Services,Financials,Sweden,0.6536,14,0.75,0.85,0.6,0.75,0.8,0.75,0.2,0.65,0.6,0.8,0.8,0.6,0.4,0.6
+INFINEON TECHNOLOGIES,Infineon Technologies AG,2024,Semiconductor,Industrials,Germany,0.5107,81,0.3,0.4,0.6,0.4,0.7,0.3,0.2,0.6,0.8,0.7,0.5,0.4,0.4,0.85
+INFORMA,Informa PLC,2024,Knowledge and Information Economy,Business Services,United Kingdom,0.3786,56,0.2,0.4,0.2,0.3,0.7,0.4,0.2,0.4,0.4,0.4,0.4,0.4,0.2,0.7
+ING GRP,ING Group,2024,Banking and Financial Services,Financials,Netherlands,0.725,18,0.75,0.85,0.65,0.65,0.8,0.75,0.4,0.8,0.75,0.85,0.85,0.6,0.8,0.65
+INTERTEK GRP,Intertek Group plc,2024,"Testing, Inspection and Certification",Business Services,United Kingdom,0.5214,136,0.5,0.5,0.75,0.4,0.65,0.5,0.2,0.5,0.5,0.65,0.85,0.2,0.3,0.8
+INTESA SANPAOLO,Intesa Sanpaolo,2024,Financial Services,Financials,Italy,0.475,142,0.5,0.4,0.4,0.2,0.85,0.6,0.2,0.4,0.2,0.75,0.2,0.5,0.6,0.85
+INVESTEC,Investec,2024,Financial Services,Financials,United Kingdom,0.6857,136,0.85,0.85,0.6,0.7,0.85,0.7,0.3,0.85,0.7,0.75,0.85,0.5,0.5,0.6
+ISS AS,ISS Relocation LLC,2024,Relocation Services,Business Services,Unresolved,0.275,28,0.2,0.2,0.3,0.2,0.5,0.3,0.1,0.2,0.3,0.55,0.2,0.2,0.2,0.4
+ITV,ITV,2024,Broadcasting,Telecom & Media,United Kingdom,0.225,20,0.0,0.1,0.0,0.2,0.45,0.3,0.1,0.2,0.1,0.2,0.1,0.5,0.2,0.7
+Industria de Diseno Textil SA,Inditex,2024,N.A.,Consumer Goods,Spain,0.7643000000000001,283,0.75,0.7,0.85,0.85,0.8,0.85,0.5,0.85,0.8,0.85,0.75,0.6,0.85,0.7
+JULIUS BAER GRP,Julius Baer Group,2024,Financial Services,Financials,Switzerland,0.6857,99,0.85,0.5,0.5,0.7,0.85,0.85,0.4,0.85,0.45,0.85,0.85,0.6,0.5,0.85
+JYSKE BANK,Jyske Bank,2024,Financial Services,Financials,Denmark,0.4893,275,0.75,0.5,0.2,0.5,0.65,0.75,0.3,0.65,0.45,0.4,0.8,0.4,0.3,0.2
+K + S,K+S Aktiengesellschaft,2024,"Manufacture of chemicals, specifically fertilizers",Materials & Chemicals,Germany,0.6679,326,0.75,0.5,0.8,0.85,0.75,0.85,0.45,0.75,0.65,0.65,0.75,0.4,0.5,0.7
+KBC GRP,KBC Group,2024,Finance,Financials,Belgium,0.6786,152,0.75,0.5,0.6,0.75,0.85,0.8,0.4,0.7,0.6,0.85,0.85,0.5,0.85,0.5
+KERRY GRP,Kerry Properties Limited,2024,Real Estate,Real Estate,Unresolved,0.75,109,0.85,0.75,0.4,0.85,0.85,0.85,0.5,0.75,0.85,0.8,0.85,0.5,0.85,0.85
+KESKO,Kesko,2024,N.A.,Consumer Goods,Finland,0.6143,277,0.85,0.7,0.2,0.7,0.75,0.75,0.5,0.85,0.8,0.5,0.8,0.3,0.2,0.7
+KINGFISHER,Kingfisher,2024,Retail – Consumer Discretionary,Consumer Goods,United Kingdom,0.6214,49,0.75,0.75,0.7,0.5,0.6,0.65,0.5,0.6,0.5,0.75,0.65,0.4,0.5,0.85
+KINGSPAN GRP,Kingspan Insulated Panels North America,2024,Insulated Panels Manufacturing,Industrials,Unresolved,0.5071,75,0.4,0.2,0.4,0.5,0.75,0.75,0.2,0.5,0.7,0.75,0.6,0.4,0.45,0.5
+KINNEVIK,Kinnevik AB,2024,Investment,Financials,Sweden,0.5786,113,0.75,0.75,0.3,0.5,0.75,0.6,0.1,0.85,0.6,0.65,0.8,0.5,0.2,0.75
+KION GROUP,KION GROUP AG,2024,Material handling and intralogistics,Industrials,Germany,0.6570999999999999,419,0.85,0.5,0.6,0.75,0.75,0.7,0.5,0.75,0.75,0.7,0.85,0.6,0.5,0.4
+KLEPIERRE,KLÉPIERRE,2024,Real Estate,Real Estate,France,0.7321,396,0.85,0.85,0.3,0.85,0.85,0.85,0.5,0.85,0.65,0.9,0.85,0.5,0.65,0.8
+KONE B,KONE Corporation,2024,Electrical and Electronic Equipment,Industrials,Finland,0.7393000000000001,54,0.85,0.85,0.7,0.85,0.85,0.85,0.65,0.85,0.8,0.8,0.85,0.4,0.4,0.65
+KPN,KPN,2024,Telecommunications,Telecom & Media,Netherlands,0.7071,117,0.85,0.8,0.65,0.75,0.8,0.75,0.5,0.85,0.85,0.75,0.85,0.4,0.4,0.7
+KUEHNE  NAGEL,Kuehne+Nagel,2024,Logistics,Industrials,Switzerland,0.725,75,0.85,0.85,0.6,0.85,0.85,0.85,0.4,0.85,0.65,0.7,0.85,0.5,0.5,0.85
+LAND SECURITIES,Land Securities Group PLC,2024,Real Estate,Real Estate,United Kingdom,0.7929,57,0.8,0.85,0.6,0.75,0.8,0.75,0.75,0.85,0.85,0.85,0.85,0.7,0.85,0.85
+LANXESS,GN Store Nord,2024,N.A.,Healthcare & Pharma,Denmark,0.6286,193,0.85,0.4,0.7,0.85,0.75,0.65,0.4,0.75,0.65,0.6,0.85,0.65,0.5,0.2
+LEGAL  GENERAL GRP,Legal & General Group Plc,2024,Financial Services,Financials,United Kingdom,0.5536,73,0.5,0.7,0.7,0.6,0.75,0.5,0.2,0.7,0.7,0.75,0.65,0.3,0.3,0.4
+LEGRAND,Legrand,2024,Building sector,Industrials,France,0.4607,47,0.5,0.5,0.2,0.4,0.75,0.4,0.1,0.5,0.4,0.6,0.65,0.4,0.3,0.75
+LINDE,Linde Material Handling,2024,N.A.,Financials,Germany,0.5286,68,0.5,0.4,0.4,0.3,0.65,0.4,0.3,0.7,0.8,0.8,0.5,0.5,0.5,0.65
+LLOYDS BANKING GRP,Lloyds Banking Group,2024,Financial Services,Financials,United Kingdom,0.7106999999999999,154,0.85,0.65,0.5,0.65,0.85,0.85,0.4,0.75,0.7,0.85,0.85,0.6,0.85,0.6
+LOGITECH INTERNATIONAL,Logitech International S.A.,2024,Technology,Information Technology,Switzerland,0.7,135,0.75,0.85,0.5,0.7,0.75,0.7,0.6,0.75,0.75,0.85,0.8,0.55,0.85,0.4
+LOREAL,L'Oréal,2024,Beauty and Personal Care,Consumer Goods,France,0.5036,26,0.2,0.2,0.5,0.3,0.7,0.5,0.2,0.7,0.75,0.75,0.2,0.65,0.8,0.6
+LUFTHANSA,Lufthansa Group,2024,Aviation,Industrials,Germany,0.39289999999999997,27,0.2,0.2,0.4,0.4,0.5,0.3,0.4,0.7,0.6,0.4,0.2,0.2,0.4,0.6
+LVMH MOET HENNESSY,LVMH,2024,Luxury Goods,Consumer Goods,France,0.7570999999999999,160,0.85,0.6,0.5,0.85,0.85,0.75,0.5,0.75,0.85,0.85,0.75,0.8,0.85,0.85
+LafargeHolcim,Holcim Ltd,2024,Construction,Industrials,Switzerland,0.7786,94,0.85,0.7,0.75,0.85,0.85,0.85,0.5,0.85,0.85,0.85,0.85,0.7,0.85,0.6
+MAN GRP,MAN Truck & Bus,2024,Automotive,Industrials,Germany,0.5107,24,0.2,0.4,0.2,0.5,0.7,0.4,0.5,0.65,0.75,0.75,0.6,0.4,0.4,0.7
+MARKS  SPENCER GRP,Marks and Spencer,2024,Retail,Consumer Goods,United Kingdom,0.4607,17,0.2,0.2,0.2,0.3,0.6,0.4,0.4,0.6,0.6,0.6,0.2,0.7,0.6,0.85
+MELROSE INDUSTRIES,Melrose Industries PLC,2024,N.A.,Industrials,United Kingdom,0.7214,86,0.85,0.85,0.5,0.75,0.85,0.85,0.5,0.8,0.5,0.85,0.85,0.6,0.5,0.85
+MERLIN PROPERTIES SOCIMI,MERLIN Properties,2024,Real Estate,Real Estate,Spain,0.5714,136,0.5,0.5,0.4,0.5,0.7,0.6,0.6,0.6,0.6,0.75,0.65,0.5,0.6,0.5
+METSO,Metso Corporation,2024,Industrial Machinery & Goods,Industrials,Finland,0.2571,6,0.2,0.1,0.2,0.2,0.4,0.2,0.2,0.2,0.2,0.5,0.1,0.5,0.4,0.2
+MICHELIN,N.A.,2024,N.A.,Industrials,France,0.4036,145,0.2,0.2,0.2,0.5,0.65,0.6,0.4,0.4,0.4,0.55,0.2,0.4,0.75,0.2
+MONDI,Mondi Group,2024,Paper and Forestry,Agriculture & Food,United Kingdom,0.7393000000000001,110,0.75,0.6,0.85,0.75,0.85,0.65,0.5,0.85,0.85,0.85,0.8,0.5,0.8,0.75
+MUENCHENER RUECK,Munich Reinsurance Company,2024,Insurance,Financials,Germany,0.6714,374,0.75,0.75,0.65,0.85,0.75,0.8,0.7,0.7,0.8,0.65,0.6,0.4,0.5,0.5
+NATIONAL GRID,National Grid plc,2024,Utilities,Utilities,United Kingdom,0.5071,41,0.3,0.2,0.4,0.6,0.75,0.5,0.2,0.4,0.85,0.75,0.2,0.5,0.75,0.7
+NEL,Nel ASA,2024,N.A.,Energy,Norway,0.5786,168,0.5,0.2,0.4,0.75,0.85,0.8,0.4,0.75,0.8,0.75,0.4,0.5,0.6,0.4
+NESTE,Neste Oyj,2024,Oil and Gas,Energy,Finland,0.4143,27,0.3,0.2,0.75,0.3,0.75,0.3,0.3,0.2,0.5,0.6,0.5,0.4,0.5,0.2
+NESTLE,Nestlé,2024,Food and Beverage,Agriculture & Food,Switzerland,0.5893,50,0.2,0.2,0.75,0.6,0.8,0.7,0.5,0.7,0.75,0.8,0.6,0.4,0.5,0.75
+NEXT,NEXT plc,2024,"Fashion, Homeware, and Beauty",Consumer Goods,United Kingdom,0.6429,57,0.75,0.65,0.65,0.7,0.75,0.8,0.4,0.5,0.75,0.75,0.5,0.4,0.6,0.8
+NIBE INDUSTRIER B,NIBE Industrier AB,2024,Manufacturing,Industrials,Sweden,0.525,200,0.5,0.5,0.6,0.65,0.75,0.75,0.5,0.45,0.5,0.5,0.5,0.5,0.45,0.2
+NN GROUP,NN,2024,N.A.,Financials,Netherlands,0.3643,38,0.5,0.4,0.5,0.2,0.4,0.4,0.2,0.5,0.5,0.4,0.4,0.2,0.4,0.1
+NOKIA,Nokia,2024,N.A.,Telecom & Media,Finland,0.7356999999999999,107,0.85,0.2,0.8,0.8,0.85,0.85,0.4,0.9,0.75,0.85,0.85,0.6,0.8,0.8
+NORDEA BANK,Nordea,2024,Financial Services,Financials,Finland,0.4,20,0.5,0.4,0.2,0.5,0.5,0.5,0.1,0.4,0.4,0.3,0.6,0.4,0.4,0.4
+NORSK HYDRO,Hydro,2024,N.A.,Materials & Chemicals,Norway,0.8179000000000001,283,0.75,0.65,0.85,0.85,0.85,0.85,0.8,0.85,0.85,0.85,0.85,0.75,0.85,0.85
+NOVARTIS,Novartis,2024,Pharmaceuticals,Healthcare & Pharma,Switzerland,0.7214,75,0.75,0.7,0.5,0.85,0.85,0.85,0.75,0.75,0.7,0.8,0.85,0.4,0.6,0.75
+NOVO NORDISK B,Novo Nordisk,2024,Pharmaceuticals,Healthcare & Pharma,Denmark,0.3893,16,0.2,0.2,0.0,0.3,0.85,0.3,0.2,0.2,0.7,0.75,0.1,0.5,0.4,0.75
+NOVOZYMES,Novonesis,2024,N.A.,Materials & Chemicals,Denmark,0.6536,212,0.4,0.5,0.65,0.8,0.85,0.85,0.5,0.75,0.75,0.85,0.55,0.5,0.6,0.6
+OCADO,Ocado Retail Limited,2024,Online Supermarket/Retail,Consumer Goods,United Kingdom,0.5714,52,0.6,0.4,0.4,0.5,0.85,0.75,0.5,0.5,0.6,0.6,0.5,0.45,0.5,0.85
+OMV,OMV Aktiengesellschaft,2024,Energy,Energy,Austria,0.6607,328,0.7,0.5,0.85,0.85,0.8,0.85,0.5,0.75,0.7,0.7,0.85,0.5,0.5,0.2
+ORANGE,Orange,2024,Tech-Telecom,Telecom & Media,France,0.4071,40,0.8,0.5,0.2,0.5,0.55,0.5,0.1,0.4,0.2,0.55,0.5,0.3,0.2,0.4
+ORION B,Orion Corporation,2024,Pharmaceutical,Healthcare & Pharma,Finland,0.6820999999999999,215,0.85,0.85,0.5,0.65,0.8,0.85,0.55,0.85,0.75,0.75,0.85,0.4,0.5,0.4
+ORKLA,Orkla ASA,2024,Industrial Investment,Financials,Norway,0.6036,7,0.8,0.85,0.75,0.5,0.7,0.4,0.2,0.7,0.6,0.85,0.7,0.4,0.4,0.6
+PANDORA,Pandora A/S,2024,Jewelry,Consumer Goods,Denmark,0.6214,173,0.75,0.5,0.6,0.6,0.85,0.8,0.3,0.75,0.8,0.65,0.8,0.4,0.4,0.5
+PARTNERS GRP HLDG,Partners Group,2024,Private Markets,Financials,Switzerland,0.6214,87,0.85,0.5,0.5,0.85,0.85,0.6,0.2,0.85,0.5,0.75,0.85,0.5,0.4,0.5
+PEARSON,Pearson plc,2024,Education,Business Services,United Kingdom,0.7393000000000001,24,0.85,0.85,0.4,0.85,0.85,0.85,0.55,0.85,0.75,0.85,0.85,0.4,0.6,0.85
+PENNON GRP,Pennon Group plc,2024,Water Utilities and Services,Utilities,United Kingdom,0.7857,43,0.95,0.85,0.5,0.85,0.85,0.85,0.3,0.85,0.85,0.85,0.85,0.75,0.85,0.85
+PERNOD RICARD,Martell Mumm Perrier-Jouët,2024,Beverage,Consumer Goods,France,0.4393,38,0.2,0.2,0.2,0.5,0.75,0.55,0.2,0.7,0.4,0.75,0.2,0.4,0.6,0.5
+PERSIMMON,Persimmon Plc,2024,Construction and Homebuilding,Industrials,United Kingdom,0.7036,200,0.5,0.85,0.6,0.8,0.85,0.85,0.4,0.75,0.5,0.85,0.75,0.7,0.6,0.85
+PHILIPS,Koninklijke Philips N.V.,2024,Health Technology,Information Technology,Netherlands,0.3821,17,0.3,0.2,0.4,0.4,0.75,0.3,0.2,0.2,0.2,0.6,0.2,0.5,0.5,0.6
+PHOENIX GROUP HDG,PHOENIX Pharma SE,2024,Pharmaceutical Wholesale and Retail,Consumer Goods,Germany,0.4571,30,0.5,0.5,0.6,0.3,0.5,0.4,0.3,0.75,0.7,0.55,0.8,0.2,0.1,0.2
+PORSCHE PREF,CNH Industrial N.V.,2024,Agriculture and Construction Equipment,Agriculture & Food,Netherlands,0.6820999999999999,140,0.8,0.5,0.6,0.45,0.85,0.75,0.5,0.75,0.8,0.85,0.75,0.5,0.6,0.85
+PRUDENTIAL,Prudential plc,2024,Insurance,Financials,United Kingdom,0.6893,87,0.85,0.6,0.5,0.85,0.85,0.8,0.4,0.8,0.85,0.8,0.75,0.6,0.4,0.6
+PRYSMIAN,Prysmian,2024,N.A.,Industrials,Italy,0.6107,33,0.6,0.4,0.45,0.7,0.75,0.75,0.5,0.7,0.7,0.85,0.65,0.4,0.55,0.55
+PSP SWISS PROPERTY,PSP Swiss Property,2024,Real Estate,Real Estate,Switzerland,0.5714,65,0.4,0.3,0.2,0.75,0.75,0.8,0.5,0.65,0.5,0.65,0.8,0.6,0.5,0.6
+PUBLICIS GRP,Publicis Groupe SA,2024,Communications and Technology,Information Technology,France,0.6570999999999999,404,0.75,0.4,0.4,0.75,0.85,0.85,0.5,0.85,0.7,0.85,0.85,0.4,0.55,0.5
+QIAGEN,QIAGEN N.V.,2024,Biotechnology,Healthcare & Pharma,Netherlands,0.6820999999999999,104,0.8,0.5,0.6,0.8,0.8,0.85,0.5,0.85,0.6,0.85,0.75,0.5,0.3,0.85
+QINETIQ GRP,QinetiQ Group plc,2024,Defense and Security,Industrials,United Kingdom,0.6929000000000001,105,0.85,0.6,0.5,0.85,0.75,0.85,0.2,0.75,0.6,0.85,0.85,0.7,0.5,0.85
+RECKITT BENCKISER GRP,Reckitt,2024,Health and Hygiene,Consumer Goods,United Kingdom,0.7286,67,0.85,0.4,0.6,0.8,0.85,0.75,0.4,0.75,0.85,0.85,0.8,0.6,0.85,0.85
+RECORDATI,Recordati S.p.A.,2024,Pharmaceuticals,Healthcare & Pharma,Italy,0.7,330,0.85,0.95,0.65,0.85,0.65,0.55,0.4,0.85,0.75,0.85,0.85,0.4,0.6,0.6
+REED ELSEVIER PLC,RELX,2024,Information and Analytics,Information Technology,United Kingdom,0.675,252,0.5,0.6,0.7,0.65,0.75,0.85,0.5,0.7,0.75,0.85,0.85,0.5,0.4,0.85
+RELX NV,RELX,2024,Information and Analytics,Information Technology,United Kingdom,0.6820999999999999,252,0.5,0.6,0.7,0.65,0.7,0.85,0.5,0.75,0.75,0.85,0.85,0.5,0.5,0.85
+RENAULT,Renault Group,2024,Automotive,Industrials,France,0.7321,54,0.85,0.85,0.2,0.85,0.85,0.95,0.4,0.85,0.7,0.85,0.85,0.5,0.85,0.7
+RENTOKIL INITIAL,Rentokil Initial plc,2024,Professional & Commercial Services,Business Services,United Kingdom,0.4964,74,0.85,0.5,0.4,0.3,0.5,0.3,0.4,0.5,0.55,0.75,0.7,0.2,0.4,0.6
+REPSOL,Repsol Energy Ventures,2024,Energy,Energy,Spain,0.3286,4,0.2,0.2,0.2,0.4,0.7,0.5,0.1,0.2,0.2,0.4,0.2,0.4,0.4,0.5
+REXEL,REXEL,2024,N.A.,Industrials,France,0.4643,34,0.4,0.5,0.3,0.3,0.6,0.4,0.2,0.4,0.6,0.75,0.6,0.2,0.5,0.75
+RHEINMETALL,Rheinmetall Group,2024,N.A.,Industrials,Germany,0.17859999999999998,57,0.2,0.0,0.2,0.2,0.3,0.2,0.1,0.2,0.1,0.2,0.2,0.3,0.2,0.1
+RIGHTMOVE GRP,Rightmove,2024,Real Estate,Real Estate,United Kingdom,0.2286,16,0.0,0.1,0.0,0.2,0.4,0.5,0.2,0.1,0.2,0.4,0.1,0.3,0.4,0.3
+ROCHE HLDG P,Roche Diagnostics International AG,2024,Diagnostics,Healthcare & Pharma,Switzerland,0.27140000000000003,23,0.1,0.1,0.2,0.2,0.3,0.4,0.1,0.2,0.2,0.5,0.2,0.5,0.5,0.3
+ROLLS ROYCE HLDG,Rolls-Royce,2024,Aerospace and Defense,Industrials,United Kingdom,0.2429,25,0.0,0.1,0.0,0.1,0.4,0.6,0.2,0.2,0.1,0.2,0.1,0.5,0.3,0.6
+ROTORK,Rotork,2024,Flow Control,Industrials,United Kingdom,0.7606999999999999,216,0.85,0.85,0.6,0.85,0.85,0.85,0.5,0.85,0.75,0.75,0.85,0.5,0.75,0.85
+ROYAL DUTCH SHELL A,Shell Oman Marketing Company SAOG,2024,Energy,Energy,Unresolved,0.39640000000000003,52,0.5,0.5,0.4,0.2,0.5,0.5,0.2,0.5,0.4,0.5,0.65,0.3,0.1,0.3
+RYANAIR,Ryanair,2024,Aviation,Industrials,Ireland,0.6393,72,0.85,0.85,0.2,0.9,0.85,0.85,0.2,0.85,0.5,0.85,0.85,0.5,0.3,0.4
+SAFRAN,Safran,2024,Aerospace & Defense,Industrials,France,0.5571,36,0.6,0.7,0.2,0.5,0.65,0.65,0.4,0.7,0.5,0.5,0.75,0.4,0.5,0.75
+SAGE GRP,Sage Group plc,2024,Technology,Information Technology,United Kingdom,0.7036,48,0.8,0.6,0.4,0.75,0.75,0.65,0.5,0.75,0.65,0.85,0.75,0.7,0.85,0.85
+SAINSBURY J,J Sainsbury plc,2024,Food Retail,Agriculture & Food,United Kingdom,0.6893,40,0.7,0.5,0.5,0.7,0.8,0.75,0.4,0.75,0.85,0.85,0.75,0.6,0.75,0.75
+SAINT GOBAIN,Saint-Gobain,2024,Sustainable Construction,Industrials,France,0.525,95,0.5,0.2,0.5,0.5,0.8,0.55,0.2,0.6,0.7,0.8,0.5,0.4,0.6,0.5
+SAMPO,Sampo Group,2024,Financial Services,Financials,Finland,0.4643,33,0.6,0.7,0.4,0.3,0.5,0.4,0.2,0.2,0.55,0.5,0.5,0.6,0.3,0.75
+SANOFI,Sanofi,2024,Pharmaceuticals,Healthcare & Pharma,France,0.7179000000000001,161,0.85,0.85,0.4,0.85,0.85,0.85,0.5,0.85,0.75,0.75,0.85,0.5,0.7,0.5
+SAP,SAP SE,2024,Enterprise Software,Information Technology,Germany,0.6536,344,0.85,0.5,0.6,0.4,0.7,0.75,0.4,0.75,0.7,0.75,0.85,0.6,0.8,0.5
+SCHINDLER P,Schindler Holding Ltd.,2024,Elevators and Escalators,Industrials,Switzerland,0.7643000000000001,172,0.85,0.95,0.6,0.95,0.85,0.9,0.5,0.85,0.7,0.85,0.85,0.6,0.5,0.75
+SCHNEIDER ELECTRIC,Schneider Electric,2024,Technology,Information Technology,France,0.825,148,0.85,0.95,0.75,0.85,0.85,0.9,0.5,0.9,0.85,0.85,0.85,0.75,0.85,0.85
+SCHRODERS,Schroders plc,2024,Investment Management,Financials,United Kingdom,0.6964,72,0.65,0.75,0.75,0.65,0.75,0.7,0.5,0.75,0.75,0.85,0.75,0.4,0.85,0.65
+SCOR,SCOR Investment Partners SE,2024,Asset Management,Financials,France,0.475,40,0.4,0.4,0.4,0.45,0.65,0.6,0.2,0.5,0.5,0.6,0.5,0.5,0.5,0.45
+SCOTTISH  SOUTHERN ENERGY,SSE plc,2024,Utilities,Utilities,United Kingdom,0.6857,55,0.75,0.5,0.6,0.75,0.7,0.8,0.6,0.75,0.75,0.75,0.7,0.4,0.85,0.7
+SEB,SEB,2024,Financial Services,Financials,Sweden,0.75,117,0.85,0.9,0.75,0.85,0.85,0.85,0.3,0.85,0.7,0.75,0.85,0.6,0.65,0.75
+SECURITAS B,Securitas,2024,Security Services,Business Services,Sweden,0.4464,158,0.5,0.75,0.5,0.4,0.3,0.4,0.1,0.6,0.45,0.6,0.75,0.4,0.1,0.4
+SEGRO,SEGRO plc,2024,Real Estate,Real Estate,United Kingdom,0.7286,73,0.85,0.85,0.3,0.95,0.85,0.85,0.4,0.75,0.6,0.75,0.85,0.75,0.6,0.85
+SES,Siemens Energy AG,2024,Energy,Energy,Germany,0.725,91,0.85,0.85,0.6,0.85,0.85,0.85,0.2,0.85,0.7,0.85,0.85,0.5,0.75,0.6
+SEVERN TRENT,Severn Trent Plc,2024,Utilities,Utilities,United Kingdom,0.6286,55,0.85,0.3,0.6,0.65,0.75,0.85,0.2,0.6,0.5,0.85,0.4,0.7,0.7,0.85
+SGS,SGS SA,2024,"Testing, Inspection and Certification (TIC)",Business Services,Switzerland,0.6679,203,0.5,0.55,0.6,0.85,0.85,0.85,0.5,0.85,0.7,0.85,0.85,0.4,0.5,0.5
+SKANDINAVISKA ENSKILDA BK A,SEB,2024,Financial Services,Financials,Sweden,0.7393000000000001,117,0.85,0.9,0.75,0.85,0.85,0.85,0.3,0.85,0.75,0.7,0.85,0.6,0.5,0.75
+SKANSKA B,N.A.,2024,N.A.,Industrials,Sweden,0.7143,231,0.75,0.5,0.5,0.75,0.85,0.85,0.4,0.75,0.75,0.85,0.85,0.6,0.85,0.75
+SMITH  NEPHEW,Smith+Nephew,2024,N.A.,Healthcare & Pharma,United Kingdom,0.0143,1,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1
+SMITHS GRP,Smiths Group plc,2024,Engineering,Other,United Kingdom,0.6536,49,0.8,0.4,0.55,0.6,0.7,0.5,0.4,0.7,0.8,0.85,0.65,0.7,0.8,0.7
+SMURFIT KAPPA GRP,Smurfit Westrock,2024,Packaging,Materials & Chemicals,Ireland,0.55,91,0.85,0.2,0.75,0.6,0.8,0.75,0.3,0.5,0.5,0.45,0.5,0.5,0.5,0.5
+SNAM RETE GAS,Snam,2024,Energy Infrastructure,Energy,Italy,0.7214,58,0.75,0.85,0.3,0.7,0.8,0.8,0.5,0.8,0.75,0.85,0.85,0.5,0.8,0.85
+SODEXO,Sodexo,2024,Food and Facilities Management Services,Agriculture & Food,France,0.47859999999999997,60,0.5,0.4,0.2,0.4,0.6,0.6,0.2,0.5,0.5,0.7,0.4,0.5,0.4,0.8
+SOLVAY,Solvay,2024,Chemical Industry,Materials & Chemicals,Belgium,0.7464,324,0.75,0.85,0.75,0.85,0.85,0.85,0.4,0.85,0.85,0.85,0.85,0.5,0.55,0.7
+SPECTRIS,Spectris plc,2024,Resource Transformation - Electrical & Electronic Equipment,Industrials,United Kingdom,0.3429,24,0.4,0.5,0.4,0.2,0.7,0.3,0.1,0.3,0.3,0.6,0.2,0.3,0.2,0.3
+STANDARD CHARTERED,Standard Chartered,2024,Banking and Financial Services,Financials,United Kingdom,0.3607,27,0.4,0.3,0.3,0.4,0.45,0.4,0.2,0.4,0.4,0.4,0.3,0.4,0.3,0.4
+STATOIL,Equinor,2024,Energy,Energy,Norway,0.7106999999999999,337,0.85,0.7,0.85,0.7,0.85,0.85,0.5,0.75,0.6,0.85,0.6,0.5,0.85,0.5
+STJAMESS PLACE CAPITAL,St. James’s Place,2024,Financial Services,Financials,United Kingdom,0.7106999999999999,52,0.95,0.85,0.2,0.85,0.85,0.75,0.2,0.85,0.6,0.85,0.85,0.7,0.6,0.85
+STORA ENSO R,Stora Enso Oyj,2024,"Renewable packaging, biomaterials, and wooden construction",Industrials,Finland,0.6214,10,0.75,0.6,0.2,0.5,0.75,0.7,0.65,0.5,0.5,0.8,0.6,0.6,0.7,0.85
+SWATCH BEARER,The Swatch Group Ltd,2024,Watches and Jewelry,Consumer Goods,Switzerland,0.275,201,0.2,0.2,0.2,0.3,0.45,0.3,0.2,0.2,0.4,0.4,0.2,0.1,0.2,0.5
+SWEDISH ORPHAN BIOVITRUM,Swedish Orphan Biovitrum AB (Sobi),2024,Biopharmaceuticals,Healthcare & Pharma,Sweden,0.6393,162,0.5,0.75,0.2,0.85,0.8,0.85,0.4,0.7,0.7,0.75,0.85,0.4,0.6,0.6
+SWISS LIFE HLDG,Swiss Life,2024,Financial Services,Financials,Switzerland,0.4036,128,0.4,0.2,0.4,0.3,0.45,0.75,0.4,0.2,0.55,0.5,0.3,0.4,0.4,0.4
+SWISS PRIME SITE,Swiss Prime Site,2024,Real Estate,Real Estate,Switzerland,0.4143,48,0.2,0.2,0.1,0.3,0.7,0.6,0.4,0.3,0.4,0.65,0.2,0.6,0.5,0.65
+SWISS REINSURANCE COMPANY,Swiss Re,2024,Reinsurance and Insurance,Financials,Switzerland,0.6643000000000001,123,0.85,0.4,0.5,0.85,0.85,0.85,0.5,0.6,0.75,0.7,0.85,0.45,0.3,0.85
+SWISSCOM,Swisscom,2024,ICT (Information and Communication Technology),Information Technology,Switzerland,0.5107,95,0.75,0.2,0.4,0.5,0.5,0.5,0.5,0.7,0.8,0.6,0.5,0.3,0.4,0.5
+SYNGENTA,Syngenta,2024,Agriculture,Agriculture & Food,Switzerland,0.6036,57,0.5,0.5,0.75,0.5,0.8,0.7,0.5,0.7,0.75,0.7,0.75,0.4,0.4,0.5
+TAYLOR WIMPEY,Taylor Wimpey plc,2024,Homebuilding,Other,United Kingdom,0.7570999999999999,58,0.85,0.95,0.6,0.7,0.75,0.75,0.5,0.85,0.85,0.85,0.85,0.6,0.85,0.65
+TECHNIP,Technip Energies N.V.,2024,Energy and Engineering,Energy,France,0.4536,34,0.2,0.2,0.4,0.4,0.7,0.5,0.5,0.5,0.6,0.75,0.2,0.4,0.4,0.6
+TELE2 B,TELE2,2024,Telecommunications,Telecom & Media,Sweden,0.6857,210,0.85,0.85,0.7,0.75,0.75,0.7,0.5,0.7,0.7,0.85,0.85,0.4,0.5,0.5
+TELECOM ITALIA,TIM Group,2024,Telecommunications,Telecom & Media,Italy,0.7429000000000001,148,0.85,0.85,0.7,0.75,0.85,0.85,0.45,0.9,0.75,0.85,0.85,0.6,0.4,0.75
+TELEFONICA DEUTSCHLAND,Telefónica Deutschland Holding AG,2024,Telecommunications,Telecom & Media,Germany,0.6893,227,0.75,0.6,0.85,0.6,0.85,0.85,0.55,0.85,0.85,0.75,0.85,0.4,0.4,0.5
+TELEFONICA,"Telefónica, S. A.",2024,Telecommunications,Telecom & Media,Spain,0.7,399,0.85,0.4,0.7,0.85,0.85,0.85,0.8,0.85,0.7,0.85,0.6,0.4,0.7,0.4
+TELENOR,Telenor,2024,Telecommunications,Telecom & Media,Norway,0.6214,296,0.8,0.4,0.85,0.85,0.45,0.85,0.6,0.8,0.7,0.45,0.75,0.5,0.4,0.3
+TELEPERFORMANCE,Teleperformance SE,2024,Customer Experience Management (CXM),Other,France,0.4429,24,0.4,0.1,0.4,0.5,0.65,0.5,0.2,0.5,0.5,0.6,0.2,0.5,0.4,0.75
+TELIASONERA,Telia,2024,Telecommunications,Telecom & Media,Unresolved,0.3464,28,0.5,0.5,0.2,0.2,0.6,0.2,0.1,0.4,0.4,0.45,0.4,0.2,0.3,0.4
+TEMENOS GRP,Temenos AG,2024,Software and IT Services,Information Technology,Switzerland,0.7,96,0.75,0.5,0.6,0.85,0.85,0.85,0.2,0.7,0.8,0.85,0.85,0.4,0.75,0.85
+TENARIS,Tenaris S.A.,2024,Steel Pipe Manufacturing,Industrials,Italy,0.5357,361,0.5,0.4,0.4,0.5,0.75,0.55,0.4,0.75,0.45,0.55,0.6,0.5,0.6,0.55
+TERNA,Terna S.p.A.,2024,Electricity,Other,Italy,0.6857,633,0.5,0.5,0.55,0.8,0.85,0.9,0.4,0.85,0.85,0.85,0.85,0.5,0.6,0.6
+THALES,Thales,2024,Technology,Information Technology,France,0.45,60,0.5,0.2,0.4,0.2,0.5,0.5,0.2,0.6,0.4,0.75,0.4,0.5,0.5,0.65
+THYSSENKRUPP,thyssenkrupp,2024,Industrial Engineering and Manufacturing,Industrials,Germany,0.475,337,0.2,0.2,0.6,0.5,0.8,0.5,0.2,0.65,0.3,0.6,0.8,0.4,0.4,0.5
+TOTAL,TotalEnergies,2024,Energy,Energy,France,0.6857,112,0.75,0.5,0.8,0.6,0.8,0.75,0.2,0.75,0.7,0.85,0.8,0.6,0.75,0.75
+TRAVIS PERKINS,Travis Perkins plc,2024,Construction Materials,Industrials,United Kingdom,0.7286,33,0.85,0.85,0.4,0.95,0.85,0.85,0.2,0.85,0.85,0.85,0.85,0.6,0.4,0.85
+TRELLEBORG B,Trelleborg AB,2024,N.A.,Other,Sweden,0.6964,170,0.85,0.75,0.6,0.85,0.85,0.85,0.45,0.75,0.5,0.85,0.75,0.4,0.6,0.7
+TRYG,Tryg A/S,2024,N.A.,Other,Denmark,0.6570999999999999,221,0.95,0.4,0.5,0.85,0.8,0.75,0.2,0.75,0.75,0.75,0.85,0.5,0.45,0.7
+TUI,TUI Group,2024,Tourism,Other,Germany,0.5179,29,0.75,0.85,0.75,0.2,0.4,0.4,0.2,0.5,0.55,0.6,0.8,0.4,0.2,0.65
+UBISOFT ENTERTAINEMENT,Ubisoft Entertainment SA,2024,Gaming,Other,France,0.55,356,0.5,0.5,0.4,0.5,0.7,0.55,0.4,0.8,0.75,0.7,0.75,0.2,0.55,0.4
+UBS GROUP,UBS Group AG,2024,Financial Services,Financials,Switzerland,0.7106999999999999,130,0.85,0.85,0.4,0.85,0.75,0.85,0.3,0.7,0.75,0.85,0.85,0.7,0.65,0.6
+UCB,N.A.,2024,N.A.,Healthcare & Pharma,Belgium,0.7,330,0.8,0.5,0.75,0.75,0.85,0.85,0.5,0.75,0.75,0.75,0.85,0.6,0.4,0.7
+UMICORE,N.A.,2024,N.A.,Other,Belgium,0.7536,211,0.8,0.85,0.6,0.85,0.85,0.85,0.5,0.95,0.7,0.85,0.85,0.4,0.75,0.75
+UNIBAIL-RODAMCO,Unibail-Rodamco-Westfield N.V.,2024,Real Estate,Real Estate,Netherlands,0.48210000000000003,142,0.4,0.4,0.2,0.6,0.75,0.65,0.4,0.6,0.5,0.7,0.75,0.4,0.2,0.2
+UNICREDIT,UniCredit SpA,2024,Banking,Financials,Italy,0.3607,11,0.2,0.1,0.2,0.2,0.65,0.5,0.4,0.2,0.2,0.5,0.2,0.5,0.6,0.6
+UNILEVER NV,Unilever,2024,Consumer Goods,Consumer Goods,United Kingdom,0.775,303,0.85,0.6,0.85,0.85,0.75,0.8,0.5,0.85,0.85,0.85,0.85,0.65,0.85,0.75
+UNILEVER PLC,Unilever,2024,Consumer Goods,Consumer Goods,United Kingdom,0.7643000000000001,303,0.85,0.6,0.85,0.85,0.8,0.75,0.5,0.85,0.85,0.85,0.8,0.65,0.75,0.75
+UNITED INTERNET,United Internet,2024,Internet Services,Other,Germany,0.575,129,0.75,0.4,0.5,0.65,0.7,0.75,0.6,0.75,0.7,0.65,0.6,0.2,0.2,0.6
+UNITED UTILITIES GRP,United Utilities Group PLC,2024,Water and Wastewater Services,Other,United Kingdom,0.7786,47,0.85,0.85,0.7,0.85,0.85,0.85,0.2,0.8,0.85,0.85,0.85,0.7,0.85,0.85
+UPM KYMMENE,UPM-Kymmene Corporation,2024,Forest-based bioindustry,Materials & Chemicals,Finland,0.7606999999999999,182,0.85,0.5,0.85,0.85,0.85,0.85,0.4,0.7,0.8,0.85,0.85,0.6,0.85,0.85
+VEOLIA ENVIRONNEMENT,Veolia,2024,Environmental Services,Other,France,0.6286,31,0.8,0.5,0.5,0.6,0.85,0.7,0.2,0.75,0.7,0.85,0.5,0.4,0.6,0.85
+VESTAS WIND SYSTEMS,Vestas,2024,Renewable Energy,Utilities,Denmark,0.7,221,0.85,0.75,0.85,0.85,0.8,0.8,0.5,0.8,0.75,0.75,0.7,0.5,0.4,0.5
+VINCI,VINCI,2024,Construction and Concessions,Industrials,France,0.75,43,0.8,0.7,0.85,0.85,0.85,0.85,0.2,0.85,0.75,0.85,0.85,0.5,0.85,0.75
+VISCOFAN,"VISCOFAN, S.A.",2024,N.A.,Other,Spain,0.6929000000000001,385,0.75,0.75,0.8,0.75,0.8,0.85,0.2,0.85,0.8,0.95,0.85,0.2,0.4,0.75
+VOESTALPINE,voestalpine Stahl GmbH,2024,Steel,Materials & Chemicals,Austria,0.475,38,0.3,0.1,0.2,0.5,0.75,0.5,0.4,0.5,0.6,0.75,0.2,0.5,0.75,0.6
+VOLVO B,AB Volvo,2024,Transport and Infrastructure Solutions,Industrials,Sweden,0.7857,220,0.85,0.8,0.85,0.75,0.85,0.85,0.5,0.85,0.85,0.85,0.85,0.5,0.8,0.85
+Vonovia SE,Vonovia SE,2024,Real Estate,Real Estate,Germany,0.675,108,0.9,0.85,0.5,0.7,0.85,0.85,0.2,0.85,0.65,0.75,0.85,0.6,0.4,0.5
+WARTSILA,Wärtsilä,2024,Energy and Marine,Energy,Finland,0.6464,229,0.85,0.85,0.3,0.7,0.75,0.85,0.4,0.7,0.6,0.85,0.8,0.4,0.2,0.8
+WENDEL,Bergman & Beving,2024,Industrial,Industrials,Sweden,0.4643,112,0.5,0.2,0.4,0.4,0.75,0.4,0.3,0.5,0.6,0.55,0.4,0.4,0.5,0.6
+WHITBREAD,Whitbread PLC,2024,"Hotels and Lodging, and Restaurants",Consumer Goods,United Kingdom,0.575,55,0.85,0.4,0.3,0.5,0.85,0.7,0.5,0.5,0.7,0.7,0.5,0.5,0.2,0.85
+WPP,WPP,2024,Advertising and Marketing,Other,United Kingdom,0.5286,40,0.85,0.85,0.5,0.2,0.7,0.4,0.4,0.6,0.7,0.6,0.4,0.3,0.5,0.4
+ZALANDO,Zalando,2024,Fashion E-commerce,Other,Unresolved,0.5393,13,0.2,0.5,0.2,0.65,0.85,0.7,0.2,0.6,0.65,0.7,0.65,0.4,0.4,0.85
+ZURICH INSURANCE GROUP,Zurich Insurance Group,2024,Insurance,Financials,Switzerland,0.7964,106,0.95,0.85,0.6,0.85,0.85,0.85,0.5,0.85,0.85,0.85,0.85,0.7,0.75,0.85
+AALBERTS INDUSTRIES,Aalberts N.V.,2025,Mission Critical Technologies,Industrials,Netherlands,0.1643,17,0.1,0.0,0.0,0.2,0.6,0.4,0.4,0.0,0.1,0.2,0.1,0.0,0.0,0.2
+ACS,ACS Group,2025,IT,Other,Spain,0.3214,24,0.2,0.4,0.2,0.3,0.6,0.4,0.1,0.2,0.5,0.4,0.2,0.2,0.2,0.6
+ADECCO,Adecco Group AG,2025,N.A.,Business Services,Switzerland,0.5143,219,0.6,0.6,0.2,0.65,0.55,0.3,0.5,0.85,0.75,0.65,0.85,0.2,0.1,0.4
+ADMIRAL GRP,Admiral Group plc,2025,Insurance and Financial Services,Financials,United Kingdom,0.6929000000000001,72,0.8,0.75,0.6,0.7,0.85,0.85,0.2,0.85,0.65,0.85,0.95,0.5,0.4,0.75
+ADP,ADP,2025,Human Capital Management,Other,Unresolved,0.4107,41,0.6,0.5,0.4,0.3,0.45,0.4,0.5,0.4,0.2,0.5,0.4,0.4,0.4,0.3
+AEGON,Aegon Ltd.,2025,Financial Services,Financials,Netherlands,0.6820999999999999,385,0.85,0.5,0.4,0.85,0.85,0.85,0.1,0.75,0.75,0.85,0.85,0.5,0.6,0.85
+AIR FRANCE-KLM,Air France-KLM,2025,"Air transport, transport",Industrials,France,0.7356999999999999,168,0.85,0.85,0.75,0.85,0.75,0.85,0.5,0.85,0.75,0.85,0.85,0.5,0.5,0.6
+AIRBUS GROUP SE,Airbus SE,2025,Aerospace,Industrials,France,0.39640000000000003,31,0.1,0.1,0.4,0.2,0.75,0.5,0.3,0.4,0.5,0.6,0.2,0.3,0.4,0.8
+ALFA LAVAL,Alfa Laval,2025,Technology,Information Technology,Sweden,0.7,156,0.85,0.75,0.65,0.85,0.85,0.85,0.5,0.85,0.75,0.8,0.8,0.5,0.5,0.3
+AMS AG,ams OSRAM,2025,Semiconductors,Information Technology,Unresolved,0.6893,189,0.75,0.85,0.7,0.85,0.75,0.75,0.5,0.75,0.65,0.75,0.6,0.6,0.65,0.5
+ANDRITZ,ANDRITZ,2025,N.A.,Industrials,Austria,0.7356999999999999,201,0.75,0.75,0.7,0.85,0.85,0.85,0.5,0.85,0.85,0.85,0.85,0.4,0.75,0.5
+ANTOFAGASTA,Antofagasta plc,2025,Mining,Materials & Chemicals,United Kingdom,0.6607,50,0.75,0.5,0.55,0.65,0.85,0.7,0.5,0.75,0.65,0.85,0.75,0.4,0.75,0.6
+ARKEMA,Arkema,2025,Chemical Industry,Materials & Chemicals,France,0.6464,455,0.85,0.2,0.5,0.7,0.85,0.85,0.2,0.95,0.5,0.85,0.75,0.4,0.6,0.85
+ASSICURAZIONI GENERALI,Assicurazioni Generali,2025,Insurance,Financials,Italy,0.5393,68,0.6,0.4,0.2,0.75,0.75,0.85,0.2,0.55,0.4,0.75,0.85,0.2,0.3,0.75
+AUTO TRADER GROUP,Auto Trader Group plc,2025,Automotive and Technology,Information Technology,Unresolved,0.6214,72,0.85,0.85,0.2,0.7,0.85,0.85,0.2,0.75,0.55,0.75,0.8,0.4,0.4,0.55
+BALFOUR BEATTY,Balfour Beatty,2025,Construction and Infrastructure,Industrials,United Kingdom,0.6570999999999999,22,0.75,0.75,0.5,0.5,0.75,0.75,0.5,0.75,0.75,0.75,0.8,0.4,0.5,0.75
+BANK OF IRELAND,Bank of Ireland,2025,Banking,Financials,Ireland,0.4607,6,0.2,0.2,0.1,0.6,0.75,0.6,0.5,0.5,0.4,0.8,0.2,0.5,0.55,0.55
+BANKINTER,Grupo Bankinter,2025,Financial Services,Financials,Unresolved,0.6820999999999999,252,0.85,0.85,0.5,0.7,0.85,0.85,0.2,0.75,0.7,0.85,0.8,0.3,0.6,0.75
+BARCLAYS,Barclays,2025,Financial Services,Financials,United Kingdom,0.5821000000000001,41,0.5,0.5,0.6,0.6,0.75,0.85,0.45,0.6,0.5,0.75,0.6,0.5,0.55,0.4
+BARRATT DEVELOPMENTS,Barratt Redrow plc,2025,Housebuilding,Real Estate,United Kingdom,0.4857,3,0.5,0.5,0.4,0.3,0.75,0.6,0.2,0.4,0.4,0.7,0.5,0.5,0.4,0.65
+BCO SABADELL,"Banco de Sabadell, S.A.",2025,Banking,Financials,Spain,0.6536,301,0.85,0.5,0.6,0.7,0.85,0.85,0.2,0.6,0.55,0.85,0.85,0.4,0.85,0.5
+BERKELEY GRP HLDG,W. R. Berkley Corporation,2025,Insurance,Financials,Unresolved,0.6143,72,0.8,0.4,0.4,0.85,0.75,0.75,0.5,0.85,0.5,0.85,0.85,0.5,0.4,0.2
+BILLERUD,Fagerhult Group,2025,Lighting Solutions,Materials & Chemicals,Unresolved,0.6714,162,0.85,0.85,0.5,0.85,0.8,0.85,0.2,0.8,0.75,0.75,0.7,0.5,0.4,0.6
+BM EUROPEAN VALUE RETAIL,B&M European Value Retail S.A.,2025,Retail,Consumer Goods,Luxembourg,0.6464,164,0.75,0.85,0.1,0.85,0.8,0.85,0.2,0.75,0.6,0.85,0.7,0.5,0.4,0.85
+BOUYGUES,Bouygues,2025,Diversified services,Other,France,0.5393,39,0.5,0.5,0.65,0.5,0.75,0.4,0.4,0.7,0.5,0.7,0.65,0.2,0.6,0.5
+BRITISH LAND COMPANY,British Land,2025,Real Estate,Real Estate,United Kingdom,0.4464,27,0.4,0.2,0.2,0.5,0.7,0.7,0.2,0.4,0.45,0.6,0.3,0.4,0.5,0.7
+BUREAU VERITAS,Bureau Veritas,2025,"Testing, Inspection, and Certification (TIC)",Industrials,France,0.6679,552,0.95,0.65,0.3,0.7,0.85,0.8,0.4,0.85,0.65,0.8,0.85,0.4,0.4,0.75
+CASTELLUM,Castellum,2025,Real Estate,Real Estate,Sweden,0.6679,169,0.5,0.4,0.6,0.8,0.85,0.85,0.45,0.8,0.7,0.85,0.7,0.6,0.75,0.5
+CLARIANT,Clariant International Ltd,2025,Chemical Industry,Materials & Chemicals,Unresolved,0.5714,10,0.7,0.75,0.5,0.3,0.75,0.5,0.2,0.6,0.6,0.75,0.6,0.5,0.5,0.75
+CLOSE BROTHERS GRP,Close Brothers Group plc,2025,Financial Services,Financials,United Kingdom,0.6929000000000001,22,0.95,0.85,0.2,0.85,0.85,0.85,0.4,0.85,0.7,0.85,0.85,0.6,0.4,0.5
+COCA-COLA HBC,Coca-Cola HBC,2025,Beverage manufacturing,Consumer Goods,Switzerland,0.8179000000000001,128,0.85,0.75,0.8,0.85,0.85,0.85,0.85,0.85,0.85,0.85,0.75,0.65,0.85,0.85
+CONTINENTAL,Continental AG,2025,Automotive,Industrials,Germany,0.6786,338,0.5,0.75,0.5,0.7,0.8,0.75,0.5,0.85,0.85,0.85,0.75,0.5,0.7,0.5
+DAVIDE CAMPARI,Campari Group,2025,Beverage,Consumer Goods,Italy,0.6679,414,0.75,0.6,0.5,0.8,0.8,0.85,0.5,0.8,0.75,0.75,0.6,0.5,0.5,0.65
+DCC,DCC plc,2025,Energy and Technology,Energy,Ireland,0.6820999999999999,268,0.45,0.7,0.4,0.75,0.85,0.85,0.5,0.85,0.7,0.85,0.85,0.5,0.8,0.5
+DERWENT LONDON,N.A.,2025,N.A.,Real Estate,Unresolved,0.5286,18,0.5,0.2,0.1,0.7,0.75,0.65,0.4,0.65,0.4,0.7,0.4,0.5,0.6,0.85
+DKSH HOLDING,DKSH Holding Ltd.,2025,Market Expansion Services,Business Services,Switzerland,0.3464,146,0.75,0.5,0.3,0.2,0.4,0.3,0.2,0.2,0.2,0.4,0.5,0.4,0.2,0.3
+DS SMITH,DS Smith,2025,Packaging and Paper,Materials & Chemicals,United Kingdom,0.7606999999999999,52,0.75,0.75,0.6,0.75,0.75,0.85,0.85,0.85,0.85,0.8,0.65,0.6,0.85,0.75
+ELECTROLUX B,Electrolux Group,2025,Home Appliances,Consumer Goods,Sweden,0.7820999999999999,185,0.95,0.5,0.6,0.85,0.85,0.95,0.5,0.95,0.85,0.85,0.85,0.7,0.7,0.85
+ELISA CORPORATION,Elisa Corporation,2025,Telecommunications,Telecom & Media,Finland,0.5857,207,0.5,0.2,0.6,0.75,0.85,0.85,0.5,0.85,0.75,0.5,0.75,0.3,0.3,0.5
+ELIS,Elis,2025,N.A.,Business Services,France,0.725,457,0.85,0.7,0.6,0.85,0.85,0.85,0.5,0.85,0.85,0.85,0.6,0.5,0.5,0.8
+EON,E.ON,2025,Energy,Energy,Germany,0.725,61,0.75,0.75,0.6,0.85,0.85,0.85,0.2,0.85,0.75,0.8,0.85,0.7,0.6,0.75
+EUROFINS SCIENTIFIC,Eurofins Scientific SE,2025,Scientific Services,Other,Luxembourg,0.3179,256,0.65,0.2,0.2,0.2,0.45,0.45,0.2,0.2,0.2,0.3,0.7,0.2,0.2,0.3
+EVONIK INDUSTRIES,Evonik Industries AG,2025,Chemical Industry,Materials & Chemicals,Germany,0.7643000000000001,133,0.75,0.95,0.65,0.85,0.85,0.85,0.5,0.75,0.85,0.85,0.85,0.5,0.85,0.65
+EXOR,Exor N.V.,2025,Investment,Financials,Netherlands,0.05,27,0.1,0.0,0.0,0.0,0.2,0.1,0.0,0.0,0.0,0.0,0.0,0.1,0.0,0.2
+FORTUM,Fortum,2025,Energy,Energy,Finland,0.725,258,0.85,0.4,0.8,0.85,0.85,0.8,0.3,0.75,0.75,0.85,0.85,0.5,0.8,0.8
+FREENET,Rheinmetall,2025,Defense and Security,Industrials,Germany,0.4893,278,0.8,0.2,0.2,0.6,0.55,0.6,0.5,0.5,0.45,0.75,0.45,0.5,0.45,0.3
+GALENICA,Galenica,2025,N.A.,Other,Switzerland,0.6714,107,0.8,0.85,0.3,0.85,0.85,0.85,0.4,0.85,0.55,0.85,0.85,0.5,0.4,0.5
+GALP ENERGIA,"Galp Energia, SGPS, S.A.",2025,Oil and Gas,Energy,Portugal,0.35710000000000003,43,0.3,0.2,0.5,0.3,0.5,0.5,0.1,0.2,0.2,0.4,0.5,0.3,0.5,0.5
+GAMESA,Games Workshop Group PLC,2025,Design and manufacture of miniature figures and games,Other,United Kingdom,0.625,104,0.6,0.85,0.1,0.85,0.8,0.85,0.3,0.7,0.6,0.85,0.85,0.4,0.4,0.6
+GEA GRP,GEA,2025,N.A.,Other,Germany,0.6857,174,0.6,0.5,0.75,0.75,0.85,0.85,0.5,0.85,0.8,0.85,0.7,0.4,0.5,0.7
+GEORG FISCHER,Georg Fischer AG,2025,Industry and Infrastructure,Industrials,Switzerland,0.5893,110,0.8,0.2,0.65,0.75,0.85,0.85,0.4,0.7,0.4,0.75,0.6,0.6,0.5,0.2
+GETINGE B,Getinge AB,2025,Healthcare and Life Sciences,Healthcare & Pharma,Unresolved,0.6679,216,0.85,0.5,0.6,0.8,0.85,0.75,0.2,0.85,0.85,0.85,0.85,0.6,0.4,0.4
+GJENSIDIGE FORSIKRING,Gjensidige Forsikring,2025,Insurance,Financials,Norway,0.7071,374,0.85,0.6,0.6,0.75,0.85,0.85,0.5,0.85,0.85,0.75,0.85,0.5,0.4,0.7
+GLANBIA,MWC-Southwest Holdings LLC,2025,Dairy Nutrition Products Manufacturing,Industrials,Unresolved,0.6570999999999999,309,0.85,0.5,0.5,0.85,0.75,0.85,0.5,0.75,0.8,0.7,0.85,0.5,0.4,0.4
+GN STORE NORD,GN Store Nord,2025,N.A.,Healthcare & Pharma,Denmark,0.6143,195,0.5,0.4,0.75,0.7,0.8,0.8,0.5,0.85,0.5,0.8,0.7,0.4,0.4,0.5
+GRAFTON GRP,Grafton Group plc,2025,Construction and Building Materials Distribution,Industrials,United Kingdom,0.5571,28,0.6,0.2,0.4,0.5,0.75,0.5,0.5,0.6,0.75,0.85,0.3,0.4,0.6,0.85
+GRP SOCIETE GENERALE,Societe Generale Group,2025,Financial Services,Financials,France,0.7464,755,0.85,0.85,0.75,0.7,0.85,0.8,0.4,0.85,0.75,0.8,0.85,0.4,0.8,0.8
+HALMA,Halma plc,2025,N.A.,Other,Unresolved,0.5,32,0.5,0.2,0.2,0.5,0.75,0.7,0.2,0.5,0.75,0.75,0.2,0.4,0.5,0.85
+HANNOVER RUECK,Hannover Re,2025,Reinsurance,Financials,Germany,0.7036,210,0.85,0.75,0.4,0.85,0.85,0.85,0.2,0.85,0.8,0.85,0.85,0.5,0.4,0.85
+HARGREAVES LANSDOWN,Hargreaves Services plc,2025,N.A.,Other,United Kingdom,0.5214,124,0.6,0.5,0.2,0.6,0.75,0.7,0.1,0.6,0.4,0.7,0.85,0.4,0.4,0.5
+HEINEKEN HLDG,Heineken N.V.,2025,Beverage,Consumer Goods,Netherlands,0.7536,280,0.85,0.4,0.75,0.75,0.85,0.85,0.75,0.85,0.85,0.85,0.7,0.4,0.85,0.85
+IAG,"International Consolidated Airlines Group, S.A.",2025,Airlines,Industrials,Spain,0.7106999999999999,77,0.85,0.85,0.6,0.7,0.85,0.85,0.5,0.8,0.75,0.95,0.85,0.2,0.4,0.8
+IG GRP HLDG,IG Group Holdings plc,2025,Trading and Investment,Financials,Unresolved,0.5714,184,0.6,0.85,0.4,0.6,0.75,0.75,0.1,0.7,0.3,0.8,0.85,0.4,0.5,0.4
+IMI,IMI,2025,Engineering/Climate Control,Other,Unresolved,0.3143,4,0.2,0.2,0.1,0.2,0.6,0.3,0.1,0.2,0.4,0.45,0.1,0.5,0.2,0.85
+INCHCAPE,Inchcape,2025,Mobility and Energy Distribution,Energy,United Kingdom,0.2214,22,0.1,0.1,0.1,0.3,0.5,0.4,0.2,0.2,0.2,0.3,0.1,0.2,0.2,0.2
+INDUSTRIVARDEN A,Industrivärden,2025,Holding Company,Other,Sweden,0.5286,7,0.75,0.85,0.4,0.5,0.6,0.4,0.2,0.5,0.65,0.75,0.4,0.5,0.4,0.5
+INTERMEDIATE CAPITAL GRP,Intermediate Capital Group plc,2025,Asset Management,Financials,United Kingdom,0.675,69,0.75,0.85,0.2,0.7,0.75,0.7,0.4,0.75,0.85,0.85,0.85,0.5,0.8,0.5
+INTERTEK GRP,Intertek Group plc,2025,N.A.,Business Services,Unresolved,0.65,116,0.75,0.6,0.6,0.65,0.85,0.7,0.2,0.85,0.6,0.85,0.85,0.4,0.5,0.7
+INVESTEC,Investec,2025,Financial Services,Financials,United Kingdom,0.6820999999999999,144,0.85,0.85,0.6,0.6,0.85,0.75,0.2,0.85,0.7,0.85,0.85,0.5,0.5,0.6
+ISS AS,N.A.,2025,Facility Services,Business Services,Unresolved,0.5536,180,0.75,0.2,0.6,0.6,0.6,0.65,0.4,0.7,0.7,0.6,0.75,0.3,0.4,0.5
+ITV,ITV,2025,Media and Broadcasting,Telecom & Media,United Kingdom,0.39289999999999997,34,0.2,0.2,0.1,0.2,0.65,0.4,0.2,0.2,0.5,0.7,0.2,0.65,0.5,0.8
+JYSKE BANK,N.A.,2025,N.A.,Other,Denmark,0.5357,264,0.5,0.4,0.4,0.5,0.75,0.75,0.45,0.65,0.55,0.5,0.85,0.2,0.5,0.5
+K + S,K+S Aktiengesellschaft,2025,Mining,Materials & Chemicals,Germany,0.6786,326,0.8,0.5,0.8,0.7,0.85,0.75,0.5,0.75,0.5,0.75,0.75,0.5,0.5,0.85
+KINNEVIK,Kinnevik,2025,Investment,Financials,Unresolved,0.5107,94,0.75,0.5,0.2,0.5,0.65,0.6,0.1,0.7,0.5,0.55,0.75,0.4,0.2,0.75
+KION GROUP,KION GROUP AG,2025,Industrial Trucks and Supply Chain Solutions,Industrials,Germany,0.6607,386,0.85,0.4,0.6,0.85,0.85,0.85,0.5,0.75,0.85,0.85,0.7,0.5,0.3,0.4
+LAND SECURITIES,Land Securities Group PLC,2025,Real Estate,Real Estate,United Kingdom,0.7820999999999999,58,0.85,0.85,0.7,0.75,0.85,0.85,0.4,0.85,0.7,0.85,0.85,0.75,0.85,0.85
+LANXESS,LANXESS,2025,Chemicals,Materials & Chemicals,Germany,0.7214,256,0.75,0.5,0.75,0.75,0.75,0.85,0.5,0.85,0.75,0.8,0.75,0.5,0.8,0.8
+LEG IMMOBILIEN,LEG Immobilien SE,2025,Real Estate and Services,Real Estate,Germany,0.6536,72,0.85,0.8,0.5,0.85,0.85,0.75,0.3,0.8,0.55,0.6,0.65,0.6,0.2,0.85
+LOGITECH INTERNATIONAL,Logitech International S.A.,2025,Technology/Consumer Electronics,Information Technology,Switzerland,0.6036,39,0.6,0.5,0.5,0.7,0.75,0.75,0.45,0.7,0.7,0.75,0.55,0.5,0.5,0.5
+LUFTHANSA,Lufthansa Group,2025,Aviation,Industrials,Germany,0.5286,32,0.4,0.85,0.5,0.4,0.65,0.5,0.5,0.5,0.45,0.75,0.8,0.4,0.4,0.3
+LafargeHolcim,Holcim Ltd,2025,Construction,Industrials,Switzerland,0.7786,94,0.85,0.65,0.75,0.85,0.85,0.85,0.5,0.85,0.85,0.85,0.85,0.75,0.85,0.6
+M&G,M&G plc,2025,Financial Services,Financials,United Kingdom,0.7429000000000001,344,0.85,0.85,0.75,0.75,0.85,0.75,0.2,0.75,0.85,0.85,0.85,0.6,0.8,0.7
+MARKS  SPENCER GRP,Marks and Spencer Group plc,2025,Retail,Consumer Goods,Unresolved,0.6429,59,0.85,0.5,0.6,0.5,0.8,0.7,0.5,0.5,0.6,0.85,0.6,0.5,0.65,0.85
+MEDIOBANCA,Mediobanca,2025,Financial Services,Financials,Italy,0.475,31,0.5,0.5,0.4,0.4,0.7,0.4,0.4,0.4,0.5,0.65,0.5,0.5,0.4,0.4
+METSO,Metso Corporation,2025,N.A.,Other,Unresolved,0.7356999999999999,89,0.85,0.8,0.6,0.85,0.85,0.85,0.5,0.85,0.85,0.85,0.85,0.5,0.5,0.6
+MONDI,Mondi Group,2025,N.A.,Other,United Kingdom,0.775,109,0.8,0.65,0.75,0.7,0.85,0.75,0.5,0.85,0.85,0.85,0.85,0.8,0.85,0.8
+MTU AERO ENGINES,MTU Aero Engines AG,2025,Aviation,Industrials,Germany,0.6820999999999999,369,0.85,0.4,0.5,0.7,0.85,0.85,0.45,0.9,0.7,0.85,0.85,0.4,0.75,0.5
+NEL,Nel ASA,2025,Manufacture of other special-purpose machinery n.e.c.,Industrials,Norway,0.5786,196,0.5,0.4,0.6,0.4,0.85,0.85,0.5,0.7,0.75,0.75,0.6,0.4,0.3,0.5
+NN GROUP,NN Group,2025,Financial Services,Financials,Netherlands,0.6286,30,0.6,0.6,0.85,0.65,0.7,0.7,0.4,0.6,0.8,0.75,0.6,0.5,0.4,0.65
+NOKIA,Nokia,2025,Telecommunications,Telecom & Media,Finland,0.7356999999999999,104,0.9,0.6,0.6,0.85,0.85,0.85,0.5,0.95,0.75,0.85,0.85,0.4,0.5,0.85
+NORDEA BANK,Nordea,2025,Financial Services,Financials,Finland,0.6964,378,0.75,0.6,0.5,0.85,0.85,0.85,0.2,0.8,0.75,0.85,0.75,0.4,0.85,0.75
+NORSK HYDRO,Norsk Hydro ASA,2025,N.A.,Materials & Chemicals,Norway,0.8036,299,0.8,0.6,0.85,0.8,0.85,0.85,0.6,0.95,0.75,0.85,0.85,0.8,0.85,0.85
+NOVOZYMES,Novonesis,2025,N.A.,Materials & Chemicals,Denmark,0.7393000000000001,207,0.85,0.85,0.85,0.65,0.85,0.75,0.6,0.85,0.85,0.85,0.75,0.2,0.6,0.85
+ORION B,Orion Corporation,2025,Healthcare,Healthcare & Pharma,Finland,0.6786,223,0.85,0.6,0.45,0.7,0.75,0.75,0.5,0.85,0.85,0.85,0.85,0.5,0.5,0.5
+ORKLA,Orkla ASA,2025,Industrial Investment,Financials,Norway,0.6393,9,0.85,0.85,0.85,0.6,0.75,0.75,0.2,0.7,0.6,0.85,0.65,0.4,0.4,0.5
+PEARSON,Pearson plc,2025,Education and Learning,Business Services,United Kingdom,0.55,16,0.5,0.4,0.2,0.7,0.85,0.7,0.3,0.6,0.7,0.75,0.5,0.4,0.4,0.7
+PENNON GRP,Pennon Group plc,2025,Water and Environmental Services,Other,United Kingdom,0.4857,15,0.5,0.2,0.2,0.6,0.85,0.7,0.3,0.5,0.2,0.75,0.4,0.5,0.4,0.7
+PERSIMMON,Persimmon Plc,2025,Homebuilding,Other,United Kingdom,0.7393000000000001,200,0.85,0.85,0.6,0.85,0.85,0.85,0.1,0.85,0.85,0.85,0.85,0.65,0.5,0.85
+PORSCHE PREF,Porsche AG,2025,Automotive,Industrials,Unresolved,0.675,247,0.85,0.4,0.75,0.85,0.75,0.85,0.5,0.75,0.7,0.85,0.5,0.5,0.7,0.5
+PRYSMIAN,Prysmian SpA,2025,N.A.,Industrials,Italy,0.7893000000000001,595,0.85,0.85,0.8,0.85,0.85,0.85,0.75,0.75,0.8,0.85,0.85,0.5,0.85,0.65
+PSP SWISS PROPERTY,PSP Swiss Property,2025,Real Estate,Real Estate,Switzerland,0.5428999999999999,65,0.5,0.3,0.2,0.7,0.75,0.8,0.4,0.6,0.5,0.6,0.75,0.5,0.4,0.6
+QINETIQ GRP,QinetiQ Group plc,2025,Defense and Security,Industrials,United Kingdom,0.6893,209,0.95,0.85,0.65,0.75,0.85,0.85,0.1,0.95,0.4,0.75,0.85,0.4,0.45,0.85
+RANDSTAD,Randstad,2025,Employment Services,Other,Netherlands,0.3464,66,0.4,0.5,0.1,0.3,0.6,0.3,0.1,0.3,0.2,0.65,0.4,0.2,0.3,0.5
+RED ELECTRICA CORPORATION,Redeia,2025,N.A.,Other,Unresolved,0.23929999999999998,9,0.6,0.75,0.2,0.1,0.3,0.1,0.0,0.2,0.2,0.3,0.3,0.1,0.1,0.1
+RIGHTMOVE GRP,Rightmove,2025,Real Estate,Real Estate,United Kingdom,0.10710000000000001,19,0.0,0.0,0.0,0.2,0.2,0.2,0.1,0.1,0.1,0.2,0.0,0.1,0.1,0.2
+RIO TINTO,Rio Tinto,2025,Mining,Materials & Chemicals,United Kingdom,0.25,14,0.2,0.2,0.4,0.2,0.4,0.4,0.2,0.2,0.2,0.4,0.2,0.2,0.1,0.2
+RUBIS,Rubis,2025,Energy Distribution and Photovoltaic Electricity Production,Energy,Unresolved,0.5286,27,0.6,0.75,0.5,0.4,0.75,0.5,0.2,0.6,0.4,0.7,0.6,0.2,0.5,0.7
+RYANAIR,Ryanair Group,2025,Aviation,Industrials,Ireland,0.5821000000000001,110,0.85,0.5,0.4,0.7,0.85,0.85,0.4,0.65,0.75,0.7,0.7,0.2,0.4,0.2
+SAGE GRP,Sage,2025,Software and IT Services,Information Technology,United Kingdom,0.6820999999999999,145,0.75,0.5,0.6,0.75,0.8,0.85,0.45,0.75,0.8,0.7,0.85,0.65,0.6,0.5
+SCHRODERS,Schroder ImmoPLUS,2025,Real Estate Investment,Financials,United Kingdom,0.55,23,0.5,0.3,0.3,0.5,0.75,0.75,0.3,0.5,0.5,0.8,0.5,0.65,0.5,0.85
+SCOR,SCOR Investment Partners,2025,Investment Management,Financials,Unresolved,0.5143,25,0.4,0.5,0.4,0.3,0.6,0.4,0.5,0.7,0.65,0.7,0.65,0.4,0.5,0.5
+SECURITAS B,Securitas,2025,Security,Business Services,Sweden,0.7393000000000001,179,0.85,0.6,0.5,0.85,0.85,0.85,0.5,0.85,0.85,0.85,0.85,0.5,0.6,0.85
+SEVERN TRENT,Severn Trent Plc,2025,Water Sector,Other,United Kingdom,0.5714,30,0.5,0.2,0.4,0.5,0.85,0.7,0.4,0.5,0.5,0.75,0.5,0.6,0.75,0.85
+SKANSKA B,Skanska AB,2025,N.A.,Industrials,Sweden,0.725,225,0.85,0.85,0.6,0.85,0.85,0.85,0.4,0.85,0.75,0.85,0.85,0.5,0.5,0.6
+SMITHS GRP,Smiths Group plc,2025,Engineering,Other,United Kingdom,0.625,28,0.4,0.4,0.5,0.6,0.85,0.65,0.5,0.75,0.75,0.8,0.55,0.6,0.65,0.75
+SODEXO,Sodexo,2025,N.A.,Other,France,0.6286,28,0.65,0.7,0.4,0.6,0.85,0.75,0.4,0.65,0.6,0.85,0.6,0.4,0.5,0.85
+SOLVAY,Solvay,2025,Chemicals,Materials & Chemicals,Belgium,0.7820999999999999,336,0.8,0.75,0.7,0.85,0.85,0.85,0.6,0.85,0.7,0.85,0.85,0.6,0.85,0.85
+SVENSKA CELLULOSA B,SCA,2025,Forestry and Renewable Energy,Energy,Sweden,0.6893,230,0.75,0.5,0.85,0.85,0.8,0.85,0.5,0.7,0.6,0.85,0.75,0.3,0.75,0.6
+SWATCH BEARER,Swatch Group,2025,"Manufacture, marketing and sale of watches, jewelry, watch movements and components",Consumer Goods,Switzerland,0.6714,134,0.5,0.5,0.3,0.85,0.85,0.85,0.6,0.75,0.7,0.85,0.6,0.6,0.85,0.6
+SWEDISH ORPHAN BIOVITRUM,Swedish Orphan Biovitrum AB (publ) (Sobi®),2025,Biopharmaceutical,Healthcare & Pharma,Sweden,0.7286,168,0.85,0.5,0.5,0.75,0.85,0.85,0.6,0.95,0.85,0.85,0.8,0.6,0.6,0.65
+SWISS PRIME SITE,Swiss Prime Site,2025,Real Estate,Real Estate,Switzerland,0.6464,123,0.85,0.5,0.4,0.7,0.75,0.85,0.4,0.85,0.7,0.75,0.85,0.4,0.5,0.55
+TECHNIP,Technip Energies N.V.,2025,Energy,Energy,France,0.2964,12,0.2,0.2,0.4,0.2,0.5,0.3,0.1,0.2,0.3,0.4,0.1,0.2,0.3,0.75
+TELE2 B,Tele2,2025,Telecommunications,Telecom & Media,Sweden,0.6786,177,0.85,0.85,0.6,0.7,0.7,0.75,0.5,0.7,0.75,0.85,0.85,0.5,0.4,0.5
+TELECOM ITALIA,TIM Group,2025,Telecommunications,Telecom & Media,Italy,0.7464,142,0.85,0.85,0.75,0.85,0.85,0.85,0.5,0.85,0.75,0.85,0.85,0.6,0.55,0.5
+TELEFONICA DEUTSCHLAND,Telefónica Deutschland Holding AG,2025,Telecommunications,Telecom & Media,Germany,0.55,35,0.5,0.2,0.6,0.4,0.75,0.7,0.5,0.75,0.85,0.6,0.85,0.3,0.3,0.4
+TELIASONERA,Telia Eesti AS,2025,Telecommunications,Telecom & Media,Unresolved,0.4143,32,0.5,0.4,0.4,0.2,0.3,0.4,0.3,0.4,0.4,0.65,0.4,0.45,0.4,0.6
+TEMENOS GRP,Temenos AG,2025,Banking Software,Information Technology,Switzerland,0.75,100,0.8,0.85,0.65,0.85,0.8,0.8,0.7,0.75,0.85,0.85,0.6,0.5,0.7,0.8
+TESCO,Tesco PLC,2025,Grocery Retail,Consumer Goods,United Kingdom,0.6786,61,0.8,0.5,0.75,0.6,0.8,0.65,0.5,0.75,0.8,0.8,0.75,0.5,0.5,0.8
+TRELLEBORG B,Trelleborg AB,2025,Polymer-based solutions,Other,Sweden,0.6857,170,0.85,0.5,0.4,0.8,0.85,0.85,0.45,0.85,0.8,0.75,0.75,0.4,0.6,0.75
+TRYG,Tryg A/S,2025,Insurance,Financials,Denmark,0.6071,215,0.8,0.2,0.75,0.5,0.75,0.75,0.3,0.75,0.7,0.75,0.65,0.4,0.5,0.7
+UBISOFT ENTERTAINEMENT,Ubisoft Entertainment SA,2025,Video Game Development and Publishing,Telecom & Media,Unresolved,0.6179,380,0.7,0.5,0.5,0.6,0.75,0.85,0.2,0.75,0.7,0.85,0.6,0.4,0.55,0.7
+UCB,UCB,2025,N.A.,Healthcare & Pharma,Belgium,0.7321,81,0.5,0.6,0.75,0.85,0.85,0.85,0.6,0.85,0.85,0.85,0.85,0.6,0.6,0.65
+UMICORE,UMICORE SA (GROUP),2025,Manufacture of basic precious and other non-ferrous metals,Other,Belgium,0.1143,2,0.0,0.1,0.2,0.1,0.2,0.1,0.0,0.1,0.2,0.2,0.1,0.1,0.1,0.1
+UNITED INTERNET,General Dynamics,2025,Aerospace and Defense,Industrials,Unresolved,0.575,58,0.75,0.85,0.5,0.4,0.8,0.6,0.4,0.4,0.4,0.8,0.75,0.4,0.3,0.7
+UNITED UTILITIES GRP,United Utilities Group PLC,2025,Water and Wastewater Services,Other,United Kingdom,0.8143,96,0.85,0.95,0.75,0.85,0.85,0.9,0.45,0.85,0.85,0.85,0.85,0.7,0.85,0.85
+VALEO,Valeo Foods Group,2025,Food Industry,Agriculture & Food,United Kingdom,0.5286,54,0.5,0.4,0.5,0.3,0.7,0.6,0.2,0.4,0.75,0.6,0.4,0.5,0.75,0.8
+VIVENDI,Vivendi,2025,"Content, Media and Entertainment",Telecom & Media,France,0.6179,348,0.5,0.75,0.3,0.85,0.75,0.75,0.5,0.8,0.5,0.6,0.85,0.4,0.4,0.7
+WEIR GRP,The Weir Group PLC,2025,Mining Solutions,Materials & Chemicals,United Kingdom,0.6820999999999999,269,0.75,0.85,0.4,0.85,0.85,0.85,0.2,0.85,0.5,0.85,0.85,0.65,0.4,0.7
+YARA,Yara,2025,Agriculture,Agriculture & Food,Norway,0.6857,319,0.8,0.5,0.55,0.65,0.75,0.85,0.5,0.85,0.8,0.85,0.85,0.5,0.75,0.4
+ZURICH INSURANCE GROUP,Zurich Insurance Group,2025,Insurance,Financials,Switzerland,0.7570999999999999,98,0.9,0.8,0.5,0.85,0.85,0.85,0.6,0.85,0.75,0.8,0.75,0.6,0.6,0.9

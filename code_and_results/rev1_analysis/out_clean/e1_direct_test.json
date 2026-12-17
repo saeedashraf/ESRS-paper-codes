@@ -1,0 +1,85 @@
+{
+ "n_reports_read": 302,
+ "n_flagged_excluded": 9,
+ "labels_in_evidence": {
+  "retained": 26,
+  "deleted": 6,
+  "merged": 22,
+  "unclear": 2
+ },
+ "passages_in_evidence": {
+  "retained": 23691,
+  "deleted": 3038,
+  "merged": 10692,
+  "unclear": 1941
+ },
+ "assumed_share": {
+  "proportional": 0.44919786096256686,
+  "preferential": 0.833
+ },
+ "primary": {
+  "n_reports": 293,
+  "mean_share": 0.9156268505206301,
+  "sd": 0.05164931901238446,
+  "ci": [
+   0.9096882696533847,
+   0.9215654313878755
+  ],
+  "median_share": 0.9295774647887324,
+  "pooled_share": 0.9188156382779723,
+  "pooled_ci": [
+   0.9130544003126134,
+   0.9242953521239433
+  ],
+  "reports_above_proportional": 293
+ },
+ "merged_as_deleted": {
+  "n_reports": 293,
+  "mean_share": 0.6230076471295609,
+  "sd": 0.11109424132068761,
+  "ci": [
+   0.6102341556570019,
+   0.6357811386021199
+  ],
+  "median_share": 0.6282051282051282,
+  "pooled_share": 0.6330937174313888,
+  "pooled_ci": [
+   0.6211699164345403,
+   0.6446869829748626
+  ],
+  "reports_above_proportional": 277
+ },
+ "unclear_as_retained": {
+  "n_reports": 293,
+  "mean_share": 0.9199958871201189,
+  "sd": 0.047982955027862165,
+  "ci": [
+   0.9144788606785113,
+   0.9255129135617266
+  ],
+  "median_share": 0.9318181818181818,
+  "pooled_share": 0.922818962451095,
+  "pooled_ci": [
+   0.9174854160270187,
+   0.927948711070576
+  ],
+  "reports_above_proportional": 293
+ },
+ "unclear_as_deleted": {
+  "n_reports": 293,
+  "mean_share": 0.8762278740030415,
+  "sd": 0.07005213263338975,
+  "ci": [
+   0.8681733582316596,
+   0.8842823897744233
+  ],
+  "median_share": 0.8923076923076924,
+  "pooled_share": 0.8735074437274529,
+  "pooled_ci": [
+   0.8645013700696347,
+   0.8823571875451177
+  ],
+  "reports_above_proportional": 293
+ },
+ "verdict": "observed retained share above the proportional assumption"
+}

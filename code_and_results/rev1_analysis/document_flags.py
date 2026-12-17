@@ -1,0 +1,221 @@
+"""
+document_flags.py -- company-years whose processed document is not the index
+constituent's own sustainability reporting for that year.
+
+Identified from the company name askNature extracted (TNFD) and the source
+file name recorded by the ESRS Alignment Tool (ESRS). Only clear cases are
+listed; generic file names ("sustainability_2024.pdf") are not flagged.
+
+Issue codes
+  WRONG_COMPANY  a different company's report
+  SUBSIDIARY     a subsidiary's report instead of the group's
+  NOT_REPORT     not a sustainability/annual report (SDG report, bond or
+                 green-financing report, policy, factsheet, brochure, glossary)
+  WRONG_YEAR     the previous year's report reused for this fiscal year
+  DUPLICATE      the same report entered under a second company identifier
+"""
+FLAGS = [
+    # framework, year, company_id, issue, evidence
+    ('TNFD', '2023', 'ACS', 'WRONG_COMPANY', 'American Chemical Society'),
+    ('TNFD', '2023', 'ADP', 'WRONG_COMPANY', 'ADP Consulting'),
+    ('TNFD', '2024', 'ADP', 'WRONG_COMPANY', 'AdP - Aguas de Portugal'),
+    ('TNFD', '2023', 'AGEAS', 'SUBSIDIARY', 'Grupo Ageas Portugal'),
+    ('TNFD', '2024', 'AGEAS', 'SUBSIDIARY', 'Grupo Ageas Portugal'),
+    ('ESRS', '2024', 'AGEAS', 'SUBSIDIARY', 'relato-rio-sustentabilidade-en-2024.pdf (Ageas Portugal)'),
+    ('TNFD', '2023', 'AXA', 'SUBSIDIARY', 'AXA XL'),
+    ('TNFD', '2024', 'AXA', 'SUBSIDIARY', 'AXA XL'),
+    ('ESRS', '2024', 'AXA', 'SUBSIDIARY', 'axaxl2024sustainabilityreportfinal.pdf'),
+    ('TNFD', '2023', 'BCO BILBAO VIZCAYA ARGENTARIA', 'SUBSIDIARY', 'BBVA Mexico'),
+    ('TNFD', '2023', 'BCO SANTANDER', 'SUBSIDIARY', 'Santander US'),
+    ('ESRS', '2023', 'BCO SANTANDER', 'SUBSIDIARY', 'doc-informes-usa-informe-anual-integrado-2023'),
+    ('TNFD', '2025', 'BERKELEY GRP HLDG', 'WRONG_COMPANY', 'W. R. Berkley Corporation'),
+    ('ESRS', '2025', 'BERKELEY GRP HLDG', 'WRONG_COMPANY', 'FINAL-WRB-2025-Sustainability-Report.pdf'),
+    ('TNFD', '2025', 'BILLERUD', 'WRONG_COMPANY', 'Fagerhult Group'),
+    ('ESRS', '2025', 'BILLERUD', 'WRONG_YEAR', 'annual-and-sustainability-report-2024'),
+    ('TNFD', '2023', 'BRITISH AMERICAN TOBACCO', 'SUBSIDIARY', 'British American Tobacco Bangladesh'),
+    ('TNFD', '2023', 'CAP GEMINI', 'SUBSIDIARY', 'Capgemini Italia'),
+    ('ESRS', '2024', 'CAP GEMINI', 'WRONG_YEAR', '2023-Report-published-in-July-2024.pdf'),
+    ('TNFD', '2023', 'COCA-COLA HBC', 'SUBSIDIARY', 'Coca-Cola HBC Romania'),
+    ('TNFD', '2024', 'CREDIT AGRICOLE', 'WRONG_COMPANY', 'Credito Agricola Group (Portugal)'),
+    ('ESRS', '2024', 'DECHRA PHARMACEUTICALS', 'WRONG_COMPANY', 'EQT AB Annual and Sustainability Report 2024'),
+    ('ESRS', '2025', 'DECHRA PHARMACEUTICALS', 'WRONG_COMPANY', 'EQT AB Annual and Sustainability Report 2025'),
+    ('TNFD', '2023', 'EURONEXT', 'WRONG_COMPANY', 'Italmobiliare Group'),
+    ('ESRS', '2024', 'EURONEXT', 'WRONG_COMPANY', 'Report di Sostenibilita 2023 (Italmobiliare)'),
+    ('TNFD', '2025', 'FREENET', 'WRONG_COMPANY', 'Rheinmetall'),
+    ('ESRS', '2025', 'FREENET', 'WRONG_COMPANY', 'Rheinmetall-Annual-Report-2025.pdf'),
+    ('TNFD', '2024', 'FRESENIUS', 'SUBSIDIARY', 'Helios Kliniken GmbH'),
+    ('ESRS', '2024', 'FRESENIUS', 'SUBSIDIARY', 'helios_sr_2024.pdf'),
+    ('ESRS', '2025', 'FRONTLINE', 'WRONG_COMPANY', 'GD-2025-Sustainability-Report.pdf (General Dynamics)'),
+    ('ESRS', '2024', 'FUTURE', 'NOT_REPORT', 'The-Sustainable-Development-Goals-Report-2024.pdf (UN)'),
+    ('ESRS', '2025', 'FUTURE', 'NOT_REPORT', 'The-Sustainable-Development-Goals-Report-2025.pdf (UN)'),
+    ('TNFD', '2023', 'GAMESA', 'WRONG_COMPANY', 'Games Workshop Group PLC'),
+    ('TNFD', '2024', 'GAMESA', 'WRONG_COMPANY', 'Games Workshop Group PLC'),
+    ('TNFD', '2025', 'GAMESA', 'WRONG_COMPANY', 'Games Workshop Group PLC'),
+    ('ESRS', '2024', 'GAMESA', 'WRONG_COMPANY', '56195.ar.en.2024.pdf (Games Workshop)'),
+    ('TNFD', '2025', 'GLANBIA', 'WRONG_COMPANY', 'MWC-Southwest Holdings LLC'),
+    ('TNFD', '2024', 'GLAXOSMITHKLINE', 'WRONG_COMPANY', 'GSK Stockmann'),
+    ('ESRS', '2024', 'GLAXOSMITHKLINE', 'WRONG_COMPANY', 'Nachhaltigkeitsreport-2024 (GSK Stockmann)'),
+    ('TNFD', '2024', 'GN STORE NORD', 'WRONG_COMPANY', 'LANXESS'),
+    ('ESRS', '2024', 'GN STORE NORD', 'WRONG_COMPANY', 'LANXESS Sustainability Report 2024'),
+    ('TNFD', '2024', 'LANXESS', 'WRONG_COMPANY', 'GN Store Nord'),
+    ('ESRS', '2024', 'LANXESS', 'WRONG_COMPANY', 'GN Annual Report 2024'),
+    ('TNFD', '2023', "HEXPOL 'B'", 'WRONG_COMPANY', 'Hexagon AB'),
+    ('TNFD', '2024', 'IMI', 'WRONG_COMPANY', 'Integrated Micro-Electronics, Inc.'),
+    ('ESRS', '2024', 'INTERNATIONAL DISTRIBUTIONS SERVICES', 'WRONG_COMPANY', 'GDS_bilancio_sostenibilita-ENG_2024.pdf'),
+    ('ESRS', '2025', 'INTERNATIONAL DISTRIBUTIONS SERVICES', 'WRONG_COMPANY', 'sos-international_annual-report-2025.pdf'),
+    ('ESRS', '2024', 'LXI REIT PLC', 'WRONG_COMPANY', 'Elite UK_Sustainability Report 2024'),
+    ('TNFD', '2023', 'MAN GRP', 'WRONG_COMPANY', 'MAN Truck & Bus SE (index member is Man Group plc)'),
+    ('TNFD', '2024', 'MAN GRP', 'WRONG_COMPANY', 'MAN Truck & Bus (index member is Man Group plc)'),
+    ('ESRS', '2024', 'MAN GRP', 'WRONG_COMPANY', '2024-Brochure-Sustainability.pdf (MAN Truck & Bus)'),
+    ('TNFD', '2023', 'MERLIN PROPERTIES SOCIMI', 'SUBSIDIARY', 'Silicius'),
+    ('TNFD', '2023', 'NOVOZYMES', 'WRONG_COMPANY', 'Novo Holdings A/S'),
+    ('ESRS', '2025', 'Novonesis', 'WRONG_COMPANY', 'Novelis Sustainability 2025'),
+    ('TNFD', '2023', 'PERNOD RICARD', 'SUBSIDIARY', 'Martell Mumm Perrier-Jouet'),
+    ('TNFD', '2024', 'PERNOD RICARD', 'SUBSIDIARY', 'Martell Mumm Perrier-Jouet'),
+    ('ESRS', '2023', 'PERNOD RICARD', 'SUBSIDIARY', 'MMPJ-Sustainability-Responsibility-2023-2024'),
+    ('ESRS', '2024', 'PERNOD RICARD', 'SUBSIDIARY', 'MMPJ-Sustainability-Responsibility-2023-2024'),
+    ('TNFD', '2023', 'PHOENIX GROUP HDG', 'WRONG_COMPANY', 'PHOENIX group, pharma wholesale (index member is Phoenix Group Holdings plc)'),
+    ('TNFD', '2024', 'PHOENIX GROUP HDG', 'WRONG_COMPANY', 'PHOENIX Pharma SE (index member is Phoenix Group Holdings plc)'),
+    ('TNFD', '2024', 'PORSCHE PREF', 'WRONG_COMPANY', 'CNH Industrial N.V.'),
+    ('TNFD', '2025', 'SCHRODERS', 'WRONG_COMPANY', 'Schroder ImmoPLUS (property fund)'),
+    ('ESRS', '2025', 'SCHRODERS', 'WRONG_COMPANY', 'Schroder-ImmoPLUS-EPRA-Sustainability-Reporting'),
+    ('TNFD', '2023', 'SEB', 'WRONG_COMPANY', 'SEB bank (index member is Groupe SEB)'),
+    ('TNFD', '2024', 'SEB', 'WRONG_COMPANY', 'SEB bank (index member is Groupe SEB)'),
+    ('TNFD', '2024', 'SES', 'WRONG_COMPANY', 'Siemens Energy AG'),
+    ('TNFD', '2023', 'TELEPERFORMANCE', 'SUBSIDIARY', 'Teleperformance Italia'),
+    ('TNFD', '2025', 'TELIASONERA', 'SUBSIDIARY', 'Telia Eesti AS'),
+    ('TNFD', '2025', 'UNITED INTERNET', 'WRONG_COMPANY', 'General Dynamics'),
+    ('TNFD', '2023', 'VOESTALPINE', 'SUBSIDIARY', 'voestalpine High Performance Metals Italia'),
+    ('TNFD', '2024', 'WENDEL', 'WRONG_COMPANY', 'Bergman & Beving'),
+    ('ESRS', '2024', 'WENDEL', 'WRONG_COMPANY', 'bergman-beving-annual-and-sustainability-report'),
+    ('ESRS', '2024', 'ATLAS COPCO A', 'WRONG_YEAR', 'annual report 2023 (dated 20240321)'),
+    ('ESRS', '2023', 'CARL ZEISS MEDITEC', 'WRONG_YEAR', 'Sustainability_Report_2023_2024 used for both years'),
+    ('ESRS', '2024', 'ELIA GROUP', 'WRONG_YEAR', '2023 annual report'),
+    ('ESRS', '2025', 'BELLWAY', 'WRONG_YEAR', 'same file as FY2024'),
+    ('ESRS', '2025', 'HELLOFRESH AG', 'WRONG_YEAR', 'JA-2024 report'),
+    ('ESRS', '2025', 'AMS AG', 'WRONG_YEAR', 'same file as FY2024'),
+    ('ESRS', '2025', 'ORANGE', 'WRONG_YEAR', 'same file as FY2024 (2024-2025 report)'),
+    ('ESRS', '2024', 'LEONARDO', 'WRONG_YEAR', 'Integrated Annual Report 2023'),
+    ('ESRS', '2024', 'PRYSMIAN', 'WRONG_YEAR', 'BilancioSost-2023'),
+    ('ESRS', '2024', 'SIGNIFY', 'WRONG_YEAR', 'supplements to the annual report 2023'),
+    ('ESRS', '2024', 'PHILIPS', 'NOT_REPORT', 'Green and Sustainability Innovation Bond Report'),
+    ('ESRS', '2024', 'STORA ENSO R', 'NOT_REPORT', 'Green bond report'),
+    ('ESRS', '2024', 'UNICREDIT', 'NOT_REPORT', 'Sustainability Bond Report'),
+    ('ESRS', '2024', 'VESTAS WIND SYSTEMS', 'NOT_REPORT', 'Sustainability-Linked Bonds Progress Report'),
+    ('ESRS', '2025', 'SEVERN TRENT', 'NOT_REPORT', 'sustainable bond allocation and impact report'),
+    ('ESRS', '2025', 'PENNON GRP', 'NOT_REPORT', 'sustainable financing impact report'),
+    ('ESRS', '2024', 'CELLNEX TELECOM', 'NOT_REPORT', 'Sustainability Policy'),
+    ('ESRS', '2024', 'AIRBUS GROUP SE', 'NOT_REPORT', 'Presentation AGM 2024'),
+    ('ESRS', '2024', 'LUFTHANSA', 'NOT_REPORT', 'Sustainability factsheet'),
+    ('ESRS', '2025', 'RIO TINTO', 'NOT_REPORT', 'sustainability glossary'),
+    ('ESRS', '2025', 'NORDIC SEMICONDUCTOR', 'NOT_REPORT', 'Q4 quarterly report'),
+    ('ESRS', '2025', 'RINGKJOBING LANDBOBANK', 'NOT_REPORT', 'statement on corporate governance'),
+    # added in the A6 spot-check (28 Oct 2026)
+    ('TNFD', '2023', 'MERCK', 'WRONG_COMPANY', 'Merck & Co., Inc. (Rahway, NJ)'),
+    ('ESRS', '2023', 'MERCK', 'WRONG_COMPANY', 'MERCK_sustainability_2023.pdf (Merck & Co., Rahway)'),
+    ('ESRS', '2024', 'MERCK', 'WRONG_COMPANY', 'Merck_ImpactReport_2023-2024.pdf (Merck & Co.)'),
+    ('TNFD', '2024', 'LINDE', 'WRONG_COMPANY', 'Linde Material Handling (KION Group)'),
+    ('ESRS', '2024', 'LINDE', 'WRONG_COMPANY', 'Linde_Sustainability_Report_2024.pdf (Linde Material Handling, KION)'),
+    ('ESRS', '2023', 'BERKELEY GRP HLDG', 'WRONG_YEAR', 'berkeley-group_2023-24 report (FY ending April 2024) used for both years'),
+    ('TNFD', '2024', 'UNILEVER NV', 'DUPLICATE', 'same report as UNILEVER PLC FY2024'),
+    ('ESRS', '2024', 'UNILEVER NV', 'DUPLICATE', 'unilever-annual-report-and-accounts-2024.pdf, also under UNILEVER PLC'),
+    # added by the full document scan (28 Oct 2026); "(uncertain)" = kept on the authors' decision, see DECISIONS.md
+    ('TNFD', '2023', 'NN GROUP', 'WRONG_COMPANY', 'NN, Inc. (North Carolina, US)'),
+    ('TNFD', '2023', 'SES', 'WRONG_COMPANY', 'Grupo Logistico Sese SL (Saragossa, Spain)'),
+    ('TNFD', '2024', 'ISS AS', 'WRONG_COMPANY', 'ISS Relocation LLC (Dubai)'),
+    ('TNFD', '2024', 'KERRY GRP', 'WRONG_COMPANY', 'Kerry Properties Limited (Hong Kong)'),
+    ('TNFD', '2025', 'HARGREAVES LANSDOWN', 'WRONG_COMPANY', 'Hargreaves Services plc'),
+    ('TNFD', '2025', 'VALEO', 'WRONG_COMPANY', 'Valeo Foods Group'),
+    ('ESRS', '2024', 'DAIMLER', 'WRONG_COMPANY', 'daimler-truck-ir-annual-report-2024 (Daimler Truck)'),
+    ('ESRS', '2024', 'VOLVO CAR B', 'WRONG_COMPANY', 'volvo-group-annual-report-2024 (AB Volvo)'),
+    ('ESRS', '2024', 'KINDRED GROUP', 'WRONG_COMPANY', 'Kindred-Clubhouse-Annual-Report-2024 (mental-health charity)'),
+    ('ESRS', '2025', 'UNITED INTERNET', 'WRONG_COMPANY', 'GD-2025-Sustainability-Report (General Dynamics)'),
+    ('ESRS', '2025', 'WENDEL', 'WRONG_COMPANY', 'bergman-beving-annual-and-sustainability-report-2024-2025'),
+    ('ESRS', '2024', 'CORPO. ACCIONA ENERG. RENOV', 'WRONG_COMPANY', 'parent ACCIONA S.A. report (sustainability-report-2024-acciona)'),
+    ('ESRS', '2025', 'CORPO. ACCIONA ENERG. RENOV', 'WRONG_COMPANY', 'parent ACCIONA S.A. H1 2025 report'),
+    ('TNFD', '2024', 'ROYAL DUTCH SHELL A', 'SUBSIDIARY', 'Shell Oman Marketing Company SAOG'),
+    ('TNFD', '2023', 'RIO TINTO', 'SUBSIDIARY', 'Rio Tinto Iron and Titanium Quebec Operations'),
+    ('TNFD', '2024', 'KINGSPAN GRP', 'SUBSIDIARY', 'Kingspan Insulated Panels North America'),
+    ('TNFD', '2023', 'VEOLIA ENVIRONNEMENT', 'SUBSIDIARY', 'Veolia Ireland and Northern Ireland (21 pages)'),
+    ('TNFD', '2024', 'ALSTOM', 'SUBSIDIARY', 'Alstom Italy (24 pages; Italy 17 mentions, France 0)'),
+    ('TNFD', '2024', 'ANTOFAGASTA', 'SUBSIDIARY', 'Antofagasta Minerals S.A. (Chile operating subsidiary)'),
+    ('TNFD', '2024', 'REED ELSEVIER PLC', 'DUPLICATE', 'same RELX report as RELX NV'),
+    ('ESRS', '2024', 'REED ELSEVIER PLC', 'DUPLICATE', 'relx-2024-annual-report, also under RELX NV'),
+    ('TNFD', '2023', 'CREDIT SUISSE GRP', 'DUPLICATE', 'UBS report, also under UBS GROUP'),
+    ('TNFD', '2024', 'CREDIT SUISSE GRP', 'DUPLICATE', 'UBS Group AG report, also under UBS GROUP'),
+    ('ESRS', '2024', 'CREDIT SUISSE GRP', 'DUPLICATE', 'UBS report (UBS 92 mentions)'),
+    ('ESRS', '2024', 'NOVOZYMES', 'DUPLICATE', 'Novonesis_Annual_Report_2024, also under NOVONESIS'),
+    ('ESRS', '2023', 'BAE SYSTEMS', 'NOT_REPORT', 'CDP Climate Change response 2023'),
+    ('ESRS', '2023', 'UNILEVER NV', 'NOT_REPORT', 'CDP climate change questionnaire 2023'),
+    ('ESRS', '2024', 'JDE PEET S', 'NOT_REPORT', 'CDP response 2024'),
+    ('ESRS', '2023', 'BARCLAYS', 'NOT_REPORT', 'ESG Reporting Framework (methodology)'),
+    ('ESRS', '2024', 'DIAGEO', 'NOT_REPORT', 'ESG reporting index'),
+    ('ESRS', '2024', 'METSO', 'NOT_REPORT', 'GRI content index'),
+    ('ESRS', '2024', 'SPECTRIS', 'NOT_REPORT', 'SASB and GRI index'),
+    ('ESRS', '2025', 'GALP ENERGIA', 'NOT_REPORT', 'GRI/SASB/WEF/TCFD standards index'),
+    ('ESRS', '2024', 'ENEL', 'NOT_REPORT', 'climate policy advocacy report'),
+    ('ESRS', '2024', 'KESKO', 'NOT_REPORT', 'green bond report'),
+    ('ESRS', '2024', 'MILLICOM INTL.CELU. SDR', 'NOT_REPORT', 'sustainability bond report 2023'),
+    ('ESRS', '2025', 'ACCIONA S.A', 'NOT_REPORT', 'H1 2025 interim sustainability report'),
+    ('ESRS', '2025', 'ALTEN', 'NOT_REPORT', 'annual results presentation'),
+    ('ESRS', '2025', 'ASR NEDERLAND NV', 'NOT_REPORT', 'sustainability policy statement'),
+    ('ESRS', '2025', 'CLARIANT', 'NOT_REPORT', 'sustainability policy'),
+    ('ESRS', '2025', 'COVESTRO', 'NOT_REPORT', 'ESG investor presentation'),
+    ('ESRS', '2025', 'ORKLA', 'NOT_REPORT', 'sustainability policy'),
+    ('ESRS', '2025', 'SALMAR', 'NOT_REPORT', 'Q2 2025 ESG quarterly'),
+    ('ESRS', '2023', 'CARREFOUR', 'NOT_REPORT', 'Plan Climat (climate plan), same file used for FY2024'),
+    ('ESRS', '2024', 'CARREFOUR', 'NOT_REPORT', 'Plan Climat 2023 (climate plan), same file as FY2023'),
+    ('ESRS', '2024', 'THALES', 'WRONG_YEAR', 'Integrated Report 2023-2024 used for both years'),
+    ('ESRS', '2025', 'KPN', 'WRONG_YEAR', '2024 sustainability statement, same file as FY2024'),
+    ('ESRS', '2025', 'OCADO', 'WRONG_YEAR', '2024-2025 report, same file as FY2024'),
+    ('ESRS', '2025', 'SAAB B', 'WRONG_YEAR', '2024 annual and sustainability report, same as FY2024'),
+    ('ESRS', '2025', 'UNITE GROUP PLC', 'WRONG_YEAR', 'SUS 2024 report, same as FY2024'),
+    ('ESRS', '2025', 'VERALLIA', 'WRONG_YEAR', '2024-2025 CSR report, same as FY2024'),
+    ('ESRS', '2025', 'VOESTALPINE', 'WRONG_YEAR', 'Environmental Report 2024, same as FY2024'),
+    ('ESRS', '2025', 'WIHLBORGS FASTIGHETER', 'WRONG_YEAR', '2024 annual and sustainability report, same as FY2024'),
+    ('ESRS', '2025', 'ATLAS COPCO A', 'WRONG_YEAR', 'annual report 2024'),
+    ('ESRS', '2024', 'REMY COINTREAU', 'WRONG_YEAR', '2024-2025 report (FY ending March 2025) used for FY2024 and FY2025'),
+    # the seven cases marked uncertain on 28 Oct, checked 1 Nov 2026 from the tool
+    # outputs (extracted name, location, pages, file name, frequent names in text)
+    ('TNFD', '2023', 'UPM KYMMENE', 'SUBSIDIARY', 'kept: Uruguay, 80 pages, "UPM Forestal Oriental" (group report is 182 pages)'),
+    ('TNFD', '2024', 'TELIASONERA', 'SUBSIDIARY', 'kept: Estonia, 28 pages; FY2025 file is Telia Eesti AS (group report 271 pages)'),
+    ('TNFD', '2025', 'ACS', 'WRONG_COMPANY', 'kept: "ACS Group", Bradford (UK), 24 pages, not ACS Actividades de Construccion'),
+    ('TNFD', '2023', 'HEINEKEN HLDG', 'DUPLICATE', 'kept: same Heineken N.V. document (215 pages, same score) as HEINEKEN 2023'),
+    ('ESRS', '2024', 'LEGAL GENERAL GRP', 'NOT_REPORT', 'kept: l-g-social-impact-report-2024.pdf, a thematic social impact report'),
+    # dropped 1 Nov: HIKMA PHARMACEUTICALS 2024 TNFD (group name, same size as the unflagged
+    #   FY2023 report; Jordan is the group's main operating base) and NESTE 2024 ESRS (the
+    #   sustainability data package of Neste's own Annual Report 2024: right company and year).
+    # added 1 Nov (FINAL_TODO 1.6): 14 cases found while cleaning the name column, plus NN GROUP 2024
+    ('TNFD', '2024', 'DAIMLER', 'WRONG_COMPANY', 'Daimler Truck (Stuttgart)'),
+    ('TNFD', '2023', 'TERNA', 'WRONG_COMPANY', 'TERNA ENERGY (Greece)'),
+    ('TNFD', '2023', 'SCHINDLER P', 'WRONG_COMPANY', 'Schindler Pension Fund'),
+    ('TNFD', '2024', 'NN GROUP', 'WRONG_COMPANY', 'NN, Inc. again: four continents, 38 pages, no mention of insurance or pensions'),
+    ('TNFD', '2023', 'ROCHE HLDG P', 'SUBSIDIARY', 'Roche Diagnostics International AG'),
+    ('TNFD', '2024', 'ROCHE HLDG P', 'SUBSIDIARY', 'Roche Diagnostics International AG'),
+    ('TNFD', '2024', 'SCOR', 'SUBSIDIARY', 'SCOR Investment Partners SE'),
+    ('TNFD', '2025', 'SCOR', 'SUBSIDIARY', 'SCOR Investment Partners'),
+    ('TNFD', '2023', 'OCADO', 'SUBSIDIARY', 'Ocado Retail (joint venture with M&S)'),
+    ('TNFD', '2024', 'OCADO', 'SUBSIDIARY', 'Ocado Retail Limited'),
+    ('TNFD', '2023', 'LVMH MOET HENNESSY', 'SUBSIDIARY', 'Maison Hennessy'),
+    ('TNFD', '2024', 'REPSOL', 'SUBSIDIARY', 'Repsol Energy Ventures'),
+    ('TNFD', '2024', 'VOESTALPINE', 'SUBSIDIARY', 'voestalpine Stahl GmbH'),
+    ('TNFD', '2024', 'BANK OF IRELAND', 'SUBSIDIARY', 'New Ireland Assurance Company plc'),
+    ('TNFD', '2023', 'RUBIS', 'SUBSIDIARY', 'Rubis Terminal Infra'),
+    ('ESRS', '2025', 'SCOR', 'NOT_REPORT', 'SCOR_IP_2025_Handbook on sustainable investment_EN.pdf'),
+]
+
+
+def flagged(framework, year, company_id):
+    k = ' '.join(company_id.upper().split())
+    return any(f == framework and y == year and ' '.join(c.upper().split()) == k for f, y, c, _, _ in FLAGS)
+
+
+if __name__ == '__main__':
+    # writes out/document_flags.csv (Table S15 and the research package)
+    import csv, os, sys
+    out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
+    with open(os.path.join(out, 'document_flags.csv'), 'w', newline='', encoding='utf-8') as f:
+        w = csv.writer(f)
+        w.writerow(['framework', 'fiscal_year', 'company_id', 'issue', 'evidence'])
+        w.writerows(sorted(FLAGS, key=lambda r: (r[0], r[1], r[2])))
+    print(f'wrote {len(FLAGS)} flags')

@@ -1,0 +1,562 @@
+company_id,name_in_own_report,country,country_code,jurisdiction,sector,sector_detail,source,panel_years
+A.P.MOLLER-MAERSK B,A.P. Moller - Maersk,Denmark,DK,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+A2A,,Italy,IT,EU,Other,Utilities,added (not in STOXX file),E24
+AAK,,Sweden,SE,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E23 E24
+AALBERTS INDUSTRIES,Aalberts N.V.,Netherlands,NL,EU,Industrials,Industrials,added (not in STOXX file),E23 E24 E25 T23 T24 T25
+ABB,ABB Ltd,Switzerland,CH,CH,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+ABERDEEN ASSET MANAGEMENT,abrdn plc,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23 E24 T23 T24
+ABN AMRO BANK,,Netherlands,NL,EU,Financials,Financials,added (not in STOXX file),E23 E25
+ACCIONA S.A,,Spain,ES,EU,Other,Utilities,added (not in STOXX file),E23 E24 E25
+ACCOR,Accor,France,FR,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+ACKERMANS  VAN HAAREN,Ackermans & van Haaren,Belgium,BE,EU,Financials,Financials,added (not in STOXX file),E23 E24 T23 T24
+ACS,"ACS, Actividades de Construcción y Servicios, S.A.",Spain,ES,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+ACTELION,,Switzerland,CH,CH,Healthcare,Healthcare,STOXX file,E24
+ADDTECH B,,Sweden,SE,EU,Industrials,Industrials,added (not in STOXX file),E24 E25
+ADECCO,Adecco Group AG,Switzerland,CH,CH,Industrials,Industrials,STOXX file,E24 E25 T24 T25
+ADIDAS,adidas,Germany,DE,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+ADMIRAL GRP,Admiral Group plc,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25
+ADP,ADP,France,FR,EU,Industrials,Industrials,corrected (file: United States),E23 E24 E25 T23 T24 T25
+AEDIFICA,,Belgium,BE,EU,Real Estate,Real Estate,added (not in STOXX file),E24 E25
+AEGON,Aegon Ltd.,Netherlands,NL,EU,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25
+AENA,,Spain,ES,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+AGEAS,,Belgium,BE,EU,Financials,Financials,STOXX file,E24 T23 T24
+AHOLD,Ahold Delhaize,Netherlands,NL,EU,Consumer Goods,Consumer Goods,STOXX file,E24 T23 T24
+AIB GROUP,,Ireland,IE,EU,Financials,Financials,added (not in STOXX file),E23 E24 E25
+AIR FRANCE-KLM,Air France-KLM,France,FR,EU,Industrials,Industrials,corrected (file: Netherlands),E23 E24 E25 T23 T24 T25
+AIR LIQUIDE,Air Liquide,France,FR,EU,Materials,Materials,STOXX file,E23 E24 T23 T24
+AIRBUS GROUP SE,Airbus SE,France,FR,EU,Industrials,Industrials,corrected (file: Netherlands),E23 E24 E25 T23 T24 T25
+AIXTRON,,Germany,DE,EU,Technology,Technology,added (not in STOXX file),E23 E24
+AKER BP,,Norway,NO,EEA,Energy,Energy,added (not in STOXX file),E23 E24
+AKZO NOBEL,AkzoNobel,Netherlands,NL,EU,Materials,Materials,STOXX file,E23 E24 T23 T24
+ALFA LAVAL,Alfa Laval,Sweden,SE,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+ALK-ABELLO B,,Denmark,DK,EU,Healthcare,Healthcare,added (not in STOXX file),E23 E24
+ALLEGRO.EU,,Poland,PL,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E23 E24 E25
+ALLFUNDS GROUP,,Spain,ES,EU,Financials,Financials,added (not in STOXX file),E23 E24 E25
+ALLIANZ,Allianz,Germany,DE,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+ALLREAL HLDG,,Switzerland,CH,CH,Real Estate,Real Estate,added (not in STOXX file),E23 E24 E25
+ALSTOM,Alstom,France,FR,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+ALTEN,,France,FR,EU,Technology,Technology,added (not in STOXX file),E23 E25
+AMADEUS IT HLDG,Amadeus IT Group SA,Spain,ES,EU,Technology,Technology,STOXX file,E23 E24 T23 T24
+AMBU 'B',,Denmark,DK,EU,Healthcare,Healthcare,added (not in STOXX file),E23 E24
+AMPLIFON,,Italy,IT,EU,Healthcare,Healthcare,added (not in STOXX file),E24 E25
+AMS AG,ams OSRAM,Austria,AT,EU,Technology,Technology,STOXX file,E23 E24 E25 T23 T24 T25
+AMUNDI,,France,FR,EU,Financials,Financials,added (not in STOXX file),E23
+ANDRITZ,ANDRITZ,Austria,AT,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+ANHEUSER-BUSCH INBEV,Anheuser-Busch InBev,Belgium,BE,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+ANTOFAGASTA,Antofagasta plc,United Kingdom,GB,UK,Materials,Materials,added (not in STOXX file),E24 E25 T24 T25
+ARCADIS,,Netherlands,NL,EU,Industrials,Industrials,added (not in STOXX file),E23 E24 E25
+ARCELORMITTAL,ArcelorMittal,Luxembourg,LU,EU,Materials,Materials,STOXX file,E23 E24 T23 T24
+ARGENX,,Netherlands,NL,EU,Healthcare,Healthcare,added (not in STOXX file),E23
+ARKEMA,Arkema,France,FR,EU,Materials,Materials,STOXX file,E23 E24 T23 T24 T25
+ARM,Arm,United Kingdom,GB,UK,Technology,Technology,STOXX file,E23 E24 T23 T24
+AROUNDTOWN (FRA),,Luxembourg,LU,EU,Real Estate,Real Estate,added (not in STOXX file),E23 E24 E25
+ASM INTERNATIONAL,ASM International N.V.,Netherlands,NL,EU,Technology,Technology,STOXX file,E23 E24 T23 T24
+ASML HLDG,ASML,Netherlands,NL,EU,Technology,Technology,STOXX file,E23 E24 T23 T24
+ASR NEDERLAND NV,,Netherlands,NL,EU,Financials,Financials,added (not in STOXX file),E23 E24 E25
+ASSA ABLOY,ASSA ABLOY,Sweden,SE,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+ASSICURAZIONI GENERALI,Assicurazioni Generali,Italy,IT,EU,Financials,Financials,STOXX file,E24 E25 T24 T25
+ASSOCIATED BRITISH FOODS,Associated British Foods plc,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+ASTRAZENECA,AstraZeneca,United Kingdom,GB,UK,Healthcare,Healthcare,STOXX file,E23 E24 T23 T24
+ATLAS COPCO A,Atlas Copco Group,Sweden,SE,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23
+AURUBIS,,Germany,DE,EU,Materials,Materials,added (not in STOXX file),E23 E24
+AUTO TRADER GROUP,Auto Trader Group plc,United Kingdom,GB,UK,Other,Telecoms & media,STOXX file,E25 T25
+AVANZA BANK HLDG,,Sweden,SE,EU,Financials,Financials,added (not in STOXX file),E23 E24 E25
+AVIVA,Aviva plc,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23 E24 T23 T24
+AXA,,France,FR,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+AXFOOD,,Sweden,SE,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E23 E24 E25
+AZIMUT HLDG,Azimut Holding S.p.A.,Italy,IT,EU,Financials,Financials,STOXX file,E23 T23
+BACHEM HOLDING,,Switzerland,CH,CH,Healthcare,Healthcare,added (not in STOXX file),E23 E24 E25
+BAE SYSTEMS,BAE Systems plc,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+BAKKAFROST,,Faroe Islands,FO,Other,Consumer Goods,Consumer Goods,added (not in STOXX file),E24 E25
+BALFOUR BEATTY,Balfour Beatty,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E25 T23 T25
+BALOISE,Baloise Group,Switzerland,CH,CH,Financials,Financials,STOXX file,E24 T24
+BANCO BPM,,Italy,IT,EU,Financials,Financials,added (not in STOXX file),E23 E24
+BANK OF IRELAND,Bank of Ireland,Ireland,IE,EU,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25
+BANKINTER,Grupo Bankinter,Spain,ES,EU,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25
+BANQUE CANTONALE VAUDOISE,,Switzerland,CH,CH,Financials,Financials,added (not in STOXX file),E23 E24 E25
+BARCLAYS,Barclays,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23 E25 T23 T25
+BARRATT DEVELOPMENTS,Barratt Redrow plc,United Kingdom,GB,UK,Real Estate,Real Estate,STOXX file,E23 E24 E25 T23 T24 T25
+BARRY CALLEBAUT,Barry Callebaut AG,Switzerland,CH,CH,Consumer Goods,Consumer Goods,STOXX file,E24 T24
+BASF,BASF SE,Germany,DE,EU,Materials,Materials,STOXX file,E24 T24
+BAVARIAN NORDIC,,Denmark,DK,EU,Healthcare,Healthcare,added (not in STOXX file),E23 E24 E25
+BAWAG GROUP AG,,Austria,AT,EU,Financials,Financials,added (not in STOXX file),E23 E24
+BAYER,Bayer AG,Germany,DE,EU,Healthcare,Healthcare,STOXX file,E23 E24 T23 T24
+BCO BILBAO VIZCAYA ARGENTARIA,BBVA,Spain,ES,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+BCO SABADELL,"Banco de Sabadell, S.A.",Spain,ES,EU,Financials,Financials,STOXX file,E23 E25 T23 T25
+BCO SANTANDER,Santander,Spain,ES,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+BE SEMICONDUCTOR,,Netherlands,NL,EU,Technology,Technology,added (not in STOXX file),E23 E24 E25
+BEAZLEY,Beazley plc,United Kingdom,GB,UK,Financials,Financials,added (not in STOXX file),E23 E24 T23 T24
+BECHTLE,,Germany,DE,EU,Technology,Technology,added (not in STOXX file),E23
+BEIERSDORF,Beiersdorf AG,Germany,DE,EU,Consumer Goods,Consumer Goods,STOXX file,E24 T24
+BELIMO HOLDING,,Switzerland,CH,CH,Industrials,Industrials,added (not in STOXX file),E24 E25
+BELLWAY,,United Kingdom,GB,UK,Real Estate,Real Estate,STOXX file,E24 E25 T24
+BERKELEY GRP HLDG,Berkeley Group,United Kingdom,GB,UK,Real Estate,Real Estate,STOXX file,E23 E24 E25 T23 T25
+BHP BILLITON,BHP Group Limited,Australia,AU,Other,Materials,Materials,STOXX file,E23 T23 T24
+BIC,,France,FR,EU,Consumer Goods,Consumer Goods,STOXX file,E23
+BIG YELLOW GROUP,,United Kingdom,GB,UK,Real Estate,Real Estate,added (not in STOXX file),E23
+BILLERUD,Billerud,Sweden,SE,EU,Materials,Materials,added (not in STOXX file),E23 E24 E25 T23 T24 T25
+BIOMERIEUX,,France,FR,EU,Healthcare,Healthcare,added (not in STOXX file),E23 E24 E25
+BKW,,Switzerland,CH,CH,Other,Utilities,added (not in STOXX file),E23 E25
+BM EUROPEAN VALUE RETAIL,B&M European Value Retail S.A.,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,added (not in STOXX file),E25 T25
+BMW,BMW Group,Germany,DE,EU,Automotive,Automotive,STOXX file,E23 T23 T24
+BNP PARIBAS,BNP Paribas,France,FR,EU,Financials,Financials,STOXX file,T24
+BOLIDEN,Boliden,Sweden,SE,EU,Materials,Materials,STOXX file,T24
+BOLLORE,Bolloré Group,France,FR,EU,Industrials,Industrials,added (not in STOXX file),T24
+BOUYGUES,Bouygues,France,FR,EU,Industrials,Industrials,STOXX file,E23 E25 T23 T25
+BP,BP p.l.c.,United Kingdom,GB,UK,Energy,Energy,STOXX file,E23 T23 T24
+BPER Banca,,Italy,IT,EU,Financials,Financials,added (not in STOXX file),E23
+BRENNTAG,Brenntag SE,Germany,DE,EU,Industrials,Industrials,STOXX file,E23 T23 T24
+BRITISH AMERICAN TOBACCO,BAT,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 T23 T24
+BRITISH LAND COMPANY,British Land,United Kingdom,GB,UK,Real Estate,Real Estate,STOXX file,E23 E25 T23 T24 T25
+BRITVIC,Britvic,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,added (not in STOXX file),T24
+BRUNELLO CUCINELLI,,Italy,IT,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E23
+BT GRP,BT Group plc,United Kingdom,GB,UK,Other,Telecoms & media,corrected (file blank),T24
+BTG,,United Kingdom,GB,UK,Healthcare,Healthcare,STOXX file,E23
+BUCHER INDUSTRIES,,Switzerland,CH,CH,Industrials,Industrials,added (not in STOXX file),E23 E25
+BUNZL,BUNZL,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 T23 T24
+BUREAU VERITAS,Bureau Veritas,France,FR,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+CAIXABANK,CaixaBank,Spain,ES,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+CAP GEMINI,Capgemini,France,FR,EU,Technology,Technology,STOXX file,E23 E24 T23 T24
+CARL ZEISS MEDITEC,,Germany,DE,EU,Healthcare,Healthcare,added (not in STOXX file),E23 E24 E25
+CARLSBERG B,Carlsberg Group,Denmark,DK,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+CARNIVAL,,United States,US,Other,Consumer Goods,Consumer Goods,STOXX file,E23 E24
+CARREFOUR,Carrefour,France,FR,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+CASTELLUM,Castellum,Sweden,SE,EU,Real Estate,Real Estate,added (not in STOXX file),E24 E25 T24 T25
+CELLNEX TELECOM,"Cellnex Telecom, S.A.",Spain,ES,EU,Other,Telecoms & media,STOXX file,E23 E24 T23 T24
+CEMBRA MONEY BANK,,Switzerland,CH,CH,Financials,Financials,added (not in STOXX file),E23 E24 E25
+CENTRICA,Centrica,United Kingdom,GB,UK,Other,Utilities,STOXX file,E23 E24 T23 T24
+CHRISTIAN DIOR,Christian Dior,France,FR,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+CIE FINANCIERE RICHEMONT,Compagnie Financière Richemont SA,Switzerland,CH,CH,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+CLARIANT,Clariant International Ltd,Switzerland,CH,CH,Materials,Materials,STOXX file,E23 E24 E25 T23 T24 T25
+CLOSE BROTHERS GRP,Close Brothers Group plc,United Kingdom,GB,UK,Financials,Financials,added (not in STOXX file),E24 E25 T24 T25
+CNH Industrial NV,CNH Industrial N.V.,Netherlands,NL,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+COCA-COLA HBC,Coca-Cola HBC,Switzerland,CH,CH,Consumer Goods,Consumer Goods,STOXX file,E23 E24 E25 T23 T24 T25
+COFINIMMO,Cofinimmo,Belgium,BE,EU,Real Estate,Real Estate,STOXX file,E23 E24 T23 T24
+COLOPLAST B,Coloplast A/S,Denmark,DK,EU,Healthcare,Healthcare,STOXX file,E23 E24 E25 T23 T24
+COMMERZBANK,Commerzbank,Germany,DE,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+COMPASS GRP,Compass Group PLC,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+COMPUTACENTER,,United Kingdom,GB,UK,Technology,Technology,added (not in STOXX file),E24
+CONTINENTAL,Continental AG,Germany,DE,EU,Automotive,Automotive,STOXX file,E23 E24 E25 T23 T24 T25
+CONVATEC PLC,,United Kingdom,GB,UK,Healthcare,Healthcare,added (not in STOXX file),E24 E25
+CORPO. ACCIONA ENERG. RENOV,,Spain,ES,EU,Other,Utilities,added (not in STOXX file),E24 E25
+COVESTRO,,Germany,DE,EU,Materials,Materials,added (not in STOXX file),E24 E25
+COVIVIO,,France,FR,EU,Real Estate,Real Estate,added (not in STOXX file),E24
+CREDIT AGRICOLE,Crédit Agricole S.A.,France,FR,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+CREDIT SUISSE GRP,,Switzerland,CH,CH,Financials,Financials,STOXX file,E23 E24 T23 T24
+CRH,CRH,Ireland,IE,EU,Materials,Materials,STOXX file,E24 T23 T24
+CRODA INTERNATIONAL,Croda International Plc,United Kingdom,GB,UK,Materials,Materials,STOXX file,E23 E24 T23 T24
+CTS EVENTIM,,Germany,DE,EU,Other,Telecoms & media,added (not in STOXX file),E24 E25
+DAIMLER,Mercedes-Benz Group,Germany,DE,EU,Automotive,Automotive,STOXX file,E23 E24 T23 T24
+DAIMLER TRUCK,,Germany,DE,EU,Automotive,Automotive,added (not in STOXX file),E24
+DANONE,Danone,France,FR,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+DANSKE BANK,Danske Bank A/S,Denmark,DK,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+DASSAULT AVIATION,Dassault Aviation,France,FR,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+DAVIDE CAMPARI,Campari Group,Italy,IT,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 E25 T24 T25
+DCC,DCC plc,Ireland,IE,EU,Industrials,Industrials,STOXX file,E24 E25 T24 T25
+DECHRA PHARMACEUTICALS,,United Kingdom,GB,UK,Healthcare,Healthcare,added (not in STOXX file),E24 E25
+DELIVERY HERO,,Germany,DE,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E24
+DEMANT,Demant,Denmark,DK,EU,Healthcare,Healthcare,added (not in STOXX file),E23 E24 T23 T24
+DERWENT LONDON,Derwent London plc,United Kingdom,GB,UK,Real Estate,Real Estate,STOXX file,E23 E24 E25 T23 T24 T25
+DEUTSCHE BANK,Deutsche Bank,Germany,DE,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+DEUTSCHE BOERSE,Deutsche Börse,Germany,DE,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+DEUTSCHE POST,Deutsche Post AG,Germany,DE,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+DEUTSCHE TELEKOM,Deutsche Telekom AG,Germany,DE,EU,Other,Telecoms & media,STOXX file,E23 T23
+DIAGEO,Diageo,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+DINO POLSKA SA,,Poland,PL,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E25
+DIPLOMA,,United Kingdom,GB,UK,Industrials,Industrials,added (not in STOXX file),E24 E25
+DIRECT LINE INSURANCE GROUP,Direct Line Group,United Kingdom,GB,UK,Financials,Financials,STOXX file,E24 T24
+DKSH HOLDING,DKSH Holding Ltd.,Switzerland,CH,CH,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+DNB,DNB Bank ASA,Norway,NO,EEA,Financials,Financials,STOXX file,E23 E24 T23 T24
+DRAX GRP,Drax Group plc,United Kingdom,GB,UK,Other,Utilities,STOXX file,E23 E24 T23 T24
+DS SMITH,DS Smith,United Kingdom,GB,UK,Materials,Materials,STOXX file,E23 E24 E25 T23 T24 T25
+DSM FIRMENICH AG,,Switzerland,CH,CH,Materials,Materials,added (not in STOXX file),E24
+DSV B,,Denmark,DK,EU,Industrials,Industrials,STOXX file,E23 E24
+DUFRY GRP,Dufry,Switzerland,CH,CH,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+EDENRED,Edenred,France,FR,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24
+EDP ENERGIAS DE PORTUGAL,EDP,Portugal,PT,EU,Other,Utilities,STOXX file,E23 E24 T23 T24
+EIFFAGE,Eiffage,France,FR,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+ELECTROLUX B,Electrolux Group,Sweden,SE,EU,Consumer Goods,Consumer Goods,STOXX file,E24 E25 T23 T24 T25
+ELEKTA B,,Sweden,SE,EU,Healthcare,Healthcare,added (not in STOXX file),E24 T24
+ELIA GROUP,,Belgium,BE,EU,Other,Utilities,added (not in STOXX file),E24
+ELIS,Elis,France,FR,EU,Industrials,Industrials,added (not in STOXX file),E23 E24 T23 T24 T25
+ELISA CORPORATION,Elisa Corporation,Finland,FI,EU,Other,Telecoms & media,STOXX file,E23 E24 T23 T24 T25
+EMBRACER GROUP,,Sweden,SE,EU,Other,Telecoms & media,added (not in STOXX file),E24
+EMS-CHEMIE HLDG,EMS-CHEMIE HOLDING AG,Switzerland,CH,CH,Materials,Materials,STOXX file,E23 E24 T23 T24
+ENAGAS,,Spain,ES,EU,Other,Utilities,STOXX file,E23 E24 T23 T24
+ENCAVIS,,Germany,DE,EU,Other,Utilities,added (not in STOXX file),E24
+ENDESA,"ENDESA, S.A.",Spain,ES,EU,Other,Utilities,STOXX file,E24 T24
+ENEL,Enel,Italy,IT,EU,Other,Utilities,STOXX file,E24 T23 T24
+ENERGEAN PLC,,United Kingdom,GB,UK,Energy,Energy,added (not in STOXX file),E24
+ENGIE,ENGIE,France,FR,EU,Other,Utilities,STOXX file,E23 T23
+ENI,Eni,Italy,IT,EU,Energy,Energy,STOXX file,E23 E24 T23 T24
+ENTAIN,,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,added (not in STOXX file),E24
+EON,E.ON,Germany,DE,EU,Other,Utilities,added (not in STOXX file),T25
+EPIROC,,Sweden,SE,EU,Industrials,Industrials,added (not in STOXX file),E24
+EQT,,Sweden,SE,EU,Financials,Financials,added (not in STOXX file),E24
+ERICSSON LM B,Ericsson,Sweden,SE,EU,Technology,Technology,STOXX file,E23 E24 T23 T24
+ERSTE GROUP BANK,Erste Group,Austria,AT,EU,Financials,Financials,STOXX file,E24 T23 T24
+ESSILOR INTERNATIONAL,EssilorLuxottica,France,FR,EU,Healthcare,Healthcare,STOXX file,E23 E24 T23 T24
+EURAZEO,Eurazeo,France,FR,EU,Financials,Financials,added (not in STOXX file),E23 E24 T23 T24
+EUROFINS SCIENTIFIC,Eurofins Scientific SE,Luxembourg,LU,EU,Healthcare,Healthcare,added (not in STOXX file),E23 T23 T25
+EURONEXT,Euronext,Netherlands,NL,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+EVONIK INDUSTRIES,Evonik Industries AG,Germany,DE,EU,Materials,Materials,STOXX file,E23 T23 T25
+EVOTEC,,Germany,DE,EU,Healthcare,Healthcare,added (not in STOXX file),E24
+EXOR,Exor N.V.,Netherlands,NL,EU,Financials,Financials,added (not in STOXX file),E23 E24 T23 T24 T25
+EXPERIAN,Experian plc,Ireland,IE,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+Essentra PLC,,United Kingdom,GB,UK,Industrials,Industrials,added (not in STOXX file),E23 E24
+FABEGE,,Sweden,SE,EU,Real Estate,Real Estate,added (not in STOXX file),E24 E25
+FAURECIA,,France,FR,EU,Automotive,Automotive,STOXX file,E23
+FERROVIAL,Ferrovial,Spain,ES,EU,Industrials,Industrials,STOXX file,E23 T23 T24
+FINECOBANK,,Italy,IT,EU,Financials,Financials,added (not in STOXX file),E24
+FLUGHAFEN ZURICH,Zurich Airport Ltd.,Switzerland,CH,CH,Industrials,Industrials,added (not in STOXX file),E23 E24 T23 T24
+FORTNOX AB,,Sweden,SE,EU,Technology,Technology,added (not in STOXX file),E24
+FORTUM,Fortum,Finland,FI,EU,Other,Utilities,STOXX file,E25 T25
+FREENET,freenet AG,Germany,DE,EU,Other,Telecoms & media,STOXX file,E23 E24 E25 T24 T25
+FRESENIUS,,Germany,DE,EU,Healthcare,Healthcare,STOXX file,E24 T24
+FRESENIUS MEDICAL CARE,Fresenius Medical Care,Germany,DE,EU,Healthcare,Healthcare,STOXX file,E24 T24
+FRONTLINE,,Cyprus,CY,EU,Energy,Energy,added (not in STOXX file),E24 E25
+FUTURE,,United Kingdom,GB,UK,Other,Telecoms & media,added (not in STOXX file),E24 E25
+GALENICA,Galenica,Switzerland,CH,CH,Healthcare,Healthcare,STOXX file,E23 E24 E25 T23 T24 T25
+GALP ENERGIA,"Galp Energia, SGPS, S.A.",Portugal,PT,EU,Energy,Energy,STOXX file,E23 E25 T23 T25
+GAMESA,,Spain,ES,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24 T25
+GAZTRANSPORT ET TECHNIGAZ,,France,FR,EU,Energy,Energy,added (not in STOXX file),E24
+GEA GRP,GEA,Germany,DE,EU,Industrials,Industrials,STOXX file,E24 T23 T24 T25
+GECINA,Gecina,France,FR,EU,Real Estate,Real Estate,STOXX file,E23 E24 T23 T24
+GEORG FISCHER,Georg Fischer AG,Switzerland,CH,CH,Industrials,Industrials,added (not in STOXX file),E23 E24 T23 T24 T25
+GERRESHEIMER,Gerresheimer AG,Germany,DE,EU,Healthcare,Healthcare,STOXX file,E23 E24 T23 T24
+GETINGE B,Getinge AB,Sweden,SE,EU,Healthcare,Healthcare,STOXX file,E24 T24 T25
+GIVAUDAN,Givaudan,Switzerland,CH,CH,Materials,Materials,STOXX file,E23 E24 T23 T24
+GJENSIDIGE FORSIKRING,Gjensidige Forsikring,Norway,NO,EEA,Financials,Financials,added (not in STOXX file),E24 E25 T23 T24 T25
+GLANBIA,,Ireland,IE,EU,Consumer Goods,Consumer Goods,STOXX file,E25 T25
+GLAXOSMITHKLINE,GSK plc,United Kingdom,GB,UK,Healthcare,Healthcare,STOXX file,E23 E24 T23 T24
+GLENCORE PLC,Glencore plc,Switzerland,CH,CH,Materials,Materials,STOXX file,E23 E24 T23 T24
+GN STORE NORD,GN Store Nord,Denmark,DK,EU,Healthcare,Healthcare,added (not in STOXX file),E23 E24 E25 T24 T25
+GRAFTON GRP,Grafton Group plc,Ireland,IE,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+GREGGS,,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,added (not in STOXX file),E24
+GRP SOCIETE GENERALE,Societe Generale Group,France,FR,EU,Financials,Financials,STOXX file,E23 E24 T23 T24 T25
+Getlink,,France,FR,EU,Industrials,Industrials,added (not in STOXX file),E24
+HALEON,,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,added (not in STOXX file),E24
+HALMA,Halma plc,United Kingdom,GB,UK,Technology,Technology,STOXX file,E23 E25 T23 T25
+HANNOVER RUECK,Hannover Re,Germany,DE,EU,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25
+HARBOUR ENERGY,,United Kingdom,GB,UK,Energy,Energy,added (not in STOXX file),E25
+HARGREAVES LANSDOWN,Hargreaves Lansdown,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25
+HEINEKEN,Heineken N.V.,Netherlands,NL,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+HEINEKEN HLDG,Heineken N.V.,Netherlands,NL,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 E25 T23 T24 T25
+HELLOFRESH AG,,Germany,DE,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E24 E25
+HELVETIA HLDG,Helvetia Holding AG,Switzerland,CH,CH,Financials,Financials,STOXX file,E24 T23 T24
+HENDERSON GRP,,United Kingdom,GB,UK,Financials,Financials,corrected (file: China),E23 E24
+HENKEL PREF,Henkel AG & Co. KGaA,Germany,DE,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+HENNES  MAURITZ B,H & M Hennes & Mauritz AB,Sweden,SE,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E23 E24 T23 T24
+HEXATRONIC GROUP,,Sweden,SE,EU,Technology,Technology,added (not in STOXX file),E24
+HEXPOL 'B',,Sweden,SE,EU,Materials,Materials,STOXX file,E23 T23
+HIKMA PHARMACEUTICALS,Hikma,United Kingdom,GB,UK,Healthcare,Healthcare,STOXX file,E23 E24 T23 T24
+HISCOX,Hiscox Ltd,Bermuda,BM,Other,Financials,Financials,corrected (file: United Kingdom),E23 T23
+HOLMEN,,Sweden,SE,EU,Materials,Materials,added (not in STOXX file),E24 E25
+HOWDEN JOINERY GRP,Howden Joinery Group Plc,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+HUGO BOSS,HUGO BOSS AG,Germany,DE,EU,Consumer Goods,Consumer Goods,STOXX file,E24 T23 T24
+HUHTAMAKI,Huhtamaki,Finland,FI,EU,Materials,Materials,STOXX file,E23 E24 T23 T24
+HUSQVARNA B,Husqvarna Group,Sweden,SE,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E23 T23
+IAG,International Consolidated Airlines Group (IAG),United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+IBERDROLA,Iberdrola,Spain,ES,EU,Other,Utilities,STOXX file,E23 E24 T23 T24
+ICADE,,France,FR,EU,Real Estate,Real Estate,added (not in STOXX file),E24
+IG GRP HLDG,IG Group Holdings plc,United Kingdom,GB,UK,Financials,Financials,corrected (file: China),E24 E25 T24 T25
+ILIAD,,France,FR,EU,Other,Telecoms & media,STOXX file,E23 E24
+IMCD,,Netherlands,NL,EU,Industrials,Industrials,added (not in STOXX file),E24 E25
+IMI,IMI,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E24 E25 T24 T25
+IMPERIAL BRANDS,Imperial Brands PLC,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+INCHCAPE,Inchcape,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24 E25 T23 T24 T25
+INDIVIOR,Indivior,United States,US,Other,Healthcare,Healthcare,STOXX file,E23 E24 T23 T24
+INDUSTRIVARDEN A,Industrivärden,Sweden,SE,EU,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25
+INDUTRADE,,Sweden,SE,EU,Industrials,Industrials,added (not in STOXX file),E24 E25
+INFINEON TECHNOLOGIES,Infineon Technologies AG,Germany,DE,EU,Technology,Technology,STOXX file,E23 E24 T23 T24
+INFORMA,Informa PLC,United Kingdom,GB,UK,Other,Telecoms & media,STOXX file,E23 E24 T23 T24
+ING GRP,ING Group,Netherlands,NL,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+INTERCONTINENTAL HOTELS GRP,IHG Hotels & Resorts,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 T23
+INTERMEDIATE CAPITAL GRP,Intermediate Capital Group plc,United Kingdom,GB,UK,Financials,Financials,added (not in STOXX file),E23 E25 T23 T25
+INTERNATIONAL DISTRIBUTIONS SERVICES,,United Kingdom,GB,UK,Industrials,Industrials,added (not in STOXX file),E24 E25
+INTERTEK GRP,Intertek Group plc,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+INTESA SANPAOLO,Intesa Sanpaolo,Italy,IT,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+INVESTEC,Investec,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25
+INVESTMENT KINNEVIK B,,Sweden,SE,EU,Financials,Financials,STOXX file,E24
+INWIT,,Italy,IT,EU,Other,Telecoms & media,added (not in STOXX file),E24
+IPSEN,,France,FR,EU,Healthcare,Healthcare,added (not in STOXX file),E24 E25
+ISS AS,ISS A/S,Denmark,DK,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+ITALGAS,,Italy,IT,EU,Other,Utilities,added (not in STOXX file),E24
+ITV,ITV,United Kingdom,GB,UK,Other,Telecoms & media,STOXX file,E23 E24 E25 T23 T24 T25
+Industria de Diseno Textil SA,Inditex,Spain,ES,EU,Consumer Goods,Consumer Goods,STOXX file,E24 T24
+JD SPORTS FASHION,,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,added (not in STOXX file),E24
+JDE PEET S,,Netherlands,NL,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E24
+JOHNSON MATTHEY,Johnson Matthey,United Kingdom,GB,UK,Materials,Materials,STOXX file,E23 T23
+JULIUS BAER GRP,Julius Baer Group,Switzerland,CH,CH,Financials,Financials,STOXX file,E23 E24 T23 T24
+JUST EAT TAKEAWAY.COM NV,,Netherlands,NL,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E24
+JYSKE BANK,Jyske Bank,Denmark,DK,EU,Financials,Financials,added (not in STOXX file),E23 E24 E25 T23 T24 T25
+K + S,K+S Aktiengesellschaft,Germany,DE,EU,Materials,Materials,STOXX file,E23 E24 E25 T23 T24 T25
+KBC GRP,KBC Group,Belgium,BE,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+KERRY GRP,Kerry Group,Ireland,IE,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+KESKO,Kesko,Finland,FI,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E24 T24
+KGHM,,Poland,PL,EU,Materials,Materials,added (not in STOXX file),E24
+KINDRED GROUP,,Malta,MT,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E24
+KINGFISHER,Kingfisher,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+KINGSPAN GRP,Kingspan Group plc,Ireland,IE,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+KINNEVIK,Kinnevik,Sweden,SE,EU,Financials,Financials,added (not in STOXX file),E23 E24 E25 T23 T24 T25
+KION GROUP,KION GROUP AG,Germany,DE,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+KLEPIERRE,KLÉPIERRE,France,FR,EU,Real Estate,Real Estate,STOXX file,E23 E24 T23 T24
+KNORR BREMSE,,Germany,DE,EU,Industrials,Industrials,added (not in STOXX file),E24 E25
+KOJAMO OYJ,,Finland,FI,EU,Real Estate,Real Estate,added (not in STOXX file),E25
+KONE B,KONE Corporation,Finland,FI,EU,Industrials,Industrials,STOXX file,E24 T24
+KONINKLIJKE DSM,,Netherlands,NL,EU,Materials,Materials,STOXX file,E24
+KPN,KPN,Netherlands,NL,EU,Other,Telecoms & media,STOXX file,E23 E24 E25 T23 T24
+KUEHNE  NAGEL,Kuehne+Nagel,Switzerland,CH,CH,Industrials,Industrials,added (not in STOXX file),E23 E24 T23 T24
+LAGERCRANTZ GROUP 'B',,Sweden,SE,EU,Industrials,Industrials,added (not in STOXX file),E25
+LAND SECURITIES,Land Securities Group PLC,United Kingdom,GB,UK,Real Estate,Real Estate,STOXX file,E23 E24 E25 T23 T24 T25
+LANXESS,LANXESS,Germany,DE,EU,Materials,Materials,STOXX file,E23 E24 E25 T23 T24 T25
+LATOUR INVESTMENT B,,Sweden,SE,EU,Financials,Financials,added (not in STOXX file),E24
+LEG IMMOBILIEN,LEG Immobilien SE,Germany,DE,EU,Real Estate,Real Estate,STOXX file,E23 E25 T23 T25
+LEGAL  GENERAL GRP,Legal & General Group Plc,United Kingdom,GB,UK,Financials,Financials,added (not in STOXX file),E23 E24 T23 T24
+LEGRAND,Legrand,France,FR,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+LEONARDO,,Italy,IT,EU,Industrials,Industrials,added (not in STOXX file),E24 E25
+LIFCO B,,Sweden,SE,EU,Industrials,Industrials,added (not in STOXX file),E24 E25
+LINDE,Linde,United Kingdom,GB,UK,Materials,Materials,STOXX file,E24 T23 T24
+LLOYDS BANKING GRP,Lloyds Banking Group,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23 E24 T23 T24
+LOGITECH INTERNATIONAL,Logitech International S.A.,Switzerland,CH,CH,Technology,Technology,STOXX file,E23 E24 E25 T23 T24 T25
+LONDON STOCK EXCHANGE,,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23 E24
+LONDONMETRIC PROPERTY PLC,,United Kingdom,GB,UK,Real Estate,Real Estate,added (not in STOXX file),E24 E25
+LOREAL,L'Oréal,France,FR,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E23 E24 T23 T24
+LOTUS BAKERIES,,Belgium,BE,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E24 E25
+LPP,,Poland,PL,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E24
+LUFTHANSA,Lufthansa Group,Germany,DE,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+LUNDBERGFORETAGEN,,Sweden,SE,EU,Financials,Financials,added (not in STOXX file),E24
+LUXOTTICA,,Italy,IT,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24
+LVMH MOET HENNESSY,LVMH,France,FR,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+LXI REIT PLC,,United Kingdom,GB,UK,Real Estate,Real Estate,added (not in STOXX file),E24 E25
+LafargeHolcim,Holcim Ltd,Switzerland,CH,CH,Materials,Materials,STOXX file,E24 T23 T24 T25
+M&G,M&G plc,United Kingdom,GB,UK,Financials,Financials,added (not in STOXX file),E23 E25 T23 T25
+MAN GRP,,United Kingdom,GB,UK,Financials,Financials,corrected (file: Germany),E23 E24 T23 T24
+MAPFRE,,Spain,ES,EU,Financials,Financials,STOXX file,E23 E24
+MARKS  SPENCER GRP,Marks and Spencer Group plc,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,added (not in STOXX file),E23 E24 E25 T23 T24 T25
+MEDIOBANCA,Mediobanca,Italy,IT,EU,Financials,Financials,STOXX file,E25 T25
+MELROSE INDUSTRIES,Melrose Industries PLC,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+MERCK,,Germany,DE,EU,Healthcare,Healthcare,corrected (file: United States),E23 E24 T23
+MERLIN PROPERTIES SOCIMI,MERLIN Properties,Spain,ES,EU,Real Estate,Real Estate,STOXX file,E23 E24 T23 T24
+METSO,Metso Corporation,Finland,FI,EU,Industrials,Industrials,added (not in STOXX file),E24 E25 T24 T25
+MICHELIN,Michelin,France,FR,EU,Automotive,Automotive,STOXX file,E23 E24 T23 T24
+MILLICOM INTL.CELU. SDR,,Luxembourg,LU,EU,Other,Telecoms & media,added (not in STOXX file),E24
+MONCLER,,Italy,IT,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E24
+MONDI,Mondi Group,United Kingdom,GB,UK,Materials,Materials,corrected (file: Austria),E23 E24 E25 T23 T24 T25
+MONEYSUPERMARKET COM GP,,United Kingdom,GB,UK,Other,Telecoms & media,added (not in STOXX file),E23 E24
+MORPHOSYS,,Germany,DE,EU,Healthcare,Healthcare,STOXX file,E23 E24
+MTU AERO ENGINES,MTU Aero Engines AG,Germany,DE,EU,Industrials,Industrials,STOXX file,E23 E25 T23 T25
+MUENCHENER RUECK,Munich Reinsurance Company,Germany,DE,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+NATIONAL GRID,National Grid plc,United Kingdom,GB,UK,Other,Utilities,STOXX file,E23 E24 T23 T24
+NATIXIS,,France,FR,EU,Financials,Financials,STOXX file,E23 E24
+NATWEST GROUP,,United Kingdom,GB,UK,Financials,Financials,added (not in STOXX file),E24
+NEL,Nel ASA,Norway,NO,EEA,Industrials,Industrials,added (not in STOXX file),E23 E24 E25 T23 T24 T25
+NEMETSCHEK,,Germany,DE,EU,Technology,Technology,added (not in STOXX file),E24 E25
+NESTE,Neste Oyj,Finland,FI,EU,Energy,Energy,STOXX file,E23 E24 T23 T24
+NESTLE,Nestlé,Switzerland,CH,CH,Consumer Goods,Consumer Goods,STOXX file,E24 T23 T24
+NEXANS,,France,FR,EU,Industrials,Industrials,added (not in STOXX file),E24
+NEXI SPA,,Italy,IT,EU,Financials,Financials,added (not in STOXX file),E24 E25
+NEXT,NEXT plc,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+NIBE INDUSTRIER B,NIBE Industrier AB,Sweden,SE,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+NN GROUP,NN Group,Netherlands,NL,EU,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25
+NOKIA,Nokia,Finland,FI,EU,Technology,Technology,STOXX file,E23 E24 E25 T23 T24 T25
+NORDEA BANK,Nordea,Finland,FI,EU,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25
+NORDIC SEMICONDUCTOR,,Norway,NO,EEA,Technology,Technology,added (not in STOXX file),E24 E25
+NORDNET,,Sweden,SE,EU,Financials,Financials,added (not in STOXX file),E24 E25
+NORSK HYDRO,Norsk Hydro ASA,Norway,NO,EEA,Materials,Materials,STOXX file,E23 E24 E25 T23 T24 T25
+NOVARTIS,Novartis,Switzerland,CH,CH,Healthcare,Healthcare,STOXX file,E23 E24 T23 T24
+NOVO NORDISK B,Novo Nordisk,Denmark,DK,EU,Healthcare,Healthcare,STOXX file,E23 E24 T23 T24
+NOVOZYMES,Novonesis,Denmark,DK,EU,Materials,Materials,STOXX file,E23 E24 E25 T23 T24 T25
+Naturgy Energy Group,,Spain,ES,EU,Other,Utilities,added (not in STOXX file),E24
+Novonesis,,Denmark,DK,EU,Materials,Materials,added (not in STOXX file),E24 E25
+OCADO,,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24 E25 T23 T24
+OCI,OCI N.V.,Netherlands,NL,EU,Materials,Materials,corrected (file: South Korea),E23 T23
+OMV,OMV Aktiengesellschaft,Austria,AT,EU,Energy,Energy,STOXX file,E24 T23 T24
+ORANGE,Orange,France,FR,EU,Other,Telecoms & media,STOXX file,E24 E25 T24
+ORION B,Orion Corporation,Finland,FI,EU,Healthcare,Healthcare,corrected (file: India),E23 E24 E25 T23 T24 T25
+ORKLA,Orkla ASA,Norway,NO,EEA,Consumer Goods,Consumer Goods,STOXX file,E23 E24 E25 T23 T24 T25
+ORSTED,,Denmark,DK,EU,Other,Utilities,added (not in STOXX file),E24
+OSB GROUP,,United Kingdom,GB,UK,Financials,Financials,added (not in STOXX file),E24 E25
+PANDORA,Pandora A/S,Denmark,DK,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+PARTNERS GRP HLDG,Partners Group,Switzerland,CH,CH,Financials,Financials,STOXX file,E23 E24 T23 T24
+PEARSON,Pearson plc,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24 E25 T23 T24 T25
+PENNON GRP,Pennon Group plc,United Kingdom,GB,UK,Other,Utilities,corrected (file: United States),E23 E24 E25 T23 T24 T25
+PERNOD RICARD,,France,FR,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+PERSIMMON,Persimmon Plc,United Kingdom,GB,UK,Real Estate,Real Estate,STOXX file,E23 E24 E25 T23 T24 T25
+PHILIPS,Koninklijke Philips N.V.,Netherlands,NL,EU,Healthcare,Healthcare,STOXX file,E23 E24 T23 T24
+PHOENIX GROUP HDG,,United Kingdom,GB,UK,Financials,Financials,added (not in STOXX file),E23 T23 T24
+PKNORLEN,,Poland,PL,EU,Energy,Energy,added (not in STOXX file),E24 E25
+PKO BANK,,Poland,PL,EU,Financials,Financials,added (not in STOXX file),E24
+PORSCHE PREF,Porsche AG,Germany,DE,EU,Automotive,Automotive,STOXX file,E23 E24 E25 T23 T24 T25
+PRUDENTIAL,Prudential plc,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23 E24 T23 T24
+PRYSMIAN,Prysmian SpA,Italy,IT,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24 T25
+PSP SWISS PROPERTY,PSP Swiss Property,Switzerland,CH,CH,Real Estate,Real Estate,STOXX file,E24 E25 T24 T25
+PUBLICIS GRP,Publicis Groupe SA,France,FR,EU,Other,Telecoms & media,STOXX file,E23 E24 T23 T24
+PZU GROUP,,Poland,PL,EU,Financials,Financials,added (not in STOXX file),E24
+QIAGEN,QIAGEN N.V.,Germany,DE,EU,Healthcare,Healthcare,STOXX file,E23 E24 T23 T24
+QINETIQ GRP,QinetiQ Group plc,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+RANDSTAD,Randstad,Netherlands,NL,EU,Industrials,Industrials,STOXX file,E23 E25 T23 T25
+RATIONAL,,Germany,DE,EU,Industrials,Industrials,added (not in STOXX file),E24 E25
+RECKITT BENCKISER GRP,Reckitt,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+RECORDATI,Recordati S.p.A.,Italy,IT,EU,Healthcare,Healthcare,STOXX file,E23 T23 T24
+RED ELECTRICA CORPORATION,Redeia,Spain,ES,EU,Other,Utilities,STOXX file,E23 E25 T23 T25
+REED ELSEVIER PLC,,United Kingdom,GB,UK,Industrials,Industrials,corrected (file blank),E24 T24
+RELX NV,RELX,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E24 T24
+REMY COINTREAU,,France,FR,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E24 E25
+RENAULT,Renault Group,France,FR,EU,Automotive,Automotive,STOXX file,E23 E24 T23 T24
+RENTOKIL INITIAL,Rentokil Initial plc,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+REPLY,,Italy,IT,EU,Technology,Technology,added (not in STOXX file),E24
+REPSOL,Repsol,Spain,ES,EU,Energy,Energy,STOXX file,E24 T23 T24
+REXEL,REXEL,France,FR,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+RHEINMETALL,Rheinmetall Group,Germany,DE,EU,Industrials,Industrials,added (not in STOXX file),E23 E24 T23 T24
+RIGHTMOVE GRP,Rightmove,United Kingdom,GB,UK,Other,Telecoms & media,STOXX file,E23 E24 E25 T23 T24 T25
+RINGKJOBING LANDBOBANK,,Denmark,DK,EU,Financials,Financials,added (not in STOXX file),E25
+RIO TINTO,Rio Tinto,United Kingdom,GB,UK,Materials,Materials,corrected (file: Australia),E23 E25 T23 T25
+ROCHE HLDG P,,Switzerland,CH,CH,Healthcare,Healthcare,STOXX file,E23 T23 T24
+ROCKWOOL B,,Denmark,DK,EU,Industrials,Industrials,added (not in STOXX file),E25
+ROLLS ROYCE HLDG,Rolls-Royce,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 T23 T24
+ROTORK,Rotork,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,T24
+ROYAL DUTCH SHELL A,Shell plc,United Kingdom,GB,UK,Energy,Energy,corrected (file: Netherlands),E23 T23 T24
+RSA INSURANCE GRP,,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23
+RTL GRP,,Luxembourg,LU,EU,Other,Telecoms & media,added (not in STOXX file),E23
+RUBIS,Rubis,France,FR,EU,Other,Utilities,added (not in STOXX file),E23 E25 T23 T25
+RYANAIR,Ryanair Group,Ireland,IE,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+SAAB B,,Sweden,SE,EU,Industrials,Industrials,added (not in STOXX file),E24 E25
+SAFESTORE HOLDINGS,,United Kingdom,GB,UK,Real Estate,Real Estate,added (not in STOXX file),E25
+SAFRAN,Safran,France,FR,EU,Industrials,Industrials,STOXX file,E23 T23 T24
+SAGE GRP,Sage,United Kingdom,GB,UK,Technology,Technology,corrected (file blank),E23 E25 T23 T24 T25
+SAINSBURY J,J Sainsbury plc,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,added (not in STOXX file),E23 T23 T24
+SAINT GOBAIN,Saint-Gobain,France,FR,EU,Industrials,Industrials,STOXX file,E23 T23 T24
+SALMAR,,Norway,NO,EEA,Consumer Goods,Consumer Goods,added (not in STOXX file),E25
+SAMPO,Sampo Group,Finland,FI,EU,Financials,Financials,STOXX file,E23 T23 T24
+SANDVIK,Sandvik,Sweden,SE,EU,Industrials,Industrials,STOXX file,E23 T23
+SANOFI,Sanofi,France,FR,EU,Healthcare,Healthcare,STOXX file,E23 T23 T24
+SAP,SAP SE,Germany,DE,EU,Technology,Technology,STOXX file,E23 T23 T24
+SARTORIUS PREF,,Germany,DE,EU,Healthcare,Healthcare,added (not in STOXX file),E25
+SCHINDLER P,Schindler Holding Ltd.,Switzerland,CH,CH,Industrials,Industrials,STOXX file,E23 T23 T24
+SCHNEIDER ELECTRIC,Schneider Electric,France,FR,EU,Industrials,Industrials,STOXX file,E23 T23 T24
+SCHRODERS,Schroders plc,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23 E25 T23 T24 T25
+SCOR,SCOR,France,FR,EU,Financials,Financials,STOXX file,E23 E25 T23 T24 T25
+SCOTTISH  SOUTHERN ENERGY,SSE plc,United Kingdom,GB,UK,Other,Utilities,added (not in STOXX file),E23 T23 T24
+SCOUT24,,Germany,DE,EU,Other,Telecoms & media,added (not in STOXX file),E25
+SEB,,France,FR,EU,Consumer Goods,Consumer Goods,corrected (file: Sweden),E23 T23 T24
+SECURITAS B,Securitas,Sweden,SE,EU,Industrials,Industrials,STOXX file,E23 E25 T23 T24 T25
+SEGRO,SEGRO plc,United Kingdom,GB,UK,Real Estate,Real Estate,STOXX file,T24
+SES,,Luxembourg,LU,EU,Other,Telecoms & media,STOXX file,E23 T23 T24
+SEVERN TRENT,Severn Trent Plc,United Kingdom,GB,UK,Other,Utilities,STOXX file,E23 E24 E25 T23 T24 T25
+SGS,SGS SA,Switzerland,CH,CH,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+SHAFTESBURY,,United Kingdom,GB,UK,Real Estate,Real Estate,added (not in STOXX file),E23 E24
+SIEGFRIED 'R',,Switzerland,CH,CH,Healthcare,Healthcare,added (not in STOXX file),E25
+SIEMENS,Siemens AG,Germany,DE,EU,Industrials,Industrials,STOXX file,E23 T23
+SIEMENS ENERGY,,Germany,DE,EU,Industrials,Industrials,added (not in STOXX file),E24
+SIEMENS HEALTHINEERS,,Germany,DE,EU,Healthcare,Healthcare,added (not in STOXX file),E24 E25
+SIG GROUP AG,,Switzerland,CH,CH,Materials,Materials,added (not in STOXX file),E24 E25
+SIGNIFY,,Netherlands,NL,EU,Industrials,Industrials,added (not in STOXX file),E24 E25
+SINCH,,Sweden,SE,EU,Technology,Technology,added (not in STOXX file),E24
+SKANDINAVISKA ENSKILDA BK A,SEB,Sweden,SE,EU,Financials,Financials,STOXX file,E24 T24
+SKANSKA B,Skanska AB,Sweden,SE,EU,Industrials,Industrials,STOXX file,E23 E25 T23 T24 T25
+SMITH  NEPHEW,Smith+Nephew,United Kingdom,GB,UK,Healthcare,Healthcare,added (not in STOXX file),E23 E24 T23 T24
+SMITHS GRP,Smiths Group plc,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+SMURFIT KAPPA GRP,Smurfit Westrock,Ireland,IE,EU,Materials,Materials,STOXX file,E23 E24 T23 T24
+SNAM RETE GAS,Snam,Italy,IT,EU,Other,Utilities,STOXX file,E23 E24 T23 T24
+SODEXO,Sodexo,France,FR,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 E25 T23 T24 T25
+SOFINA,,Belgium,BE,EU,Financials,Financials,added (not in STOXX file),E24
+SOFTCAT,,United Kingdom,GB,UK,Technology,Technology,added (not in STOXX file),E24 E25
+SOITEC,,France,FR,EU,Technology,Technology,added (not in STOXX file),E24 E25
+SOLVAY,Solvay,Belgium,BE,EU,Materials,Materials,STOXX file,E25 T24 T25
+SOPRA STERIA GROUP,,France,FR,EU,Technology,Technology,added (not in STOXX file),E24 E25
+SPECTRIS,Spectris plc,United Kingdom,GB,UK,Technology,Technology,added (not in STOXX file),E23 E24 T23 T24
+SPIE,,France,FR,EU,Industrials,Industrials,added (not in STOXX file),E24
+SPIRAX-SARCO,Spirax Group,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 T23
+SPORTS DIRECT INTERNATIONAL,,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24
+SSAB B,,Sweden,SE,EU,Materials,Materials,added (not in STOXX file),E24 E25
+STANDARD CHARTERED,Standard Chartered,United Kingdom,GB,UK,Financials,Financials,STOXX file,E23 E24 T23 T24
+STATOIL,Equinor,Norway,NO,EEA,Energy,Energy,STOXX file,E23 E25 T23 T24
+STJAMESS PLACE CAPITAL,St. James’s Place,United Kingdom,GB,UK,Financials,Financials,added (not in STOXX file),E24 T24
+STORA ENSO R,Stora Enso Oyj,Finland,FI,EU,Materials,Materials,STOXX file,E23 E24 T23 T24
+STOREBRAND,,Norway,NO,EEA,Financials,Financials,added (not in STOXX file),E24 E25
+SUBSEA7,Subsea 7 S.A.,United Kingdom,GB,UK,Energy,Energy,corrected (file: Norway),E23 T23
+SUNRISE,,Switzerland,CH,CH,Other,Telecoms & media,corrected (file blank),E23
+SVENSKA CELLULOSA B,Svenska Cellulosa Aktiebolaget SCA,Sweden,SE,EU,Materials,Materials,STOXX file,E23 E25 T23 T25
+SWATCH BEARER,Swatch Group,Switzerland,CH,CH,Consumer Goods,Consumer Goods,corrected (file blank),E23 E24 E25 T23 T24 T25
+SWECO 'B',,Sweden,SE,EU,Industrials,Industrials,added (not in STOXX file),E24 E25
+SWEDISH MATCH,,Sweden,SE,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24
+SWEDISH ORPHAN BIOVITRUM,Swedish Orphan Biovitrum AB (publ) (Sobi®),Sweden,SE,EU,Healthcare,Healthcare,STOXX file,E24 E25 T24 T25
+SWISS LIFE HLDG,Swiss Life,Switzerland,CH,CH,Financials,Financials,STOXX file,E23 E24 T23 T24
+SWISS PRIME SITE,Swiss Prime Site,Switzerland,CH,CH,Real Estate,Real Estate,STOXX file,E23 E24 E25 T23 T24 T25
+SWISS REINSURANCE COMPANY,Swiss Re,Switzerland,CH,CH,Financials,Financials,STOXX file,E23 E24 T23 T24
+SWISSCOM,Swisscom,Switzerland,CH,CH,Other,Telecoms & media,STOXX file,E23 E24 T23 T24
+SYMRISE,Symrise AG,Germany,DE,EU,Materials,Materials,STOXX file,E23 T23
+SYNGENTA,Syngenta,Switzerland,CH,CH,Materials,Materials,STOXX file,E23 E24 T23 T24
+TALANX,,Germany,DE,EU,Financials,Financials,added (not in STOXX file),E24 E25
+TATE  LYLE,Tate & Lyle PLC,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,added (not in STOXX file),E23 E24 T23
+TAYLOR WIMPEY,Taylor Wimpey plc,United Kingdom,GB,UK,Real Estate,Real Estate,STOXX file,E23 E24 T23 T24
+TECAN,,Switzerland,CH,CH,Healthcare,Healthcare,added (not in STOXX file),E24
+TECHNIP,Technip Energies N.V.,France,FR,EU,Energy,Energy,STOXX file,E23 E24 E25 T23 T24 T25
+TELE2 B,Tele2,Sweden,SE,EU,Other,Telecoms & media,added (not in STOXX file),E23 E24 E25 T23 T24 T25
+TELECOM ITALIA,Telecom Italia S.p.A. (TIM S.p.A.),Italy,IT,EU,Other,Telecoms & media,STOXX file,E23 E24 E25 T23 T24 T25
+TELEFONICA,"Telefónica, S. A.",Spain,ES,EU,Other,Telecoms & media,STOXX file,E23 T23 T24
+TELEFONICA DEUTSCHLAND,Telefónica Deutschland Holding AG,Germany,DE,EU,Other,Telecoms & media,STOXX file,E23 E24 E25 T23 T24 T25
+TELENOR,Telenor,Norway,NO,EEA,Other,Telecoms & media,STOXX file,E23 E24 T23 T24
+TELEPERFORMANCE,Teleperformance SE,France,FR,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+TELIASONERA,Telia Company,Sweden,SE,EU,Other,Telecoms & media,STOXX file,E23 E25 T23 T24 T25
+TEMENOS GRP,Temenos AG,Switzerland,CH,CH,Technology,Technology,added (not in STOXX file),E23 E24 E25 T23 T24 T25
+TENARIS,Tenaris S.A.,Luxembourg,LU,EU,Energy,Energy,STOXX file,E24 T24
+TERNA,Terna S.p.A.,Italy,IT,EU,Other,Utilities,STOXX file,E23 T23 T24
+TESCO,Tesco PLC,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E25 T25
+THALES,Thales,France,FR,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+THULE GROUP,,Sweden,SE,EU,Consumer Goods,Consumer Goods,added (not in STOXX file),E24
+THYSSENKRUPP,thyssenkrupp,Germany,DE,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+TIETOEVRY,,Finland,FI,EU,Technology,Technology,added (not in STOXX file),E24 E25
+TOMRA SYSTEMS,,Norway,NO,EEA,Industrials,Industrials,added (not in STOXX file),E24 E25
+TOPDANMARK,Topdanmark A/S,Denmark,DK,EU,Financials,Financials,STOXX file,E23 T23
+TOTAL,TotalEnergies,France,FR,EU,Energy,Energy,STOXX file,E23 T23 T24
+TRAVIS PERKINS,Travis Perkins plc,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+TRELLEBORG B,Trelleborg AB,Sweden,SE,EU,Industrials,Industrials,STOXX file,E23 E24 E25 T23 T24 T25
+TRITAX BIG BOX REIT,,United Kingdom,GB,UK,Real Estate,Real Estate,added (not in STOXX file),E24
+TRYG,Tryg A/S,Denmark,DK,EU,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25
+TUI,TUI Group,Germany,DE,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+UBISOFT ENTERTAINEMENT,Ubisoft Entertainment SA,France,FR,EU,Other,Telecoms & media,STOXX file,E23 E24 E25 T23 T24 T25
+UBS GROUP,UBS Group AG,Switzerland,CH,CH,Financials,Financials,STOXX file,E23 E24 T23 T24
+UCB,UCB,Belgium,BE,EU,Healthcare,Healthcare,STOXX file,E23 E24 E25 T23 T24 T25
+UMG,,Netherlands,NL,EU,Other,Telecoms & media,added (not in STOXX file),E24
+UMICORE,UMICORE SA (GROUP),Belgium,BE,EU,Materials,Materials,STOXX file,E23 E24 E25 T23 T24 T25
+UNIBAIL-RODAMCO,Unibail-Rodamco-Westfield N.V.,France,FR,EU,Real Estate,Real Estate,STOXX file,E23 E24 T23 T24
+UNIBET GROUP SDB,,Malta,MT,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24
+UNICREDIT,UniCredit SpA,Italy,IT,EU,Financials,Financials,STOXX file,E23 E24 T23 T24
+UNILEVER NV,Unilever plc,Netherlands,NL,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+UNILEVER PLC,Unilever,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E24 T24
+UNITE GROUP PLC,,United Kingdom,GB,UK,Real Estate,Real Estate,added (not in STOXX file),E24 E25
+UNITED INTERNET,United Internet,Germany,DE,EU,Other,Telecoms & media,STOXX file,E24 E25 T24 T25
+UNITED UTILITIES GRP,United Utilities Group PLC,United Kingdom,GB,UK,Other,Utilities,STOXX file,E23 E24 E25 T23 T24 T25
+UPM KYMMENE,UPM-Kymmene Corporation,Finland,FI,EU,Materials,Materials,STOXX file,E23 E24 T23 T24
+VALEO,Valeo,France,FR,EU,Automotive,Automotive,STOXX file,E23 E25 T23 T25
+VAT GROUP AG,,Switzerland,CH,CH,Industrials,Industrials,added (not in STOXX file),E24
+VEOLIA ENVIRONNEMENT,Veolia,France,FR,EU,Other,Utilities,STOXX file,E23 E24 T23 T24
+VERALLIA,,France,FR,EU,Materials,Materials,added (not in STOXX file),E24 E25
+VERBUND,,Austria,AT,EU,Other,Utilities,added (not in STOXX file),E24 E25
+VESTAS WIND SYSTEMS,Vestas,Denmark,DK,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+VICTREX,,United Kingdom,GB,UK,Materials,Materials,STOXX file,E23 E24
+VIDRALA,,Spain,ES,EU,Materials,Materials,added (not in STOXX file),E24 E25
+VINCI,VINCI,France,FR,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+VISCOFAN,"VISCOFAN, S.A.",Spain,ES,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+VISTRY GROUP,,United Kingdom,GB,UK,Real Estate,Real Estate,added (not in STOXX file),E25
+VIVENDI,Vivendi,France,FR,EU,Other,Telecoms & media,STOXX file,E25 T25
+VOESTALPINE,,Austria,AT,EU,Materials,Materials,STOXX file,E23 E24 E25 T23 T24
+VOLKSWAGEN PREF,Volkswagen Group,Germany,DE,EU,Automotive,Automotive,STOXX file,E23 T23
+VOLVO B,AB Volvo,Sweden,SE,EU,Automotive,Automotive,STOXX file,E23 E24 T23 T24
+VOLVO CAR B,,Sweden,SE,EU,Automotive,Automotive,added (not in STOXX file),E24 E25
+Valmet,,Finland,FI,EU,Industrials,Industrials,added (not in STOXX file),E24
+Vonovia SE,Vonovia SE,Germany,DE,EU,Real Estate,Real Estate,STOXX file,E23 E24 T23 T24
+WARTSILA,Wärtsilä,Finland,FI,EU,Industrials,Industrials,STOXX file,E23 E24 T23 T24
+WATCHES OF SWITZERLAND GROUP,,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,added (not in STOXX file),E24 E25
+WDP,,Belgium,BE,EU,Real Estate,Real Estate,added (not in STOXX file),E24 E25
+WEIR GRP,The Weir Group PLC,United Kingdom,GB,UK,Industrials,Industrials,STOXX file,E23 E25 T23 T25
+WENDEL,,France,FR,EU,Financials,Financials,added (not in STOXX file),E24 E25 T24
+WHITBREAD,Whitbread PLC,United Kingdom,GB,UK,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+WIHLBORGS FASTIGHETER,,Sweden,SE,EU,Real Estate,Real Estate,added (not in STOXX file),E24 E25
+WISE A,,United Kingdom,GB,UK,Financials,Financials,added (not in STOXX file),E24 E25
+WPP,WPP,United Kingdom,GB,UK,Other,Telecoms & media,STOXX file,E23 E24 T23 T24
+YARA,Yara,Norway,NO,EEA,Materials,Materials,STOXX file,E23 E25 T23 T25
+ZALANDO,Zalando,Germany,DE,EU,Consumer Goods,Consumer Goods,STOXX file,E23 E24 T23 T24
+ZURICH INSURANCE GROUP,Zurich Insurance Group,Switzerland,CH,CH,Financials,Financials,STOXX file,E23 E24 E25 T23 T24 T25

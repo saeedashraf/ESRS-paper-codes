@@ -1,0 +1,366 @@
+note: scores on [0,1]; replicate 1; FY2023-FY2024; empty exports excluded
+excluded_empty:
+  ESRS FY2023: 62
+  ESRS FY2024: 83
+panelA_pooled:
+  com:
+    TNFD:
+      n: 661
+      mean: 0.7189
+      sd: 0.1504
+    ESRS:
+      n: 512
+      mean: 0.7619
+      sd: 0.1660
+    diff: 0.0431
+    se: 0.0081
+    ci: 0.0272, 0.0589
+    p: 0.0000
+    clusters: 480
+  spe:
+    TNFD:
+      n: 661
+      mean: 0.5775
+      sd: 0.1447
+    ESRS:
+      n: 512
+      mean: 0.6832
+      sd: 0.1533
+    diff: 0.1057
+    se: 0.0080
+    ci: 0.0901, 0.1214
+    p: 0.0000
+    clusters: 480
+  enf:
+    TNFD:
+      n: 661
+      mean: 0.4808
+      sd: 0.1092
+    ESRS:
+      n: 512
+      mean: 0.6727
+      sd: 0.1470
+    diff: 0.1918
+    se: 0.0074
+    ci: 0.1773, 0.2064
+    p: 0.0000
+    clusters: 480
+  cmp:
+    TNFD:
+      n: 661
+      mean: 0.5924
+      sd: 0.1077
+    ESRS:
+      n: 512
+      mean: 0.7059
+      sd: 0.1322
+    diff: 0.1136
+    se: 0.0063
+    ci: 0.1011, 0.1260
+    p: 0.0000
+    clusters: 480
+  N_TNFD: 661
+  N_ESRS: 512
+  companies_both_arms: 286
+  companies: 480
+panelA_mandate_FY2024:
+  com:
+    TNFD:
+      n: 333
+      mean: 0.7127
+      sd: 0.1471
+    ESRS:
+      n: 281
+      mean: 0.7496
+      sd: 0.1852
+    diff: 0.0369
+    se: 0.0120
+    ci: 0.0134, 0.0604
+    p: 0.0021
+    clusters: 430
+  spe:
+    TNFD:
+      n: 333
+      mean: 0.5793
+      sd: 0.1436
+    ESRS:
+      n: 281
+      mean: 0.6721
+      sd: 0.1661
+    diff: 0.0927
+    se: 0.0114
+    ci: 0.0704, 0.1151
+    p: 0.0000
+    clusters: 430
+  enf:
+    TNFD:
+      n: 333
+      mean: 0.4791
+      sd: 0.1054
+    ESRS:
+      n: 281
+      mean: 0.6721
+      sd: 0.1560
+    diff: 0.1930
+    se: 0.0102
+    ci: 0.1729, 0.2132
+    p: 0.0000
+    clusters: 430
+  cmp:
+    TNFD:
+      n: 333
+      mean: 0.5904
+      sd: 0.1036
+    ESRS:
+      n: 281
+      mean: 0.6979
+      sd: 0.1479
+    diff: 0.1076
+    se: 0.0093
+    ci: 0.0894, 0.1258
+    p: 0.0000
+    clusters: 430
+  N_TNFD: 333
+  N_ESRS: 281
+  companies_both_arms: 184
+  companies: 430
+panelA_premandate_FY2023:
+  com:
+    TNFD:
+      n: 328
+      mean: 0.7252
+      sd: 0.1537
+    ESRS:
+      n: 231
+      mean: 0.7769
+      sd: 0.1379
+    diff: 0.0518
+    se: 0.0096
+    ci: 0.0329, 0.0706
+    p: 0.0000
+    clusters: 360
+  spe:
+    TNFD:
+      n: 328
+      mean: 0.5755
+      sd: 0.1460
+    ESRS:
+      n: 231
+      mean: 0.6968
+      sd: 0.1351
+    diff: 0.1212
+    se: 0.0099
+    ci: 0.1018, 0.1406
+    p: 0.0000
+    clusters: 360
+  enf:
+    TNFD:
+      n: 328
+      mean: 0.4826
+      sd: 0.1130
+    ESRS:
+      n: 231
+      mean: 0.6733
+      sd: 0.1354
+    diff: 0.1907
+    se: 0.0096
+    ci: 0.1719, 0.2096
+    p: 0.0000
+    clusters: 360
+  cmp:
+    TNFD:
+      n: 328
+      mean: 0.5944
+      sd: 0.1118
+    ESRS:
+      n: 231
+      mean: 0.7157
+      sd: 0.1098
+    diff: 0.1212
+    se: 0.0077
+    ci: 0.1062, 0.1363
+    p: 0.0000
+    clusters: 360
+  N_TNFD: 328
+  N_ESRS: 231
+  companies_both_arms: 199
+  companies: 360
+panelB_FY2024:
+  com:
+    n: 184
+    tnfd_mean: 0.7132
+    tnfd_sd: 0.1510
+    esrs_mean: 0.7564
+    esrs_sd: 0.1768
+    diff: 0.0432
+    sd_diff: 0.1777
+    ci: 0.0174, 0.0691
+    p: 0.0012
+  spe:
+    n: 184
+    tnfd_mean: 0.5733
+    tnfd_sd: 0.1437
+    esrs_mean: 0.6903
+    esrs_sd: 0.1638
+    diff: 0.1170
+    sd_diff: 0.1771
+    ci: 0.0912, 0.1428
+    p: 0.0000
+  enf:
+    n: 184
+    tnfd_mean: 0.4816
+    tnfd_sd: 0.1102
+    esrs_mean: 0.6885
+    esrs_sd: 0.1510
+    diff: 0.2069
+    sd_diff: 0.1650
+    ci: 0.1829, 0.2309
+    p: 0.0000
+  cmp:
+    n: 184
+    tnfd_mean: 0.5894
+    tnfd_sd: 0.1060
+    esrs_mean: 0.7117
+    esrs_sd: 0.1442
+    diff: 0.1224
+    sd_diff: 0.1398
+    ci: 0.1020, 0.1427
+    p: 0.0000
+panelB_FY2023:
+  com:
+    n: 199
+    tnfd_mean: 0.7305
+    tnfd_sd: 0.1549
+    esrs_mean: 0.7797
+    esrs_sd: 0.1412
+    diff: 0.0493
+    sd_diff: 0.1416
+    ci: 0.0295, 0.0691
+    p: 0.0000
+  spe:
+    n: 199
+    tnfd_mean: 0.5738
+    tnfd_sd: 0.1491
+    esrs_mean: 0.7005
+    esrs_sd: 0.1348
+    diff: 0.1267
+    sd_diff: 0.1505
+    ci: 0.1056, 0.1477
+    p: 0.0000
+  enf:
+    n: 199
+    tnfd_mean: 0.4839
+    tnfd_sd: 0.1147
+    esrs_mean: 0.6751
+    esrs_sd: 0.1396
+    diff: 0.1912
+    sd_diff: 0.1498
+    ci: 0.1702, 0.2121
+    p: 0.0000
+  cmp:
+    n: 199
+    tnfd_mean: 0.5960
+    tnfd_sd: 0.1137
+    esrs_mean: 0.7184
+    esrs_sd: 0.1122
+    diff: 0.1224
+    sd_diff: 0.1160
+    ci: 0.1062, 0.1386
+    p: 0.0000
+bands:
+  com:
+    TNFD:
+      0-20: 0.0061
+      21-40: 0.0106
+      41-60: 0.0893
+      61-80: 0.2209
+      81-100: 0.6732
+    ESRS:
+      0-20: 0.0215
+      21-40: 0.0312
+      41-60: 0.0156
+      61-80: 0.0781
+      81-100: 0.8535
+  spe:
+    TNFD:
+      0-20: 0.0045
+      21-40: 0.0363
+      41-60: 0.5764
+      61-80: 0.3828
+      81-100: 0.0000
+    ESRS:
+      0-20: 0.0195
+      21-40: 0.0176
+      41-60: 0.1914
+      61-80: 0.7617
+      81-100: 0.0098
+  enf:
+    TNFD:
+      0-20: 0.0106
+      21-40: 0.0424
+      41-60: 0.9289
+      61-80: 0.0166
+      81-100: 0.0015
+    ESRS:
+      0-20: 0.0137
+      21-40: 0.0234
+      41-60: 0.4844
+      61-80: 0.4766
+      81-100: 0.0020
+spe_share_61_100:
+  TNFD: 0.3828
+  ESRS: 0.7715
+reliability:
+  n_company_years: 120
+  com:
+    mean_sd: 0.0019
+    median_sd: 0.0000
+    share_sd_gt_015: 0.0000
+    share_identical: 0.9833
+    mean_abs_range: 0.0033
+    icc1: 0.9917
+  spe:
+    mean_sd: 0.0107
+    median_sd: 0.0000
+    share_sd_gt_015: 0.0000
+    share_identical: 0.8333
+    mean_abs_range: 0.0185
+    icc1: 0.9552
+  enf:
+    mean_sd: 0.0105
+    median_sd: 0.0000
+    share_sd_gt_015: 0.0000
+    share_identical: 0.8750
+    mean_abs_range: 0.0183
+    icc1: 0.9561
+examples:
+  TNFD_com:
+    company_id: A.P.MOLLER-MAERSK B
+    year: 2024
+    com: 0.4100
+    com_just: The company has identified key areas of impact such as pollution, ecosystem health, biodiversity, and waste management, but lacks specific measurable targets or detailed performance metrics related to nature-related goals.
+  TNFD_spe:
+    company_id: ABB
+    year: 2024
+    spe: 0.4100
+    spe_just: The report provides quantified metrics like scope 1, 2, and 3 emissions but lacks site-level granularity or geo-referenced data.
+  TNFD_enf:
+    company_id: AALBERTS INDUSTRIES
+    year: 2024
+    enf: 0.4100
+    enf_just: The report mentions internal governance structures and board oversight but lacks third-party audits or regulatory compliance commitments with legal consequences.
+  ESRS_com:
+    company_id: AIXTRON
+    year: 2024
+    com: 0.6100
+    com_just: AIXTRON has set goals such as achieving ISO 14001 certification at all production sites by 2027 and defining climate-related targets in line with the SBTi by the end of 2025, which are quantified and time-bound but lack external verification or board accountability.
+  ESRS_spe:
+    company_id: ABB
+    year: 2024
+    spe: 0.6100
+    spe_just: The report includes quantified metrics like the target to avoid 600 mt CO₂e emissions by 2030, but lacks site-level granularity or geo-referenced data.
+  ESRS_enf:
+    company_id: CRODA INTERNATIONAL
+    year: 2024
+    enf: 0.6100
+    enf_just: The report acknowledges third-party assurance by KPMG for certain metrics and mentions board accountability, but lacks explicit regulatory compliance commitments with legal consequences.

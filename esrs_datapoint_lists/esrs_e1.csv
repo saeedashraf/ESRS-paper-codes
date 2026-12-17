@@ -1,0 +1,58 @@
+Label;Area of reporting;Name;Data Type
+E1-1;Governance;Disclosure of how climate-related considerations are factored into remuneration of members of administrative, management and supervisory bodies;narrative
+E1-2;Governance;Percentage of remuneration recognised that is linked to climate related considerations;percent
+E1-3;Governance;Explanation of climate-related considerations that are factored into remuneration of members of administrative, management and supervisory bodies;narrative
+E1-4;Transition;Disclosure of transition plan  for climate change mitigation;narrative
+E1-5;Transition;Explanation of how targets are compatible with limiting of global warming to one and half degrees Celsius in line with Paris Agreement;narrative
+E1-6;Transition;Disclosure of decarbonisation levers and key action;narrative
+E1-7;Transition;Disclosure of significant operational expenditures (Opex) and (or) capital expenditures (Capex) required for implementation of action plan;narrative
+E1-8;Transition;Financial resources allocated to action plan (OpEx);monetary
+E1-9;Transition;Financial resources allocated to action plan (CapEx);monetary
+E1-10;Transition;Explanation of potential locked-in GHG emissions from key assets and products and of how locked-in GHG emissions may jeopardise achievement of GHG emission reduction targets and drive transition risk;narrative
+E1-11;Transition;Explanation of any objective or plans (CapEx, CapEx plans, OpEx) for aligning economic activities (revenues, CapEx, OpEx) with criteria established in Commission Delegated Regulation 2021/2139;narrative
+E1-12;Transition;Significant CapEx for coal-related economic activities;monetary
+E1-13;Transition;Significant CapEx for oil-related economic activities;monetary
+E1-14;Transition;Significant CapEx for gas-related economic activities;monetary
+E1-15;Transition;Undertaking is excluded from EU Paris-aligned Benchmarks;semi-narrative
+E1-16;Transition;Explanation of how transition plan is embedded in and aligned with overall business strategy and financial planning;narrative
+E1-17;Transition;Transition plan is approved by administrative, management and supervisory bodies;semi-narrative
+E1-18;Transition;Explanation of progress in implementing transition plan;narrative
+E1-19;Transition;Date of adoption of transition plan for undertakings not having adopted transition plan yet;gYear
+E1-20;Strategy;Type of climate-related risk;semi-narrative
+E1-21;Strategy;Description of scope of resilience analysis;narrative
+E1-22;Strategy;Disclosure of how resilience analysis has been conducted;narrative
+E1-23;Strategy;Date of resilience analysis;date
+E1-24;Strategy;Time horizons applied for resilience analysis;semi-narrative
+E1-25;Strategy;Description of results of resilience analysis;narrative
+E1-26;Strategy;Description of ability to adjust or adapt strategy and business model to climate change;narrative
+E1-27;Impact-Risk-Opportunity;Description of process in relation to impacts on climate change;narrative
+E1-28;Impact-Risk-Opportunity;Description of process in relation to climate-related physical risks in own operations and along value chain;narrative
+E1-29;Impact-Risk-Opportunity;Climate-related hazards have been identified over short-, medium- and long-term time horizons;semi-narrative
+E1-30;Impact-Risk-Opportunity;Undertaking has screened whether assets and business activities may be exposed to climate-related hazards;semi-narrative
+E1-31;Impact-Risk-Opportunity;Short-, medium- and long-term time horizons have been defined;semi-narrative
+E1-32;Impact-Risk-Opportunity;Extent to which assets and business activities may be exposed and are sensitive to identified climate-related hazards has been assessed;semi-narrative
+E1-33;Impact-Risk-Opportunity;Identification of climate-related hazards and assessment of exposure and sensitivity are informed by high emissions climate scenarios;semi-narrative
+E1-34;Impact-Risk-Opportunity;Explanation of how climate-related scenario analysis has been used to inform identification and assessment of physical risks over short, medium and long-term;narrative
+E1-35;Impact-Risk-Opportunity;Description of process in relation to climate-related transition risks and opportunities in own operations and along value chain;narrative
+E1-36;Impact-Risk-Opportunity;Transition events have been identified over short-, medium- and long-term time horizons;semi-narrative
+E1-37;Impact-Risk-Opportunity;Undertaking has screened whether assets and business activities may be exposed to transition events;semi-narrative
+E1-38;Impact-Risk-Opportunity;Extent to which assets and business activities may be exposed and are sensitive to identified transition events has been assessed;semi-narrative
+E1-39;Impact-Risk-Opportunity;Identification of transition events and assessment of exposure has been informed by climate-related scenario analysis;semi-narrative
+E1-40;Impact-Risk-Opportunity;Assets and business activities that are incompatible with or need significant efforts to be compatible with transition to climate-neutral economy have been identified;semi-narrative
+E1-41;Impact-Risk-Opportunity;Explanation of how climate-related scenario analysis has been used to inform identification and assessment of transition risks and opportunities over short, medium and long-term;narrative
+E1-42;Impact-Risk-Opportunity;Explanation of how climate scenarios used are compatible with critical climate-related assumptions made in financial statements;narrative
+E1-43;Targets;Policies in place to manage its material impacts, risks and opportunities related to climate change mitigation and adaptation [see ESRS 2 MDR-P];MDR-P
+E1-44;Targets;Sustainability matters addressed by policy for climate change;semi-narrative
+E1-45;Targets;Disclosures to be reported in case the undertaking has not adopted policies;
+E1-46;Metrics;Decarbonisation lever type;semi-narrative
+E1-47;Metrics;Adaptation solution type;semi-narrative
+E1-48;Metrics;Explanation of extent to which ability to implement action depends on availability and allocation of resources;narrative
+E1-49;Metrics;Disclosure of past progress made in meeting target before current base year;narrative
+E1-50;Metrics;Net revenue from activities in high climate impact sectors;monetary
+E1-51;Metrics;Net revenue from activities other than in high climate impact sectors;monetary
+E1-52;Metrics;Gross Scope 1 greenhouse gas emissions;Table/GhgEmissions
+E1-53;Metrics;Gross location-based Scope 2 greenhouse gas emissions;Table/GhgEmissions
+E1-54;Metrics;Gross market-based Scope 2 greenhouse gas emissions;Table/GhgEmissions
+E1-55;Metrics;Total GHG emissions;Table/GhgEmissions
+E1-56;Metrics;Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments;percent
+E1-57;Metrics;Total amount of carbon credits outside value chain planned to be cancelled in future;ghgEmissions

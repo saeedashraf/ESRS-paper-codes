@@ -1,0 +1,401 @@
+item_id,company,year,page,chatgpt_prelabel,three_reviewer_consensus,reference_label_final,adjudicated,label_gpt4o,label_claude
+P001,BALOISE,2024,14,Neutral,N2C-opportunity,N2C-opportunity,,N2C-risk,N2C-risk
+P002,ATLAS COPCO A,2024,44,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P003,OCADO,2023,18,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P004,ALLIANZ,2023,58,Neutral,C2N-positive,C2N-positive,,Neutral,Neutral
+P005,JULIUS BAER GRP,2023,44,Neutral,Neutral,Neutral,,Neutral,Neutral
+P006,JULIUS BAER GRP,2023,21,Neutral,C2N-negative,Neutral,was C2N-negative,Neutral,Neutral
+P007,UMICORE,2024,13,Neutral,Neutral,Neutral,,Neutral,Neutral
+P008,ANHEUSER-BUSCH INBEV,2024,153,Neutral,Neutral,Neutral,,Neutral,Neutral
+P009,ZURICH INSURANCE GROUP,2023,3,N2C-opportunity,N2C-opportunity,N2C-opportunity,,N2C-opportunity,N2C-opportunity
+P010,SAP,2023,284,Neutral,Neutral,Neutral,,Neutral,Neutral
+P011,COMPASS GRP,2023,5,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P012,JULIUS BAER GRP,2023,65,Neutral,Neutral,Neutral,,Neutral,Neutral
+P013,TELEFONICA,2024,278,Neutral,Neutral,Neutral,,Neutral,Neutral
+P014,ROLLS ROYCE HLDG,2024,132,N2C-risk,N2C-risk,N2C-risk,,N2C-risk,N2C-risk
+P015,BALOISE,2024,41,Neutral,Neutral,Neutral,,Neutral,Neutral
+P016,NOKIA,2024,54,Neutral,N2C-opportunity,N2C-opportunity,,Neutral,Neutral
+P017,ALLIANZ,2023,66,Neutral,Neutral,Neutral,,N2C-risk,Neutral
+P018,SWISS PRIME SITE,2024,10,Neutral,Neutral,Neutral,,Neutral,Neutral
+P019,GAMESA,2023,21,Neutral,Neutral,Neutral,,Neutral,Neutral
+P020,RED ELECTRICA CORPORATION,2024,329,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P021,LVMH MOET HENNESSY,2024,146,Neutral,Neutral,Neutral,,Neutral,Neutral
+P022,ATLAS COPCO A,2024,46,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P023,BEAZLEY,2023,19,Neutral,Neutral,Neutral,,Neutral,Neutral
+P024,TELEFONICA,2024,93,Neutral,Neutral,Neutral,,Neutral,Neutral
+P025,GAMESA,2023,50,Neutral,Neutral,Neutral,,Neutral,Neutral
+P026,ROLLS ROYCE HLDG,2024,71,Neutral,Neutral,Neutral,,Neutral,Neutral
+P027,JULIUS BAER GRP,2023,4,N2C-opportunity,N2C-opportunity,N2C-opportunity,,N2C-opportunity,N2C-opportunity
+P028,PERNOD RICARD,2023,3,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P029,KONE B,2024,3,Neutral,Neutral,Neutral,,Neutral,Neutral
+P030,ARKEMA,2023,18,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P031,BEAZLEY,2023,13,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P032,SAP,2023,66,Neutral,Neutral,Neutral,,Neutral,Neutral
+P033,CHRISTIAN DIOR,2024,183,Neutral,Neutral,Neutral,,Neutral,Neutral
+P034,ADIDAS,2024,46,Neutral,Neutral,Neutral,,Neutral,Neutral
+P035,INTERTEK GRP,2023,22,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P036,COCA-COLA HBC,2023,108,Neutral,Neutral,Neutral,,Neutral,Neutral
+P037,SAP,2023,60,Neutral,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P038,NOKIA,2024,53,Neutral,Neutral,Neutral,,Neutral,Neutral
+P039,OCADO,2024,41,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,Neutral
+P040,Vonovia SE,2023,9,Neutral,Neutral,Neutral,,Neutral,Neutral
+P041,ROLLS ROYCE HLDG,2024,207,Neutral,Neutral,Neutral,,Neutral,Neutral
+P042,ALLIANZ,2023,40,Neutral,C2N-positive,C2N-positive,,Neutral,N2C-opportunity
+P043,PERNOD RICARD,2023,13,Neutral,Neutral,Neutral,,Neutral,Neutral
+P044,BEAZLEY,2023,3,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P045,GAMESA,2023,22,Neutral,Neutral,Neutral,,N2C-risk,Neutral
+P046,ANTOFAGASTA,2024,70,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P047,TELEFONICA,2024,126,Neutral,Neutral,Neutral,,Neutral,Neutral
+P048,GN STORE NORD,2024,22,Neutral,Neutral,Neutral,,Neutral,Neutral
+P049,COCA-COLA HBC,2023,78,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P050,ANTOFAGASTA,2024,79,C2N-positive,Neutral,Neutral,,C2N-positive,C2N-positive
+P051,GN STORE NORD,2024,92,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P052,RED ELECTRICA CORPORATION,2024,194,Neutral,Neutral,Neutral,,Neutral,Neutral
+P053,INTERTEK GRP,2023,29,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P054,NOKIA,2024,47,Neutral,Neutral,Neutral,,Neutral,Neutral
+P055,OCI,2023,61,Neutral,Neutral,Neutral,,Neutral,Neutral
+P056,OCADO,2023,19,N2C-risk,N2C-risk,N2C-risk,,N2C-risk,N2C-risk
+P057,OCI,2023,110,Neutral,Neutral,Neutral,,Neutral,Neutral
+P058,ERICSSON LM B,2024,10,Neutral,Neutral,Neutral,,Neutral,Neutral
+P059,LVMH MOET HENNESSY,2024,96,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P060,ANHEUSER-BUSCH INBEV,2024,155,C2N-negative,N2C-risk,C2N-negative,was N2C-risk,C2N-negative,C2N-negative
+P061,ERICSSON LM B,2024,26,Neutral,Neutral,Neutral,,Neutral,Neutral
+P062,CHRISTIAN DIOR,2024,110,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P063,ITV,2024,9,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P064,HENNES  MAURITZ B,2023,40,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P065,CHRISTIAN DIOR,2024,110,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P066,ERICSSON LM B,2024,26,Neutral,Neutral,Neutral,,Neutral,Neutral
+P067,INTERCONTINENTAL HOTELS GRP,2023,47,Neutral,Neutral,Neutral,,Neutral,Neutral
+P068,ZURICH INSURANCE GROUP,2023,18,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P069,COCA-COLA HBC,2024,80,Neutral,Neutral,Neutral,,Neutral,Neutral
+P070,SMURFIT KAPPA GRP,2024,3,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P071,UMICORE,2023,58,Neutral,C2N-positive,C2N-positive,,Neutral,Neutral
+P072,NOKIA,2024,49,C2N-positive,C2N-positive,C2N-positive,,Neutral,C2N-positive
+P073,UMICORE,2023,18,Neutral,Neutral,Neutral,,Neutral,Neutral
+P074,JULIUS BAER GRP,2023,76,Neutral,Neutral,Neutral,,Neutral,Neutral
+P075,KONE B,2024,26,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P076,SAP,2023,17,Neutral,Neutral,Neutral,,Neutral,Neutral
+P077,COMPASS GRP,2023,7,Neutral,Neutral,Neutral,,Neutral,Neutral
+P078,ANHEUSER-BUSCH INBEV,2024,153,Neutral,Neutral,Neutral,,Neutral,Neutral
+P079,ROLLS ROYCE HLDG,2024,85,Neutral,Neutral,Neutral,,Neutral,Neutral
+P080,DAVIDE CAMPARI,2023,42,Neutral,Neutral,Neutral,,Neutral,Neutral
+P081,SMURFIT KAPPA GRP,2024,77,Neutral,Neutral,Neutral,,Neutral,Neutral
+P082,PERNOD RICARD,2023,6,Neutral,Neutral,Neutral,,Neutral,Neutral
+P083,HENNES  MAURITZ B,2023,22,Neutral,Neutral,Neutral,,Neutral,Neutral
+P084,COMPASS GRP,2023,10,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P085,UMICORE,2024,210,Neutral,Neutral,Neutral,,Neutral,Neutral
+P086,OCADO,2024,12,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P087,HENNES  MAURITZ B,2023,72,Neutral,C2N-positive,C2N-positive,,C2N-positive,Neutral
+P088,ZURICH INSURANCE GROUP,2023,60,Neutral,Neutral,Neutral,,C2N-positive,Neutral
+P089,INTERTEK GRP,2023,80,Neutral,Neutral,Neutral,,Neutral,Neutral
+P090,ATLAS COPCO A,2024,56,Neutral,Neutral,Neutral,,C2N-positive,Neutral
+P091,OCADO,2023,32,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P092,UMICORE,2024,86,Neutral,Neutral,Neutral,,Neutral,Neutral
+P093,NOKIA,2024,34,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P094,SMURFIT KAPPA GRP,2024,32,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P095,INTERCONTINENTAL HOTELS GRP,2023,39,C2N-positive,Neutral,Neutral,,C2N-positive,C2N-positive
+P096,TELEFONICA,2024,93,N2C-risk,N2C-risk,N2C-risk,,N2C-risk,N2C-risk
+P097,GN STORE NORD,2024,38,C2N-positive,C2N-positive,C2N-positive,,Neutral,Neutral
+P098,OCADO,2024,20,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P099,ROLLS ROYCE HLDG,2024,56,Neutral,Neutral,Neutral,,Neutral,Neutral
+P100,ANHEUSER-BUSCH INBEV,2024,180,Neutral,Neutral,Neutral,,Neutral,Neutral
+P101,UMICORE,2024,137,Neutral,Neutral,Neutral,,Neutral,Neutral
+P102,ANHEUSER-BUSCH INBEV,2024,155,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P103,GN STORE NORD,2024,16,Neutral,Neutral,Neutral,,Neutral,Neutral
+P104,UMICORE,2023,115,C2N-positive,C2N-positive,C2N-positive,,Neutral,C2N-positive
+P105,SWISS PRIME SITE,2024,37,Neutral,Neutral,Neutral,confirmed,C2N-negative,Neutral
+P106,HENNES  MAURITZ B,2023,63,Neutral,Neutral,Neutral,,Neutral,Neutral
+P107,DAVIDE CAMPARI,2023,84,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P108,INTERTEK GRP,2023,76,Neutral,Neutral,Neutral,,Neutral,Neutral
+P109,ROLLS ROYCE HLDG,2024,39,Neutral,Neutral,Neutral,,Neutral,Neutral
+P110,NOKIA,2024,33,Neutral,Neutral,Neutral,,Neutral,Neutral
+P111,OCI,2023,124,Neutral,Neutral,Neutral,,Neutral,Neutral
+P112,SAP,2023,282,Neutral,Neutral,Neutral,,Neutral,Neutral
+P113,INTERTEK GRP,2023,44,Neutral,Neutral,Neutral,,Neutral,Neutral
+P114,ZURICH INSURANCE GROUP,2023,93,Neutral,Neutral,Neutral,,Neutral,Neutral
+P115,OCADO,2024,49,Neutral,Neutral,Neutral,,Neutral,Neutral
+P116,ARKEMA,2023,22,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P117,BALOISE,2024,16,Neutral,Neutral,Neutral,,Neutral,Neutral
+P118,PERNOD RICARD,2023,11,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P119,INTERTEK GRP,2023,96,Neutral,C2N-positive,C2N-positive,,C2N-positive,Neutral
+P120,DAVIDE CAMPARI,2023,26,Neutral,Neutral,Neutral,,Neutral,Neutral
+P121,ARKEMA,2023,2,Neutral,Neutral,Neutral,,Neutral,Neutral
+P122,COMPASS GRP,2023,5,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P123,ANTOFAGASTA,2024,58,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P124,GAMESA,2023,21,N2C-risk,N2C-risk,N2C-risk,,N2C-risk,N2C-risk
+P125,GAMESA,2023,22,N2C-risk,N2C-risk,N2C-risk,,N2C-risk,N2C-risk
+P126,ERICSSON LM B,2024,43,Neutral,Neutral,Neutral,,Neutral,Neutral
+P127,SAP,2023,60,Neutral,Neutral,Neutral,,Neutral,Neutral
+P128,ARKEMA,2023,29,C2N-positive,N2C-opportunity,N2C-opportunity,,Neutral,Neutral
+P129,BALOISE,2024,61,Neutral,Neutral,Neutral,,Neutral,Neutral
+P130,TELEFONICA,2024,46,Neutral,Neutral,Neutral,,Neutral,Neutral
+P131,ROLLS ROYCE HLDG,2024,39,Neutral,Neutral,Neutral,,Neutral,Neutral
+P132,ARKEMA,2023,27,Neutral,N2C-opportunity,N2C-opportunity,,Neutral,Neutral
+P133,OCI,2023,58,Neutral,Neutral,Neutral,,Neutral,Neutral
+P134,ERICSSON LM B,2024,23,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P135,OCADO,2024,42,Neutral,Neutral,Neutral,,Neutral,Neutral
+P136,INTERCONTINENTAL HOTELS GRP,2023,33,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P137,SWISS PRIME SITE,2024,3,Neutral,Neutral,Neutral,,Neutral,Neutral
+P138,LVMH MOET HENNESSY,2024,144,Neutral,Neutral,Neutral,,Neutral,Neutral
+P139,ADIDAS,2024,187,Neutral,Neutral,Neutral,,Neutral,Neutral
+P140,BEAZLEY,2023,21,Neutral,Neutral,Neutral,,Neutral,Neutral
+P141,OCI,2023,15,N2C-opportunity,N2C-opportunity,N2C-opportunity,,N2C-opportunity,N2C-opportunity
+P142,INTERCONTINENTAL HOTELS GRP,2023,36,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P143,CHRISTIAN DIOR,2024,93,Neutral,Neutral,Neutral,,Neutral,Neutral
+P144,UMICORE,2023,151,Neutral,Neutral,Neutral,,Neutral,Neutral
+P145,SAP,2023,93,Neutral,Neutral,Neutral,,Neutral,Neutral
+P146,Vonovia SE,2023,13,Neutral,Neutral,Neutral,,C2N-positive,Neutral
+P147,KONE B,2024,26,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P148,PANDORA,2023,20,C2N-positive,N2C-risk,N2C-risk,,Neutral,Neutral
+P149,INTERCONTINENTAL HOTELS GRP,2023,19,Neutral,Neutral,Neutral,,Neutral,Neutral
+P150,INTERCONTINENTAL HOTELS GRP,2023,40,Neutral,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P151,LVMH MOET HENNESSY,2024,30,Neutral,Neutral,Neutral,,Neutral,Neutral
+P152,RED ELECTRICA CORPORATION,2024,41,C2N-positive,N2C-opportunity,N2C-opportunity,,Neutral,Neutral
+P153,PANDORA,2023,11,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P154,UMICORE,2023,317,Neutral,Neutral,Neutral,,Neutral,Neutral
+P155,SMURFIT KAPPA GRP,2024,24,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P156,COCA-COLA HBC,2023,48,Neutral,Neutral,Neutral,,Neutral,Neutral
+P157,UMICORE,2024,139,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,N2C-opportunity
+P158,BEAZLEY,2023,21,Neutral,Neutral,Neutral,,Neutral,Neutral
+P159,ANTOFAGASTA,2024,58,Neutral,C2N-positive,C2N-positive,,C2N-positive,Neutral
+P160,OCI,2023,181,Neutral,N2C-risk,N2C-risk,,Neutral,Neutral
+P161,DAVIDE CAMPARI,2023,51,Neutral,Neutral,Neutral,,Neutral,Neutral
+P162,TELEFONICA,2024,100,Neutral,C2N-positive,C2N-positive,,Neutral,Neutral
+P163,CHRISTIAN DIOR,2024,53,Neutral,Neutral,Neutral,,Neutral,Neutral
+P164,COCA-COLA HBC,2024,7,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P165,GN STORE NORD,2024,127,Neutral,Neutral,Neutral,,Neutral,Neutral
+P166,INTERTEK GRP,2023,4,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P167,COCA-COLA HBC,2024,60,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P168,ALLIANZ,2023,65,N2C-risk,N2C-risk,N2C-risk,,N2C-risk,N2C-risk
+P169,ARKEMA,2023,14,Neutral,N2C-opportunity,N2C-opportunity,,N2C-opportunity,N2C-opportunity
+P170,UMICORE,2023,110,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P171,SMURFIT KAPPA GRP,2024,11,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P172,OCADO,2023,7,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P173,ALLIANZ,2023,94,Neutral,Neutral,Neutral,,Neutral,Neutral
+P174,ADIDAS,2024,15,Neutral,Neutral,Neutral,,Neutral,Neutral
+P175,ITV,2024,6,Neutral,C2N-positive,C2N-positive,,Neutral,C2N-positive
+P176,INTERTEK GRP,2023,71,Neutral,Neutral,Neutral,,Neutral,Neutral
+P177,BALOISE,2024,51,Neutral,N2C-risk,N2C-risk,,N2C-risk,Neutral
+P178,ZURICH INSURANCE GROUP,2023,33,N2C-risk,N2C-risk,N2C-risk,,N2C-risk,Neutral
+P179,SMURFIT KAPPA GRP,2024,31,C2N-negative,Neutral,Neutral,confirmed,Neutral,C2N-negative
+P180,ALLIANZ,2023,58,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P181,COCA-COLA HBC,2024,80,N2C-opportunity,C2N-positive,C2N-positive,,C2N-positive,N2C-opportunity
+P182,TELEFONICA,2024,83,Neutral,N2C-opportunity,N2C-opportunity,,Neutral,Neutral
+P183,SAP,2023,42,Neutral,Neutral,Neutral,,Neutral,Neutral
+P184,Vonovia SE,2023,16,Neutral,Neutral,Neutral,,Neutral,Neutral
+P185,ADIDAS,2024,115,Neutral,Neutral,Neutral,,Neutral,Neutral
+P186,UMICORE,2023,90,N2C-opportunity,N2C-opportunity,N2C-opportunity,,N2C-opportunity,N2C-opportunity
+P187,UMICORE,2023,206,Neutral,Neutral,Neutral,,Neutral,Neutral
+P188,UMICORE,2023,108,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P189,ZURICH INSURANCE GROUP,2023,27,Neutral,Neutral,Neutral,,Neutral,Neutral
+P190,ADIDAS,2024,204,Neutral,Neutral,Neutral,,Neutral,Neutral
+P191,JULIUS BAER GRP,2023,35,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P192,COCA-COLA HBC,2023,51,Neutral,Neutral,Neutral,,Neutral,Neutral
+P193,ATLAS COPCO A,2024,5,Neutral,Neutral,Neutral,,Neutral,Neutral
+P194,INTERCONTINENTAL HOTELS GRP,2023,37,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P195,COCA-COLA HBC,2023,81,Neutral,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P196,RED ELECTRICA CORPORATION,2024,306,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P197,ANTOFAGASTA,2024,64,Neutral,Neutral,Neutral,,Neutral,Neutral
+P198,ADIDAS,2023,106,Neutral,Neutral,Neutral,,Neutral,Neutral
+P199,ITV,2024,18,Neutral,Neutral,Neutral,,Neutral,Neutral
+P200,COCA-COLA HBC,2023,78,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P201,COMPASS GRP,2023,18,Neutral,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P202,GAMESA,2023,23,Neutral,Neutral,Neutral,,Neutral,Neutral
+P203,UMICORE,2023,192,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P204,PERNOD RICARD,2023,7,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P205,DAVIDE CAMPARI,2023,12,Neutral,Neutral,Neutral,,Neutral,Neutral
+P206,ITV,2024,9,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P207,JULIUS BAER GRP,2023,78,N2C-risk,N2C-risk,N2C-risk,,N2C-risk,N2C-risk
+P208,OCI,2023,93,Neutral,Neutral,Neutral,,Neutral,Neutral
+P209,LVMH MOET HENNESSY,2024,123,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P210,KONE B,2024,22,Neutral,Neutral,Neutral,,Neutral,Neutral
+P211,UMICORE,2024,160,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,Neutral
+P212,JULIUS BAER GRP,2023,37,Neutral,Neutral,Neutral,,N2C-risk,Neutral
+P213,ATLAS COPCO A,2024,41,Neutral,Neutral,Neutral,,Neutral,Neutral
+P214,ROLLS ROYCE HLDG,2024,197,Neutral,Neutral,Neutral,,Neutral,Neutral
+P215,ANHEUSER-BUSCH INBEV,2024,5,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P216,NOKIA,2024,13,N2C-opportunity,N2C-opportunity,N2C-opportunity,,Neutral,Neutral
+P217,Vonovia SE,2023,29,Neutral,Neutral,Neutral,,Neutral,Neutral
+P218,PERNOD RICARD,2023,9,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P219,COMPASS GRP,2023,4,N2C-risk,N2C-risk,N2C-risk,,N2C-opportunity,N2C-risk
+P220,ANTOFAGASTA,2024,65,C2N-positive,N2C-opportunity,N2C-opportunity,,C2N-positive,C2N-positive
+P221,JULIUS BAER GRP,2023,62,Neutral,Neutral,Neutral,,Neutral,Neutral
+P222,SWISS PRIME SITE,2024,45,Neutral,Neutral,Neutral,,Neutral,Neutral
+P223,BALOISE,2024,19,Neutral,Neutral,Neutral,,Neutral,Neutral
+P224,SWISS PRIME SITE,2024,36,C2N-positive,C2N-negative,Neutral,was C2N-negative,C2N-negative,C2N-negative
+P225,ANTOFAGASTA,2024,77,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P226,OCADO,2024,42,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P227,ITV,2024,7,Neutral,Neutral,Neutral,,Neutral,Neutral
+P228,GN STORE NORD,2024,70,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P229,PANDORA,2023,5,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P230,ADIDAS,2024,79,Neutral,C2N-positive,C2N-positive,,C2N-positive,Neutral
+P231,OCADO,2023,11,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P232,ZURICH INSURANCE GROUP,2023,60,Neutral,N2C-risk,N2C-risk,,N2C-opportunity,Neutral
+P233,NOKIA,2024,28,Neutral,Neutral,Neutral,,Neutral,Neutral
+P234,GN STORE NORD,2024,17,Neutral,Neutral,Neutral,,Neutral,Neutral
+P235,ZURICH INSURANCE GROUP,2023,15,C2N-positive,N2C-risk,N2C-risk,,C2N-positive,C2N-positive
+P236,ERICSSON LM B,2024,30,C2N-negative,Neutral,C2N-negative,was Neutral,C2N-negative,C2N-negative
+P237,BEAZLEY,2023,5,Neutral,Neutral,Neutral,,Neutral,Neutral
+P238,COCA-COLA HBC,2024,74,Neutral,C2N-positive,C2N-positive,,C2N-positive,Neutral
+P239,ATLAS COPCO A,2024,53,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P240,Vonovia SE,2023,9,Neutral,Neutral,Neutral,,Neutral,Neutral
+P241,SMURFIT KAPPA GRP,2024,22,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P242,LVMH MOET HENNESSY,2024,143,Neutral,C2N-positive,C2N-positive,,Neutral,C2N-positive
+P243,OCI,2023,50,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P244,SWISS PRIME SITE,2024,37,N2C-opportunity,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P245,ZURICH INSURANCE GROUP,2023,87,Neutral,Neutral,Neutral,,Neutral,Neutral
+P246,BALOISE,2024,68,Neutral,Neutral,Neutral,,Neutral,Neutral
+P247,ROLLS ROYCE HLDG,2024,32,N2C-opportunity,N2C-opportunity,N2C-opportunity,,N2C-opportunity,N2C-opportunity
+P248,COCA-COLA HBC,2024,16,C2N-positive,N2C-risk,N2C-risk,,C2N-positive,C2N-positive
+P249,INTERTEK GRP,2023,3,Neutral,Neutral,Neutral,,Neutral,Neutral
+P250,OCADO,2023,26,Neutral,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P251,ADIDAS,2023,112,Neutral,Neutral,Neutral,,Neutral,Neutral
+P252,ANHEUSER-BUSCH INBEV,2024,113,Neutral,Neutral,Neutral,,Neutral,Neutral
+P253,PANDORA,2023,16,N2C-risk,N2C-risk,N2C-risk,,N2C-risk,C2N-positive
+P254,HENNES  MAURITZ B,2023,16,N2C-opportunity,N2C-opportunity,N2C-opportunity,,N2C-opportunity,N2C-opportunity
+P255,BEAZLEY,2023,10,N2C-risk,N2C-risk,N2C-risk,,N2C-risk,N2C-risk
+P256,DAVIDE CAMPARI,2023,46,C2N-negative,N2C-risk,C2N-negative,was N2C-risk,C2N-negative,C2N-negative
+P257,BALOISE,2024,50,Neutral,Neutral,Neutral,,Neutral,Neutral
+P258,GAMESA,2023,21,Neutral,N2C-risk,N2C-risk,,N2C-risk,Neutral
+P259,ERICSSON LM B,2024,52,Neutral,Neutral,Neutral,,Neutral,Neutral
+P260,SMURFIT KAPPA GRP,2024,17,C2N-negative,N2C-risk,C2N-negative,was N2C-risk,C2N-negative,C2N-negative
+P261,ADIDAS,2023,81,Neutral,Neutral,Neutral,,Neutral,Neutral
+P262,Vonovia SE,2023,9,Neutral,Neutral,Neutral,,Neutral,Neutral
+P263,ARKEMA,2023,25,Neutral,Neutral,Neutral,,Neutral,Neutral
+P264,ADIDAS,2023,87,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P265,ANTOFAGASTA,2024,36,Neutral,N2C-risk,N2C-risk,,Neutral,Neutral
+P266,CHRISTIAN DIOR,2024,137,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P267,RED ELECTRICA CORPORATION,2024,327,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P268,GN STORE NORD,2024,68,Neutral,Neutral,Neutral,,Neutral,Neutral
+P269,PANDORA,2023,32,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,Neutral
+P270,ZURICH INSURANCE GROUP,2023,84,Neutral,Neutral,Neutral,,Neutral,Neutral
+P271,ITV,2024,8,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P272,ITV,2024,8,Neutral,C2N-positive,C2N-positive,,Neutral,C2N-positive
+P273,Vonovia SE,2023,12,Neutral,Neutral,Neutral,,Neutral,Neutral
+P274,ADIDAS,2024,184,Neutral,N2C-risk,N2C-risk,,Neutral,Neutral
+P275,TELEFONICA,2024,288,Neutral,Neutral,Neutral,,Neutral,Neutral
+P276,PANDORA,2023,48,Neutral,Neutral,Neutral,,Neutral,Neutral
+P277,ATLAS COPCO A,2024,35,Neutral,Neutral,Neutral,,Neutral,Neutral
+P278,KONE B,2024,31,Neutral,Neutral,Neutral,,Neutral,Neutral
+P279,INTERCONTINENTAL HOTELS GRP,2023,43,Neutral,C2N-positive,C2N-positive,,C2N-positive,Neutral
+P280,COMPASS GRP,2023,14,Neutral,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P281,ROLLS ROYCE HLDG,2024,41,Neutral,Neutral,Neutral,,Neutral,Neutral
+P282,ITV,2024,10,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P283,INTERCONTINENTAL HOTELS GRP,2023,28,N2C-opportunity,N2C-opportunity,N2C-opportunity,,N2C-risk,N2C-opportunity
+P284,ADIDAS,2024,92,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P285,ADIDAS,2023,88,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P286,Vonovia SE,2023,9,Neutral,Neutral,Neutral,,Neutral,Neutral
+P287,Vonovia SE,2023,9,Neutral,Neutral,Neutral,,Neutral,Neutral
+P288,ARKEMA,2023,22,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P289,ANHEUSER-BUSCH INBEV,2024,155,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P290,COMPASS GRP,2023,6,Neutral,Neutral,Neutral,,Neutral,C2N-positive
+P291,COCA-COLA HBC,2024,5,Neutral,Neutral,Neutral,,Neutral,Neutral
+P292,BEAZLEY,2023,13,Neutral,N2C-risk,N2C-risk,,Neutral,Neutral
+P293,SMURFIT KAPPA GRP,2024,15,Neutral,Neutral,Neutral,,Neutral,Neutral
+P294,UMICORE,2024,164,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P295,NOKIA,2024,21,Neutral,C2N-positive,C2N-positive,,Neutral,Neutral
+P296,ERICSSON LM B,2024,43,Neutral,Neutral,Neutral,,Neutral,Neutral
+P297,HENNES  MAURITZ B,2023,38,N2C-opportunity,N2C-opportunity,N2C-opportunity,,N2C-opportunity,N2C-risk
+P298,ADIDAS,2023,84,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P299,KONE B,2024,41,Neutral,N2C-risk,N2C-risk,,Neutral,Neutral
+P300,ERICSSON LM B,2024,30,Neutral,Neutral,Neutral,,C2N-positive,Neutral
+P301,OCI,2023,262,C2N-negative,Neutral,C2N-negative,was Neutral,C2N-negative,Neutral
+P302,DAVIDE CAMPARI,2023,84,Neutral,Neutral,Neutral,,Neutral,Neutral
+P303,ATLAS COPCO A,2024,54,Neutral,Neutral,Neutral,,Neutral,Neutral
+P304,KONE B,2024,42,Neutral,Neutral,Neutral,,Neutral,Neutral
+P305,BEAZLEY,2023,11,Neutral,N2C-opportunity,N2C-opportunity,,N2C-opportunity,N2C-opportunity
+P306,INTERCONTINENTAL HOTELS GRP,2023,19,Neutral,Neutral,Neutral,,Neutral,Neutral
+P307,CHRISTIAN DIOR,2024,93,Neutral,Neutral,Neutral,,Neutral,Neutral
+P308,GAMESA,2023,74,Neutral,N2C-risk,N2C-risk,,Neutral,Neutral
+P309,KONE B,2024,17,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P310,OCADO,2024,28,Neutral,N2C-risk,N2C-risk,,C2N-positive,C2N-positive
+P311,ATLAS COPCO A,2024,35,Neutral,Neutral,Neutral,,Neutral,Neutral
+P312,DAVIDE CAMPARI,2023,32,Neutral,Neutral,Neutral,,Neutral,Neutral
+P313,OCADO,2023,12,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P314,ADIDAS,2023,314,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P315,OCADO,2024,15,N2C-risk,N2C-risk,N2C-risk,,N2C-opportunity,C2N-positive
+P316,ERICSSON LM B,2024,47,Neutral,C2N-positive,C2N-positive,,C2N-positive,Neutral
+P317,RED ELECTRICA CORPORATION,2024,340,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P318,LVMH MOET HENNESSY,2024,131,Neutral,C2N-positive,C2N-positive,,Neutral,Neutral
+P319,ADIDAS,2024,53,Neutral,Neutral,Neutral,confirmed,C2N-negative,Neutral
+P320,OCADO,2023,29,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P321,ADIDAS,2023,62,Neutral,Neutral,Neutral,,Neutral,Neutral
+P322,TELEFONICA,2024,118,Neutral,Neutral,Neutral,,Neutral,Neutral
+P323,OCADO,2024,13,Neutral,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P324,PERNOD RICARD,2023,7,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P325,GAMESA,2023,21,Neutral,Neutral,Neutral,,Neutral,Neutral
+P326,SAP,2023,288,Neutral,Neutral,Neutral,,Neutral,Neutral
+P327,COMPASS GRP,2023,5,C2N-positive,Neutral,Neutral,,Neutral,C2N-positive
+P328,UMICORE,2024,12,Neutral,Neutral,Neutral,,Neutral,Neutral
+P329,SWISS PRIME SITE,2024,37,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P330,OCADO,2024,39,Neutral,C2N-positive,C2N-positive,,Neutral,Neutral
+P331,ALLIANZ,2023,129,Neutral,N2C-opportunity,N2C-opportunity,,Neutral,Neutral
+P332,UMICORE,2024,170,Neutral,Neutral,Neutral,,Neutral,Neutral
+P333,LVMH MOET HENNESSY,2024,20,Neutral,Neutral,Neutral,,Neutral,Neutral
+P334,COCA-COLA HBC,2023,118,Neutral,Neutral,Neutral,,Neutral,Neutral
+P335,RED ELECTRICA CORPORATION,2024,413,Neutral,Neutral,Neutral,,Neutral,Neutral
+P336,GN STORE NORD,2024,32,Neutral,Neutral,Neutral,,C2N-positive,Neutral
+P337,LVMH MOET HENNESSY,2024,82,Neutral,N2C-risk,N2C-risk,,Neutral,N2C-risk
+P338,PANDORA,2023,5,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P339,ARKEMA,2023,12,Neutral,N2C-opportunity,N2C-opportunity,,N2C-opportunity,N2C-opportunity
+P340,PERNOD RICARD,2023,7,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P341,TELEFONICA,2024,180,Neutral,Neutral,Neutral,,Neutral,Neutral
+P342,ADIDAS,2023,95,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P343,JULIUS BAER GRP,2023,7,Neutral,Neutral,Neutral,,Neutral,Neutral
+P344,SMURFIT KAPPA GRP,2024,33,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P345,BALOISE,2024,17,C2N-positive,Neutral,Neutral,,Neutral,Neutral
+P346,KONE B,2024,30,C2N-negative,Neutral,C2N-negative,was Neutral,C2N-negative,C2N-negative
+P347,ADIDAS,2023,126,Neutral,Neutral,Neutral,,Neutral,Neutral
+P348,HENNES  MAURITZ B,2023,9,N2C-opportunity,C2N-positive,C2N-positive,,N2C-opportunity,C2N-positive
+P349,DAVIDE CAMPARI,2023,40,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P350,LVMH MOET HENNESSY,2024,97,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P351,HENNES  MAURITZ B,2023,4,N2C-opportunity,N2C-opportunity,N2C-opportunity,,N2C-opportunity,N2C-opportunity
+P352,HENNES  MAURITZ B,2023,41,Neutral,Neutral,Neutral,,Neutral,Neutral
+P353,CHRISTIAN DIOR,2024,387,Neutral,Neutral,Neutral,,Neutral,Neutral
+P354,ARKEMA,2023,22,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P355,KONE B,2024,23,Neutral,N2C-risk,N2C-risk,,N2C-risk,Neutral
+P356,ITV,2024,2,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P357,COCA-COLA HBC,2023,3,Neutral,C2N-positive,C2N-positive,,Neutral,Neutral
+P358,INTERTEK GRP,2023,16,Neutral,Neutral,Neutral,,Neutral,Neutral
+P359,ANTOFAGASTA,2024,77,Neutral,Neutral,Neutral,,Neutral,Neutral
+P360,PANDORA,2023,44,Neutral,Neutral,Neutral,confirmed,C2N-negative,Neutral
+P361,COCA-COLA HBC,2024,50,Neutral,Neutral,Neutral,,Neutral,Neutral
+P362,ITV,2024,10,Neutral,Neutral,Neutral,,Neutral,Neutral
+P363,NOKIA,2024,43,Neutral,Neutral,Neutral,,Neutral,Neutral
+P364,ATLAS COPCO A,2024,53,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P365,SWISS PRIME SITE,2024,3,Neutral,N2C-opportunity,N2C-opportunity,,Neutral,Neutral
+P366,RED ELECTRICA CORPORATION,2024,456,Neutral,Neutral,Neutral,,Neutral,Neutral
+P367,COCA-COLA HBC,2023,21,Neutral,Neutral,Neutral,,Neutral,Neutral
+P368,DAVIDE CAMPARI,2023,82,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P369,PERNOD RICARD,2023,11,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P370,OCADO,2023,16,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P371,COMPASS GRP,2023,2,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P372,ANHEUSER-BUSCH INBEV,2024,158,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P373,SWISS PRIME SITE,2024,36,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P374,ALLIANZ,2023,73,Neutral,N2C-risk,N2C-risk,,N2C-risk,Neutral
+P375,BEAZLEY,2023,18,Neutral,C2N-positive,C2N-positive,,C2N-positive,Neutral
+P376,RED ELECTRICA CORPORATION,2024,504,Neutral,Neutral,Neutral,,Neutral,Neutral
+P377,OCADO,2023,9,C2N-positive,N2C-risk,N2C-risk,,N2C-risk,C2N-positive
+P378,RED ELECTRICA CORPORATION,2024,33,Neutral,Neutral,Neutral,,Neutral,Neutral
+P379,UMICORE,2024,173,C2N-positive,C2N-positive,C2N-positive,,Neutral,C2N-positive
+P380,HENNES  MAURITZ B,2023,45,Neutral,Neutral,Neutral,,Neutral,Neutral
+P381,ANTOFAGASTA,2024,65,N2C-risk,N2C-risk,N2C-risk,confirmed,C2N-negative,N2C-risk
+P382,BALOISE,2024,3,Neutral,Neutral,Neutral,,Neutral,Neutral
+P383,GAMESA,2023,22,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P384,COCA-COLA HBC,2024,25,Neutral,Neutral,Neutral,,Neutral,Neutral
+P385,SAP,2023,66,Neutral,N2C-opportunity,N2C-opportunity,,Neutral,Neutral
+P386,PANDORA,2023,16,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P387,PERNOD RICARD,2023,11,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P388,COCA-COLA HBC,2023,63,Neutral,Neutral,Neutral,,Neutral,Neutral
+P389,GN STORE NORD,2024,41,Neutral,Neutral,Neutral,,Neutral,Neutral
+P390,ALLIANZ,2023,47,Neutral,N2C-risk,N2C-risk,,N2C-risk,Neutral
+P391,CHRISTIAN DIOR,2024,111,Neutral,Neutral,Neutral,,C2N-positive,C2N-positive
+P392,CHRISTIAN DIOR,2024,37,Neutral,Neutral,Neutral,,Neutral,Neutral
+P393,OCI,2023,131,Neutral,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P394,ADIDAS,2024,180,Neutral,N2C-risk,Neutral,was N2C-risk,C2N-negative,Neutral
+P395,PANDORA,2023,47,Neutral,Neutral,Neutral,,Neutral,Neutral
+P396,COCA-COLA HBC,2024,37,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P397,SWISS PRIME SITE,2024,37,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P398,Vonovia SE,2023,9,Neutral,Neutral,Neutral,,Neutral,Neutral
+P399,ANHEUSER-BUSCH INBEV,2024,155,C2N-positive,C2N-positive,C2N-positive,,C2N-positive,C2N-positive
+P400,ALLIANZ,2023,84,Neutral,Neutral,Neutral,,Neutral,Neutral

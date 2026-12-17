@@ -1,0 +1,60 @@
+{
+ "labels": {
+  "retained": 26,
+  "merged": 22,
+  "deleted": 6,
+  "unclear": 2
+ },
+ "passages": {
+  "retained": 23691,
+  "merged": 10692,
+  "deleted": 3038,
+  "unclear": 1941
+ },
+ "total_passages": 39362,
+ "primary": 0.9188156382779723,
+ "merged_as_deleted": 0.6330937174313888,
+ "unclear_as_retained": 0.922818962451095,
+ "unclear_as_deleted": 0.8735074437274529,
+ "retained_only_of_all": 0.6018749047304507,
+ "assumed": {
+  "proportional": 0.44919786096256686,
+  "preferential": 0.833
+ },
+ "label_share_retained_or_merged": 0.8888888888888888,
+ "label_share_retained": 0.4642857142857143,
+ "total_loss_sensitivity": {
+  "schedule": {
+   "E1_retention": 0.44919786096256686,
+   "N": 328,
+   "current": 0.8351204268292683,
+   "prop": 0.3342756129808826,
+   "loss_capped": 0.5997276533516982,
+   "loss_raw": 0.4618244150749121
+  },
+  "strict": {
+   "E1_retention": 0.6018749047304507,
+   "N": 328,
+   "current": 0.8351204268292683,
+   "prop": 0.39024967045530307,
+   "loss_capped": 0.532702520596966,
+   "loss_raw": 0.39797781629083206
+  },
+  "strict_excl_unclear": {
+   "E1_retention": 0.6330937174313888,
+   "N": 328,
+   "current": 0.8351204268292683,
+   "prop": 0.40169502971351695,
+   "loss_capped": 0.5189974801135606,
+   "loss_raw": 0.38782663845940624
+  },
+  "broad": {
+   "E1_retention": 0.9188156382779723,
+   "N": 328,
+   "current": 0.8351204268292683,
+   "prop": 0.5064456511853526,
+   "loss_capped": 0.393565724277404,
+   "loss_raw": 0.3237514852087784
+  }
+ }
+}

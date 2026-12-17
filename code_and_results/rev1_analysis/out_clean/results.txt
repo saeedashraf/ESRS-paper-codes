@@ -1,0 +1,516 @@
+sample:
+  2023:
+    N_tnfd: 294
+    N_esrs: 365
+    dual: 275
+    tnfd_mean: 0.5855
+    e1e2_mean: 0.7818
+    e1e2_sd: 0.3063
+    has_dm: 284
+  2024:
+    N_tnfd: 297
+    N_esrs: 398
+    dual: 243
+    tnfd_mean: 0.6068
+    e1e2_mean: 0.7921
+    e1e2_sd: 0.2726
+    has_dm: 321
+  2025:
+    N_tnfd: 128
+    N_esrs: 188
+    dual: 108
+    tnfd_mean: 0.6093
+    e1e2_mean: 0.8135
+    e1e2_sd: 0.2279
+    has_dm: 164
+coverage:
+  2023:
+    N: 365
+    n: 328
+    share: 0.8986
+    cond_mean: 0.8700
+    cond_sd: 0.1658
+    all_mean: 0.7818
+    all_sd: 0.3063
+  2024:
+    N: 398
+    n: 369
+    share: 0.9271
+    cond_mean: 0.8544
+    cond_sd: 0.1638
+    all_mean: 0.7921
+    all_sd: 0.2726
+  2025:
+    N: 188
+    n: 185
+    share: 0.9840
+    cond_mean: 0.8266
+    cond_sd: 0.2045
+    all_mean: 0.8135
+    all_sd: 0.2279
+paired_esrs:
+  n: 256
+  mean: 0.0149
+  sd: 0.2639
+  ci: -0.0175, 0.0474
+  p: 0.3658
+  improved: 93
+  declined: 108
+  unchanged: 55
+paired_esrs_fixed:
+  n: 256
+  mean: 0.0278
+  sd: 0.3285
+  ci: -0.0127, 0.0682
+  p: 0.1776
+  improved: 108
+  declined: 110
+  unchanged: 38
+paired_esrs_conditional:
+  n: 227
+  mean: -0.0047
+  sd: 0.1918
+  ci: -0.0298, 0.0204
+  p: 0.7128
+  improved: 84
+  declined: 105
+  unchanged: 38
+paired_tnfd:
+  n: 242
+  mean: 0.0224
+  sd: 0.1566
+  ci: 0.0026, 0.0423
+  p: 0.0269
+  improved: 138
+  declined: 99
+  unchanged: 5
+tnfdonly_minus_dual_tnfd:
+  n1: 54
+  n2: 243
+  m1: 0.5846
+  m2: 0.6117
+  diff: -0.0271
+  d: -0.1964
+  sd_pooled: 0.1380
+  ci: -0.0732, 0.0190
+  p: 0.2451
+  df: 70.7156
+dual_minus_esrsonly_e1e2:
+  n1: 243
+  n2: 155
+  m1: 0.8486
+  m2: 0.7037
+  diff: 0.1449
+  d: 0.5497
+  sd_pooled: 0.2636
+  ci: 0.0844, 0.2054
+  p: 0.0000
+  df: 210.3629
+dual_minus_esrsonly_e1e2_fixed:
+  n1: 243
+  n2: 155
+  m1: 0.7730
+  m2: 0.6445
+  diff: 0.1286
+  d: 0.4533
+  sd_pooled: 0.2837
+  ci: 0.0655, 0.1917
+  p: 0.0001
+  df: 234.0373
+locate_tnfdonly_minus_dual:
+  n1: 54
+  n2: 243
+  m1: 0.3796
+  m2: 0.3712
+  diff: 0.0084
+  d: 0.0514
+  sd_pooled: 0.1643
+  ci: -0.0450, 0.0618
+  p: 0.7538
+  df: 72.3788
+mde:
+  n1: 54
+  n2: 243
+  d: 0.4215
+  unit: 0.0582
+fixed:
+  2023:
+    mean: 0.7108
+    sd: 0.3161
+  2024:
+    mean: 0.7230
+    sd: 0.2902
+  2025:
+    mean: 0.7978
+    sd: 0.2389
+pillars_fy2024:
+  askNature:
+    Governance: 0.5672
+    Strategy: 0.6934
+    RIM: 0.6145
+    MT: 0.5467
+  Q7_under_Strategy:
+    Strategy: 0.6132
+    RIM: 0.6750
+  Locate: 0.3727
+length:
+  proxy: highest page number cited in any ESRS evidence file of the company-year
+  r_raw:
+    n: 333
+    r: 0.2614
+    ci: 0.1583, 0.3588
+  r_capped:
+    n: 333
+    r: 0.2917
+    ci: 0.1902, 0.3870
+  r_raw_tnfdpages:
+    n: 275
+    r: 0.1822
+    ci: 0.0653, 0.2941
+  r_capped_tnfdpages:
+    n: 275
+    r: 0.2225
+    ci: 0.1070, 0.3320
+  dual_minus_esrsonly_per100p_fy2024:
+    n1: 239
+    n2: 133
+    m1: 311.9963
+    m2: 298.7694
+    diff: 13.2269
+    d: 0.0458
+    sd_pooled: 288.5600
+    ci: -52.1826, 78.6364
+    p: 0.6907
+    df: 227.6914
+  dual_minus_esrsonly_raw_fy2024:
+    n1: 243
+    n2: 155
+    m1: 219.1975
+    m2: 173.5161
+    diff: 45.6814
+    d: 0.4106
+    sd_pooled: 111.2538
+    ci: 22.8421, 68.5207
+    p: 0.0001
+    df: 311.9225
+  coverage_by_tercile:
+    cutoffs: 62, 136
+    by_year:
+      2023:
+        short:
+          n: 118
+          share: 1.0000
+        medium:
+          n: 118
+          share: 0.9661
+        long:
+          n: 97
+          share: 0.9897
+      2024:
+        short:
+          n: 124
+          share: 0.9919
+        medium:
+          n: 121
+          share: 0.9917
+        long:
+          n: 127
+          share: 0.9921
+      2025:
+        short:
+          n: 59
+          share: 1.0000
+        medium:
+          n: 56
+          share: 1.0000
+        long:
+          n: 71
+          share: 0.9859
+  zero_maxpage:
+    2023: 32
+    2024: 26
+    2025: 2
+simulation:
+  N: 328
+  current: 0.8351
+  prop_capped: 0.3343
+  prop_raw: 0.4494
+  pref_capped: 0.6651
+  pref_raw: 0.7404
+  E4_current: 0.6080
+  E4_prop_capped: 0.1013
+  E4_prop_raw: 0.1062
+  E4_pref_capped: 0.3356
+  E4_pref_raw: 0.3480
+  E4_n: 87
+  E4_max_raw: 239
+  E1_at_cap: 194
+  E1_evidenced: 293
+simulation_advice:
+  prop_capped: 0.3298
+  prop_raw: 0.4437
+  pref_capped: 0.6620
+  pref_raw: 0.7385
+  E4_prop_capped: 0.1351
+  E4_prop_raw: 0.1416
+  E4_pref_capped: 0.3849
+  E4_pref_raw: 0.3973
+threshold:
+  median: 0.5800
+  above_now: 43
+  at_or_above_now: 44
+  above_after: 0
+  max_after: 0.1667
+  n: 87
+  at_cap: 8
+e4_country:
+  Austria:
+    N: 1
+    n: 1
+    mean: 0.8700
+    e1e2_fy23: 0.9500
+  Belgium:
+    N: 6
+    n: 2
+    mean: 0.4500
+    e1e2_fy23: 0.7192
+  Denmark:
+    N: 13
+    n: 2
+    mean: 0.8350
+    e1e2_fy23: 0.8188
+  Finland:
+    N: 9
+    n: 0
+    mean: None
+    e1e2_fy23: 0.8683
+  France:
+    N: 41
+    n: 8
+    mean: 0.6425
+    e1e2_fy23: 0.8368
+  Germany:
+    N: 37
+    n: 5
+    mean: 0.6540
+    e1e2_fy23: 0.8365
+  Ireland:
+    N: 4
+    n: 1
+    mean: 0.5100
+    e1e2_fy23: 0.9100
+  Italy:
+    N: 10
+    n: 2
+    mean: 0.6750
+    e1e2_fy23: 0.8005
+  Luxembourg:
+    N: 2
+    n: 1
+    mean: 1.0000
+    e1e2_fy23: 1.0000
+  Netherlands:
+    N: 14
+    n: 4
+    mean: 0.4250
+    e1e2_fy23: 0.7921
+  Norway:
+    N: 6
+    n: 1
+    mean: 0.8600
+    e1e2_fy23: 0.9392
+  Portugal:
+    N: 2
+    n: 0
+    mean: None
+    e1e2_fy23: 0.6850
+  Romania:
+    N: 1
+    n: 0
+    mean: None
+    e1e2_fy23: 1.0000
+  Spain:
+    N: 13
+    n: 6
+    mean: 0.5167
+    e1e2_fy23: 0.6854
+  Sweden:
+    N: 17
+    n: 3
+    mean: 0.7333
+    e1e2_fy23: 0.8506
+  Switzerland:
+    N: 28
+    n: 1
+    mean: 0.9100
+    e1e2_fy23: 0.8334
+  United Kingdom:
+    N: 62
+    n: 12
+    mean: 0.5792
+    e1e2_fy23: 0.8802
+  Unresolved:
+    N: 99
+    n: 38
+    mean: 0.5913
+    e1e2_fy23: 0.6297
+e1e2_country_fy2024:
+  Austria:
+    N: 4
+    mean: 0.8400
+  Belgium:
+    N: 6
+    mean: 0.9633
+  Denmark:
+    N: 11
+    mean: 0.8173
+  Finland:
+    N: 8
+    mean: 0.7950
+  France:
+    N: 31
+    mean: 0.8311
+  Germany:
+    N: 32
+    mean: 0.8706
+  Ireland:
+    N: 6
+    mean: 0.8567
+  Italy:
+    N: 10
+    mean: 0.6920
+  Luxembourg:
+    N: 1
+    mean: 1.0000
+  Netherlands:
+    N: 13
+    mean: 0.7688
+  Norway:
+    N: 7
+    mean: 0.8071
+  Portugal:
+    N: 1
+    mean: 0.6700
+  Romania:
+    N: 1
+    mean: 1.0000
+  Spain:
+    N: 13
+    mean: 0.6565
+  Sweden:
+    N: 16
+    mean: 0.8222
+  Switzerland:
+    N: 32
+    mean: 0.9072
+  United Kingdom:
+    N: 52
+    mean: 0.8686
+  Unresolved:
+    N: 154
+    mean: 0.7201
+tnfd_country_fy2024:
+  Austria:
+    N: 4
+    mean: 0.5687
+  Belgium:
+    N: 7
+    mean: 0.6689
+  Denmark:
+    N: 11
+    mean: 0.6221
+  Finland:
+    N: 13
+    mean: 0.5884
+  France:
+    N: 41
+    mean: 0.5769
+  Germany:
+    N: 31
+    mean: 0.5956
+  Ireland:
+    N: 4
+    mean: 0.5902
+  Italy:
+    N: 12
+    mean: 0.5565
+  Luxembourg:
+    N: 1
+    mean: 0.6429
+  Netherlands:
+    N: 16
+    mean: 0.6594
+  Norway:
+    N: 7
+    mean: 0.6735
+  Portugal:
+    N: 1
+    mean: 0.2750
+  Spain:
+    N: 16
+    mean: 0.7058
+  Sweden:
+    N: 19
+    mean: 0.6321
+  Switzerland:
+    N: 35
+    mean: 0.6393
+  United Kingdom:
+    N: 73
+    mean: 0.5830
+  Unresolved:
+    N: 6
+    mean: 0.5303
+jurisdiction:
+  ESRS:
+    2023:
+      EU: 170
+      other/unknown: 99
+      CH: 28
+      UK: 62
+      EEA: 6
+    2024:
+      EU: 153
+      other/unknown: 154
+      CH: 32
+      UK: 52
+      EEA: 7
+    2025:
+      EU: 66
+      other/unknown: 84
+      CH: 9
+      UK: 24
+      EEA: 5
+  TNFD:
+    2023:
+      EU: 157
+      CH: 28
+      UK: 61
+      other/unknown: 42
+      EEA: 6
+    2024:
+      EU: 176
+      CH: 35
+      UK: 73
+      other/unknown: 6
+      EEA: 7
+    2025:
+      EU: 64
+      CH: 12
+      UK: 28
+      other/unknown: 19
+      EEA: 5
+sector_repo_lookup_fy2024:
+  Industrials: 63
+  Financials: 56
+  Consumer Goods: 34
+  Business Services: 11
+  Materials & Chemicals: 20
+  Information Technology: 15
+  Agriculture & Food: 11
+  Healthcare & Pharma: 19
+  Energy: 18
+  Real Estate: 14
+  Telecom & Media: 14
+  Other: 17
+  Utilities: 5

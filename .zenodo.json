@@ -1,0 +1,16 @@
+{
+  "title": "Research package for: Simplifying Nature Away? Ex-Ante Evidence on the Simplified European Sustainability Reporting Standards from Three Years of Corporate Nature Disclosures",
+  "upload_type": "dataset",
+  "description": "Company-year analysis tables (raw and normalised scores, CSRD status, sector and country), passage-level XML outputs, model outputs of the reliability checks, the inter-model sentiment check, a data dictionary and the analysis code that regenerates every table and figure of the article (Environmental Research Letters, ERL-125720). The cleaned panel (719 TNFD and 951 ESRS company-years, STOXX Europe 600, FY2023-FY2025) is the panel used in the article; the full panel and the list of excluded documents are included.",
+  "creators": [
+    {"name": "Vaghefi, Ario Saeid", "affiliation": "Department of Finance, University of Zurich", "orcid": "0000-0002-3061-6493"},
+    {"name": "Colesanti Senni, Chiara", "affiliation": "Department of Finance, University of Zurich", "orcid": "0000-0001-8029-4106"},
+    {"name": "Abdelli, Maud", "affiliation": "WWF"},
+    {"name": "Krimphoff, Jochen", "affiliation": "WWF"},
+    {"name": "Leippold, Markus", "affiliation": "Department of Finance, University of Zurich; Swiss Finance Institute"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["ESRS", "TNFD", "CSRD", "biodiversity disclosure", "nature-related disclosure", "STOXX Europe 600"],
+  "version": "rev1"
+}

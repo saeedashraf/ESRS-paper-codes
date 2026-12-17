@@ -1,0 +1,95 @@
+{
+ "n_reports": 302,
+ "median_evidenced_datapoints": 24.0,
+ "check": {
+  "0.22": 0.6330051722524084,
+  "0.43": 0.8225364627008165,
+  "0.44": 0.8270102002810705
+ },
+ "schedules": {
+  "adopted act (Jul 2026)": {
+   "E1": {
+    "retention": 0.44919786096256686,
+    "pref_share": 0.8326042265501653
+   },
+   "E2": {
+    "retention": 0.38636363636363635,
+    "pref_share": 0.7922642128963547
+   },
+   "E3": {
+    "retention": 0.2962962962962963,
+    "pref_share": 0.7165208326261557
+   },
+   "E4": {
+    "retention": 0.16666666666666666,
+    "pref_share": 0.5520098583427572
+   },
+   "E5": {
+    "retention": 0.35714285714285715,
+    "pref_share": 0.770209542619131
+   }
+  },
+  "EFRAG advice (Dec 2025)": {
+   "E1": {
+    "retention": 0.45454545454545453,
+    "pref_share": 0.8350384690390605
+   },
+   "E2": {
+    "retention": 0.36363636363636365,
+    "pref_share": 0.7740162952821464
+   },
+   "E3": {
+    "retention": 0.2962962962962963,
+    "pref_share": 0.7165208326261557
+   },
+   "E4": {
+    "retention": 0.2222222222222222,
+    "pref_share": 0.6330051722524084
+   },
+   "E5": {
+    "retention": 0.35714285714285715,
+    "pref_share": 0.770209542619131
+   }
+  },
+  "submitted schedule": {
+   "E1": {
+    "retention": 0.43,
+    "pref_share": 0.8225364627008165
+   },
+   "E2": {
+    "retention": 0.44,
+    "pref_share": 0.8270102002810705
+   },
+   "E3": {
+    "retention": 0.44,
+    "pref_share": 0.8270102002810705
+   },
+   "E4": {
+    "retention": 0.22,
+    "pref_share": 0.6330051722524084
+   },
+   "E5": {
+    "retention": 0.43,
+    "pref_share": 0.8225364627008165
+   }
+  }
+ },
+ "cleaned_panel_check": {
+  "n_reports": 293,
+  "adopted act (Jul 2026)": {
+   "E1": 0.832,
+   "E2": 0.792,
+   "E3": 0.716,
+   "E4": 0.551,
+   "E5": 0.77
+  },
+  "EFRAG advice (Dec 2025)": {
+   "E1": 0.835,
+   "E2": 0.774,
+   "E3": 0.716,
+   "E4": 0.632,
+   "E5": 0.77
+  },
+  "note": "shares re-estimated without the 9 flagged FY2023 E1 reports; differences from the 302-report estimate are 0.001 or less"
+ }
+}
